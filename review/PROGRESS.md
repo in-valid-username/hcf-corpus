@@ -3,10 +3,10 @@
 - 分支：`corpus-review`，从基线提交 `645ab97e60547474e4fad1a4e1f0067f96e28022` 建立。
 - 审校范围：`live/`、`blog/`、`incompleted/` 下全部 Markdown，包含所有 `-inc` 大小写变体，按仓库相对路径排序。
 - 清单核对：递归 Git tree 未截断；与用户提供的基线统计一致：**1,076 份、67,130,744 字节**（`live/` 461 份，`blog/` 587 份，`incompleted/` 28 份）；差异：无。
-- 累计逐字读完：**592 份，修改前共 380,948 字节，12,332 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
-- 全量审校状态：**未完成**。还有 **484 份**未覆盖；全语料物理行总数待全部读取后汇总。
-- 下一续接位置：`incompleted/2023-06-20-2-INC.md`，从原始物理行 1、字符偏移 1 开始。
-- 当前已读部分是排序前 587 份博客及 5 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。第 591 份无确定修正，末尾无后续答话而保留 -INC；第 592 份修正 7 处明确转写问题，末尾问答未接续而保留 -INC。
+- 累计逐字读完：**593 份，修改前共 387,185 字节，12,477 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
+- 全量审校状态：**未完成**。还有 **483 份**未覆盖；全语料物理行总数待全部读取后汇总。
+- 下一续接位置：`incompleted/2023-06-22-1-INC.md`，从原始物理行 1、字符偏移 1 开始。
+- 当前已读部分是排序前 587 份博客及 6 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。第 591 份无确定修正，末尾无后续答话而保留 -INC；第 592 份修正 7 处明确转写问题，末尾问答未接续而保留 -INC；第 593 份修正 3 处明确转写错词，未发现大段机械重复，保留 -INC。
 - 已将正文修正逐项提交到本分支；具体修改、原文证据和修正提交链接见下方问题记录。
 
 ## 问题记录
@@ -140,6 +140,12 @@
 | 低置信度候选 | “让我登那个退税之前的基金经理” | 第 213 行保留原文 | 句中“退税之前的基金经理”关系不明，可能是断句或转写问题；不依据推测改写。 | 低；待人工核对 | [基线第 213 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L213) | — |
 | 低置信度候选 | “种的跳哪种舞？” | 第 235 行保留原文 | 前后谈舞蹈种类，但这段有明显口语重复与自我接续，不能确定应删改的词。 | 低；待人工核对 | [基线第 235 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L235) | — |
 | 低置信度候选 | “我去来打你” | 第 239 行保留原文 | 文件在这句结束，表达可能有误识或未说完；没有下一轮语境，保留 -INC 并待核。 | 低；待人工核对 | [基线第 239 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L239) | — |
+
+| 转写错字 | “单坑什么意思” | 第 47 行“单坑”改为“三坑” | 紧邻第 43 行网友说“三坑”；后文第 49 行列举汉服、JK、洛丽塔，正是“三坑”语境。 | 高；已修正 | [基线第 47 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L47) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/6d43d0d6c530af427046e08b3cb75ff85f9c63ee/incompleted/2023-06-20-2-INC.md#L47) |
+| 转写错字 | “烧羊”（两处） | 第 79、81 行均将“烧羊”改为“邵阳” | 两处都在询问老家地点的相邻问答中重复出现；“邵阳”是此处明确的地名读音候选。 | 高；已修正 | [基线第 79 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L79)、[第 81 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L81) | [修正后第 79 行](https://github.com/in-valid-username/hcf-corpus/blob/6d43d0d6c530af427046e08b3cb75ff85f9c63ee/incompleted/2023-06-20-2-INC.md#L79)、[第 81 行](https://github.com/in-valid-username/hcf-corpus/blob/6d43d0d6c530af427046e08b3cb75ff85f9c63ee/incompleted/2023-06-20-2-INC.md#L81) |
+| 低置信度候选 | “我现在这个号是换门信号” | 第 33 行保留原文 | 可能是账号状态词误识，但具体原词无法从上下文确定。 | 低；待人工核对 | [基线第 33 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L33) | — |
+| 低置信度候选 | “你总共直播多久了吗？” | 第 35 行保留原文 | 句末“吗”可能是口语用法或转写误差，缺少音频不能确认是否应删。 | 低；待人工核对 | [基线第 35 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L35) | — |
+| 低置信度候选 | “问他二分之一解三分之一” | 第 139 行保留原文 | 前后在讨论聊天提问，具体数字和动词关系不清，可能受画面/弹幕影响，不能推定改法。 | 低；待人工核对 | [基线第 139 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L139) | — |
 
 ## 逐文件覆盖记录
 
@@ -741,6 +747,7 @@
 | [incompleted/2023-06-15-2-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-2-INC.md#L1) | incompleted/2023-06-15-2.md | 1–175 | 8,500 | 删除第 159 行字符偏移 64–284 的 221 个重复“哦”，保留 3 个；第 135 行改“榜上有名”；已改名去掉 -INC |
 | [incompleted/2023-06-15-3-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-3-INC.md#L1) | incompleted/2023-06-15-3-INC.md | 1–65 | 3,713 | 无确定修正；第 49 行低置信度词形候选待核；末行未接后续答话，保留 -INC |
 | [incompleted/2023-06-20-1-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L1) | incompleted/2023-06-20-1-INC.md | 1–239 | 7,072 | 已修正 7 处高置信度转写问题；第 21、125、171、213、235、239 行候选待核；末尾问答未接续，保留 -INC |
+| [incompleted/2023-06-20-2-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L1) | incompleted/2023-06-20-2-INC.md | 1–145 | 6,237 | 已修正 3 处明确转写错词（第 47、79、81 行）；第 33、35、139 行低置信度候选保留；未见大段机械重复，保留 -INC |
 ## 后续运行说明
 
 先读取本文件；从“下一续接位置”继续。所有行号和引文均以基线提交为准。每完成一批，更新逐文件覆盖表、问题记录及续接位置，并将正文修改与进度提交推送到同一分支。
