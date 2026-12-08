@@ -3,10 +3,10 @@
 - 分支：`corpus-review`，从基线提交 `645ab97e60547474e4fad1a4e1f0067f96e28022` 建立。
 - 审校范围：`live/`、`blog/`、`incompleted/` 下全部 Markdown，包含所有 `-inc` 大小写变体，按仓库相对路径排序。
 - 清单核对：递归 Git tree 未截断；与用户提供的基线统计一致：**1,076 份、67,130,744 字节**（`live/` 461 份，`blog/` 587 份，`incompleted/` 28 份）；差异：无。
-- 累计逐字读完：**588 份，修改前共 352,921 字节，11,676 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
-- 全量审校状态：**未完成**。还有 **488 份**未覆盖；全语料物理行总数待全部读取后汇总。
-- 下一续接位置：`incompleted/2023-06-15-1-INC.md`，从原始物理行 1、字符偏移 1 开始。
-- 当前已读部分是排序前 587 份博客及其后的 `incompleted/2023-03-12-INC.md`。博客内未见大段机械重复输出，且没有“某网友/户晨风”轮次标签可核验；第 588 份对话文件的第 2021 行有一处候选机械重复，边界待核，详见下方。
+- 累计逐字读完：**590 份，修改前共 370,163 字节，12,028 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
+- 全量审校状态：**未完成**。还有 **486 份**未覆盖；全语料物理行总数待全部读取后汇总。
+- 下一续接位置：`incompleted/2023-06-15-3-INC.md`，从原始物理行 1、字符偏移 1 开始。
+- 当前已读部分是排序前 587 份博客及 3 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。
 - 已将正文修正逐项提交到本分支；具体修改、原文证据和修正提交链接见下方问题记录。
 
 ## 问题记录
@@ -121,6 +121,11 @@
 | 用词候选 | “男生就是要身是吗” | 第 615 行，未改 | 结合前文“大男生”可能是“绅士”，但也可能是口语识别错位；无法确定完整原句。 | 中；待人工核对 | [基线第 615 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L615) | 保留原文 |
 | 租房术语候选 | “压不是，我就压一压一负六” | 第 1109 行，未改 | 上句已修正为“押一付三”，此处仍有重复和同音字；可能是“押一付六”等，但不能唯一还原。 | 中；待人工核对 | [基线第 1109 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1109) | 保留原文 |
 | 用词候选 | “你眼睛框闻你眼睛上花多少钱”／“你那纹身还能载下来呢？当然能长下来” | 第 1273–1275 行，未改 | 语境在纹身和眼镜之间切换，疑似“眼镜/纹身/摘下来”有识别错误，但相邻话语不足以确定每一处原词，保留。 | 中；待人工核对 | [基线第 1273 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1273) | 保留原文 |
+| 机械重复输出 | “跳”×182 | 第 103 行字符偏移 43–221 删除 179 个重复“跳”，保留 3 个 | 前文“来吧来吧来吧”在舞蹈惩罚语境中接“跳跳跳”自然；删去多余重复后与下一轮“椅子舞怎么个跳法”衔接完整。 | 高；已删除多余输出 | [基线第 103 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-1-INC.md#L103) | [修正后第 103 行](https://github.com/in-valid-username/hcf-corpus/blob/a4412d15d32cb8e3201fe3aec7e8e0dd177b52c7/incompleted/2023-06-15-1.md#L103) |
+| 改名 | `incompleted/2023-06-15-1-INC.md` | 改为 `incompleted/2023-06-15-1.md` | 清理中段机械重复后，前后舞蹈对话完整，未发现其他需要整轮删除的残缺；按规则去掉 -INC 标记。 | 高；已改名 | [基线旧路径](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-1-INC.md#L1) | [当前新路径](https://github.com/in-valid-username/hcf-corpus/blob/1e51e1b07f9376ce029c9958d3b02ef77d63a28e/incompleted/2023-06-15-1.md#L1) |
+| 用字错误 | “绑上有名了兄弟们绑” | 第 135 行改为“榜上有名了兄弟们榜” | “榜上有名”是固定表达；上下文在点名并回忆另一场PK，后续片段“上有／名／了”接续该短语。 | 高；已修正 | [基线第 135 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-2-INC.md#L135) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/f87209ddd387dedbb74f9a277e6c84cd9d6dc4ef/incompleted/2023-06-15-2.md#L135) |
+| 机械重复输出 | “哦”×224 | 第 159 行字符偏移 64–284 删除 221 个重复“哦”，保留 3 个 | 前文“这样吗？”之后保留“哦哦哦”，随后网友评价舞蹈，语意连贯；中间其余连续同字是异常输出。 | 高；已删除多余输出 | [基线第 159 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-2-INC.md#L159) | [修正后第 159 行](https://github.com/in-valid-username/hcf-corpus/blob/f87209ddd387dedbb74f9a277e6c84cd9d6dc4ef/incompleted/2023-06-15-2.md#L159) |
+| 改名 | `incompleted/2023-06-15-2-INC.md` | 改为 `incompleted/2023-06-15-2.md` | 中段重复输出已清理，前后舞蹈对话完整，未发现其他需要整轮删除的残缺；按规则去掉 -INC 标记。 | 高；已改名 | [基线旧路径](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-2-INC.md#L1) | [当前新路径](https://github.com/in-valid-username/hcf-corpus/blob/f84742bcc3c327c1989b9f5aa920b7ea4829c5f3/incompleted/2023-06-15-2.md#L1) |
 ## 逐文件覆盖记录
 
 以下行号均为基线上的原始物理行号；每份文件均从第 1 行连续读到所列末行，空行计入。单行较长文件按整行读完，无部分字符偏移。修改前字节数来自基线 Git tree。
@@ -717,6 +722,8 @@
 | [blog/2025-08-31_13-23.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-31_13-23.md#L1) | blog/2025-08-31_13-23.md | 1–26 | 573 | 无须修改 |
 | [blog/2025-09-01_17-36.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-09-01_17-36.md#L1) | blog/2025-09-01_17-36.md | 1–9 | 212 | 无须修改 |
 | [incompleted/2023-03-12-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1) | incompleted/2023-03-12-INC.md | 1–2039 | 92,190 | 已修正 15 处（17 个字词替换）；第 2021 行字符偏移 37–2122 有 521 次“我关注”重复，边界待核，保留原文及 -INC 标记 |
+| [incompleted/2023-06-15-1-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-1-INC.md#L1) | incompleted/2023-06-15-1.md | 1–177 | 8,742 | 删除第 103 行字符偏移 43–221 的 179 个重复“跳”，保留 3 个；已改名去掉 -INC |
+| [incompleted/2023-06-15-2-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-2-INC.md#L1) | incompleted/2023-06-15-2.md | 1–175 | 8,500 | 删除第 159 行字符偏移 64–284 的 221 个重复“哦”，保留 3 个；第 135 行改“榜上有名”；已改名去掉 -INC |
 ## 后续运行说明
 
 先读取本文件；从“下一续接位置”继续。所有行号和引文均以基线提交为准。每完成一批，更新逐文件覆盖表、问题记录及续接位置，并将正文修改与进度提交推送到同一分支。
