@@ -3,10 +3,10 @@
 - 分支：`corpus-review`，从基线提交 `645ab97e60547474e4fad1a4e1f0067f96e28022` 建立。
 - 审校范围：`live/`、`blog/`、`incompleted/` 下全部 Markdown，包含所有 `-inc` 大小写变体，按仓库相对路径排序。
 - 清单核对：递归 Git tree 未截断；与用户提供的基线统计一致：**1,076 份、67,130,744 字节**（`live/` 461 份，`blog/` 587 份，`incompleted/` 28 份）；差异：无。
-- 累计逐字读完：**590 份，修改前共 370,163 字节，12,028 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
-- 全量审校状态：**未完成**。还有 **486 份**未覆盖；全语料物理行总数待全部读取后汇总。
-- 下一续接位置：`incompleted/2023-06-15-3-INC.md`，从原始物理行 1、字符偏移 1 开始。
-- 当前已读部分是排序前 587 份博客及 3 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。
+- 累计逐字读完：**592 份，修改前共 380,948 字节，12,332 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
+- 全量审校状态：**未完成**。还有 **484 份**未覆盖；全语料物理行总数待全部读取后汇总。
+- 下一续接位置：`incompleted/2023-06-22-1-INC.md`，从原始物理行 1、字符偏移 1 开始。
+- 当前已读部分是排序前 587 份博客及 5 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。第 591 份无确定修正，末尾无后续答话而保留 -INC；第 592 份修正 7 处明确转写问题，末尾问答未接续而保留 -INC。
 - 已将正文修正逐项提交到本分支；具体修改、原文证据和修正提交链接见下方问题记录。
 
 ## 问题记录
@@ -126,6 +126,21 @@
 | 用字错误 | “绑上有名了兄弟们绑” | 第 135 行改为“榜上有名了兄弟们榜” | “榜上有名”是固定表达；上下文在点名并回忆另一场PK，后续片段“上有／名／了”接续该短语。 | 高；已修正 | [基线第 135 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-2-INC.md#L135) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/f87209ddd387dedbb74f9a277e6c84cd9d6dc4ef/incompleted/2023-06-15-2.md#L135) |
 | 机械重复输出 | “哦”×224 | 第 159 行字符偏移 64–284 删除 221 个重复“哦”，保留 3 个 | 前文“这样吗？”之后保留“哦哦哦”，随后网友评价舞蹈，语意连贯；中间其余连续同字是异常输出。 | 高；已删除多余输出 | [基线第 159 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-2-INC.md#L159) | [修正后第 159 行](https://github.com/in-valid-username/hcf-corpus/blob/f87209ddd387dedbb74f9a277e6c84cd9d6dc4ef/incompleted/2023-06-15-2.md#L159) |
 | 改名 | `incompleted/2023-06-15-2-INC.md` | 改为 `incompleted/2023-06-15-2.md` | 中段重复输出已清理，前后舞蹈对话完整，未发现其他需要整轮删除的残缺；按规则去掉 -INC 标记。 | 高；已改名 | [基线旧路径](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-2-INC.md#L1) | [当前新路径](https://github.com/in-valid-username/hcf-corpus/blob/f84742bcc3c327c1989b9f5aa920b7ea4829c5f3/incompleted/2023-06-15-2.md#L1) |
+| 转写错字 | “抽个用呗” | 第 19 行“抽个”改为“凑合” | 主播在回应背景暂时换不了；“凑合用呗”与前后语境相合。 | 高；已修正 | [基线第 19 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L19) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/3fbf84444c3a8578653b745592ef6623bee716e5/incompleted/2023-06-20-1-INC.md#L19) |
+| 转写错字 | “美颜代理看不出来” | 第 79 行改为“美颜太厉害看不出来” | 下一句第 81 行网友紧接着说“美颜太厉害了”，可核实该词组。 | 高；已修正 | [基线第 79 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L79) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/3fbf84444c3a8578653b745592ef6623bee716e5/incompleted/2023-06-20-1-INC.md#L79) |
+| 转写错字 | “我得春里拨了” | 第 153 行改为“我在村里播了” | 前句明确说她在信阳老家，后接“我都不出门，没啥消费的”；“在村里播”与语境和近音转写相合。 | 高；已修正 | [基线第 153 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L153) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/3fbf84444c3a8578653b745592ef6623bee716e5/incompleted/2023-06-20-1-INC.md#L153) |
+| 漏字 | “你看我妈天给我做饭” | 第 157 行在“妈”后补“天” | “我妈天天给我做饭”与在家住、需给母亲生活费的上下文相合，属明确漏字。 | 高；已修正 | [基线第 157 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L157) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/3fbf84444c3a8578653b745592ef6623bee716e5/incompleted/2023-06-20-1-INC.md#L157) |
+| 转写错词 | “你是五件的呀” | 第 223 行改为“你是舞蹈区的呀” | 后续第 225、229 行网友均说自己属于该区，随后谈跳舞和舞区名次。 | 高；已修正 | [基线第 223 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L223) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/3fbf84444c3a8578653b745592ef6623bee716e5/incompleted/2023-06-20-1-INC.md#L223) |
+| 转写错词 | “我是舞剑驱啊” | 第 225 行改为“我是舞蹈区啊” | 承接主播第 223 行询问分区，后文第 229 行再次提到舞蹈区名次。 | 高；已修正 | [基线第 225 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L225) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/3fbf84444c3a8578653b745592ef6623bee716e5/incompleted/2023-06-20-1-INC.md#L225) |
+| 转写错词 | “我经常舞剑驱第一名第二名” | 第 229 行“舞剑驱”改为“舞蹈区” | 紧接第 223、225 行的分区问答；“舞蹈区第一名第二名”语义明确。 | 高；已修正 | [基线第 229 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L229) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/3fbf84444c3a8578653b745592ef6623bee716e5/incompleted/2023-06-20-1-INC.md#L229) |
+| 低置信度候选 | “你看你太管好嘞。” | 第 49 行保留原文 | 前面网友说“你不让我问我就真不问了”，此处可能是在说“你太乖/太听话”，但原词形无法确认。 | 低；待人工核对 | [基线第 49 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-3-INC.md#L49) | — |
+| 低置信度候选 | “对面一鸟主播，对面现在我也是一鸟。” | 第 21 行保留原文 | “一鸟”可能是误识词，也可能是原口语/梗；当前对话无法确定目标词。 | 低；待人工核对 | [基线第 21 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L21) | — |
+| 低置信度候选 | “服务品的那种厂家培训” | 第 125 行保留原文 | 这里回忆此前工作内容，“服务品”疑似误识，但具体行业词无法从相邻对话确定。 | 低；待人工核对 | [基线第 125 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L125) | — |
+| 低置信度候选 | “那不是真年纪大了？” | 第 171 行保留原文 | 回答“那你怎么不干了呢”，句式可能存在漏词或误识，但无法确认原话。 | 低；待人工核对 | [基线第 171 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L171) | — |
+| 低置信度候选 | “让我登那个退税之前的基金经理” | 第 213 行保留原文 | 句中“退税之前的基金经理”关系不明，可能是断句或转写问题；不依据推测改写。 | 低；待人工核对 | [基线第 213 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L213) | — |
+| 低置信度候选 | “种的跳哪种舞？” | 第 235 行保留原文 | 前后谈舞蹈种类，但这段有明显口语重复与自我接续，不能确定应删改的词。 | 低；待人工核对 | [基线第 235 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L235) | — |
+| 低置信度候选 | “我去来打你” | 第 239 行保留原文 | 文件在这句结束，表达可能有误识或未说完；没有下一轮语境，保留 -INC 并待核。 | 低；待人工核对 | [基线第 239 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L239) | — |
+
 ## 逐文件覆盖记录
 
 以下行号均为基线上的原始物理行号；每份文件均从第 1 行连续读到所列末行，空行计入。单行较长文件按整行读完，无部分字符偏移。修改前字节数来自基线 Git tree。
@@ -724,6 +739,8 @@
 | [incompleted/2023-03-12-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1) | incompleted/2023-03-12-INC.md | 1–2039 | 92,190 | 已修正 15 处（17 个字词替换）；第 2021 行字符偏移 37–2122 有 521 次“我关注”重复，边界待核，保留原文及 -INC 标记 |
 | [incompleted/2023-06-15-1-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-1-INC.md#L1) | incompleted/2023-06-15-1.md | 1–177 | 8,742 | 删除第 103 行字符偏移 43–221 的 179 个重复“跳”，保留 3 个；已改名去掉 -INC |
 | [incompleted/2023-06-15-2-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-2-INC.md#L1) | incompleted/2023-06-15-2.md | 1–175 | 8,500 | 删除第 159 行字符偏移 64–284 的 221 个重复“哦”，保留 3 个；第 135 行改“榜上有名”；已改名去掉 -INC |
+| [incompleted/2023-06-15-3-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-3-INC.md#L1) | incompleted/2023-06-15-3-INC.md | 1–65 | 3,713 | 无确定修正；第 49 行低置信度词形候选待核；末行未接后续答话，保留 -INC |
+| [incompleted/2023-06-20-1-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L1) | incompleted/2023-06-20-1-INC.md | 1–239 | 7,072 | 已修正 7 处高置信度转写问题；第 21、125、171、213、235、239 行候选待核；末尾问答未接续，保留 -INC |
 ## 后续运行说明
 
 先读取本文件；从“下一续接位置”继续。所有行号和引文均以基线提交为准。每完成一批，更新逐文件覆盖表、问题记录及续接位置，并将正文修改与进度提交推送到同一分支。
