@@ -3,10 +3,10 @@
 - 分支：`corpus-review`，从基线提交 `645ab97e60547474e4fad1a4e1f0067f96e28022` 建立。
 - 审校范围：`live/`、`blog/`、`incompleted/` 下全部 Markdown，包含所有 `-inc` 大小写变体，按仓库相对路径排序。
 - 清单核对：递归 Git tree 未截断；与用户提供的基线统计一致：**1,076 份、67,130,744 字节**（`live/` 461 份，`blog/` 587 份，`incompleted/` 28 份）；差异：无。
-- 累计逐字读完：**602 份，修改前共 483,804 字节，13,409 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
-- 全量审校状态：**未完成**。还有 **474 份**未覆盖；全语料物理行总数待全部读取后汇总。
-- 下一续接位置：`incompleted/2023-06-23-5-INC.md`，从原始物理行 1、字符偏移 1 开始。
-- 当前已读部分是排序前 587 份博客及 15 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。第 591 份无确定修正，末尾无后续答话而保留 -INC；第 592 份修正 7 处明确转写问题，末尾问答未接续而保留 -INC；第 593 份修正 3 处明确转写错词，未发现大段机械重复，保留 -INC；第 594 份清理两处中间机械重复，完成明确错字修正，确认末句完整后由 `incompleted/2023-06-22-1-INC.md` 改名为 `incompleted/2023-06-22-1.md`；第 595 份末尾有 15,512 个连续“哈”，按规则删除其所属的最后一轮问答并保留 -INC；第 596 份修正 3 处明确转写问题，保留重复催停语句和 -INC；第 597 份修正 5 处明确同音/指代错误，末句未完，保留 -INC；第 598 份修正 B站术语、口语词及近音误识共 9 处，保留未确认候选与 -INC；第 599 份修正 3 处明确的 PK/“查户口”误识，仍有未完对话并保留 -INC；第 600 份修正直播术语、舞蹈用语等共 11 处，保留余下候选和 -INC；第 601 份修正 12 行中的明确转写词和 PK 术语，保留习语复述、昵称和标签候选，原 -INC 标记保留；第 602 份修正 14 个明确词语实例（舰长权益、约架/连麦、事不过三等），仍有口语候选，未见大段机械重复，保留 -INC。
+- 累计逐字读完：**603 份，修改前共 490,819 字节，13,632 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
+- 全量审校状态：**未完成**。还有 **473 份**未覆盖；全语料物理行总数待全部读取后汇总。
+- 下一续接位置：`incompleted/2023-06-23-6-INC.md`，从原始物理行 1、字符偏移 1 开始。
+- 当前已读部分是排序前 587 份博客及 16 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。第 591 份无确定修正，末尾无后续答话而保留 -INC；第 592 份修正 7 处明确转写问题，末尾问答未接续而保留 -INC；第 593 份修正 3 处明确转写错词，未发现大段机械重复，保留 -INC；第 594 份清理两处中间机械重复，完成明确错字修正，确认末句完整后由 `incompleted/2023-06-22-1-INC.md` 改名为 `incompleted/2023-06-22-1.md`；第 595 份末尾有 15,512 个连续“哈”，按规则删除其所属的最后一轮问答并保留 -INC；第 596 份修正 3 处明确转写问题，保留重复催停语句和 -INC；第 597 份修正 5 处明确同音/指代错误，末句未完，保留 -INC；第 598 份修正 B站术语、口语词及近音误识共 9 处，保留未确认候选与 -INC；第 599 份修正 3 处明确的 PK/“查户口”误识，仍有未完对话并保留 -INC；第 600 份修正直播术语、舞蹈用语等共 11 处，保留余下候选和 -INC；第 601 份修正 12 行中的明确转写词和 PK 术语，保留习语复述、昵称和标签候选，原 -INC 标记保留；第 602 份修正 14 个明确词语实例，仍有口语候选、未见大段机械重复，保留 -INC；第 603 份修正 8 个明确的舞蹈区、返厂及舰长相关误识，保留口语及短句候选，未见大段机械重复，保留 -INC。
 - 已将正文修正逐项提交到本分支；具体修改、原文证据和修正提交链接见下方问题记录。
 
 ## 问题记录
@@ -242,6 +242,22 @@
 | 中置信度候选 | “你怎么歧视自己？歧视自己没有啊？” | 第 25 行原样保留 | 语义突兀，可能是原话反讽或近音误识；没有足够相邻证据替换。 | 中；待核 | [基线第 25 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-4-INC.md#L25) | — |
 | 中置信度候选 | “某网友：了。” | 第 73 行原样保留 | 是独立短答，可能为前一句尾词或省略答复；不能据此补词。 | 中；待核 | [基线第 73 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-4-INC.md#L73) | — |
 | 中置信度候选 | “好，假好假给你点关注……除非你给我跳个舞，我才不给你关注” | 第 91 行原样保留 | “假好假”所指不明；末句的否定与条件关系也可能是口语戏谑，不能确定需删“不”，故保留原话。 | 中；待核 | [基线第 91 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-4-INC.md#L91) | — |
+| 转写错词 | “你的分区在武建呢” | 第 23 行：“武建”改为“舞蹈区” | 前文问对方是不是舞蹈生，下一句户晨风答“对，我是”；对应舞蹈直播分区。 | 高；已修正 | [基线第 23 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L23) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/6204dabdef25a4b9e107af25f942f097fc5f725f/incompleted/2023-06-23-5-INC.md#L23) |
+| 转写错词 | “你不是武建主播吗” | 第 39 行：“武建”改为“舞蹈” | 紧接着户晨风说自己“又能跳又能聊”，舞蹈主播语境明确。 | 高；已修正 | [基线第 39 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L39) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/6204dabdef25a4b9e107af25f942f097fc5f725f/incompleted/2023-06-23-5-INC.md#L39) |
+| 同音用字 | “前一阵子摔到腿了，反场去修去了” | 第 149 行：“反场”改为“返厂” | 上下文把受伤的腿比作返厂维修；是明确的口语玩笑。 | 高；已修正 | [基线第 149 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L149) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/6204dabdef25a4b9e107af25f942f097fc5f725f/incompleted/2023-06-23-5-INC.md#L149) |
+| 同音用字 | “我腿翻场去修了” | 第 159 行：“翻场”改为“返厂” | 回指第 149 行同一“返厂维修”玩笑，语义一致。 | 高；已修正 | [基线第 159 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L159) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/6204dabdef25a4b9e107af25f942f097fc5f725f/incompleted/2023-06-23-5-INC.md#L159) |
+| 礼物术语 | “谢谢杜先生的见长” | 第 223 行：“见长”改为“舰长” | 直播礼物/会员用语；同一行随后提到 198 元和 iOS 充值。 | 高；已修正 | [基线第 223 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L223) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/6204dabdef25a4b9e107af25f942f097fc5f725f/incompleted/2023-06-23-5-INC.md#L223) |
+| 直播术语 | “我坐在这里就有人上镜，你上镜就上镜” | 第 223 行：两处“上镜”改为“上舰” | 紧接“谢谢……舰长”且提及 198 元 iOS 充值；指舰长礼物而非上镜。 | 高；已修正 | [基线第 223 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L223) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/6204dabdef25a4b9e107af25f942f097fc5f725f/incompleted/2023-06-23-5-INC.md#L223) |
+| 充值术语 | “哥们你是iOS直通啊” | 第 223 行：“直通”改为“直充” | 前句提到 198 和舰长；这是 iOS 直接充值的语境。 | 高；已修正 | [基线第 223 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L223) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/6204dabdef25a4b9e107af25f942f097fc5f725f/incompleted/2023-06-23-5-INC.md#L223) |
+| 中置信度候选 | “又看感觉你像” | 第 15 行原样保留 | 可能是“越看感觉你像”，但也可能是口语起句，缺少足够上下文确定。 | 中；待核 | [基线第 15 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L15) | — |
+| 中置信度候选 | “你怎么咱们不跑火车” | 第 71 行原样保留 | 句首和语序不顺，但可能有抢话/口吃；无法判断应删除或补入哪个词。 | 中；待核 | [基线第 71 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L71) | — |
+| 中置信度候选 | “因为公播三个月嘛” | 第 91 行原样保留 | 可能是“我播/主播三个月”，但所指是户晨风还是对方不够明确。 | 中；待核 | [基线第 91 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L91) | — |
+| 中置信度候选 | “了没有东西怎么看？” | 第 155 行原样保留 | 可能缺了“我”等词，也可能是接续短答；不凭语序补写。 | 中；待核 | [基线第 155 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L155) | — |
+| 中置信度候选 | “你跟我打不止就能赚钱” | 第 169 行原样保留 | “不止”的语义和后句“我就赚了九十块钱”关系不清，无法确定是否为“不至于”等近音。 | 中；待核 | [基线第 169 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L169) | — |
+| 中置信度候选 | “我猜不外露，我不说” | 第 179 行原样保留 | 可能是“我猜不出来”，但也可能是原话停顿；保留现有表述。 | 中；待核 | [基线第 179 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L179) | — |
+| 中置信度候选 | “就是我没给你连” | 第 195 行原样保留 | 可能是“我没跟你连”，但此前未说明连线对象，证据不足。 | 中；待核 | [基线第 195 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L195) | — |
+| 中置信度候选 | “我没把我天天打的都超过一万分” | 第 203 行原样保留 | 语序和指向不清，无法判定原句及修正范围。 | 中；待核 | [基线第 203 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L203) | — |
+| 低置信度候选 | “你嘎x总……谢谢小爷子，超不缺” | 第 205 行原样保留 | 可能包含昵称、礼物词或识别噪声；按要求保留网名/礼物词，未作猜改。 | 低；待核 | [基线第 205 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L205) | — |
 ## 逐文件覆盖记录
 
 以下行号均为基线上的原始物理行号；每份文件均从第 1 行连续读到所列末行，空行计入。单行较长文件按整行读完，无部分字符偏移。修改前字节数来自基线 Git tree。
@@ -852,6 +868,7 @@
 | [incompleted/2023-06-23-2-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-2-INC.md#L1) | incompleted/2023-06-23-2-INC.md | 1–97 | 5,890 | 已修正 11 个词语实例（PK 7处、妖娆2处、其他2处）；第 23、39、97 行候选待核；末轮跳舞告一段落但原文件标记保留；无大段机械重复 |
 | [incompleted/2023-06-23-3-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-3-INC.md#L1) | incompleted/2023-06-23-3-INC.md | 1–163 | 6,968 | 修正 12 行中的明确转写词和 PK 术语；第 5、49、89、95、123、141 行候选及 149–153 行标签疑点待核；无大段机械重复；保留 -INC |
 | [incompleted/2023-06-23-4-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-4-INC.md#L1) | incompleted/2023-06-23-4-INC.md | 1–97 | 7,047 | 修正 14 个明确词语实例；第 1、5、21、25、73、91 行候选待核；无大段机械重复；保留 -INC |
+| [incompleted/2023-06-23-5-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-23-5-INC.md#L1) | incompleted/2023-06-23-5-INC.md | 1–223 | 7,015 | 修正 8 个明确转写/术语实例；第 15、71、91、155、169、179、195、203、205 行候选待核；无大段机械重复；保留 -INC |
 ## 后续运行说明
 
 先读取本文件；从“下一续接位置”继续。所有行号和引文均以基线提交为准。每完成一批，更新逐文件覆盖表、问题记录及续接位置，并将正文修改与进度提交推送到同一分支。
