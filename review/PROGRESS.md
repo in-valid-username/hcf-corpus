@@ -3,10 +3,10 @@
 - 分支：`corpus-review`，从基线提交 `645ab97e60547474e4fad1a4e1f0067f96e28022` 建立。
 - 审校范围：`live/`、`blog/`、`incompleted/` 下全部 Markdown，包含所有 `-inc` 大小写变体，按仓库相对路径排序。
 - 清单核对：递归 Git tree 未截断；与用户提供的基线统计一致：**1,076 份、67,130,744 字节**（`live/` 461 份，`blog/` 587 份，`incompleted/` 28 份）；差异：无。
-- 累计逐字读完：**570 份，修改前共 253,966 字节，9,345 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
-- 全量审校状态：**未完成**。还有 **506 份**未覆盖；全语料物理行总数待全部读取后汇总。
-- 下一续接位置：`blog/2025-08-16_19-42.md`，从原始物理行 1、字符偏移 1 开始。
-- 当前已读部分是按排序顺序的博客文件（前 570 份）；未见大段机械重复输出。这些博客没有“某网友/户晨风”轮次标签可核验，未发现需要改名的文件。
+- 累计逐字读完：**587 份，修改前共 260,731 字节，9,637 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
+- 全量审校状态：**未完成**。还有 **489 份**未覆盖；全语料物理行总数待全部读取后汇总。
+- 下一续接位置：`incompleted/2023-03-12-INC.md`，从原始物理行 1、字符偏移 1 开始。
+- 当前已读部分是按排序顺序的博客文件（前 587 份）；未见大段机械重复输出。这些博客没有“某网友/户晨风”轮次标签可核验，未发现需要改名的文件。
 - 已将正文修正逐项提交到本分支；具体修改、原文证据和修正提交链接见下方问题记录。
 
 ## 问题记录
@@ -100,6 +100,8 @@
 | 用字/漏字 | “如今一步一步的应验” | 第 9 行改为“如今一步一步地应验” | “地”作状语标记修饰动词“应验”。 | 高；已修正 | [基线第 9 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-15_11-53.md#L9) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/d1da1dd06248c5c370a0ae49e7ad14179745c298/blog/2025-08-15_11-53.md#L9) |
 | 疑似用词/叠词 | “在丧礼现场笑笑嘻嘻的” | 第 7 行，未改 | “笑嘻嘻”或“嘻嘻哈哈”均可能是预期表达，但原句也可能是口语叠用；保留原文。 | 中；待人工核对 | [基线第 7 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-07-11_11-50.md#L7) | 保留原文 |
 | 疑似用词 | “这写到了消费者心坎里了” | 第 9 行，未改 | 前文说用醒目的文字标识标准；“写到”可对应文字，也可能想表达“说到”，上下文无法唯一判断。 | 低；待人工核对 | [基线第 9 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-07-15_18-49.md#L9) | 保留原文 |
+| 用词错误 | “因为这是户先生口碑的累计” | 第 14 行“累计”改为“积累” | 这里说口碑逐渐建立，固定表达是“口碑的积累”；“累计”用于总数相加，不适合修饰口碑。 | 高；已修正 | [基线第 14 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-21_10-56.md#L14) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/e4c37f772c250ef8a2d7c6136b0985da38d2be98/blog/2025-08-21_10-56.md#L14) |
+| 句式候选 | “还亮着／唯一一个灯的时候” | 第 5–7 行，未改 | 语序可能是“还亮着唯一一个灯”，也可能缺少“只有”等成分；原意可理解但句法不够明确，无法唯一修复。 | 中；待人工核对 | [基线第 5 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-20_12-29.md#L5) | 保留原文 |
 ## 逐文件覆盖记录
 
 以下行号均为基线上的原始物理行号；每份文件均从第 1 行连续读到所列末行，空行计入。单行较长文件按整行读完，无部分字符偏移。修改前字节数来自基线 Git tree。
@@ -678,6 +680,23 @@
 | [blog/2025-08-14_10-21.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-14_10-21.md#L1) | blog/2025-08-14_10-21.md | 1–18 | 419 | 无须修改 |
 | [blog/2025-08-15_11-53.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-15_11-53.md#L1) | blog/2025-08-15_11-53.md | 1–18 | 415 | 已修正 1 处（第 9 行） |
 | [blog/2025-08-16_13-04.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-16_13-04.md#L1) | blog/2025-08-16_13-04.md | 1–19 | 414 | 无须修改 |
+| [blog/2025-08-16_19-42.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-16_19-42.md#L1) | blog/2025-08-16_19-42.md | 1–12 | 233 | 无须修改 |
+| [blog/2025-08-17_12-30.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-17_12-30.md#L1) | blog/2025-08-17_12-30.md | 1–19 | 417 | 无须修改 |
+| [blog/2025-08-18_14-47.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-18_14-47.md#L1) | blog/2025-08-18_14-47.md | 1–24 | 516 | 无须修改 |
+| [blog/2025-08-20_12-29.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-20_12-29.md#L1) | blog/2025-08-20_12-29.md | 1–14 | 313 | 第 5–7 行句式候选待核对 |
+| [blog/2025-08-21_10-56.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-21_10-56.md#L1) | blog/2025-08-21_10-56.md | 1–32 | 746 | 已修正 1 处（第 14 行） |
+| [blog/2025-08-22_15-41.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-22_15-41.md#L1) | blog/2025-08-22_15-41.md | 1–9 | 220 | 无须修改 |
+| [blog/2025-08-22_18-13.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-22_18-13.md#L1) | blog/2025-08-22_18-13.md | 1–21 | 452 | 无须修改 |
+| [blog/2025-08-24_12-05.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-24_12-05.md#L1) | blog/2025-08-24_12-05.md | 1–13 | 278 | 无须修改 |
+| [blog/2025-08-25_10-40.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-25_10-40.md#L1) | blog/2025-08-25_10-40.md | 1–22 | 545 | 无须修改 |
+| [blog/2025-08-25_16-09.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-25_16-09.md#L1) | blog/2025-08-25_16-09.md | 1–18 | 393 | 无须修改 |
+| [blog/2025-08-26_11-09.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-26_11-09.md#L1) | blog/2025-08-26_11-09.md | 1–22 | 524 | 无须修改 |
+| [blog/2025-08-27_17-32.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-27_17-32.md#L1) | blog/2025-08-27_17-32.md | 1–18 | 414 | 无须修改 |
+| [blog/2025-08-28_14-50.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-28_14-50.md#L1) | blog/2025-08-28_14-50.md | 1–12 | 454 | 无须修改 |
+| [blog/2025-08-29_22-05.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-29_22-05.md#L1) | blog/2025-08-29_22-05.md | 1–11 | 255 | 无须修改 |
+| [blog/2025-08-30_10-22.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-30_10-22.md#L1) | blog/2025-08-30_10-22.md | 1–10 | 220 | 无须修改 |
+| [blog/2025-08-31_13-23.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-31_13-23.md#L1) | blog/2025-08-31_13-23.md | 1–26 | 573 | 无须修改 |
+| [blog/2025-09-01_17-36.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-09-01_17-36.md#L1) | blog/2025-09-01_17-36.md | 1–9 | 212 | 无须修改 |
 ## 后续运行说明
 
 先读取本文件；从“下一续接位置”继续。所有行号和引文均以基线提交为准。每完成一批，更新逐文件覆盖表、问题记录及续接位置，并将正文修改与进度提交推送到同一分支。
