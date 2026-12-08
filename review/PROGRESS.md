@@ -355,8 +355,8 @@
 | 中置信度候选 | “你怎么对我记得这么轻啊？”／“哦，那你对我记得太轻了吧” | 第 17、29 行原样保留 | 可能是“记得清/印象浅”等说法，也可能是原话；无法仅凭同句重复确定。 | 中；待核 | [基线第 17 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-7-INC.md#L17)、[第 29 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-7-INC.md#L29) | — |
 | 中置信度候选 | “老熟人了，你别给都当着一家人不说两家话” | 第 41 行原样保留 | 可能是“你别跟我当外人，一家人不说两家话”等常见说法，但原句修正范围不确定。 | 中；待核 | [基线第 41 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-7-INC.md#L41) | — |
 | 中置信度候选 | “你表表展示一波” | 第 71 行原样保留 | 可能是“表演/表现”等，但紧接“把路子走宽”也可能有口语重复，不能唯一确定。 | 中；待核 | [基线第 71 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-7-INC.md#L71) | — |
-| 中置信度候选 | “30分钟，30分钟400多人” | 第 89 行修正人数词，保留其余说法 | 两遍“30分钟”可能是重说；是否要合并无法判定，保留原有重复。 | 中；待核 | [基线第 89 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-7-INC.md#L89) | — |
-| 中置信度候选 | “你说是什么经理吗？……上班被开除了，干不下去了，只能干直播了” | 第 99 行原样保留 | 访客在复述别人以前说过的话，名称和句子断点不清；保留事实陈述。 | 中；待核 | [基线第 99 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-7-INC.md#L99) | — |
+
+| 中置信度候选 | “上次人说不是，说你是什么经理吗？……上班被开除了，干不下去了，只能干直播了” | 第 99 行原样保留 | 访客在复述别人以前说过的话，名称和句子断点不清；保留事实陈述。 | 中；待核 | [基线第 99 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-7-INC.md#L99) | — |
 | 中置信度候选 | “全网哪个粉有拜师礼吗？我百万都说少了，全球” | 第 121 行原样保留 | 有意夸张/玩笑可能性高，尾句也未完；不按事实争议改写。 | 中；待核 | [基线第 121 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-7-INC.md#L121) | — |
 ## 逐文件覆盖记录
 
@@ -977,7 +977,7 @@
 | [incompleted/2023-06-24-4-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-4-INC.md#L1) | incompleted/2023-06-24-4-INC.md | 1–71（第 71 行字符 1–3,697） | 12,933 | 第 53 行改正“听不清”；删除末尾 3,689 个“哦”及关联问答（第 67、69、71 行，空行 66、68、70）；保留 -INC |
 | [incompleted/2023-06-24-5-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-5-INC.md#L1) | incompleted/2023-06-24-5-INC.md | 1–141 | 6,563 | 修正 1 处直播圈称谓；第 9、47、49、75、87、91、93、113、133 行候选待核；无大段机械重复；末行未完，保留 -INC |
 | [incompleted/2023-06-24-6-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-6-INC.md#L1) | incompleted/2023-06-24-6-INC.md | 1–141 | 6,647 | 修正 12 个明确词语实例；第 1、3、47、117、119、141 行候选待核；无大段机械重复；末句未完，保留 -INC |
-| [incompleted/2023-06-24-7-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-7-INC.md#L1) | incompleted/2023-06-24-7-INC.md | 1–121 | 4,953 | 修正 2 个明确词语实例；第 17、29、41、71、89、99、121 行候选待核；无大段机械重复；末句未完，保留 -INC |
+| [incompleted/2023-06-24-7-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-24-7-INC.md#L1) | incompleted/2023-06-24-7-INC.md | 1–121 | 4,953 | 修正 2 个明确词语实例；第 17、29、41、71、99、121 行候选待核；无大段机械重复；末句未完，保留 -INC |
 ## 后续运行说明
 
 先读取本文件；从“下一续接位置”继续。所有行号和引文均以基线提交为准。每完成一批，更新逐文件覆盖表、问题记录及续接位置，并将正文修改与进度提交推送到同一分支。
