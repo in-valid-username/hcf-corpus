@@ -3,10 +3,10 @@
 - 分支：`corpus-review`，从基线提交 `645ab97e60547474e4fad1a4e1f0067f96e28022` 建立。
 - 审校范围：`live/`、`blog/`、`incompleted/` 下全部 Markdown，包含所有 `-inc` 大小写变体，按仓库相对路径排序。
 - 清单核对：递归 Git tree 未截断；与用户提供的基线统计一致：**1,076 份、67,130,744 字节**（`live/` 461 份，`blog/` 587 份，`incompleted/` 28 份）；差异：无。
-- 累计逐字读完：**587 份，修改前共 260,731 字节，9,637 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
-- 全量审校状态：**未完成**。还有 **489 份**未覆盖；全语料物理行总数待全部读取后汇总。
-- 下一续接位置：`incompleted/2023-03-12-INC.md`，从原始物理行 1、字符偏移 1 开始。
-- 当前已读部分是按排序顺序的博客文件（前 587 份）；未见大段机械重复输出。这些博客没有“某网友/户晨风”轮次标签可核验，未发现需要改名的文件。
+- 累计逐字读完：**588 份，修改前共 352,921 字节，11,676 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
+- 全量审校状态：**未完成**。还有 **488 份**未覆盖；全语料物理行总数待全部读取后汇总。
+- 下一续接位置：`incompleted/2023-06-15-1-INC.md`，从原始物理行 1、字符偏移 1 开始。
+- 当前已读部分是按排序顺序的博客文件（前 588 份）；未见大段机械重复输出。这些博客没有“某网友/户晨风”轮次标签可核验，未发现需要改名的文件。
 - 已将正文修正逐项提交到本分支；具体修改、原文证据和修正提交链接见下方问题记录。
 
 ## 问题记录
@@ -102,6 +102,25 @@
 | 疑似用词 | “这写到了消费者心坎里了” | 第 9 行，未改 | 前文说用醒目的文字标识标准；“写到”可对应文字，也可能想表达“说到”，上下文无法唯一判断。 | 低；待人工核对 | [基线第 9 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-07-15_18-49.md#L9) | 保留原文 |
 | 用词错误 | “因为这是户先生口碑的累计” | 第 14 行“累计”改为“积累” | 这里说口碑逐渐建立，固定表达是“口碑的积累”；“累计”用于总数相加，不适合修饰口碑。 | 高；已修正 | [基线第 14 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-21_10-56.md#L14) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/e4c37f772c250ef8a2d7c6136b0985da38d2be98/blog/2025-08-21_10-56.md#L14) |
 | 句式候选 | “还亮着／唯一一个灯的时候” | 第 5–7 行，未改 | 语序可能是“还亮着唯一一个灯”，也可能缺少“只有”等成分；原意可理解但句法不够明确，无法唯一修复。 | 中；待人工核对 | [基线第 5 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-20_12-29.md#L5) | 保留原文 |
+| 转写错字 | “我看我们俩能不能批” | 第 275 行改为“我看我们俩能不能PK” | 相邻上下文讨论双方是否进行平台PK；“批”是同音识别。 | 高；已修正 | [基线第 275 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L275) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L275) |
+| 转写错字 | “你们能不能合适一下再说” | 第 499 行改为“你们能不能核实一下再说” | 同一句前面已说“核实一下再说”，后面又要求复核，语义明确。 | 高；已修正 | [基线第 499 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L499) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L499) |
+| 转写错字 | “这个派你知道这个圆周率怎么背吗” | 第 839 行改为“这个π你知道这个圆周率怎么背吗” | 紧邻“圆周率”和3.1415，明确指圆周率符号π。 | 高；已修正 | [基线第 839 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L839) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L839) |
+| 转写错字 | “这个派怎么写你知道吗” | 第 843 行改为“这个π怎么写你知道吗” | 前后都在谈圆周率及3.1415，明确指π。 | 高；已修正 | [基线第 843 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L843) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L843) |
+| 转写错字 | “什么派” | 第 845 行改为“什么π” | 紧接圆周率问题，后文在描述π符号的写法。 | 高；已修正 | [基线第 845 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L845) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L845) |
+| 转写错字 | “知道派怎么写” | 第 847 行改为“知道π怎么写” | 承接同一圆周率对话，明确指π。 | 高；已修正 | [基线第 847 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L847) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L847) |
+| 转写错字 | “咱们俩也不批了吧” | 第 891 行改为“咱们俩也不PK了吧” | 同句说跳舞，前后对话在决定是否进行PK。 | 高；已修正 | [基线第 891 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L891) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L891) |
+| 转写错字 | “你们是压一负三吗” | 第 1107 行改为“你们是押一付三吗” | 租房押金/租金支付方式的固定说法是“押一付三”。 | 高；已修正 | [基线第 1107 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1107) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L1107) |
+| 转写错字 | “我这闻到我自己名” | 第 1237 行改为“我这纹的我自己名” | 上下文连续讨论名字纹身，且后文户晨风明确说“我这纹的我自己名”。 | 高；已修正 | [基线第 1237 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1237) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L1237) |
+| 转写错字 | “文拼音的少见” | 第 1259 行改为“纹拼音的少见” | 承接纹身话题，“纹拼音”才与语境相合。 | 高；已修正 | [基线第 1259 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1259) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L1259) |
+| 转写错字 | “我自己闻的”×2 | 第 1267 行改为“我自己纹的”×2 | 紧接着确认自己纹了名字；两处“闻”均为同音误识。 | 高；已修正 | [基线第 1267 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1267) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L1267) |
+| 转写错字 | “你自己闻的没花钱” | 第 1269 行改为“你自己纹的没花钱” | 继续回应上一句纹身内容。 | 高；已修正 | [基线第 1269 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1269) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L1269) |
+| 转写错字 | “我刚才批完那个女的” | 第 1885 行改为“我刚才PK完那个女的” | 直播连麦上下文明确指刚结束与另一主播的PK。 | 高；已修正 | [基线第 1885 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1885) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L1885) |
+| 转写错字 | “咱们再批最后一个／咱们批完就散场” | 第 1887 行改为两处“批”改为“PK” | 紧接“继续PK”，同轮都在谈最后一场PK。 | 高；已修正 | [基线第 1887 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1887) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L1887) |
+| 转写错字 | “我们继续批” | 第 1891 行改为“我们继续PK” | 紧接同轮最后一个PK及连线安排。 | 高；已修正 | [基线第 1891 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1891) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/636b1a9763908f646d57451ef3a2ac04f4caf6e2/incompleted/2023-03-12-INC.md#L1891) |
+| 大段重复输出 | “我关注，我关注，我关注……”（第 2021 行字符偏移 37–2122，共 521 次） | 位于行中间；未删除 | 前文是“叫你粉丝给我关注关注”，后接“关播了你别给你点关注”；去重后这段与尾句的语义接缝不完整，无法确定哪一轮或哪些字属于机械输出，按规则保留原文和 -INC 标记。 | 中；待人工核对 | [基线第 2021 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L2021) | 保留原文 |
+| 用词候选 | “男生就是要身是吗” | 第 615 行，未改 | 结合前文“大男生”可能是“绅士”，但也可能是口语识别错位；无法确定完整原句。 | 中；待人工核对 | [基线第 615 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L615) | 保留原文 |
+| 租房术语候选 | “压不是，我就压一压一负六” | 第 1109 行，未改 | 上句已修正为“押一付三”，此处仍有重复和同音字；可能是“押一付六”等，但不能唯一还原。 | 中；待人工核对 | [基线第 1109 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1109) | 保留原文 |
+| 用词候选 | “你眼睛框闻你眼睛上花多少钱”／“你那纹身还能载下来呢？当然能长下来” | 第 1273–1275 行，未改 | 语境在纹身和眼镜之间切换，疑似“眼镜/纹身/摘下来”有识别错误，但相邻话语不足以确定每一处原词，保留。 | 中；待人工核对 | [基线第 1273 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1273) | 保留原文 |
 ## 逐文件覆盖记录
 
 以下行号均为基线上的原始物理行号；每份文件均从第 1 行连续读到所列末行，空行计入。单行较长文件按整行读完，无部分字符偏移。修改前字节数来自基线 Git tree。
@@ -697,6 +716,7 @@
 | [blog/2025-08-30_10-22.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-30_10-22.md#L1) | blog/2025-08-30_10-22.md | 1–10 | 220 | 无须修改 |
 | [blog/2025-08-31_13-23.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-08-31_13-23.md#L1) | blog/2025-08-31_13-23.md | 1–26 | 573 | 无须修改 |
 | [blog/2025-09-01_17-36.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/blog/2025-09-01_17-36.md#L1) | blog/2025-09-01_17-36.md | 1–9 | 212 | 无须修改 |
+| [incompleted/2023-03-12-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-03-12-INC.md#L1) | incompleted/2023-03-12-INC.md | 1–2039 | 92,190 | 已修正 15 处（17 个字词替换）；第 2021 行字符偏移 37–2122 有 521 次“我关注”重复，边界待核，保留原文及 -INC 标记 |
 ## 后续运行说明
 
 先读取本文件；从“下一续接位置”继续。所有行号和引文均以基线提交为准。每完成一批，更新逐文件覆盖表、问题记录及续接位置，并将正文修改与进度提交推送到同一分支。
