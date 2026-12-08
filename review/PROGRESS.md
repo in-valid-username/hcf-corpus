@@ -3,10 +3,10 @@
 - 分支：`corpus-review`，从基线提交 `645ab97e60547474e4fad1a4e1f0067f96e28022` 建立。
 - 审校范围：`live/`、`blog/`、`incompleted/` 下全部 Markdown，包含所有 `-inc` 大小写变体，按仓库相对路径排序。
 - 清单核对：递归 Git tree 未截断；与用户提供的基线统计一致：**1,076 份、67,130,744 字节**（`live/` 461 份，`blog/` 587 份，`incompleted/` 28 份）；差异：无。
-- 累计逐字读完：**596 份，修改前共 447,395 字节，12,672 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
-- 全量审校状态：**未完成**。还有 **480 份**未覆盖；全语料物理行总数待全部读取后汇总。
-- 下一续接位置：`incompleted/2023-06-22-4-INC.md`，从原始物理行 1、字符偏移 1 开始。
-- 当前已读部分是排序前 587 份博客及 9 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。第 591 份无确定修正，末尾无后续答话而保留 -INC；第 592 份修正 7 处明确转写问题，末尾问答未接续而保留 -INC；第 593 份修正 3 处明确转写错词，未发现大段机械重复，保留 -INC；第 594 份清理两处中间机械重复，完成明确错字修正，确认末句完整后由 `incompleted/2023-06-22-1-INC.md` 改名为 `incompleted/2023-06-22-1.md`；第 595 份末尾有 15,512 个连续“哈”，按规则删除其所属的最后一轮问答并保留 -INC；第 596 份修正 3 处明确转写问题，保留重复催停语句和 -INC。
+- 累计逐字读完：**597 份，修改前共 451,751 字节，12,771 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
+- 全量审校状态：**未完成**。还有 **479 份**未覆盖；全语料物理行总数待全部读取后汇总。
+- 下一续接位置：`incompleted/2023-06-22-5-INC.md`，从原始物理行 1、字符偏移 1 开始。
+- 当前已读部分是排序前 587 份博客及 10 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。第 591 份无确定修正，末尾无后续答话而保留 -INC；第 592 份修正 7 处明确转写问题，末尾问答未接续而保留 -INC；第 593 份修正 3 处明确转写错词，未发现大段机械重复，保留 -INC；第 594 份清理两处中间机械重复，完成明确错字修正，确认末句完整后由 `incompleted/2023-06-22-1-INC.md` 改名为 `incompleted/2023-06-22-1.md`；第 595 份末尾有 15,512 个连续“哈”，按规则删除其所属的最后一轮问答并保留 -INC；第 596 份修正 3 处明确转写问题，保留重复催停语句和 -INC；第 597 份修正 5 处明确同音/指代错误，末句未完，保留 -INC。
 - 已将正文修正逐项提交到本分支；具体修改、原文证据和修正提交链接见下方问题记录。
 
 ## 问题记录
@@ -167,6 +167,15 @@
 | 低置信度候选 | “我看他是五件，我以为是我那个” | 第 19 行保留原文 | “五件”可能是专名、语音识别或口语截断，无法判断应否转写为其他词。 | 低；待人工核对 | [基线第 19 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-3-INC.md#L19) | — |
 | 低置信度候选 | “没理，啥时候来的？” | 第 23 行保留原文 | 刚在讨论闭麦和连线状态，句中可能漏词或误识，但无法恢复。 | 低；待人工核对 | [基线第 23 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-3-INC.md#L23) | — |
 | 低置信度候选 | “你今天下播之后，你看尾部有规就完了” | 第 27 行保留原文 | 其中“尾部有规”疑似误识，但具体是平台规则还是别的词无法确定。 | 低；待人工核对 | [基线第 27 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-3-INC.md#L27) | — |
+
+| 转写错字 | “没乞丐是吧” | 第 47 行“乞丐”改为“膝盖” | 前后都在要求“站好”；第 55 行随后反复说“没有膝盖”，可确认此处同音误识。 | 高；已修正 | [基线第 47 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-4-INC.md#L47) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/24d98d6d850fee91924a3ae74fc2f835da40993f/incompleted/2023-06-22-4-INC.md#L47) |
+| 网络用语误写 | “你破房了” | 第 77 行“房”改为“防” | 第 27、29 行已用“破防”表达情绪受影响；这里接着玩“破防/容易破”的双关。 | 高；已修正 | [基线第 77 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-4-INC.md#L77) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/24d98d6d850fee91924a3ae74fc2f835da40993f/incompleted/2023-06-22-4-INC.md#L77) |
+| 同音错字 | “你的房跟你老婆的模一样，那么容易破” | 第 79 行改为“你的防跟你老婆的膜一样，那么容易破” | 承接“破防”双关；“膜”与“容易破”及上下文的低俗调侃相合。 | 高；已修正 | [基线第 79 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-4-INC.md#L79) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/24d98d6d850fee91924a3ae74fc2f835da40993f/incompleted/2023-06-22-4-INC.md#L79) |
+| 指代错字 | “必须给她挂了” | 第 97 行“她”改为“他” | 网友是在回应户晨风追问其妹妹是否交往/是否处女后表示要挂断连线；指代对象是男主播。 | 高；已修正 | [基线第 97 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-4-INC.md#L97) | [修正提交](https://github.com/in-valid-username/hcf-corpus/blob/24d98d6d850fee91924a3ae74fc2f835da40993f/incompleted/2023-06-22-4-INC.md#L97) |
+| 低置信度候选 | “居从那个苍蝇” | 第 31 行保留原文 | 可能是姓名、网名或误识，未根据音近词猜改。 | 低；待人工核对 | [基线第 31 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-4-INC.md#L31) | — |
+| 低置信度候选 | “你能可以观察你了吗？” | 第 33 行保留原文 | 前面户晨风提出“社会观察”，此句语法异常但具体动词无法确认。 | 低；待人工核对 | [基线第 33 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-4-INC.md#L33) | — |
+| 低置信度候选 | “我接受你的跪下” | 第 55 行保留原文 | 上下文是对方挑衅其跪下，可能有漏词或误识，但未确定要还原成哪个词。 | 低；待人工核对 | [基线第 55 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-4-INC.md#L55) | — |
+| 低置信度候选 | “对家侮辱吗？” | 第 89 行保留原文 | 该句可能在问“算不算侮辱”，但实际措辞无法确定；保留原话待核。 | 低；待人工核对 | [基线第 89 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-4-INC.md#L89) | — |
 
 ## 逐文件覆盖记录
 
@@ -772,6 +781,7 @@
 | [incompleted/2023-06-22-1-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L1) | incompleted/2023-06-22-1.md | 1–133 | 8,509 | 第 65 行字符偏移 14–190 删除 177 个重复“手”；第 73 行字符偏移 6–195 删除 95 个多余“对”及逗号；另修正 9 个词语实例；无其他已知残缺，改名去掉 -INC |
 | [incompleted/2023-06-22-2-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-2-INC.md#L1) | incompleted/2023-06-22-2-INC.md | 1–27 | 47,450 | 第 27 行字符偏移 1–15,516 分段完整读；末行前缀后有 15,512 个连续“哈”；删除末尾问答第 23–27 行及第 22 行分隔空行；保留 -INC |
 | [incompleted/2023-06-22-3-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-3-INC.md#L1) | incompleted/2023-06-22-3-INC.md | 1–35 | 4,251 | 已修正 3 处明确问题（“批”→PK、“见长”→“舰长”、补“你”）；第 13、19、23、27 行候选待核；第 27 行“不要放歌”5次、“停”6次属语境重复，保留；无异常大段重复，保留 -INC |
+| [incompleted/2023-06-22-4-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-4-INC.md#L1) | incompleted/2023-06-22-4-INC.md | 1–99 | 4,356 | 已修正 5 个词语实例（第 47、77、79 两处、第 97 行）；第 31、33、55、89 行候选待核；末行未完成句，保留 -INC；未见大段机械重复 |
 ## 后续运行说明
 
 先读取本文件；从“下一续接位置”继续。所有行号和引文均以基线提交为准。每完成一批，更新逐文件覆盖表、问题记录及续接位置，并将正文修改与进度提交推送到同一分支。
