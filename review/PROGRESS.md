@@ -3,10 +3,10 @@
 - 分支：`corpus-review`，从基线提交 `645ab97e60547474e4fad1a4e1f0067f96e28022` 建立。
 - 审校范围：`live/`、`blog/`、`incompleted/` 下全部 Markdown，包含所有 `-inc` 大小写变体，按仓库相对路径排序。
 - 清单核对：递归 Git tree 未截断；与用户提供的基线统计一致：**1,076 份、67,130,744 字节**（`live/` 461 份，`blog/` 587 份，`incompleted/` 28 份）；差异：无。
-- 累计逐字读完：**593 份，修改前共 387,185 字节，12,477 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
-- 全量审校状态：**未完成**。还有 **483 份**未覆盖；全语料物理行总数待全部读取后汇总。
-- 下一续接位置：`incompleted/2023-06-22-1-INC.md`，从原始物理行 1、字符偏移 1 开始。
-- 当前已读部分是排序前 587 份博客及 6 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。第 591 份无确定修正，末尾无后续答话而保留 -INC；第 592 份修正 7 处明确转写问题，末尾问答未接续而保留 -INC；第 593 份修正 3 处明确转写错词，未发现大段机械重复，保留 -INC。
+- 累计逐字读完：**594 份，修改前共 395,694 字节，12,610 个原始物理行**。覆盖文件全部从第 1 行连续读至末行，未发生读取失败。
+- 全量审校状态：**未完成**。还有 **482 份**未覆盖；全语料物理行总数待全部读取后汇总。
+- 下一续接位置：`incompleted/2023-06-22-2-INC.md`，从原始物理行 1、字符偏移 1 开始。
+- 当前已读部分是排序前 587 份博客及 7 份对话转写；未发现可证实的说话人标签贴反。第 588 份第 2021 行的“我关注”重复 521 次，边界/接缝待核，原文和 -INC 标记保留；第 589、590 份分别删除了 179 个“跳”和 221 个“哦”，经上下文确认后去掉 -INC。第 591 份无确定修正，末尾无后续答话而保留 -INC；第 592 份修正 7 处明确转写问题，末尾问答未接续而保留 -INC；第 593 份修正 3 处明确转写错词，未发现大段机械重复，保留 -INC；第 594 份清理两处中间机械重复，完成明确错字修正，确认末句完整后由 `incompleted/2023-06-22-1-INC.md` 改名为 `incompleted/2023-06-22-1.md`。
 - 已将正文修正逐项提交到本分支；具体修改、原文证据和修正提交链接见下方问题记录。
 
 ## 问题记录
@@ -146,6 +146,16 @@
 | 低置信度候选 | “我现在这个号是换门信号” | 第 33 行保留原文 | 可能是账号状态词误识，但具体原词无法从上下文确定。 | 低；待人工核对 | [基线第 33 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L33) | — |
 | 低置信度候选 | “你总共直播多久了吗？” | 第 35 行保留原文 | 句末“吗”可能是口语用法或转写误差，缺少音频不能确认是否应删。 | 低；待人工核对 | [基线第 35 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L35) | — |
 | 低置信度候选 | “问他二分之一解三分之一” | 第 139 行保留原文 | 前后在讨论聊天提问，具体数字和动词关系不清，可能受画面/弹幕影响，不能推定改法。 | 低；待人工核对 | [基线第 139 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L139) | — |
+
+| 机械重复输出 | 第 65 行“看不出来这是啥？”后连续 178 个“手” | 删除字符偏移 14–190 的 177 个“手”，保留偏移 13 的首个“手” | 前句问“这是啥”，保留“手”作答后第 67 行网友以多个“对”确认；去掉额外重复后前后语意衔接。 | 高；已清理 | [基线第 65 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L65) | [修正后第 65 行](https://github.com/in-valid-username/hcf-corpus/blob/e84e1a23f8817bfa8d0252588067ac84f44527ce/incompleted/2023-06-22-1.md#L65) |
+| 机械重复输出 | 第 73 行连续 96 个“对” | 删除字符偏移 6–195 的 95 个额外“对”及其逗号，保留首个“对” | 前面第 67、69、71 行已有“对”的应答，保留一次肯定后可接第 75 行新话题。 | 高；已清理 | [基线第 73 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L73) | [修正后第 73 行](https://github.com/in-valid-username/hcf-corpus/blob/e84e1a23f8817bfa8d0252588067ac84f44527ce/incompleted/2023-06-22-1.md#L73) |
+| 转写错字 | “传播耐” | 第 75 行“耐”改为“爱” | 前后直接重复“传播正能量”，这里“传播爱”与同句褒讽表达相合，“传播耐”不通。 | 高；已修正 | [基线第 75 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L75) | [修正后第 75 行](https://github.com/in-valid-username/hcf-corpus/blob/e84e1a23f8817bfa8d0252588067ac84f44527ce/incompleted/2023-06-22-1.md#L75) |
+| 转写错字 | “绝不利私” | 第 75 行改为“绝不吝啬” | 紧接着谈“有困难可以联系他”；“绝不吝啬”符合承诺帮助的上下文。 | 高；已修正 | [基线第 75 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L75) | [修正后第 75 行](https://github.com/in-valid-username/hcf-corpus/blob/e84e1a23f8817bfa8d0252588067ac84f44527ce/incompleted/2023-06-22-1.md#L75) |
+| 转写错字 | “舍不了了”（6 处） | 第 117 行 6 处均改为“受不了了” | 固定表达“受不了了”，前后同句还有“看不下去了”，这里是同音字误写；保留说话人的重复。 | 高；已修正 | [基线第 117 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L117) | [修正后第 117 行](https://github.com/in-valid-username/hcf-corpus/blob/e84e1a23f8817bfa8d0252588067ac84f44527ce/incompleted/2023-06-22-1.md#L117) |
+| 转写错字 | “一上屋就来攻击别人” | 第 125 行“屋”改为“来” | “一上来就来攻击别人”语义明确；仅改同音近形误识，保留口语重复。 | 高；已修正 | [基线第 125 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L125) | [修正后第 125 行](https://github.com/in-valid-username/hcf-corpus/blob/e84e1a23f8817bfa8d0252588067ac84f44527ce/incompleted/2023-06-22-1.md#L125) |
+| 低置信度候选 | “这是我旧的煤也切过也会捐，这我避汤能过得好” | 第 97 行保留原文 | 正在解释捐款和收入，多个短语可能误识，但无法可靠还原原话。 | 低；待人工核对 | [基线第 97 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L97) | — |
+| 低置信度候选 | “我又没人，你也没公鸡” | 第 125 行保留原文 | 可能含“攻击”等近音词，但句法不完整且无音频佐证，保留。 | 低；待人工核对 | [基线第 125 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L125) | — |
+| 低置信度候选 | “那你就不拖了吗？” | 第 133 行保留原文 | 对话转写此处疑有误识，具体动词不明；不按猜测改写。 | 低；待人工核对 | [基线第 133 行](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L133) | — |
 
 ## 逐文件覆盖记录
 
@@ -748,6 +758,7 @@
 | [incompleted/2023-06-15-3-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-15-3-INC.md#L1) | incompleted/2023-06-15-3-INC.md | 1–65 | 3,713 | 无确定修正；第 49 行低置信度词形候选待核；末行未接后续答话，保留 -INC |
 | [incompleted/2023-06-20-1-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-1-INC.md#L1) | incompleted/2023-06-20-1-INC.md | 1–239 | 7,072 | 已修正 7 处高置信度转写问题；第 21、125、171、213、235、239 行候选待核；末尾问答未接续，保留 -INC |
 | [incompleted/2023-06-20-2-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-20-2-INC.md#L1) | incompleted/2023-06-20-2-INC.md | 1–145 | 6,237 | 已修正 3 处明确转写错词（第 47、79、81 行）；第 33、35、139 行低置信度候选保留；未见大段机械重复，保留 -INC |
+| [incompleted/2023-06-22-1-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/incompleted/2023-06-22-1-INC.md#L1) | incompleted/2023-06-22-1.md | 1–133 | 8,509 | 第 65 行字符偏移 14–190 删除 177 个重复“手”；第 73 行字符偏移 6–195 删除 95 个多余“对”及逗号；另修正 9 个词语实例；无其他已知残缺，改名去掉 -INC |
 ## 后续运行说明
 
 先读取本文件；从“下一续接位置”继续。所有行号和引文均以基线提交为准。每完成一批，更新逐文件覆盖表、问题记录及续接位置，并将正文修改与进度提交推送到同一分支。
