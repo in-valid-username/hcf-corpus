@@ -21,4 +21,4 @@
 - 当前从 `live/2023-07-16-INC.md` 原始物理行1351、字符偏移1继续。只有全部1,076份连续读完后才报告全量审校完成。
 - 第664份正在审校；下一段从`live/2023-07-16-INC.md`原始物理行1351、字符偏移1继续。
 
-- 第664份处理中：`live/2023-07-16-INC.md` 原文111,702字节、1,835物理行（917空行），已连续逐字读完L1–L1350；长行L3、L307、L1171、L1175已读全。详见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/872fbcd8aec690d3b6250cbfe47774803b28cf34/review/2023-07-16-INC.md#L1)。修订正文111686字节：[7772d6a71fdeae2d0a243c526f29aeed5807c6b1](https://github.com/in-valid-username/hcf-corpus/blob/7772d6a71fdeae2d0a243c526f29aeed5807c6b1/live/2023-07-16-INC.md#L1291).
+- 第664份处理中：`live/2023-07-16-INC.md` 原文111,702字节、1,835物理行（917空行），已连续逐字读完L1–L1350；长行L3、L307、L1171、L1175已读全。详见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/f94628954702f3f4b928079ab97567edf8a78c4f/review/2023-07-16-INC.md#L1)。修订正文111686字节：[b460bfe6602d8eef7fd058ae249b7d22c23ebcbe](https://github.com/in-valid-username/hcf-corpus/blob/b460bfe6602d8eef7fd058ae249b7d22c23ebcbe/live/2023-07-16-INC.md#L1379).
