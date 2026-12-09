@@ -17,6 +17,6 @@
 - 第1–651份历史覆盖、长行字符范围和续接记录保存在[此前进度快照](https://github.com/in-valid-username/hcf-corpus/blob/c583e86f1fcb9d308c41030d75c7d6988de2d580/review/PROGRESS.md#L1)；第652–654份逐文件覆盖见 review/ 对应记录；第655份记录见上方链接。
 - 第662份完成：原路径 `live/2023-07-14-INC.md`，现路径 `live/2023-07-14.md`。原文110,982字节、837物理行（418空行），连续覆盖L1–L837；修订稿90,752字节/837行。修正文字、术语及经相邻原话确认的说话人标签；L453中段连续重复6,764个“对”，保留1个、删除其余6,763个，无问答轮次删除；无已知残缺话轮，去掉`-INC`。低置信度候选见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/fd0762b026f0e251ec2f07d4d4f6f05b48bb137a/review/2023-07-14-INC.md#L1)。正文提交：[146bc643021ca2934d81672a903deba0e68ae622](https://github.com/in-valid-username/hcf-corpus/blob/146bc643021ca2934d81672a903deba0e68ae622/live/2023-07-14.md#L1)。
 - 累计完成662/1,076份：原始语料6,419,993字节、111,031个物理行；还剩414份。
-- 第663份处理中：`live/2023-07-15-INC.md` 原文132,083字节、2,319物理行（1,159空行），已核对分支原文与基线一致；逐文件记录已创建[review/2023-07-15-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/0bf87caded9e30d4ab61c2fb7e4f73269e845ee8/review/2023-07-15-INC.md#L1)。尚未开始逐行覆盖，续接L1字符偏移1。
-- 当前从 `live/2023-07-15-INC.md` 原始物理行1、字符偏移1继续。只有全部1,076份连续读完后才报告全量审校完成。
+- 第663份处理中：`live/2023-07-15-INC.md` 原文132,083字节、2,319物理行（1,159空行），已核对分支原文与基线一致，连续逐字通读L1–L3（含空行）；L3（1,946字符）已按偏移分段读全。已修正郑州“二七区”、无锡地名及“专业分工不同”，修订正文132,087字节/2,319行。分段范围及记录见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/f6c2d3d44cecf65e24c8b30da092adf800b338f6/review/2023-07-15-INC.md#L1)；正文提交：[a9cd651bd91d0dc029ca9edb5cc7b1533d48d29e](https://github.com/in-valid-username/hcf-corpus/blob/a9cd651bd91d0dc029ca9edb5cc7b1533d48d29e/live/2023-07-15-INC.md#L3)。
+- 当前从 `live/2023-07-15-INC.md` 原始物理行4、字符偏移1继续。只有全部1,076份连续读完后才报告全量审校完成。
 - 下一文件按基线相对路径排序为 `live/2023-07-15-INC.md`，从原始物理行1、字符偏移1继续。只有全部1,076份连续读完后才报告全量审校完成。
