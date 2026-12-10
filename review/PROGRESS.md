@@ -1,8 +1,8 @@
 # Corpus review progress
 
 - 分支：`corpus-review`，基线 `645ab97e60547474e4fad1a4e1f0067f96e28022`。
-- 全量审校仍**未完成**。目前按原始路径顺序连续逐字读完 **743 / 1,076份**，对应基线原文累计 **15,377,495字节、188,240个物理行**；尚余 **333份**。
-- 当前续接位置：第744份 `live/2023-12-29.md`，从基线原始物理行L1、字符偏移C1开始。
+- 全量审校仍**未完成**。目前按原始路径顺序连续完整审校完 **745 / 1,076份**，对应基线原文累计 **15,835,649字节、192,766个物理行**；尚余 **331份**。
+- 当前续接位置：第746份 `live/2023-12-31.md`，已从基线原始L1连续覆盖至L862，下一次从L863、字符偏移C1开始。
 - 第743份完成：原路径与现路径均为 `live/2023-12-28.md`。原文229,424字节、2,603个物理行（1,301空行），L1–L2603连续覆盖；78条超过180字符的长行均按记录中的字符偏移完整分段。修订稿229,861字节、2,669行（1,334空行）；47组、65处高置信度文字/术语修正，8处整行说话人标签更正，15条混合话轮拆分新增33条说话人行及33空行。未删除机械重复、问答轮次或改名；文件无`-INC`标记且保持原名。中低置信度候选保留待核，无未读或不可读取范围。详见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/90199a8a4e120acf288f721e029da4885c2e0d09/review/2023-12-28.md#L1)及[修订正文](https://github.com/in-valid-username/hcf-corpus/blob/f5212307234e88b57f2f289f0199040d8384f6bb/live/2023-12-28.md#L1)。下一份从`live/2023-12-29.md`原始L1、字符偏移C1开始。
 
 - 第742份完成：`live/2023-12-27.md`原文174,337字节、1,975个物理行（987空行），L1–L1975连续覆盖；L1001–L1020曾遭输出截断，随后重读补齐；64条超过180字符的长行均分段记录字符偏移。修订稿174,602字节、2,019行（1,009空行）；高置信度文字/术语更正、3处整行标签更正、18处混合行/边界处理，新增22条说话人行及22空行。无大段机械重复删除、整轮问答删除、改名或`-INC`变更；中低置信度候选均保留待核，无未读或不可读取范围。详见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/0f83a6c13b385998f46a838446aba775d56d689a/review/2023-12-27.md#L1)及[修订正文](https://github.com/in-valid-username/hcf-corpus/blob/011a30cffa1a34e0bdbe80e35e6e6988122de250/live/2023-12-27.md#L1)。
@@ -181,4 +181,4 @@
 - 累计完成744/1,076份：基线原文15,547,366字节、190,049个物理行；尚余332份。下一份第745份从 `live/2023-12-30-INC.md` 原始L1、字符偏移1续接。
 - 第745份完成：`live/2023-12-30-INC.md`。基线原文288,283字节、2,717个物理行（1,358空行），L1–L2717连续逐字覆盖；120条长行的完整字符范围见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2023-12-30-INC.md#L1)。修订稿288,314字节、2,727行；99组文字修订共126处替换。原L153、L273、L2525拆分3处混合话轮，共增加10行。未确认需删除的大段机械重复；L2049连续60个“对”保留并列为待核。无问答轮次删除、改名、未读或不可读取范围，原有`-INC`标记保留。详见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2023-12-30-INC.md#L1)及[修订正文](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/live/2023-12-30-INC.md#L153)。
 - 正文提交：[14f8cbc2c335c8e129811dd50418013561ad1ed6](https://github.com/in-valid-username/hcf-corpus/commit/14f8cbc2c335c8e129811dd50418013561ad1ed6)；逐文件记录提交：[abe11714d1dcdba14dbd0acede65f2657d64cb6b](https://github.com/in-valid-username/hcf-corpus/commit/abe11714d1dcdba14dbd0acede65f2657d64cb6b)。
-- 累计完成745/1,076份：基线原文15,835,649字节、192,766个物理行；尚余331份。下一份第746份从`live/2023-12-31.md`原始L1、字符偏移C1续接。
+- 累计完成745/1,076份：基线原文15,835,649字节、192,766个物理行；尚余331份。第746份进行中：`live/2023-12-31.md`已读完原始L1–L862；逐文件续接记录见[review/2023-12-31.md](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2023-12-31.md#L1)，从L863、字符偏移C1继续。检查点记录提交：[85b7feb7036bb748184d34484845a26d62e830e7](https://github.com/in-valid-username/hcf-corpus/commit/85b7feb7036bb748184d34484845a26d62e830e7)。
