@@ -197,3 +197,10 @@
 - 正文提交：[5a7c4102960b5577403c69c5869f5f0672947994](https://github.com/in-valid-username/hcf-corpus/commit/5a7c4102960b5577403c69c5869f5f0672947994)；逐文件记录提交：[5039d94a25d864fba7fa5cf3db4a06aa0eaf4dce](https://github.com/in-valid-username/hcf-corpus/commit/5039d94a25d864fba7fa5cf3db4a06aa0eaf4dce)。
 - 累计完成750/1,076份：基线原文累计16,698,593字节、201,439个物理行；尚余326份。下一份第751份从 `live/2024-01-14.md` 基线原始L1、C1开始，原 blob `6ca3b2698d8f399d13f18e1597c943ddcc90cce4`。
 
+## 第751份续接（2026-12-10）
+
+- 第751份完成：`live/2024-01-14.md`，原路径与现路径相同。基线原文169,734字节、2,445个原始物理行（1,222空行），L1–L2445连续逐字覆盖；39条长行均覆盖完整，L721–L820截断窗口已分段重读，没有未读或无法读取范围。原文无末尾换行。
+- 修订正文169,736字节、2,445行；29组高置信度词语/术语修正共41处替换。无说话人标签调整、机械重复删除、问答轮次删除、改名或 -INC 变化。13项中低置信度候选原文保留，具体引文、字符偏移及基线行链接见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/ac7efd64f6044ef2196735b3ef15499030529d1b/review/2024-01-14.md#L1)。
+- 正文提交：[413ba6cedad26d8fb191a411cd20cdcc9d498db5](https://github.com/in-valid-username/hcf-corpus/commit/413ba6cedad26d8fb191a411cd20cdcc9d498db5)；逐文件记录提交：[ac7efd64f6044ef2196735b3ef15499030529d1b](https://github.com/in-valid-username/hcf-corpus/commit/ac7efd64f6044ef2196735b3ef15499030529d1b)。
+- 累计完成751/1,076份：基线原文累计16,868,327字节、203,884个物理行；尚余325份。下一份第752份从 `live/2024-01-15.md` 基线原始L1、字符偏移C1开始，原 blob `f2a3382f3295f600cb9f6c0e2dc579db1b6aab72`。
+
