@@ -49,7 +49,25 @@
     "last_complete_original_path": "live/2025-07-18.md",
     "next_original_ordinal": 1045,
     "next_original_path": "live/2025-07-17-INC.md",
-    "partial": null,
+    "partial": {
+      "ordinal": 1045,
+      "original_path": "live/2025-07-17-INC.md",
+      "current_path": "live/2025-07-17-INC.md",
+      "baseline_blob": "a80992103940b20a13179ed2ddb3f0e48b9961a4",
+      "pre_edit_bytes": 162368,
+      "pre_edit_physical_lines": 2025,
+      "status": "partial",
+      "coverage": {
+        "first_line": null,
+        "last_line": 0,
+        "blank_lines": 0,
+        "read_windows": [],
+        "long_line_windows": [],
+        "unread_ranges": [
+          "L1-L2025"
+        ]
+      }
+    },
     "reviewed_files": [
       {
         "ordinal": 1076,
@@ -12482,7 +12500,7 @@
     "reverse_front": {
       "ordinal": 1045,
       "original_path": "live/2025-07-17-INC.md",
-      "status": "unreviewed",
+      "status": "partial",
       "coverage": "none",
       "remaining_coverage": "L1-L2025",
       "last_complete_ordinal": 1046,
@@ -12499,8 +12517,8 @@
   "state_counts": {
     "complete_modified": 31,
     "complete_no_change": 0,
-    "partial": 0,
-    "unreviewed": 1045,
+    "partial": 1,
+    "unreviewed": 1044,
     "unread_or_uncertain": 0
   },
   "stop": {
@@ -12519,9 +12537,9 @@
   "reverse_actual_coverage": {
     "complete_files": 31,
     "complete_physical_lines": 53089,
-    "partial_files": 0,
+    "partial_files": 1,
     "partial_physical_lines": 0,
     "total_physical_lines": 53089,
-    "note": "倒序已完整覆盖至#1046 live/2025-07-18.md；下一份#1045 live/2025-07-17-INC.md尚未审校。"
+    "note": "倒序已完整覆盖至#1046；#1045 live/2025-07-17-INC.md刚开始，下一处L1 C1。"
   }
 }
