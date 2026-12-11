@@ -68,10 +68,13 @@
       "removed_repeat_characters": 15870,
       "source_files_deleted_after_merge": 5,
       "high_confidence_text_corrections": 1,
-      "final_bytes": 26489,
-      "final_physical_lines": 473,
+      "final_bytes": 22277,
+      "final_physical_lines": 375,
       "second_pass_record": "review/incompleted/second-pass-changes.csv",
-      "second_pass_status": "completed"
+      "second_pass_status": "completed",
+      "ellipsis_source_files_removed": [
+        "2023-06-22-4-INC.md"
+      ]
     },
     "2023-06-23": {
       "files": [
@@ -170,8 +173,8 @@
     "baseline_total_bytes": 423784,
     "baseline_physical_lines": 5994,
     "final_file_count": 8,
-    "final_total_bytes": 308811,
-    "final_physical_lines": 5926,
+    "final_total_bytes": 304599,
+    "final_physical_lines": 5828,
     "confirmed_mechanical_repeat_events": 10,
     "removed_repeat_characters": 37351,
     "other_residual_content_deleted": "Several isolated fragments; each deletion is documented with a reason.",
@@ -185,11 +188,13 @@
     "unconnected_source_blocks_merged": 25,
     "speaker_label_corrections": 0,
     "second_pass_changed_date_groups": 8,
-    "second_pass_low_information_physical_rows_removed_or_consolidated": 88,
+    "second_pass_low_information_physical_rows_removed_or_consolidated": 186,
     "second_pass_removed_standalone_fragments": "See second-pass-changes.csv; exact whole-turn deletions are listed by baseline line.",
     "ellipsis_cleanup_standalone_turns_deleted": 5,
     "ellipsis_cleanup_incomplete_tails_trimmed": 8,
-    "ellipsis_cleanup_recoverable_turns_restored": 1
+    "ellipsis_cleanup_recoverable_turns_restored": 1,
+    "ellipsis_cleanup_source_files_removed": 1,
+    "ellipsis_cleanup_source_file_baseline_lines_removed": 99
   },
   "final_summary": "review/incompleted/summary.md",
   "second_pass": {
@@ -207,6 +212,9 @@
     "standalone_turns_deleted": 5,
     "incomplete_tails_trimmed": 8,
     "recoverable_turns_restored": 1,
-    "method": "Remove turns whose content is mostly ellipsis-marked fragments; trim abandoned ellipsis tails from otherwise useful turns; preserve readable exchanges."
+    "method": "Remove turns whose content is mostly ellipsis-marked fragments; trim abandoned ellipsis tails from otherwise useful turns; preserve readable exchanges.",
+    "source_files_deleted": 1,
+    "source_file_baseline_lines_removed": 99,
+    "merged_content_rows_removed": 98
   }
 }
