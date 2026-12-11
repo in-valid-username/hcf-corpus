@@ -13,16 +13,22 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "1ed98dab9c5c8ae0fcdf2004070d43433cfe8e0c",
+    "remote_commit": "eacda5f687ede8406595c3e0d1270e56ad833495",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/1ed98dab9c5c8ae0fcdf2004070d43433cfe8e0c/review/PROGRESS.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/eacda5f687ede8406595c3e0d1270e56ad833495/review/PROGRESS.md",
     "confirmed_complete_count": 772,
     "last_complete_ordinal": 772,
     "last_complete_original_path": "live/2024-03-07.md",
     "next_original_ordinal": 773,
     "next_original_path": "live/2024-03-12-INC.md",
-    "note": "Read-only remote progress at this commit confirms complete continuous coverage through #772. The latest top entry is authoritative for this check. The remote record may lag the forward task live position.",
-    "progress_file_blob_sha": "49780396110a80ea3ed1c115fdf22bc4f7ba96e1"
+    "note": "Refreshed from the live GitHub branch head using ls-remote and FETCH_HEAD. The local origin/corpus-review tracking ref was stale at 771; an earlier available but unpointed commit recorded 772. Current live head eacda5f confirms 772 complete and #773 partial through L1200. Remote record may still lag the forward task live position.",
+    "progress_file_blob_sha": "32c8838280d0452221bb7d1e351a05aef3491ade",
+    "current_partial": {
+      "ordinal": 773,
+      "original_path": "live/2024-03-12-INC.md",
+      "confirmed_coverage": "L1-L1200",
+      "next_position": "L1201 C1"
+    }
   },
   "reverse": {
     "complete_count": 16,
@@ -3459,11 +3465,14 @@
   },
   "between_fronts": {
     "uncovered_count": 288,
-    "date_gap_days": 528,
+    "date_gap_days": 523,
     "same_original_directory": true,
     "forward_front": {
       "ordinal": 772,
-      "original_path": "live/2024-03-07.md"
+      "original_path": "live/2024-03-07.md",
+      "currently_partial_ordinal": 773,
+      "currently_partial_path": "live/2024-03-12-INC.md",
+      "partial_coverage": "L1-L1200"
     },
     "reverse_front": {
       "ordinal": 1061,
@@ -3473,7 +3482,7 @@
       773,
       1060
     ],
-    "uncovered_note": "No confirmed overlap in body coverage. Reverse #1060 has only a non-sequential partial read; it does not extend the contiguous reverse front. The forward remote record may lag its live position."
+    "uncovered_note": "The current forward task is partially through #773 (L1-L1200); #773 is not counted complete. Reverse #1060 has an out-of-sequence partial read through L2200; that partial does not move the contiguous reverse front. No confirmed overlap in body coverage. Date gap is between the completed continuous front files #772 and #1061; live forward progress may exceed the remote record."
   },
   "state_counts": {
     "complete_modified": 16,
@@ -3485,7 +3494,7 @@
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "1ed98dab9c5c8ae0fcdf2004070d43433cfe8e0c",
+    "checked_forward_commit": "eacda5f687ede8406595c3e0d1270e56ad833495",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
