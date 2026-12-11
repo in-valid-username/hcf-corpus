@@ -53,8 +53,8 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 160,
-        "blank_lines": 80,
+        "last_line": 307,
+        "blank_lines": 153,
         "read_windows": [
           "L1-L50",
           "L51-L100",
@@ -62,7 +62,16 @@
           "L121-L122",
           "L123 C1-C1000",
           "L123 C1001-C1247",
-          "L124-L160"
+          "L124-L160",
+          "L161-L200",
+          "L201-L240",
+          "L241-L278",
+          "L279 C1-C1000",
+          "L279 C1001-C1170",
+          "L280-L306",
+          "L307 C1-C1000",
+          "L307 C1001-C2000",
+          "L307 C2001-C2110"
         ],
         "long_line_windows": [
           {
@@ -135,10 +144,76 @@
             "ranges": [
               "C1-C312"
             ]
+          },
+          {
+            "line": 161,
+            "length_codepoints": 530,
+            "ranges": [
+              "C1-C530"
+            ]
+          },
+          {
+            "line": 179,
+            "length_codepoints": 445,
+            "ranges": [
+              "C1-C445"
+            ]
+          },
+          {
+            "line": 279,
+            "length_codepoints": 1170,
+            "ranges": [
+              "C1-C1000",
+              "C1001-C1170"
+            ]
+          },
+          {
+            "line": 283,
+            "length_codepoints": 185,
+            "ranges": [
+              "C1-C185"
+            ]
+          },
+          {
+            "line": 285,
+            "length_codepoints": 232,
+            "ranges": [
+              "C1-C232"
+            ]
+          },
+          {
+            "line": 287,
+            "length_codepoints": 299,
+            "ranges": [
+              "C1-C299"
+            ]
+          },
+          {
+            "line": 291,
+            "length_codepoints": 308,
+            "ranges": [
+              "C1-C308"
+            ]
+          },
+          {
+            "line": 303,
+            "length_codepoints": 302,
+            "ranges": [
+              "C1-C302"
+            ]
+          },
+          {
+            "line": 307,
+            "length_codepoints": 2110,
+            "ranges": [
+              "C1-C1000",
+              "C1001-C2000",
+              "C2001-C2110"
+            ]
           }
         ],
         "unread_ranges": [
-          "L161-L1843"
+          "L308-L1843"
         ]
       }
     },
@@ -11682,7 +11757,7 @@
     "next_position": {
       "ordinal": 1046,
       "original_path": "live/2025-07-18.md",
-      "line": 161,
+      "line": 308,
       "character": 1
     }
   },
@@ -11708,18 +11783,18 @@
       "ordinal": 1046,
       "original_path": "live/2025-07-18.md",
       "status": "partial",
-      "coverage": "L1-L160",
-      "remaining_coverage": "L161-L1843",
+      "coverage": "L1-L307",
+      "remaining_coverage": "L308-L1843",
       "last_complete_ordinal": 1047,
       "last_complete_original_path": "live/2025-07-19.md",
-      "next_position": "#1046 L161 C1"
+      "next_position": "#1046 L308 C1"
     },
     "uncovered_original_ordinal_range": [
       784,
       1046
     ],
     "completed_front_date_gap_days": 483,
-    "uncovered_note": "正序#783 live/2024-03-23.md已完整覆盖L1–L2807，下一份#784 live/2024-03-24.md尚无覆盖记录；倒序#1047 live/2025-07-19.md已完整审校，#1046 live/2025-07-18.md已覆盖L1–L160、余L161–L1843。#784–#1045共262份完整文件未审，连同部分审校的#1046，共263份文件仍有未覆盖工作。两个下一文件均属live/，日期相差481天，无已确认重叠；正序可能有未推送进度。"
+    "uncovered_note": "正序#783 live/2024-03-23.md已完整覆盖L1–L2807，下一份#784 live/2024-03-24.md尚无覆盖记录；倒序#1047 live/2025-07-19.md已完整审校，#1046 live/2025-07-18.md已覆盖L1–L307、余L308–L1843。#784–#1045共262份完整文件未审，连同部分审校的#1046，共263份文件仍有未覆盖工作。两个下一文件均属live/，日期相差481天，无已确认重叠；正序可能有未推送进度。"
   },
   "state_counts": {
     "complete_modified": 30,
@@ -11745,8 +11820,8 @@
     "complete_files": 30,
     "complete_physical_lines": 51246,
     "partial_files": 1,
-    "partial_physical_lines": 160,
-    "total_physical_lines": 51406,
-    "note": "倒序已完整覆盖至#1047；#1046 live/2025-07-18.md部分覆盖L1–L160，下一处L161 C1。"
+    "partial_physical_lines": 307,
+    "total_physical_lines": 51553,
+    "note": "倒序已完整覆盖至#1047；#1046 live/2025-07-18.md部分覆盖L1–L307，下一处L308 C1。"
   }
 }
