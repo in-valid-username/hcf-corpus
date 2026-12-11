@@ -86,8 +86,8 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 800,
-        "covered_physical_lines": 800,
+        "last_line": 1540,
+        "covered_physical_lines": 1540,
         "blank_lines_in_file": 970,
         "read_windows": [
           "L1-L30",
@@ -130,7 +130,44 @@
           "L721-L740",
           "L741-L760",
           "L761-L780",
-          "L781-L800"
+          "L781-L800",
+          "L801-L820",
+          "L821-L840",
+          "L841-L860",
+          "L861-L880",
+          "L881-L900",
+          "L901-L920",
+          "L921-L940",
+          "L941-L960",
+          "L961-L980",
+          "L981-L1000",
+          "L1001-L1020",
+          "L1021-L1040",
+          "L1041-L1060",
+          "L1061-L1080",
+          "L1081-L1100",
+          "L1101-L1120",
+          "L1121-L1140",
+          "L1141-L1160",
+          "L1161-L1180",
+          "L1181-L1200",
+          "L1201-L1220",
+          "L1221-L1240",
+          "L1241-L1260",
+          "L1261-L1280",
+          "L1281-L1300",
+          "L1301-L1320",
+          "L1321-L1340",
+          "L1341-L1360",
+          "L1361-L1380",
+          "L1381-L1400",
+          "L1401-L1420",
+          "L1421-L1440",
+          "L1441-L1460",
+          "L1461-L1480",
+          "L1481-L1500",
+          "L1501-L1520",
+          "L1521-L1540"
         ],
         "long_line_windows": [
           {
@@ -516,22 +553,136 @@
               "C1-C120",
               "C121-C196"
             ]
+          },
+          {
+            "line": 819,
+            "length_codepoints": 202,
+            "ranges": [
+              "C1-C120",
+              "C121-C202"
+            ]
+          },
+          {
+            "line": 849,
+            "length_codepoints": 191,
+            "ranges": [
+              "C1-C120",
+              "C121-C191"
+            ]
+          },
+          {
+            "line": 853,
+            "length_codepoints": 273,
+            "ranges": [
+              "C1-C120",
+              "C121-C240",
+              "C241-C273"
+            ]
+          },
+          {
+            "line": 865,
+            "length_codepoints": 210,
+            "ranges": [
+              "C1-C120",
+              "C121-C210"
+            ]
+          },
+          {
+            "line": 947,
+            "length_codepoints": 196,
+            "ranges": [
+              "C1-C120",
+              "C121-C196"
+            ]
+          },
+          {
+            "line": 961,
+            "length_codepoints": 206,
+            "ranges": [
+              "C1-C120",
+              "C121-C206"
+            ]
+          },
+          {
+            "line": 1039,
+            "length_codepoints": 217,
+            "ranges": [
+              "C1-C120",
+              "C121-C217"
+            ]
+          },
+          {
+            "line": 1071,
+            "length_codepoints": 223,
+            "ranges": [
+              "C1-C120",
+              "C121-C223"
+            ]
+          },
+          {
+            "line": 1077,
+            "length_codepoints": 243,
+            "ranges": [
+              "C1-C120",
+              "C121-C240",
+              "C241-C243"
+            ]
+          },
+          {
+            "line": 1145,
+            "length_codepoints": 193,
+            "ranges": [
+              "C1-C120",
+              "C121-C193"
+            ]
+          },
+          {
+            "line": 1169,
+            "length_codepoints": 773,
+            "ranges": [
+              "C1-C120",
+              "C121-C240",
+              "C241-C360",
+              "C361-C480",
+              "C481-C600",
+              "C601-C720",
+              "C721-C773"
+            ]
+          },
+          {
+            "line": 1179,
+            "length_codepoints": 519,
+            "ranges": [
+              "C1-C120",
+              "C121-C240",
+              "C241-C360",
+              "C361-C480",
+              "C481-C519"
+            ]
+          },
+          {
+            "line": 1193,
+            "length_codepoints": 230,
+            "ranges": [
+              "C1-C120",
+              "C121-C230"
+            ]
           }
         ],
         "unread_ranges": [
-          "L801-L1941"
+          "L1541-L1941"
         ],
-        "next_position": "#1042 L801 C1",
-        "covered_blank_lines": 400
+        "next_position": "#1042 L1541 C1",
+        "covered_blank_lines": 770
       },
-      "replacement_occurrences": 24,
-      "modified_original_line_count": 16,
+      "replacement_occurrences": 49,
+      "modified_original_line_count": 34,
       "speaker_label_changes": 0,
       "renamed": false,
       "deleted_rounds": false,
       "record": "review/reverse/1042-live-2025-07-14.md",
-      "note": "部分覆盖；L1-L800连续逐字读全（空行计入），不计为完整审校。L795确认中段连续191个“对”，结合L793与L797问答仅保留一个“对。”并删除190个机械重复字。另完成24处高置信度文字替换，涉及15个原始话语行位置；连同L795共修改16行。最新正序覆盖记录确认#788 live/2024-03-29.md L1-L2809完整，下一份#789；两前沿日期差472天，#789–#1041有253份完整文件，停止条件未触发。",
-      "post_edit_bytes": 180738,
+      "note": "部分覆盖；L1-L1540连续逐字读全（空行计入），不计为完整审校。L211-L240首次输出截断后分三段完整重读。L795确认中段连续191个“对”，结合L793与L797问答仅保留一个“对。”、删除190个机械重复字。累计49处文字替换、恢复1处同段复述可确认的漏词，涉及34个原始话语行位置；无说话人标签变更。 最新只读检查正序HEAD仍为3cea66e2764def0f2329aea043cad369c5d32e85，#788 complete；日期差472天，#789–#1041仍有253份完整文件，停止条件未触发。",
+      "post_edit_bytes": 180741,
       "deleted_mechanical_repeat_chars": 190,
       "repeat_cleanup": {
         "line": 795,
@@ -541,7 +692,8 @@
         "removed_count": 190,
         "status": "corrected",
         "reason": "前后为主持人复述事件经过和对方单次确认；同一说话人行内连续191次同一字，判为机械重复输出。"
-      }
+      },
+      "inserted_phrase_occurrences": 1
     },
     "reviewed_files": [
       {
@@ -14996,7 +15148,7 @@
         "record": "review/reverse/1043-live-2025-07-15-INC.md"
       }
     ],
-    "next_position": "#1042 L801 C1",
+    "next_position": "#1042 L1541 C1",
     "complete_source_bytes_cumulative": 5450879,
     "complete_source_physical_lines_cumulative": 58732
   },
@@ -15019,11 +15171,11 @@
       "ordinal": 1042,
       "original_path": "live/2025-07-14.md",
       "status": "partial",
-      "coverage": "L1-L800",
-      "remaining_coverage": "L801-L1941",
+      "coverage": "L1-L1540",
+      "remaining_coverage": "L1541-L1941",
       "last_complete_ordinal": 1043,
       "last_complete_original_path": "live/2025-07-15-INC.md",
-      "next_position": "#1042 L801 C1"
+      "next_position": "#1042 L1541 C1"
     },
     "uncovered_count": 254,
     "uncovered_full_files_count": 253,
@@ -15032,7 +15184,7 @@
       1042
     ],
     "completed_front_date_gap_days": 472,
-    "uncovered_note": "最新只读抓取正序HEAD 3cea66e2764def0f2329aea043cad369c5d32e85 的review/PROGRESS.md确认#788 live/2024-03-29.md完整L1–L2809，下一份#789 live/2024-03-30.md；覆盖记录提交3b3efbc285aec38da7a68d02f382a26b2f0316ad，正文提交67066975dfe4afe59c9bdd75e8df64bbd650a9fb。倒序#1042 live/2025-07-14.md部分覆盖L1–L800。按固定清单，#789–#1041有253份完整未审校文件，#1042尚余L801–L1941；两前沿日期差472天，未确认重叠。"
+    "uncovered_note": "最新只读抓取正序HEAD 3cea66e2764def0f2329aea043cad369c5d32e85 的review/PROGRESS.md确认#788 live/2024-03-29.md完整L1–L2809，下一份#789 live/2024-03-30.md；覆盖记录提交3b3efbc285aec38da7a68d02f382a26b2f0316ad，正文提交67066975dfe4afe59c9bdd75e8df64bbd650a9fb。倒序#1042 live/2025-07-14.md部分覆盖L1–L1540。按固定清单，#789–#1041有253份完整未审校文件，#1042尚余L1541–L1941；两前沿日期差472天，未确认重叠。"
   },
   "state_counts": {
     "complete_modified": 34,
@@ -15058,8 +15210,8 @@
     "complete_files": 34,
     "complete_physical_lines": 58732,
     "partial_files": 1,
-    "partial_physical_lines": 800,
-    "total_physical_lines": 59532,
-    "note": "截至当前完整覆盖34份，另对#1042 live/2025-07-14.md部分覆盖L1-L800；下一位置#1042 L801 C1。"
+    "partial_physical_lines": 1540,
+    "total_physical_lines": 60272,
+    "note": "截至当前完整覆盖34份，另对#1042 live/2025-07-14.md部分覆盖L1-L1540；下一位置#1042 L1541 C1。"
   }
 }
