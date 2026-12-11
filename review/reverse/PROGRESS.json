@@ -30,11 +30,11 @@
     "note": "只读核查最新远程HEAD确认#775从L1至L2849完整连续审校；进度摘要和逐文件记录一致，#776尚未开始。"
   },
   "reverse": {
-    "complete_count": 21,
-    "last_complete_original_ordinal": 1056,
-    "last_complete_original_path": "live/2025-08-12.md",
-    "next_original_ordinal": 1055,
-    "next_original_path": "live/2025-08-11.md",
+    "complete_count": 22,
+    "last_complete_original_ordinal": 1055,
+    "last_complete_original_path": "live/2025-08-11.md",
+    "next_original_ordinal": 1054,
+    "next_original_path": "live/2025-08-10.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -7772,20 +7772,1399 @@
           }
         ],
         "record": "review/reverse/1056-live-2025-08-12.md"
+      },
+      {
+        "ordinal": 1055,
+        "original_path": "live/2025-08-11.md",
+        "current_path": "live/2025-08-11.md",
+        "baseline_blob": "6ec03437638ae362aba5efca629e68f1f38dc997",
+        "pre_edit_bytes": 94155,
+        "pre_edit_physical_lines": 1113,
+        "post_edit_bytes": 94395,
+        "post_edit_physical_lines": 1149,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1113,
+          "unread_ranges": []
+        },
+        "long_line_windows": [
+          {
+            "line": 1,
+            "length_codepoints": 1628,
+            "ranges": [
+              "C1-C1628"
+            ]
+          },
+          {
+            "line": 25,
+            "length_codepoints": 682,
+            "ranges": [
+              "C1-C682"
+            ]
+          },
+          {
+            "line": 33,
+            "length_codepoints": 1396,
+            "ranges": [
+              "C1-C1134",
+              "C1135-C1396"
+            ]
+          },
+          {
+            "line": 51,
+            "length_codepoints": 231,
+            "ranges": [
+              "C1-C231"
+            ]
+          },
+          {
+            "line": 67,
+            "length_codepoints": 1096,
+            "ranges": [
+              "C1-C1096"
+            ]
+          },
+          {
+            "line": 143,
+            "length_codepoints": 487,
+            "ranges": [
+              "C1-C487"
+            ]
+          },
+          {
+            "line": 155,
+            "length_codepoints": 435,
+            "ranges": [
+              "C1-C268",
+              "C269-C435"
+            ]
+          },
+          {
+            "line": 197,
+            "length_codepoints": 394,
+            "ranges": [
+              "C1-C394"
+            ]
+          },
+          {
+            "line": 299,
+            "length_codepoints": 200,
+            "ranges": [
+              "C1-C200"
+            ]
+          },
+          {
+            "line": 329,
+            "length_codepoints": 262,
+            "ranges": [
+              "C1-C262"
+            ]
+          },
+          {
+            "line": 435,
+            "length_codepoints": 233,
+            "ranges": [
+              "C1-C233"
+            ]
+          },
+          {
+            "line": 479,
+            "length_codepoints": 210,
+            "ranges": [
+              "C1-C210"
+            ]
+          },
+          {
+            "line": 677,
+            "length_codepoints": 204,
+            "ranges": [
+              "C1-C204"
+            ]
+          },
+          {
+            "line": 693,
+            "length_codepoints": 240,
+            "ranges": [
+              "C1-C240"
+            ]
+          },
+          {
+            "line": 741,
+            "length_codepoints": 207,
+            "ranges": [
+              "C1-C207"
+            ]
+          },
+          {
+            "line": 753,
+            "length_codepoints": 680,
+            "ranges": [
+              "C1-C680"
+            ]
+          },
+          {
+            "line": 787,
+            "length_codepoints": 227,
+            "ranges": [
+              "C1-C227"
+            ]
+          },
+          {
+            "line": 799,
+            "length_codepoints": 327,
+            "ranges": [
+              "C1-C327"
+            ]
+          },
+          {
+            "line": 839,
+            "length_codepoints": 196,
+            "ranges": [
+              "C1-C196"
+            ]
+          },
+          {
+            "line": 871,
+            "length_codepoints": 200,
+            "ranges": [
+              "C1-C200"
+            ]
+          },
+          {
+            "line": 975,
+            "length_codepoints": 346,
+            "ranges": [
+              "C1-C346"
+            ]
+          },
+          {
+            "line": 1003,
+            "length_codepoints": 298,
+            "ranges": [
+              "C1-C298"
+            ]
+          },
+          {
+            "line": 1095,
+            "length_codepoints": 1884,
+            "ranges": [
+              "C1-C1884"
+            ]
+          },
+          {
+            "line": 1105,
+            "length_codepoints": 338,
+            "ranges": [
+              "C1-C338"
+            ]
+          }
+        ],
+        "text_corrections": {
+          "groups": 20,
+          "occurrences": 31,
+          "confidence": "high",
+          "details": [
+            {
+              "from": "安全线",
+              "to": "安全性",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 25,
+                  "range": "C578-C580"
+                }
+              ],
+              "reason": "同一话轮随后重复“特斯拉特别安全”，讨论车辆安全性。"
+            },
+            {
+              "from": "意外想和医疗险",
+              "to": "意外险和医疗险",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 67,
+                  "range": "C187-C193"
+                }
+              ],
+              "reason": "同句后文重复比较医疗险与意外险，并说“意外险便宜”。"
+            },
+            {
+              "from": "带那个日本签证",
+              "to": "办那个日本签证",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 73,
+                  "range": "C16-C22"
+                }
+              ],
+              "reason": "询问办理签证后去日本旅游。"
+            },
+            {
+              "from": "跨州航班",
+              "to": "跨洲航班",
+              "count": 2,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 155,
+                  "range": "C178-C181"
+                },
+                {
+                  "line": 155,
+                  "range": "C211-C214"
+                }
+              ],
+              "reason": "所举成都至澳大利亚、伦敦为跨洲行程；同段后文说“跨洲际航班”。"
+            },
+            {
+              "from": "地蹦",
+              "to": "地磅",
+              "count": 6,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 299,
+                  "range": "C64-C65"
+                },
+                {
+                  "line": 299,
+                  "range": "C82-C83"
+                },
+                {
+                  "line": 299,
+                  "range": "C107-C108"
+                },
+                {
+                  "line": 299,
+                  "range": "C110-C111"
+                },
+                {
+                  "line": 299,
+                  "range": "C137-C138"
+                },
+                {
+                  "line": 299,
+                  "range": "C158-C159"
+                }
+              ],
+              "reason": "明确解释为称猪和货物的地磅，六处同词。"
+            },
+            {
+              "from": "羊",
+              "to": "牙",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 375,
+                  "range": "C28-C28"
+                }
+              ],
+              "reason": "同句说煎饼薄脆、咬时酥脆，指牙齿。"
+            },
+            {
+              "from": "远乎",
+              "to": "软乎",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 375,
+                  "range": "C37-C38"
+                }
+              ],
+              "reason": "描述煎饼薄脆口感，与“软乎”形成口感对照。"
+            },
+            {
+              "from": "假牙带上",
+              "to": "假牙戴上",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 403,
+                  "range": "C14-C17"
+                }
+              ],
+              "reason": "“摘下来洗洗刷刷”明确谈活动假牙的佩戴。"
+            },
+            {
+              "from": "松洞",
+              "to": "松动",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 387,
+                  "range": "C31-C32"
+                }
+              ],
+              "reason": "上下文说等牙松动脱落后再处理。"
+            },
+            {
+              "from": "大微网",
+              "to": "大胃王",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 443,
+                  "range": "C49-C51"
+                }
+              ],
+              "reason": "同句谈不再拍大胃王视频及喝汽水。"
+            },
+            {
+              "from": "米面膜",
+              "to": "米面",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 457,
+                  "range": "C64-C66"
+                }
+              ],
+              "reason": "同段连续解释碳水来自米面；末尾多出“膜”字。"
+            },
+            {
+              "from": "大白子",
+              "to": "大白菜",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 543,
+                  "range": "C17-C19"
+                }
+              ],
+              "reason": "紧接着讨论水煮怎么吃，话题是蔬菜。"
+            },
+            {
+              "from": "在",
+              "to": "再",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 587,
+                  "range": "C31-C31"
+                }
+              ],
+              "reason": "上下文围绕“再过50年”的时间推算，多行重复该时间短语。"
+            },
+            {
+              "from": "拆散饮料",
+              "to": "碳酸饮料",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 615,
+                  "range": "C11-C14"
+                }
+              ],
+              "reason": "同一问题明确谈喝饮料及其健康影响。"
+            },
+            {
+              "from": "冲进去了",
+              "to": "充进去了",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 647,
+                  "range": "C10-C13"
+                }
+              ],
+              "reason": "血压袖带往里面充气。"
+            },
+            {
+              "from": "老虫",
+              "to": "老粗",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 647,
+                  "range": "C21-C22"
+                }
+              ],
+              "reason": "上下文在说胳膊太粗导致血压袖带无法测量。"
+            },
+            {
+              "from": "米面膜",
+              "to": "米面",
+              "count": 1,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 685,
+                  "range": "C29-C31"
+                }
+              ],
+              "reason": "同段解释碳水来自米面，多出“膜”字。"
+            },
+            {
+              "from": "米面膜",
+              "to": "米面",
+              "count": 2,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 693,
+                  "range": "C10-C12"
+                },
+                {
+                  "line": 693,
+                  "range": "C23-C25"
+                }
+              ],
+              "reason": "同一行两处均在讨论米面摄入，多出“膜”字。"
+            },
+            {
+              "from": "牛窝谷",
+              "to": "牛窝骨",
+              "count": 4,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 983,
+                  "range": "C52-C54"
+                },
+                {
+                  "line": 983,
+                  "range": "C62-C64"
+                },
+                {
+                  "line": 983,
+                  "range": "C92-C94"
+                },
+                {
+                  "line": 983,
+                  "range": "C101-C103"
+                }
+              ],
+              "reason": "整段反复谈牛窝骨这道菜，并讨论与大米饭搭配。"
+            },
+            {
+              "from": "切位",
+              "to": "切胃",
+              "count": 2,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 1095,
+                  "range": "C1087-C1088"
+                },
+                {
+                  "line": 1095,
+                  "range": "C1130-C1131"
+                }
+              ],
+              "reason": "明确在讨论减重手术及其案例。"
+            }
+          ]
+        },
+        "speaker_label_changes": {
+          "whole_line": 1,
+          "mixed_lines_split": 7,
+          "new_turn_labels": 18,
+          "initial_label_changes_in_split_lines": 6
+        },
+        "cross_label_word_repairs": 5,
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 0,
+          "retained_findings": 0,
+          "max_consecutive_identical_characters": 0
+        },
+        "retained_candidates": [
+          {
+            "line": 19,
+            "chars": "C32-C39",
+            "quote": "我大不见两不认读",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "开场祝福和口语表达混杂，无法唯一还原。"
+          },
+          {
+            "line": 23,
+            "chars": "C12-C19",
+            "quote": "一点八子挂1点半",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "数字与转写",
+            "reason": "时间/数量表达不清，保留原有数字。"
+          },
+          {
+            "line": 33,
+            "chars": "C5-C29",
+            "quote": "什么优点？他那个三电技术知道吗？什么技术？三电技术",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "说话人边界",
+            "reason": "长行内问答交替，余下边界尚不能逐句确定。"
+          },
+          {
+            "line": 33,
+            "chars": "C127-C131",
+            "quote": "买直线映珠",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "专名/转写",
+            "reason": "专名近音不唯一。"
+          },
+          {
+            "line": 33,
+            "chars": "C143-C155",
+            "quote": "韩文说话，韩文讲Hello",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写/边界",
+            "reason": "来电者、主持人及问候语混在一行，句界不明。"
+          },
+          {
+            "line": 67,
+            "chars": "C98-C102",
+            "quote": "蓝牙脸上的",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "专名",
+            "reason": "可能是昵称或网名，不按近音改。"
+          },
+          {
+            "line": 135,
+            "chars": "C43-C52",
+            "quote": "日本签证基本上包括的",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "句法不顺但可能存在漏字，不能唯一补全。"
+          },
+          {
+            "line": 219,
+            "chars": "C11-C16",
+            "quote": "铁边镜蠢牛逼",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "专名/转写",
+            "reason": "对象与词语均不清。"
+          },
+          {
+            "line": 225,
+            "chars": "C72-C75",
+            "quote": "我不你了",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "连麦过程中语句截断，不能确定漏字。"
+          },
+          {
+            "line": 253,
+            "chars": "C29-C36",
+            "quote": "我这句话我是句号",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "口语/转写",
+            "reason": "可能为临场比喻或转写错词，无法唯一修正。"
+          },
+          {
+            "line": 267,
+            "chars": "C20-C30",
+            "quote": "你跟对象捞了一炮吗晚上",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "口语/近音",
+            "reason": "口语用词可能是原话或近音转写，不据猜测改写。"
+          },
+          {
+            "line": 329,
+            "chars": "C33-C40",
+            "quote": "五十八五五五五个",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "数字",
+            "reason": "血糖数值和口误重复无法判定。"
+          },
+          {
+            "line": 329,
+            "chars": "C57-C63",
+            "quote": "可能四可能五吗",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "数字",
+            "reason": "上下文无法确定具体数字或语气。"
+          },
+          {
+            "line": 341,
+            "chars": "C5-C11",
+            "quote": "火龙果不见钱啊",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "不清楚是“不给钱”等何种原话。"
+          },
+          {
+            "line": 347,
+            "chars": "C54-C60",
+            "quote": "有好美美我买了",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写/专名",
+            "reason": "可能是用户名或“好美”等口语，证据不足。"
+          },
+          {
+            "line": 371,
+            "chars": "C19-C25",
+            "quote": "我撒尽我这儿子",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写/专名",
+            "reason": "语义和称呼均不清楚。"
+          },
+          {
+            "line": 387,
+            "chars": "C40-C53",
+            "quote": "小白牙上下弄这么像靠谷滑滑的",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "假牙/牙齿讨论中的碎片，无法可靠还原。"
+          },
+          {
+            "line": 391,
+            "chars": "C42-C48",
+            "quote": "不愿意词梦不够",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "句法和所指不清。"
+          },
+          {
+            "line": 419,
+            "chars": "C62-C64",
+            "quote": "这网剧",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "词语/语法",
+            "reason": "可能是“这部剧”一类说法，也可能是口语重复，保留。"
+          },
+          {
+            "line": 419,
+            "chars": "C79-C83",
+            "quote": "他发述的剧",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "动词不清，不能唯一确定。"
+          },
+          {
+            "line": 423,
+            "chars": "C75-C80",
+            "quote": "丢这牙吃坏了",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "句中“丢这牙”所指不明。"
+          },
+          {
+            "line": 435,
+            "chars": "C108-C121",
+            "quote": "我买回来抓大刀嘎嘎切五六股了",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "动作和量词不清，未作顺句改写。"
+          },
+          {
+            "line": 435,
+            "chars": "C158-C169",
+            "quote": "我这牙有一次吃这牙松动了",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "长行中的牙齿叙述重复且断句不稳，保留原貌。"
+          },
+          {
+            "line": 479,
+            "chars": "C82-C91",
+            "quote": "七三轮在老家买的煎饼",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "数字/转写",
+            "reason": "车辆或人名不清，不能按上下文猜写。"
+          },
+          {
+            "line": 479,
+            "chars": "C129-C137",
+            "quote": "我现在一还有气死了",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "长行含多个错断片段，无法唯一还原。"
+          },
+          {
+            "line": 487,
+            "chars": "C5-C12",
+            "quote": "牛牛肉？三牙牛肉",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "食物名/转写",
+            "reason": "食物名称不明，不按常见菜名替换。"
+          },
+          {
+            "line": 517,
+            "chars": "C22-C23",
+            "quote": "食书",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "食物名/转写",
+            "reason": "可能是菜名或口误，不清楚具体所指。"
+          },
+          {
+            "line": 521,
+            "chars": "C22-C28",
+            "quote": "牛窝骨没毛真的",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "句尾语义不明。"
+          },
+          {
+            "line": 541,
+            "chars": "C24-C30",
+            "quote": "呃列个饮食清单",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写/边界",
+            "reason": "饮食清单处有混合发言，具体词形不明。"
+          },
+          {
+            "line": 541,
+            "chars": "C52-C57",
+            "quote": "你逗傻子玩的",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "说话人边界",
+            "reason": "可能是主持人插话，仍不足以确定范围。"
+          },
+          {
+            "line": 547,
+            "chars": "C38-C42",
+            "quote": "亡命封盖式",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "成语/转写",
+            "reason": "疑似成语近音但不能唯一还原。"
+          },
+          {
+            "line": 551,
+            "chars": "C24-C34",
+            "quote": "你娘子咱们三十多岁怎么",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "口语/数字",
+            "reason": "年龄问答有截断和重复，保留。"
+          },
+          {
+            "line": 597,
+            "chars": "C49-C59",
+            "quote": "我70岁我大概旅行不到",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "旅行计划句子和插话边界含混。"
+          },
+          {
+            "line": 623,
+            "chars": "C5-C8",
+            "quote": "梁智爱恋",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "专名",
+            "reason": "可能为人名或昵称，不猜改。"
+          },
+          {
+            "line": 623,
+            "chars": "C17-C19",
+            "quote": "大背带",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "上下句所指不清，保留。"
+          },
+          {
+            "line": 639,
+            "chars": "C7-C13",
+            "quote": "裤子惩罚做没做",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "专名/转写",
+            "reason": "可能是话题梗或近音，不能唯一判断。"
+          },
+          {
+            "line": 651,
+            "chars": "C11-C23",
+            "quote": "他不是都是一半大那么哗哗的",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "仪器尺寸/规格句子缺少清晰词界。"
+          },
+          {
+            "line": 655,
+            "chars": "C9-C13",
+            "quote": "我没嘎啦踩",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "与后文“嘎啦又响”相关但原词仍不确定。"
+          },
+          {
+            "line": 677,
+            "chars": "C33-C40",
+            "quote": "他大为的变成兽猴",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写/口语",
+            "reason": "可能是碎片化表达，无法唯一修正。"
+          },
+          {
+            "line": 697,
+            "chars": "C59-C65",
+            "quote": "黄花丝配着面条",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "食物名",
+            "reason": "可能指黄花菜或其他食材，不按常识替换。"
+          },
+          {
+            "line": 707,
+            "chars": "C78-C86",
+            "quote": "喂猪你这么吃能健康",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "说话人边界",
+            "reason": "行尾可能有插话，但无法定位。"
+          },
+          {
+            "line": 727,
+            "chars": "C125-C141",
+            "quote": "火锅糊了要那个羊肉片要在锅子里停停",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "关于涮肉时间的句子有多种可能。"
+          },
+          {
+            "line": 741,
+            "chars": "C105-C120",
+            "quote": "那红白色呃结婚也好就是红白色也好",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "可能是“红白事”等词，但原句不足以确定。"
+          },
+          {
+            "line": 745,
+            "chars": "C14-C17",
+            "quote": "汤汆饮料",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "食物名/转写",
+            "reason": "饮料名称不明。"
+          },
+          {
+            "line": 749,
+            "chars": "C29-C33",
+            "quote": "户双赢不赢",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "专名/转写",
+            "reason": "像名字或口误，不猜写。"
+          },
+          {
+            "line": 753,
+            "chars": "C150-C158",
+            "quote": "觉得自己能获得50",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "数字/转写",
+            "reason": "长行内数值/词语不清。"
+          },
+          {
+            "line": 753,
+            "chars": "C238-C249",
+            "quote": "十个驴肉火车，十来斤蚊子",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "食物名/转写",
+            "reason": "量词、食物词可能为语音识别错字，无法唯一确定。"
+          },
+          {
+            "line": 755,
+            "chars": "C86-C89",
+            "quote": "不搂着肉",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "谈饮食搭配但词义不清。"
+          },
+          {
+            "line": 781,
+            "chars": "C20-C25",
+            "quote": "不要老是说自",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "L783以“己”起句；说话人标签不同，不能确认是否应跨标签拼接。"
+          },
+          {
+            "line": 815,
+            "chars": "C152-C154",
+            "quote": "糊涂肉",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "食物名",
+            "reason": "可能是地方菜名，也可能是近音，保留。"
+          },
+          {
+            "line": 827,
+            "chars": "C20-C23",
+            "quote": "来点小洋",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "L829以“葱”开头，但后续同属另一说话人，不能仅凭词语补并。"
+          },
+          {
+            "line": 829,
+            "chars": "C5-C12",
+            "quote": "葱。好好，知道了",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "说话人边界",
+            "reason": "首字可能接上行“小洋”，其后话语归属不确定。"
+          },
+          {
+            "line": 835,
+            "chars": "C115-C128",
+            "quote": "所以对面吃你这个老姐说特焦虑",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写/称呼",
+            "reason": "称呼及句间关系不明。"
+          },
+          {
+            "line": 837,
+            "chars": "C5-C30",
+            "quote": "感谢xxxx总，感谢xxxx总，感谢xxxx总，感谢",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "说话人边界",
+            "reason": "感谢礼物的读者与来电者话语交错，未逐句重新分配。"
+          },
+          {
+            "line": 845,
+            "chars": "C21-C24",
+            "quote": "黄灯初上",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "专名/礼物名",
+            "reason": "可能是用户名或礼物名，不改。"
+          },
+          {
+            "line": 847,
+            "chars": "C8-C25",
+            "quote": "感谢你能忘给你连麦就喝一会过来带节奏",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "说话人边界",
+            "reason": "感谢、连麦和来电者语句疑似合并，范围不能确定。"
+          },
+          {
+            "line": 849,
+            "chars": "C5-C6",
+            "quote": "谢。",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "疑似补全L847“感谢”，但说话人边界未确认。"
+          },
+          {
+            "line": 851,
+            "chars": "C12-C27",
+            "quote": "2025年年底，2026年开除？",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "日期/数字",
+            "reason": "日期口误与转写错误无法区分。"
+          },
+          {
+            "line": 853,
+            "chars": "C9-C25",
+            "quote": "今年你的意思是下一个过年是什么时候",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "日期/边界",
+            "reason": "多行年份和月份交错，具体修正不唯一。"
+          },
+          {
+            "line": 855,
+            "chars": "C5-C15",
+            "quote": "份，2026，2026",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "日期/数字",
+            "reason": "年份/月日片段未能对应唯一说法。"
+          },
+          {
+            "line": 857,
+            "chars": "C5-C13",
+            "quote": "年是吧？一二月份对",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "日期/边界",
+            "reason": "与前后行连读仍有多种句界可能。"
+          },
+          {
+            "line": 859,
+            "chars": "C5-C25",
+            "quote": "的2026年，2026年的一月12月份20",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "日期/数字",
+            "reason": "日期和月份表达不完整。"
+          },
+          {
+            "line": 861,
+            "chars": "C5-C6",
+            "quote": "2。",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "数字/边界",
+            "reason": "孤立数字无法判断归属。"
+          },
+          {
+            "line": 863,
+            "chars": "C5-C25",
+            "quote": "6年的12月份，我两个人300斤体重不打开",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "日期/转写",
+            "reason": "年份、体重和口语断句交错，不作推断。"
+          },
+          {
+            "line": 865,
+            "chars": "C5-C13",
+            "quote": "2026年12月份",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "日期/边界",
+            "reason": "可能接前行或另起话轮，保留。"
+          },
+          {
+            "line": 867,
+            "chars": "C24-C30",
+            "quote": "七八个月的过年",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "日期/转写",
+            "reason": "月份和时间关系不清。"
+          },
+          {
+            "line": 871,
+            "chars": "C38-C52",
+            "quote": "梁洋子有人说你直播公斤称468",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "专名/数字",
+            "reason": "称呼、平台词和体重数字均不可靠。"
+          },
+          {
+            "line": 871,
+            "chars": "C172-C183",
+            "quote": "空堂空堂八点去确诊糖尿病",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写/数字",
+            "reason": "上下文提到空腹血糖，但无法确定整句原话。"
+          },
+          {
+            "line": 877,
+            "chars": "C24-C29",
+            "quote": "8.2是不正",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "L879“常的”与之拼成“不正常的”很像，但标签不同，不确定是否为打断或标签错位。"
+          },
+          {
+            "line": 879,
+            "chars": "C5-C7",
+            "quote": "常的。",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "可能是主持人插入完成上一行，也可能应归来电者，保留原标签。"
+          },
+          {
+            "line": 891,
+            "chars": "C22-C28",
+            "quote": "DeepDig",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "专名",
+            "reason": "同段另有DeepSeek，但不能确定第二个名称的原话。"
+          },
+          {
+            "line": 891,
+            "chars": "C50-C53",
+            "quote": "挺卖用的",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "词语不清，不能按语义猜成“挺好用”等。"
+          },
+          {
+            "line": 895,
+            "chars": "C16-C28",
+            "quote": "大伯爹梁门子祖王祝一心祝啊",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "专名/转写",
+            "reason": "祝福语及称呼识别不清。"
+          },
+          {
+            "line": 899,
+            "chars": "C11-C25",
+            "quote": "我不是说咱那个啥，梁子感觉你听",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "说话人边界",
+            "reason": "该段句界和语义对象不明。"
+          },
+          {
+            "line": 905,
+            "chars": "C5-C7",
+            "quote": "们又。",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "后续行出现“没又没剧本”等片段，拼接与标签不清。"
+          },
+          {
+            "line": 907,
+            "chars": "C5-C9",
+            "quote": "没又没剧。",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "疑似和邻行共同构成“剧本”，不确定话轮归属。"
+          },
+          {
+            "line": 909,
+            "chars": "C5-C10",
+            "quote": "本又没有剧本",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "前后都有“剧”片段，可能有重复或交叠，保留原样。"
+          },
+          {
+            "line": 921,
+            "chars": "C25-C30",
+            "quote": "我可没脸你啊",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "可能涉及联系/理会，但有多个候选词。"
+          },
+          {
+            "line": 923,
+            "chars": "C34-C40",
+            "quote": "干到假如三四半",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "数字/转写",
+            "reason": "数量单位和句子断点不明。"
+          },
+          {
+            "line": 927,
+            "chars": "C21-C24",
+            "quote": "你特口。",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "L931以“实口”开头，可能跨行拼词，但标签不同。"
+          },
+          {
+            "line": 929,
+            "chars": "C5-C7",
+            "quote": "我确。",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "可能接入相邻“确实”或另有句界，无法确定。"
+          },
+          {
+            "line": 931,
+            "chars": "C138-C147",
+            "quote": "我梁老师做的人就这样",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "可能是“我梁老师做的人就这样”等口语碎片，语义不稳。"
+          },
+          {
+            "line": 933,
+            "chars": "C103-C108",
+            "quote": "我这人特别大",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "L935以“方”起句，合为“大方”很像，但后一截说话人归属不明，未拆。"
+          },
+          {
+            "line": 935,
+            "chars": "C5-C14",
+            "quote": "方肯定说老王外国肯定",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "说话人边界/转写",
+            "reason": "可能接“大方”，后续说话人和句义均不清。"
+          },
+          {
+            "line": 937,
+            "chars": "C5-C8",
+            "quote": "说你好。",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "可能接L935，但标签及问答关系不能确认。"
+          },
+          {
+            "line": 939,
+            "chars": "C5-C8",
+            "quote": "请吃我。",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界",
+            "reason": "疑似后续L943“人也是”拼接，归属不清。"
+          },
+          {
+            "line": 941,
+            "chars": "C5-C7",
+            "quote": "这个。",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "说话人边界",
+            "reason": "可能承接L939或独立插话，保留。"
+          },
+          {
+            "line": 943,
+            "chars": "C91-C100",
+            "quote": "焖子多给你加两块肉也",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "句尾截断，不能确认后续成分。"
+          },
+          {
+            "line": 971,
+            "chars": "C59-C65",
+            "quote": "这个位住的时候",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "可能是“胃不舒服”等其他词，无法唯一还原。"
+          },
+          {
+            "line": 975,
+            "chars": "C151-C154",
+            "quote": "我李丹良",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "近音多，不能按句意猜词。"
+          },
+          {
+            "line": 1011,
+            "chars": "C21-C28",
+            "quote": "有点蛮、有点大小",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "口语/转写",
+            "reason": "描述语句不顺，无法区分口语与识别错误。"
+          },
+          {
+            "line": 1053,
+            "chars": "C5-C7",
+            "quote": "尖对啊",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "跨行边界/转写",
+            "reason": "开头是否接前一句或为独立回应不清。"
+          },
+          {
+            "line": 1079,
+            "chars": "C22-C28",
+            "quote": "想肉点肉肉点肉",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "可能是“想吃肉就吃肉”等，但具体口语原句不明。"
+          },
+          {
+            "line": 1083,
+            "chars": "C41-C45",
+            "quote": "我爱你吃了",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "口语与识别错字无法区分。"
+          },
+          {
+            "line": 1093,
+            "chars": "C33-C40",
+            "quote": "我独家还是谁啊？",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写/称呼",
+            "reason": "可能是某人名或口语碎片，不能唯一判定。"
+          },
+          {
+            "line": 1105,
+            "chars": "C185-C194",
+            "quote": "小赖的学习能力只能强",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "type": "转写",
+            "reason": "语句本身不顺；不能只按通顺度改为“学习能力强”。"
+          }
+        ],
+        "record": "review/reverse/1055-live-2025-08-11.md"
       }
     ],
     "next_position": {
-      "ordinal": 1055,
-      "original_path": "live/2025-08-11.md",
+      "ordinal": 1054,
+      "original_path": "live/2025-08-10.md",
       "line": 1,
       "character": 1
     }
   },
   "between_fronts": {
-    "uncovered_count": 280,
-    "uncovered_full_files_count": 280,
+    "uncovered_count": 279,
+    "uncovered_full_files_count": 279,
     "same_original_directory": true,
-    "date_gap_days": 516,
+    "date_gap_days": 515,
     "forward_front": {
       "ordinal": 775,
       "original_path": "live/2024-03-14-INC.md",
@@ -7798,25 +9177,25 @@
       "coverage_record_commit": "954c7496f9a7340666cf10af18a8fdbe01b1b4cc"
     },
     "reverse_front": {
-      "ordinal": 1056,
-      "original_path": "live/2025-08-12.md",
+      "ordinal": 1055,
+      "original_path": "live/2025-08-11.md",
       "status": "complete_modified",
-      "coverage": "L1-L1743",
-      "next_original_ordinal": 1055,
-      "next_original_path": "live/2025-08-11.md"
+      "coverage": "L1-L1113",
+      "next_original_ordinal": 1054,
+      "next_original_path": "live/2025-08-10.md"
     },
     "uncovered_original_ordinal_range": [
       776,
-      1055
+      1054
     ],
-    "completed_front_date_gap_days": 516,
-    "uncovered_note": "正序完整前沿#775与倒序完整前沿#1056之间有280份完整未审文件，即#776–#1055；同属live目录，前沿日期相差516天；没有确认的重叠范围。"
+    "completed_front_date_gap_days": 515,
+    "uncovered_note": "正序完整前沿#775与倒序完整前沿#1055之间有279份完整未审文件，即#776–#1054；同属live目录，前沿日期相差515天；没有确认的重叠范围。"
   },
   "state_counts": {
-    "complete_modified": 21,
+    "complete_modified": 22,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1055,
+    "unreviewed": 1054,
     "unread_or_uncertain": 0
   },
   "stop": {
@@ -7828,16 +9207,16 @@
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 21,
-    "pre_edit_bytes": 3481873,
-    "pre_edit_physical_lines": 37771
+    "files": 22,
+    "pre_edit_bytes": 3576028,
+    "pre_edit_physical_lines": 38884
   },
   "reverse_actual_coverage": {
-    "complete_files": 21,
-    "complete_physical_lines": 37771,
+    "complete_files": 22,
+    "complete_physical_lines": 38884,
     "partial_files": 0,
     "partial_physical_lines": 0,
-    "total_physical_lines": 37771,
-    "note": "倒序连续完整覆盖至原始清单序号#1056、L1743；当前21份均完整。"
+    "total_physical_lines": 38884,
+    "note": "倒序连续完整覆盖至原始清单序号#1055、L1113；当前22份均完整。"
   }
 }
