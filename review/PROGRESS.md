@@ -1,8 +1,8 @@
 # Corpus review progress
 
 - 分支：`corpus-review`；导入基线 `645ab97e60547474e4fad1a4e1f0067f96e28022`。
-- 基线清单核对无差异：1,076 份、67,130,744 字节。已完整逐字覆盖 784 份；累计覆盖原文 22,597,876 字节、271,956 个物理行；全量审校仍未完成。
-- 尚余 292 份未审阅；下一份第785份为 `live/2024-03-25.md`，从基线原始 L1、C1 开始。当前文件原 blob `8bc08df9f23973b31ced3dcf49e0a0eab70adeae`，170,855 字节、2,209 个原始物理行（1,104 空行）。
+- 基线清单核对无差异：1,076 份、67,130,744 字节。已完整逐字覆盖 785 份；累计覆盖原文 22,768,731 字节、274,165 个物理行；全量审校仍未完成。
+- 尚余 291 份未审阅；下一份第786份为 `live/2024-03-27.md`，从基线原始 L1、C1 开始。原 blob `06a4f3dfec691fd21f45cca6ef4c86e5d4d878ca`，164,986 字节、2,235 个原始物理行（1,117 空行）。
 - 第757份 `live/2024-01-21.md` 的审校记录仍缺 43 条候选引文，需后续补齐。
 
 ## 第782份（2026-12-11，已完成逐字覆盖）
@@ -27,6 +27,14 @@
 - 逐字引文、理由、基线行链接、相邻话轮证据、保留候选及长行清单见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2024-03-24.md#L1)。
 - 正文最后提交：[4e453dc94718ac56322adf3c6e6036ebb89a90f2](https://github.com/in-valid-username/hcf-corpus/commit/4e453dc94718ac56322adf3c6e6036ebb89a90f2)；逐文件记录提交：[0116c77bb64e54d6248976cf1d41292bddd92ef6](https://github.com/in-valid-username/hcf-corpus/commit/0116c77bb64e54d6248976cf1d41292bddd92ef6)。
 - 累计完成 784/1,076 份：基线原文累计 22,597,876 字节、271,956 个物理行；下一份第785份从 `live/2024-03-25.md` 基线原始 L1、C1 开始。第757份 43 条候选引文记录缺口仍待补齐。
+
+## 第785份（2026-12-11，已完成逐字覆盖）
+
+- `live/2024-03-25.md` 基线 blob `8bc08df9f23973b31ced3dcf49e0a0eab70adeae`；170,855 字节、2,209 个原始物理行（1,104 空行），无末尾换行。L1–L2209 连续覆盖，74 个窗口、无缺口；47 条超过 180 码点的长行均从 C1 读至行末。
+- 修订后正文 170,861 字节、2,209 行（1,104 空行），无末尾换行；32 处高置信度文字修正，7 个原始行位置更正说话人标签。未拆分物理行、未删问答、未改名、未变更 -inc。
+- 大段重复检查未见机械输出；L2143最长连续 10 个“哈”属自然笑声。逐字引文、理由、标签相邻证据、候选及长行清单见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2024-03-25.md#L1)。
+- 正文提交：[478abd4adf4afaa738003cc14c8c145a8dbcfccd](https://github.com/in-valid-username/hcf-corpus/commit/478abd4adf4afaa738003cc14c8c145a8dbcfccd)、[1870fd3d97054c3527e9a4b97677734cfc6ee870](https://github.com/in-valid-username/hcf-corpus/commit/1870fd3d97054c3527e9a4b97677734cfc6ee870)；逐文件记录最后提交：[60daa6fb0f9dbdc1534e4f4488a5988a2a4c1da0](https://github.com/in-valid-username/hcf-corpus/commit/60daa6fb0f9dbdc1534e4f4488a5988a2a4c1da0)。
+- 累计完成 785/1,076 份：基线原文累计 22,768,731 字节、274,165 个物理行；下一份第786份从 `live/2024-03-27.md` 基线原始 L1、C1 开始。第757份的 43 条候选引文记录缺口仍待补齐。
 
 ## 第781份续接（2026-12-11，已完成逐字覆盖，含待核项）
 
