@@ -13,23 +13,23 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "ed31eb14da359be876d0a62df67743e09023ace9",
+    "remote_commit": "4400beb40404ce95b3cb22fcb0b943e90536844d",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/ed31eb14da359be876d0a62df67743e09023ace9/review/PROGRESS.md",
-    "confirmed_complete_count": 769,
-    "last_complete_ordinal": 769,
-    "last_complete_original_path": "live/2024-02-29.md",
-    "next_original_ordinal": 770,
-    "next_original_path": "live/2024-03-02.md",
-    "note": "Read-only remote progress at this commit confirms complete continuous coverage through #769. The latest top entry is authoritative for this check. The remote record may lag the forward task live position.",
-    "progress_file_blob_sha": "c1c8f08c62165bfe3b9b15a24b858cf12f1ccb13"
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/4400beb40404ce95b3cb22fcb0b943e90536844d/review/PROGRESS.md",
+    "confirmed_complete_count": 770,
+    "last_complete_ordinal": 770,
+    "last_complete_original_path": "live/2024-03-02.md",
+    "next_original_ordinal": 771,
+    "next_original_path": "live/2024-03-04.md",
+    "note": "Read-only remote progress at this commit confirms complete continuous coverage through #770. The latest top entry is authoritative for this check. The remote record may lag the forward task live position.",
+    "progress_file_blob_sha": "dbe8be756b3bc96d8634b8240208831a04ba2c84"
   },
   "reverse": {
-    "complete_count": 13,
-    "last_complete_original_ordinal": 1064,
-    "last_complete_original_path": "live/2025-08-20.md",
-    "next_original_ordinal": 1063,
-    "next_original_path": "live/2025-08-19.md",
+    "complete_count": 14,
+    "last_complete_original_ordinal": 1063,
+    "last_complete_original_path": "live/2025-08-19.md",
+    "next_original_ordinal": 1062,
+    "next_original_path": "live/2025-08-18.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -1741,51 +1741,471 @@
           }
         ],
         "record": "review/reverse/1064-live-2025-08-20.md"
+      },
+      {
+        "ordinal": 1063,
+        "original_path": "live/2025-08-19.md",
+        "current_path": "live/2025-08-19.md",
+        "baseline_blob": "29327e99f03de6ca4af5c624194bcc473f2e6548",
+        "pre_edit_bytes": 175012,
+        "pre_edit_physical_lines": 2037,
+        "post_edit_bytes": 175110,
+        "post_edit_physical_lines": 2051,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 2037,
+          "unread_ranges": []
+        },
+        "long_line_windows": [
+          {
+            "line": 1,
+            "length_codepoints": 246,
+            "ranges": [
+              "C1-C246"
+            ]
+          },
+          {
+            "line": 69,
+            "length_codepoints": 379,
+            "ranges": [
+              "C1-C379"
+            ]
+          },
+          {
+            "line": 83,
+            "length_codepoints": 381,
+            "ranges": [
+              "C1-C381"
+            ]
+          },
+          {
+            "line": 85,
+            "length_codepoints": 526,
+            "ranges": [
+              "C1-C526"
+            ]
+          },
+          {
+            "line": 87,
+            "length_codepoints": 232,
+            "ranges": [
+              "C1-C232"
+            ]
+          },
+          {
+            "line": 93,
+            "length_codepoints": 191,
+            "ranges": [
+              "C1-C191"
+            ]
+          },
+          {
+            "line": 149,
+            "length_codepoints": 863,
+            "ranges": [
+              "C1-C863"
+            ]
+          },
+          {
+            "line": 277,
+            "length_codepoints": 210,
+            "ranges": [
+              "C1-C210"
+            ]
+          },
+          {
+            "line": 325,
+            "length_codepoints": 736,
+            "ranges": [
+              "C1-C736"
+            ]
+          },
+          {
+            "line": 357,
+            "length_codepoints": 852,
+            "ranges": [
+              "C1-C852"
+            ]
+          },
+          {
+            "line": 361,
+            "length_codepoints": 192,
+            "ranges": [
+              "C1-C192"
+            ]
+          },
+          {
+            "line": 365,
+            "length_codepoints": 1994,
+            "ranges": [
+              "C1-C1994"
+            ]
+          },
+          {
+            "line": 463,
+            "length_codepoints": 235,
+            "ranges": [
+              "C1-C235"
+            ]
+          },
+          {
+            "line": 481,
+            "length_codepoints": 211,
+            "ranges": [
+              "C1-C211"
+            ]
+          },
+          {
+            "line": 577,
+            "length_codepoints": 3209,
+            "ranges": [
+              "C1-C3209"
+            ]
+          },
+          {
+            "line": 615,
+            "length_codepoints": 197,
+            "ranges": [
+              "C1-C197"
+            ]
+          },
+          {
+            "line": 617,
+            "length_codepoints": 187,
+            "ranges": [
+              "C1-C187"
+            ]
+          },
+          {
+            "line": 631,
+            "length_codepoints": 354,
+            "ranges": [
+              "C1-C354"
+            ]
+          },
+          {
+            "line": 637,
+            "length_codepoints": 245,
+            "ranges": [
+              "C1-C245"
+            ]
+          },
+          {
+            "line": 673,
+            "length_codepoints": 603,
+            "ranges": [
+              "C1-C603"
+            ]
+          },
+          {
+            "line": 675,
+            "length_codepoints": 273,
+            "ranges": [
+              "C1-C273"
+            ]
+          },
+          {
+            "line": 689,
+            "length_codepoints": 369,
+            "ranges": [
+              "C1-C369"
+            ]
+          },
+          {
+            "line": 721,
+            "length_codepoints": 1342,
+            "ranges": [
+              "C1-C1342"
+            ]
+          },
+          {
+            "line": 753,
+            "length_codepoints": 1812,
+            "ranges": [
+              "C1-C1812"
+            ]
+          },
+          {
+            "line": 763,
+            "length_codepoints": 196,
+            "ranges": [
+              "C1-C196"
+            ]
+          },
+          {
+            "line": 793,
+            "length_codepoints": 2186,
+            "ranges": [
+              "C1-C2186"
+            ]
+          },
+          {
+            "line": 845,
+            "length_codepoints": 851,
+            "ranges": [
+              "C1-C851"
+            ]
+          },
+          {
+            "line": 869,
+            "length_codepoints": 315,
+            "ranges": [
+              "C1-C315"
+            ]
+          },
+          {
+            "line": 873,
+            "length_codepoints": 280,
+            "ranges": [
+              "C1-C280"
+            ]
+          },
+          {
+            "line": 885,
+            "length_codepoints": 304,
+            "ranges": [
+              "C1-C304"
+            ]
+          },
+          {
+            "line": 1065,
+            "length_codepoints": 201,
+            "ranges": [
+              "C1-C201"
+            ]
+          },
+          {
+            "line": 1189,
+            "length_codepoints": 192,
+            "ranges": [
+              "C1-C192"
+            ]
+          },
+          {
+            "line": 1203,
+            "length_codepoints": 193,
+            "ranges": [
+              "C1-C193"
+            ]
+          },
+          {
+            "line": 1233,
+            "length_codepoints": 331,
+            "ranges": [
+              "C1-C331"
+            ]
+          },
+          {
+            "line": 1401,
+            "length_codepoints": 657,
+            "ranges": [
+              "C1-C657"
+            ]
+          },
+          {
+            "line": 1405,
+            "length_codepoints": 574,
+            "ranges": [
+              "C1-C574"
+            ]
+          },
+          {
+            "line": 1533,
+            "length_codepoints": 198,
+            "ranges": [
+              "C1-C198"
+            ]
+          },
+          {
+            "line": 1549,
+            "length_codepoints": 652,
+            "ranges": [
+              "C1-C652"
+            ]
+          },
+          {
+            "line": 1633,
+            "length_codepoints": 1129,
+            "ranges": [
+              "C1-C1129"
+            ]
+          },
+          {
+            "line": 1741,
+            "length_codepoints": 1960,
+            "ranges": [
+              "C1-C1960"
+            ]
+          },
+          {
+            "line": 1761,
+            "length_codepoints": 271,
+            "ranges": [
+              "C1-C271"
+            ]
+          },
+          {
+            "line": 2037,
+            "length_codepoints": 329,
+            "ranges": [
+              "C1-C329"
+            ]
+          }
+        ],
+        "text_corrections": {
+          "groups": 25,
+          "occurrences": 38,
+          "confidence": "high",
+          "record": "review/reverse/1063-live-2025-08-19.md"
+        },
+        "speaker_label_changes": {
+          "whole_line": 5,
+          "mixed_lines_split": 4,
+          "new_turn_labels": 7,
+          "initial_label_changes_in_split_lines": 0
+        },
+        "cross_label_word_repairs": 0,
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 0
+        },
+        "retained_candidates": [
+          {
+            "line": 129,
+            "chars": "C27-C32",
+            "quote": "我考毕业了呀",
+            "type": "uncertain_transcription",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 155,
+            "chars": "C25-C28",
+            "quote": "市场跨链",
+            "type": "uncertain_transcription",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 577,
+            "chars": "C823-C830",
+            "quote": "千里之坝毁于一穴",
+            "type": "uncertain_transcription",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 577,
+            "chars": "C253-C264",
+            "quote": "这个稍等，不早，稍等不早",
+            "type": "uncertain_transcription",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 753,
+            "chars": "C1647-C1654",
+            "quote": "三天打鱼两天拆网",
+            "type": "uncertain_transcription",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 753,
+            "chars": "C1536-C1543",
+            "quote": "刷的见长怎么威啊",
+            "type": "uncertain_transcription",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 1871,
+            "chars": "C38-C39",
+            "quote": "受操",
+            "type": "uncertain_transcription",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 1871,
+            "chars": "C123-C127",
+            "quote": "我自己开这",
+            "type": "uncertain_mixed_speakers",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 1873,
+            "chars": "C5-C8",
+            "quote": "个保时捷",
+            "type": "uncertain_mixed_speakers",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 1887,
+            "chars": "C19-C23",
+            "quote": "非常一般的",
+            "type": "uncertain_mixed_speakers",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 1889,
+            "chars": "C5-C6",
+            "quote": "东西",
+            "type": "uncertain_mixed_speakers",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          }
+        ],
+        "record": "review/reverse/1063-live-2025-08-19.md"
       }
     ],
     "next_position": {
-      "ordinal": 1063,
-      "original_path": "live/2025-08-19.md",
+      "ordinal": 1062,
+      "original_path": "live/2025-08-18.md",
       "line": 1,
       "character": 1
     }
   },
   "between_fronts": {
-    "uncovered_count": 294,
-    "date_gap_days": 538,
+    "uncovered_count": 292,
+    "date_gap_days": 535,
     "same_original_directory": true,
     "forward_front": {
-      "ordinal": 769,
-      "original_path": "live/2024-02-29.md"
+      "ordinal": 770,
+      "original_path": "live/2024-03-02.md"
     },
     "reverse_front": {
-      "ordinal": 1064,
-      "original_path": "live/2025-08-20.md"
+      "ordinal": 1063,
+      "original_path": "live/2025-08-19.md"
     },
     "uncovered_original_ordinal_range": [
-      770,
-      1063
+      771,
+      1062
     ],
     "uncovered_note": "No confirmed overlap in body coverage; the forward remote record may lag its live position."
   },
   "state_counts": {
-    "complete_modified": 13,
+    "complete_modified": 14,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1063,
+    "unreviewed": 1062,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "ed31eb14da359be876d0a62df67743e09023ace9",
+    "checked_forward_commit": "4400beb40404ce95b3cb22fcb0b943e90536844d",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 13,
-    "pre_edit_bytes": 2044285,
-    "pre_edit_physical_lines": 21861
+    "files": 14,
+    "pre_edit_bytes": 2219297,
+    "pre_edit_physical_lines": 23898
   }
 }
