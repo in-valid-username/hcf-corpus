@@ -1,8 +1,8 @@
 # Corpus review progress
 
 - 分支：`corpus-review`，基线 `645ab97e60547474e4fad1a4e1f0067f96e28022`。
-- 全量审校仍**未完成**。目前按基线原路径顺序连续完整审校完 **764 / 1,076份**，对应原文累计 **19,221,816字节、230,115个物理行**；尚余 **312份**。
-- 下一份原文：第765份 `live/2024-02-17.md`，从基线原始L1、字符偏移C1开始（基线blob `9c2ec2791e7333ad80500d67a38ab299683be1aa`）。
+- 全量审校仍**未完成**。目前按基线原路径顺序连续完整审校完 **765 / 1,076份**，对应原文累计 **19,396,899字节、232,188个物理行**；尚余 **311份**。
+- 下一份原文：第766份 `live/2024-02-18.md`，从基线原始L1、字符偏移C1开始（基线blob `ef7d92fef229b15bd99289864fcbbbfae615e16e`）。
 - 第757份 `live/2024-01-21.md` 的审校记录仍缺43条候选引文；该记录缺口后续须补齐。
 
 ## 第764份续接（2026-12-11）
@@ -252,3 +252,11 @@
 - 第758份完成：`live/2024-01-22-INC.md`，原路径与现路径相同并保留`-INC`。基线原文184,735字节、1,987个原始物理行（993空行），L1–L1987由20个连续窗口完整覆盖；72条长行读全，14条超过400字符的行号/长度见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/c5e38d17e079bce058a78b9ff89cba5eb0e3b803/review/2024-01-22-INC.md#L1)。修订正文184,768字节、1,993行（996空行）；35处高置信度文字修正、1处整行标签修正、2处主持人插话边界拆分。L419的86个连续“远”属含义/边界不确定的SC引文，保留待核；未删除问答或更改文件名标记。正文最后提交：[e8ce98dfb3fe5c531c15c5a3f3e52ef0ec5742e8](https://github.com/in-valid-username/hcf-corpus/commit/e8ce98dfb3fe5c531c15c5a3f3e52ef0ec5742e8)；逐文件记录提交：[c5e38d17e079bce058a78b9ff89cba5eb0e3b803](https://github.com/in-valid-username/hcf-corpus/commit/c5e38d17e079bce058a78b9ff89cba5eb0e3b803)。
 - 第757份正文审阅完成：原路径与现路径均为 `live/2024-01-21.md`；基线原文214,224字节、2,667个原始物理行（1,333空行），L1–L2667连续覆盖；70条长行及15条超过400字符长行的精确字符偏移见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/68f8b55a2dfec7ca4a851cc58eefd66753d50d5b/review/2024-01-21.md#L1)。修订正文214,294字节、2,679行（1,339空行）；54处高置信度文字替换、13处整行说话人标签更正及5处话轮边界拆分；未发现大段机械重复，未删除对话、未更改`-inc`。正文提交：[3f4d083481111ba29d200ead4a9a287df322a5a0](https://github.com/in-valid-username/hcf-corpus/commit/3f4d083481111ba29d200ead4a9a287df322a5a0)；记录提交：[68f8b55a2dfec7ca4a851cc58eefd66753d50d5b](https://github.com/in-valid-username/hcf-corpus/commit/68f8b55a2dfec7ca4a851cc58eefd66753d50d5b)。已恢复候选共46项计数，其中3条精确引文记入报告，其余43条需补录；状态见逐文件记录。
 - 第756份完成：`live/2024-01-20.md`，原路径与现路径相同；基线原文118,336字节、1,363个物理行（681空行），L1–L1363连续逐字覆盖；10条拆分长行的精确字符偏移和全部窗口见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/05eeacbbb6e6f3ab623ade2fc551c3011b4c373a/review/2024-01-20.md#L1)。修订正文118,330字节、1,363行；27处高置信度词语替换分布在20个原始行位置，另有4处有相邻原话支持的话轮/句界更正。未发现大段机械重复；无问答删除、无改名或 `-inc` 标记变化；30项中低置信度候选留在记录中。正文提交：[56414f08646e3388258e5d958a15b19eacab3757](https://github.com/in-valid-username/hcf-corpus/commit/56414f08646e3388258e5d958a15b19eacab3757)；逐文件记录提交：[05eeacbbb6e6f3ab623ade2fc551c3011b4c373a](https://github.com/in-valid-username/hcf-corpus/commit/05eeacbbb6e6f3ab623ade2fc551c3011b4c373a)。
+
+
+## 第765份续接（2026-12-11）
+
+- 第765份完成：live/2024-02-17.md，原路径与现路径相同。基线原文175,083字节、2,073个原始物理行（1,036空行），无末尾换行；L1–L2073连续逐字覆盖，53条长行均读至完整C末。无未读或不可读取范围。
+- 修订正文175,691字节、2,159行（1,079空行）；22处高置信度文字修正、14处有相邻问答证据的整行标签更正；21个混合行拆分为43个额外说话行。50个分散“呃”保留待核；未删除机械重复、片段或整轮问答，未改名或更改-inc标记。32项中低置信度候选逐项列于[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/67631e77dedcb55e088f48e5d7019b611040e930/review/2024-02-17.md#L1)。
+- 正文提交：[ce2df0a1d193929e75fbd090e126b884d711f329](https://github.com/in-valid-username/hcf-corpus/commit/ce2df0a1d193929e75fbd090e126b884d711f329)；逐文件记录提交：[67631e77dedcb55e088f48e5d7019b611040e930](https://github.com/in-valid-username/hcf-corpus/commit/67631e77dedcb55e088f48e5d7019b611040e930)。
+- 累计完成765/1,076份：基线原文累计19,396,899字节、232,188个物理行；尚余311份。下一份第766份从 live/2024-02-18.md 基线原始L1、字符偏移C1开始，原blob ef7d92fef229b15bd99289864fcbbbfae615e16e。
