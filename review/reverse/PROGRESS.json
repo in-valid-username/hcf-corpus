@@ -13,22 +13,22 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "16415f323c35dcdd84d20c7c199cda11d70f3b66",
+    "remote_commit": "744438cb1088cde07baaf116f9fad074471d5bc6",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/16415f323c35dcdd84d20c7c199cda11d70f3b66/review/PROGRESS.md",
-    "confirmed_complete_count": 765,
-    "last_complete_ordinal": 765,
-    "last_complete_original_path": "live/2024-02-17.md",
-    "next_original_ordinal": 766,
-    "next_original_path": "live/2024-02-18.md",
-    "note": "After #1068 was completed and pushed, a fresh read-only fetch confirmed forward coverage through #765. The #757 record still has 43 candidate citations to add; the earlier body-only commit on #764 is superseded by the later progress update."
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/744438cb1088cde07baaf116f9fad074471d5bc6/review/PROGRESS.md",
+    "confirmed_complete_count": 766,
+    "last_complete_ordinal": 766,
+    "last_complete_original_path": "live/2024-02-18.md",
+    "next_original_ordinal": 767,
+    "next_original_path": "live/2024-02-20.md",
+    "note": "During #1067 review, read-only refreshes confirmed coverage through #765. After #1067 was complete and before starting another file, a fresh fetch confirmed coverage through #766. The #757 record still has 43 candidate citations to add; the earlier body-only commit on #764 is superseded by the later progress update. Remote records may lag the forward task real-time position."
   },
   "reverse": {
-    "complete_count": 9,
-    "last_complete_original_ordinal": 1068,
-    "last_complete_original_path": "live/2025-08-24.md",
-    "next_original_ordinal": 1067,
-    "next_original_path": "live/2025-08-23.md",
+    "complete_count": 10,
+    "last_complete_original_ordinal": 1067,
+    "last_complete_original_path": "live/2025-08-23.md",
+    "next_original_ordinal": 1066,
+    "next_original_path": "live/2025-08-22.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -297,32 +297,265 @@
           "status": "resolved"
         },
         "record": "review/reverse/1072-live-2025-09-08.md"
+      },
+      {
+        "ordinal": 1067,
+        "original_path": "live/2025-08-23.md",
+        "current_path": "live/2025-08-23.md",
+        "pre_edit_blob": "f6abd6933ea54c2bae111666d87c97cabe62fe55",
+        "post_edit_blob": "75e204838a2ff332c46e4ec50ff69d65ad7ae4e4",
+        "pre_edit_bytes": 201984,
+        "pre_edit_physical_lines": 2557,
+        "post_edit_bytes": 202035,
+        "post_edit_physical_lines": 2565,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 2557,
+          "unread_ranges": [],
+          "long_line_windows": [
+            {
+              "line": 357,
+              "length": 1671,
+              "ranges": [
+                "C1-C900",
+                "C901-C1250",
+                "C1251-C1600",
+                "C1601-C1671"
+              ]
+            },
+            {
+              "line": 941,
+              "length": 463,
+              "ranges": [
+                "C1-C463"
+              ]
+            },
+            {
+              "line": 1121,
+              "length": 410,
+              "ranges": [
+                "C1-C300",
+                "C301-C410"
+              ]
+            },
+            {
+              "line": 1785,
+              "length": 4151,
+              "ranges": [
+                "C1-C700",
+                "C701-C1400",
+                "C1401-C2100",
+                "C2101-C2800",
+                "C2801-C3500",
+                "C3501-C4151"
+              ]
+            },
+            {
+              "line": 1945,
+              "length": 1523,
+              "ranges": [
+                "C1-C500",
+                "C501-C1000",
+                "C1001-C1523"
+              ]
+            },
+            {
+              "line": 2177,
+              "length": 805,
+              "ranges": [
+                "C1-C450",
+                "C451-C805"
+              ]
+            },
+            {
+              "line": 2421,
+              "length": 420,
+              "ranges": [
+                "C1-C420"
+              ]
+            },
+            {
+              "line": 2453,
+              "length": 458,
+              "ranges": [
+                "C1-C300",
+                "C301-C458"
+              ]
+            },
+            {
+              "line": 2465,
+              "length": 596,
+              "ranges": [
+                "C1-C350",
+                "C351-C596"
+              ]
+            },
+            {
+              "line": 2469,
+              "length": 830,
+              "ranges": [
+                "C1-C350",
+                "C351-C700",
+                "C701-C830"
+              ]
+            },
+            {
+              "line": 2493,
+              "length": 407,
+              "ranges": [
+                "C1-C300",
+                "C301-C407"
+              ]
+            },
+            {
+              "line": 2545,
+              "length": 806,
+              "ranges": [
+                "C1-C450",
+                "C451-C806"
+              ]
+            },
+            {
+              "line": 2557,
+              "length": 4877,
+              "ranges": [
+                "C1-C700",
+                "C701-C1400",
+                "C1401-C2100",
+                "C2101-C2800",
+                "C2801-C3500",
+                "C3501-C4200",
+                "C4201-C4877"
+              ]
+            }
+          ]
+        },
+        "text_corrections": {
+          "groups": 39,
+          "occurrences": 88,
+          "confidence": "high",
+          "record": "review/reverse/1067-live-2025-08-23.md"
+        },
+        "speaker_label_changes": {
+          "whole_line": 3,
+          "mixed_lines_split": 2,
+          "new_turn_labels": 4,
+          "initial_label_changes_in_split_lines": 1
+        },
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 2,
+          "resolved_findings": 0,
+          "retained_findings": 2,
+          "details": [
+            {
+              "line": 817,
+              "chars": "C5-C136",
+              "pattern": "来",
+              "count": 132,
+              "retained": true,
+              "reason": "Unusually long emphatic/soliciting repetition; neighboring dialogue is continuous, audio cannot be confirmed from text."
+            },
+            {
+              "line": 1545,
+              "chars": "C5-C52",
+              "pattern": "不",
+              "count": 48,
+              "retained": true,
+              "reason": "Could be emphatic response; neighboring dialogue is continuous, audio cannot be confirmed from text."
+            }
+          ]
+        },
+        "retained_candidates": [
+          {
+            "line": 1785,
+            "chars": [
+              "C395-C401",
+              "C417-C434",
+              "C485-C496"
+            ],
+            "type": "mixed_speaker_turns",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1067-live-2025-08-23.md"
+          },
+          {
+            "line": 1961,
+            "type": "uncertain_place_name",
+            "quote": "旅游火药店",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1067-live-2025-08-23.md",
+            "chars": "C109-C113"
+          },
+          {
+            "line": 2115,
+            "type": "uncertain_local_phrase",
+            "quote": "闷子操你",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1067-live-2025-08-23.md",
+            "chars": "C12-C15"
+          },
+          {
+            "line": 2557,
+            "chars": "C1072-C1076",
+            "quote": "种种枯骨味",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1067-live-2025-08-23.md"
+          },
+          {
+            "line": 357,
+            "chars": "C821-C825",
+            "quote": "两个卫戴舞",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1067-live-2025-08-23.md"
+          }
+        ],
+        "record": "review/reverse/1067-live-2025-08-23.md"
       }
-    ]
+    ],
+    "next_position": {
+      "ordinal": 1066,
+      "original_path": "live/2025-08-22.md",
+      "line": 1,
+      "character": 1
+    }
   },
   "between_fronts": {
-    "uncovered_count": 302,
-    "date_gap_days": 189,
-    "same_original_directory": true
+    "uncovered_count": 300,
+    "date_gap_days": 552,
+    "same_original_directory": true,
+    "forward_front": {
+      "ordinal": 766,
+      "original_path": "live/2024-02-18.md"
+    },
+    "reverse_front": {
+      "ordinal": 1067,
+      "original_path": "live/2025-08-23.md"
+    },
+    "uncovered_original_ordinal_range": [
+      767,
+      1066
+    ],
+    "uncovered_note": "No confirmed overlap in body coverage; remote forward progress may lag its live position."
   },
   "state_counts": {
-    "complete_modified": 9,
+    "complete_modified": 10,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1067,
+    "unreviewed": 1066,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "16415f323c35dcdd84d20c7c199cda11d70f3b66",
+    "checked_forward_commit": "744438cb1088cde07baaf116f9fad074471d5bc6",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 9,
-    "pre_edit_bytes": 1424541,
-    "pre_edit_physical_lines": 13699
+    "files": 10,
+    "pre_edit_bytes": 1626525,
+    "pre_edit_physical_lines": 16256
   }
 }
