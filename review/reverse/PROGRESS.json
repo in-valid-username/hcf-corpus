@@ -53,16 +53,103 @@
       "pre_edit_physical_lines": 1825,
       "status": "partial",
       "coverage": {
-        "first_line": null,
-        "last_line": 0,
-        "blank_lines": 0,
-        "read_windows": [],
-        "long_line_windows": [],
+        "first_line": 1,
+        "last_line": 360,
+        "blank_lines": 180,
+        "read_windows": [
+          "L1-L80",
+          "L81-L150",
+          "L151-L220",
+          "L221-L290",
+          "L291-L360"
+        ],
+        "long_line_windows": [
+          {
+            "line": 1,
+            "length_codepoints": 1221,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C540",
+              "C541-C720",
+              "C721-C900",
+              "C901-C1080",
+              "C1081-C1221"
+            ]
+          },
+          {
+            "line": 33,
+            "length_codepoints": 269,
+            "ranges": [
+              "C1-C269"
+            ]
+          },
+          {
+            "line": 209,
+            "length_codepoints": 181,
+            "ranges": [
+              "C1-C181"
+            ]
+          },
+          {
+            "line": 217,
+            "length_codepoints": 504,
+            "ranges": [
+              "C1-C504"
+            ]
+          },
+          {
+            "line": 221,
+            "length_codepoints": 2128,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C540",
+              "C541-C720",
+              "C721-C900",
+              "C901-C1080",
+              "C1081-C1260",
+              "C1261-C1440",
+              "C1441-C1620",
+              "C1621-C1800",
+              "C1801-C1980",
+              "C1981-C2128"
+            ]
+          },
+          {
+            "line": 229,
+            "length_codepoints": 1636,
+            "ranges": [
+              "C1-C1636"
+            ]
+          },
+          {
+            "line": 243,
+            "length_codepoints": 265,
+            "ranges": [
+              "C1-C265"
+            ]
+          },
+          {
+            "line": 305,
+            "length_codepoints": 333,
+            "ranges": [
+              "C1-C333"
+            ]
+          },
+          {
+            "line": 347,
+            "length_codepoints": 231,
+            "ranges": [
+              "C1-C231"
+            ]
+          }
+        ],
         "unread_ranges": [
-          "L1-L1825"
+          "L361-L1825"
         ]
       },
-      "next_position": "#1044 L1 C1"
+      "next_position": "#1044 L361 C1"
     },
     "reviewed_files": [
       {
@@ -13423,7 +13510,7 @@
         "record": "review/reverse/1045-live-2025-07-17-INC.md"
       }
     ],
-    "next_position": "#1044 L1 C1"
+    "next_position": "#1044 L361 C1"
   },
   "between_fronts": {
     "uncovered_count": 259,
@@ -13446,18 +13533,18 @@
       "ordinal": 1044,
       "original_path": "live/2025-07-16.md",
       "status": "partial",
-      "coverage": "none yet",
-      "remaining_coverage": "L1-L1825",
+      "coverage": "L1-L360",
+      "remaining_coverage": "L361-L1825",
       "last_complete_ordinal": 1045,
       "last_complete_original_path": "live/2025-07-17-INC.md",
-      "next_position": "#1044 L1 C1"
+      "next_position": "#1044 L361 C1"
     },
     "uncovered_original_ordinal_range": [
       786,
       1044
     ],
     "completed_front_date_gap_days": 479,
-    "uncovered_note": "正序HEAD 913536afdb0f61e206fb7838e5dd76a5c7eceea4确认#785 live/2024-03-25.md完整L1–L2209，下一份#786 live/2024-03-27.md；未找到#786覆盖范围，正序未推送进度可能领先。倒序#1045 live/2025-07-17-INC.md已完整；当前#1044 live/2025-07-16.md已建记录但尚未阅读。#786–#1043共258份完整文件未开始，另有#1044，共259份仍有未覆盖内容。当前前沿#785与#1044均属live/，日期相差478天，无已确认重叠。"
+    "uncovered_note": "正序HEAD 913536afdb0f61e206fb7838e5dd76a5c7eceea4确认#785 live/2024-03-25.md完整L1–L2209，下一份#786 live/2024-03-27.md；未找到#786覆盖范围，正序未推送进度可能领先。倒序#1045 live/2025-07-17-INC.md完整，#1044 live/2025-07-16.md已覆盖L1–L360、余L361–L1825。#786–#1043共258份完整文件未开始，另有#1044部分，共259份仍有未覆盖内容。前沿日期差478天，无已确认重叠。"
   },
   "state_counts": {
     "complete_modified": 32,
@@ -13483,8 +13570,8 @@
     "complete_files": 32,
     "complete_physical_lines": 55114,
     "partial_files": 1,
-    "partial_physical_lines": 0,
-    "total_physical_lines": 55114,
-    "note": "倒序完整覆盖至#1045；当前#1044 live/2025-07-16.md已建立部分审校记录，正文尚未阅读，下一处L1 C1。"
+    "partial_physical_lines": 360,
+    "total_physical_lines": 55474,
+    "note": "倒序完整覆盖至#1045；当前#1044 live/2025-07-16.md部分审校L1–L360，下一处L361 C1。"
   }
 }
