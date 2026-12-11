@@ -24,13 +24,54 @@
     "note": "Latest progress record confirms contiguous coverage through #764. The previous body-only commit 0725f3c08e35bced9c7e7394c641e69456a9fd60 touched #764 before coverage was recorded; completion is counted only from the later progress update. The #757 record still has 43 candidate citations to add."
   },
   "reverse": {
-    "complete_count": 8,
-    "last_complete_original_ordinal": 1069,
-    "last_complete_original_path": "live/2025-08-25.md",
-    "next_original_ordinal": 1068,
-    "next_original_path": "live/2025-08-24.md",
+    "complete_count": 9,
+    "last_complete_original_ordinal": 1068,
+    "last_complete_original_path": "live/2025-08-24.md",
+    "next_original_ordinal": 1067,
+    "next_original_path": "live/2025-08-23.md",
     "partial": null,
     "reviewed_files": [
+      {
+        "ordinal": 1068,
+        "original_path": "live/2025-08-24.md",
+        "current_path": "live/2025-08-24.md",
+        "pre_edit_bytes": 187969,
+        "pre_edit_physical_lines": 2113,
+        "post_edit_bytes": 188061,
+        "post_edit_physical_lines": 2145,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 2113,
+          "unread_ranges": []
+        },
+        "text_corrections": {
+          "groups": 20,
+          "occurrences": 43
+        },
+        "speaker_label_changes": {
+          "whole_line": 0,
+          "mixed_lines_split": 8,
+          "new_turn_labels": 19,
+          "initial_label_changes_in_split_lines": 4
+        },
+        "cross_label_word_repairs": 5,
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 1,
+          "resolved_findings": 1,
+          "details": [
+            {
+              "line": 1785,
+              "chars": "C5-C45",
+              "pattern": "我",
+              "count": 41,
+              "status": "deleted_isolated_output"
+            }
+          ]
+        },
+        "record": "review/reverse/1068-live-2025-08-24.md"
+      },
       {
         "ordinal": 1069,
         "original_path": "live/2025-08-25.md",
@@ -260,15 +301,15 @@
     ]
   },
   "between_fronts": {
-    "uncovered_count": 304,
-    "date_gap_days": 556,
+    "uncovered_count": 303,
+    "date_gap_days": 190,
     "same_original_directory": true
   },
   "state_counts": {
-    "complete_modified": 8,
+    "complete_modified": 9,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1068,
+    "unreviewed": 1067,
     "unread_or_uncertain": 0
   },
   "stop": {
@@ -280,8 +321,8 @@
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 8,
-    "pre_edit_bytes": 1236572,
-    "pre_edit_physical_lines": 11586
+    "files": 9,
+    "pre_edit_bytes": 1424541,
+    "pre_edit_physical_lines": 13699
   }
 }
