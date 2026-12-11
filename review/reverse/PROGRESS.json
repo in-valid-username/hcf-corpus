@@ -13,21 +13,21 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "dcda70b6754a48d407ecbdb3f5644eee148eea56",
+    "remote_commit": "465069004012707318f9e4d9cf5aa70bf194125e",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/dcda70b6754a48d407ecbdb3f5644eee148eea56/review/PROGRESS.md",
-    "progress_file_blob_sha": "b04f8329156aca643dd5b4d28263330828182420",
-    "confirmed_complete_count": 779,
-    "last_complete_ordinal": 779,
-    "last_complete_original_path": "live/2024-03-19.md",
-    "next_original_ordinal": 780,
-    "next_original_path": "live/2024-03-20.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/465069004012707318f9e4d9cf5aa70bf194125e/review/PROGRESS.md",
+    "progress_file_blob_sha": "609fdff3ccf9c4b63561c1be398d13edb1bc4593",
+    "confirmed_complete_count": 780,
+    "last_complete_ordinal": 780,
+    "last_complete_original_path": "live/2024-03-20.md",
+    "next_original_ordinal": 781,
+    "next_original_path": "live/2024-03-21.md",
     "current_partial": null,
-    "coverage_record_commit": "21e717cbcf6156ca196f2379748d0431b13da016",
-    "coverage_record_path": "review/2024-03-19.md",
-    "coverage_record_blob_sha": "afcdec9bb52f8e17b035ebe29957817e3fd13844",
-    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/21e717cbcf6156ca196f2379748d0431b13da016/review/2024-03-19.md",
-    "note": "只读刷新远程HEAD、review/PROGRESS.md及第779份逐文件记录；进度摘要与逐文件记录确认#779原始L1–L1873完整覆盖。远程记录只确认已推送进度，不能确认正序任务未推送的实时位置。"
+    "coverage_record_commit": "1c5799bd5a9eae5dc2d4e264cd6a3c1524534a72",
+    "coverage_record_path": "review/2024-03-20.md",
+    "coverage_record_blob_sha": "545b3ddcfaba9da28c7783977a248b71d6cc239b",
+    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/1c5799bd5a9eae5dc2d4e264cd6a3c1524534a72/review/2024-03-20.md",
+    "note": "只读刷新远程HEAD、review/PROGRESS.md及第780份逐文件记录；进度摘要与逐文件记录确认#780原始L1–L2555连续完整覆盖（53个窗口）。远程记录只确认已推送进度，不能确认正序任务未推送的实时位置。"
   },
   "reverse": {
     "complete_count": 27,
@@ -10710,20 +10710,20 @@
     }
   },
   "between_fronts": {
-    "uncovered_count": 270,
-    "uncovered_full_files_count": 270,
+    "uncovered_count": 269,
+    "uncovered_full_files_count": 269,
     "same_original_directory": true,
-    "date_gap_days": 490,
+    "date_gap_days": 489,
     "forward_front": {
-      "ordinal": 779,
-      "original_path": "live/2024-03-19.md",
+      "ordinal": 780,
+      "original_path": "live/2024-03-20.md",
       "status": "complete_modified",
-      "coverage": "L1-L1873",
+      "coverage": "L1-L2555",
       "remaining_coverage": null,
-      "last_complete_ordinal": 779,
-      "last_complete_original_path": "live/2024-03-19.md",
-      "next_position": "#780 L1 C1",
-      "coverage_record_commit": "21e717cbcf6156ca196f2379748d0431b13da016"
+      "last_complete_ordinal": 780,
+      "last_complete_original_path": "live/2024-03-20.md",
+      "next_position": "#781 L1 C1",
+      "coverage_record_commit": "1c5799bd5a9eae5dc2d4e264cd6a3c1524534a72"
     },
     "reverse_front": {
       "ordinal": 1050,
@@ -10734,11 +10734,11 @@
       "next_original_path": "live/2025-07-21-INC.md"
     },
     "uncovered_original_ordinal_range": [
-      780,
+      781,
       1049
     ],
-    "completed_front_date_gap_days": 490,
-    "uncovered_note": "正序#779与倒序#1050同属live目录，前沿日期相差490天；#780–#1049尚有270份完整文件未覆盖，未发现重叠审校。"
+    "completed_front_date_gap_days": 489,
+    "uncovered_note": "正序#780与倒序#1050同属live目录，前沿日期相差489天；#781–#1049尚有269份完整文件未覆盖，未发现重叠审校。"
   },
   "state_counts": {
     "complete_modified": 27,
@@ -10750,7 +10750,7 @@
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "dcda70b6754a48d407ecbdb3f5644eee148eea56",
+    "checked_forward_commit": "465069004012707318f9e4d9cf5aa70bf194125e",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
