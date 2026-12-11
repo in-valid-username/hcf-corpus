@@ -13,21 +13,21 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "954c7496f9a7340666cf10af18a8fdbe01b1b4cc",
+    "remote_commit": "e0f2f63f7a21dc7d9888bc0fbc79aab28222a267",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/954c7496f9a7340666cf10af18a8fdbe01b1b4cc/review/PROGRESS.md",
-    "progress_file_blob_sha": "aebefa3638a9dd8ab972d8474b66282d92c99783",
-    "confirmed_complete_count": 775,
-    "last_complete_ordinal": 775,
-    "last_complete_original_path": "live/2024-03-14-INC.md",
-    "next_original_ordinal": 776,
-    "next_original_path": "live/2024-03-15-INC.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/e0f2f63f7a21dc7d9888bc0fbc79aab28222a267/review/PROGRESS.md",
+    "progress_file_blob_sha": "2ace1b03338c644889ce2cc13e46bd11351a477e",
+    "confirmed_complete_count": 776,
+    "last_complete_ordinal": 776,
+    "last_complete_original_path": "live/2024-03-15-INC.md",
+    "next_original_ordinal": 777,
+    "next_original_path": "live/2024-03-16.md",
     "current_partial": null,
-    "coverage_record_commit": "954c7496f9a7340666cf10af18a8fdbe01b1b4cc",
-    "coverage_record_path": "review/2024-03-14-INC.md",
-    "coverage_record_blob_sha": "cf6d291830baa9446e641b029e5d417aba485e08",
-    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/954c7496f9a7340666cf10af18a8fdbe01b1b4cc/review/2024-03-14-INC.md",
-    "note": "只读核查最新远程HEAD确认#775从L1至L2849完整连续审校；进度摘要和逐文件记录一致，#776尚未开始。"
+    "coverage_record_commit": "e0f2f63f7a21dc7d9888bc0fbc79aab28222a267",
+    "coverage_record_path": "review/2024-03-15-INC.md",
+    "coverage_record_blob_sha": "b126c43e87a6da89a750b85a3cb09c3d47760467",
+    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e0f2f63f7a21dc7d9888bc0fbc79aab28222a267/review/2024-03-15-INC.md",
+    "note": "只读核查最新远程HEAD及第776份逐文件记录，确认#776从L1至L2023完整连续审校；进度摘要与逐文件记录一致，#777尚未开始。"
   },
   "reverse": {
     "complete_count": 22,
@@ -9161,20 +9161,20 @@
     }
   },
   "between_fronts": {
-    "uncovered_count": 279,
-    "uncovered_full_files_count": 279,
+    "uncovered_count": 278,
+    "uncovered_full_files_count": 278,
     "same_original_directory": true,
-    "date_gap_days": 515,
+    "date_gap_days": 514,
     "forward_front": {
-      "ordinal": 775,
-      "original_path": "live/2024-03-14-INC.md",
+      "ordinal": 776,
+      "original_path": "live/2024-03-15-INC.md",
       "status": "complete_modified",
-      "coverage": "L1-L2849",
+      "coverage": "L1-L2023",
       "remaining_coverage": null,
-      "last_complete_ordinal": 775,
-      "last_complete_original_path": "live/2024-03-14-INC.md",
-      "next_position": "#776 L1 C1",
-      "coverage_record_commit": "954c7496f9a7340666cf10af18a8fdbe01b1b4cc"
+      "last_complete_ordinal": 776,
+      "last_complete_original_path": "live/2024-03-15-INC.md",
+      "next_position": "#777 L1 C1",
+      "coverage_record_commit": "e0f2f63f7a21dc7d9888bc0fbc79aab28222a267"
     },
     "reverse_front": {
       "ordinal": 1055,
@@ -9185,11 +9185,11 @@
       "next_original_path": "live/2025-08-10.md"
     },
     "uncovered_original_ordinal_range": [
-      776,
+      777,
       1054
     ],
-    "completed_front_date_gap_days": 515,
-    "uncovered_note": "正序完整前沿#775与倒序完整前沿#1055之间有279份完整未审文件，即#776–#1054；同属live目录，前沿日期相差515天；没有确认的重叠范围。"
+    "completed_front_date_gap_days": 514,
+    "uncovered_note": "正序完整前沿#776与倒序完整前沿#1055之间有278份完整未审文件，即#777–#1054；同属live目录，前沿日期相差514天；没有确认的重叠范围。"
   },
   "state_counts": {
     "complete_modified": 22,
@@ -9201,7 +9201,7 @@
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "954c7496f9a7340666cf10af18a8fdbe01b1b4cc",
+    "checked_forward_commit": "e0f2f63f7a21dc7d9888bc0fbc79aab28222a267",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
