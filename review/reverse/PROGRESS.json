@@ -13,31 +13,32 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "313cfe6ebce2374f9af7325b6347a249905c6d2f",
+    "remote_commit": "3b893ff419b2f71ed52f0ed563601efc362a9e2d",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/313cfe6ebce2374f9af7325b6347a249905c6d2f/review/PROGRESS.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/3b893ff419b2f71ed52f0ed563601efc362a9e2d/review/PROGRESS.md",
+    "progress_file_blob_sha": "e0b6b88c1e32d27c48691bdeae771a900b1a670b",
     "confirmed_complete_count": 772,
     "last_complete_ordinal": 772,
     "last_complete_original_path": "live/2024-03-07.md",
     "next_original_ordinal": 773,
     "next_original_path": "live/2024-03-12-INC.md",
-    "note": "Live head 313cfe6 contains an updated per-file review record confirming continuous coverage of #773 through L1600, next L1601. The summary review/PROGRESS.md blob is stale at L1380; use the newer per-file coverage record. No coverage is inferred from body edits.",
-    "progress_file_blob_sha": "0da308c4d4c01c6b536df9afb694059fc6dbc3cb",
     "current_partial": {
       "ordinal": 773,
       "original_path": "live/2024-03-12-INC.md",
-      "confirmed_coverage": "L1-L1600",
-      "next_position": "L1601 C1",
-      "coverage_record_commit": "313cfe6ebce2374f9af7325b6347a249905c6d2f",
-      "coverage_record_path": "review/2024-03-12-INC.md"
-    }
+      "confirmed_coverage": "L1-L2500",
+      "next_position": "L2501 C1",
+      "coverage_record_commit": "8f83ccb2dbc3b724346f6cbcc151d50bfbf61d68",
+      "coverage_record_path": "review/2024-03-12-INC.md",
+      "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8f83ccb2dbc3b724346f6cbcc151d50bfbf61d68/review/2024-03-12-INC.md"
+    },
+    "note": "Freshly fetched remote head confirms #772 complete and #773 continuously reviewed through L2500, next L2501 C1. The per-file coverage record and summary agree; do not infer coverage from body edits."
   },
   "reverse": {
-    "complete_count": 17,
-    "last_complete_original_ordinal": 1060,
-    "last_complete_original_path": "live/2025-08-16.md",
-    "next_original_ordinal": 1059,
-    "next_original_path": "live/2025-08-15-INC.md",
+    "complete_count": 18,
+    "last_complete_original_ordinal": 1059,
+    "last_complete_original_path": "live/2025-08-15-INC.md",
+    "next_original_ordinal": 1058,
+    "next_original_path": "live/2025-08-14-INC.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -3649,66 +3650,1031 @@
           }
         ],
         "record": "review/reverse/1060-live-2025-08-16.md"
+      },
+      {
+        "ordinal": 1059,
+        "original_path": "live/2025-08-15-INC.md",
+        "current_path": "live/2025-08-15-INC.md",
+        "baseline_blob": "658b70b2704bfdd8faf524e2aff41af0fed22eab",
+        "pre_edit_bytes": 175564,
+        "pre_edit_physical_lines": 1561,
+        "post_edit_bytes": 163396,
+        "post_edit_physical_lines": 1577,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1561,
+          "unread_ranges": []
+        },
+        "long_line_windows": [
+          {
+            "line": 1,
+            "length_codepoints": 660,
+            "ranges": [
+              "C1-C660"
+            ]
+          },
+          {
+            "line": 25,
+            "length_codepoints": 574,
+            "ranges": [
+              "C1-C574"
+            ]
+          },
+          {
+            "line": 201,
+            "length_codepoints": 580,
+            "ranges": [
+              "C1-C580"
+            ]
+          },
+          {
+            "line": 221,
+            "length_codepoints": 375,
+            "ranges": [
+              "C1-C375"
+            ]
+          },
+          {
+            "line": 237,
+            "length_codepoints": 344,
+            "ranges": [
+              "C1-C344"
+            ]
+          },
+          {
+            "line": 249,
+            "length_codepoints": 235,
+            "ranges": [
+              "C1-C235"
+            ]
+          },
+          {
+            "line": 251,
+            "length_codepoints": 211,
+            "ranges": [
+              "C1-C211"
+            ]
+          },
+          {
+            "line": 289,
+            "length_codepoints": 477,
+            "ranges": [
+              "C1-C477"
+            ]
+          },
+          {
+            "line": 351,
+            "length_codepoints": 376,
+            "ranges": [
+              "C1-C376"
+            ]
+          },
+          {
+            "line": 387,
+            "length_codepoints": 287,
+            "ranges": [
+              "C1-C287"
+            ]
+          },
+          {
+            "line": 419,
+            "length_codepoints": 217,
+            "ranges": [
+              "C1-C217"
+            ]
+          },
+          {
+            "line": 425,
+            "length_codepoints": 301,
+            "ranges": [
+              "C1-C301"
+            ]
+          },
+          {
+            "line": 443,
+            "length_codepoints": 242,
+            "ranges": [
+              "C1-C242"
+            ]
+          },
+          {
+            "line": 583,
+            "length_codepoints": 241,
+            "ranges": [
+              "C1-C241"
+            ]
+          },
+          {
+            "line": 593,
+            "length_codepoints": 240,
+            "ranges": [
+              "C1-C240"
+            ]
+          },
+          {
+            "line": 619,
+            "length_codepoints": 483,
+            "ranges": [
+              "C1-C483"
+            ]
+          },
+          {
+            "line": 625,
+            "length_codepoints": 366,
+            "ranges": [
+              "C1-C366"
+            ]
+          },
+          {
+            "line": 633,
+            "length_codepoints": 354,
+            "ranges": [
+              "C1-C354"
+            ]
+          },
+          {
+            "line": 635,
+            "length_codepoints": 358,
+            "ranges": [
+              "C1-C358"
+            ]
+          },
+          {
+            "line": 649,
+            "length_codepoints": 316,
+            "ranges": [
+              "C1-C316"
+            ]
+          },
+          {
+            "line": 655,
+            "length_codepoints": 197,
+            "ranges": [
+              "C1-C197"
+            ]
+          },
+          {
+            "line": 675,
+            "length_codepoints": 250,
+            "ranges": [
+              "C1-C250"
+            ]
+          },
+          {
+            "line": 749,
+            "length_codepoints": 316,
+            "ranges": [
+              "C1-C316"
+            ]
+          },
+          {
+            "line": 765,
+            "length_codepoints": 413,
+            "ranges": [
+              "C1-C413"
+            ]
+          },
+          {
+            "line": 771,
+            "length_codepoints": 190,
+            "ranges": [
+              "C1-C190"
+            ]
+          },
+          {
+            "line": 781,
+            "length_codepoints": 205,
+            "ranges": [
+              "C1-C205"
+            ]
+          },
+          {
+            "line": 785,
+            "length_codepoints": 198,
+            "ranges": [
+              "C1-C198"
+            ]
+          },
+          {
+            "line": 789,
+            "length_codepoints": 232,
+            "ranges": [
+              "C1-C232"
+            ]
+          },
+          {
+            "line": 903,
+            "length_codepoints": 212,
+            "ranges": [
+              "C1-C212"
+            ]
+          },
+          {
+            "line": 929,
+            "length_codepoints": 670,
+            "ranges": [
+              "C1-C670"
+            ]
+          },
+          {
+            "line": 933,
+            "length_codepoints": 261,
+            "ranges": [
+              "C1-C261"
+            ]
+          },
+          {
+            "line": 941,
+            "length_codepoints": 673,
+            "ranges": [
+              "C1-C673"
+            ]
+          },
+          {
+            "line": 953,
+            "length_codepoints": 226,
+            "ranges": [
+              "C1-C226"
+            ]
+          },
+          {
+            "line": 985,
+            "length_codepoints": 3751,
+            "ranges": [
+              "C1-C3751"
+            ]
+          },
+          {
+            "line": 1019,
+            "length_codepoints": 280,
+            "ranges": [
+              "C1-C280"
+            ]
+          },
+          {
+            "line": 1135,
+            "length_codepoints": 195,
+            "ranges": [
+              "C1-C195"
+            ]
+          },
+          {
+            "line": 1145,
+            "length_codepoints": 263,
+            "ranges": [
+              "C1-C263"
+            ]
+          },
+          {
+            "line": 1237,
+            "length_codepoints": 222,
+            "ranges": [
+              "C1-C222"
+            ]
+          },
+          {
+            "line": 1249,
+            "length_codepoints": 2630,
+            "ranges": [
+              "C1-C2630"
+            ]
+          },
+          {
+            "line": 1261,
+            "length_codepoints": 825,
+            "ranges": [
+              "C1-C825"
+            ]
+          },
+          {
+            "line": 1337,
+            "length_codepoints": 810,
+            "ranges": [
+              "C1-C810"
+            ]
+          },
+          {
+            "line": 1339,
+            "length_codepoints": 4394,
+            "ranges": [
+              "C1-C4394"
+            ]
+          },
+          {
+            "line": 1367,
+            "length_codepoints": 318,
+            "ranges": [
+              "C1-C318"
+            ]
+          },
+          {
+            "line": 1391,
+            "length_codepoints": 192,
+            "ranges": [
+              "C1-C192"
+            ]
+          },
+          {
+            "line": 1399,
+            "length_codepoints": 208,
+            "ranges": [
+              "C1-C208"
+            ]
+          },
+          {
+            "line": 1415,
+            "length_codepoints": 185,
+            "ranges": [
+              "C1-C185"
+            ]
+          },
+          {
+            "line": 1421,
+            "length_codepoints": 222,
+            "ranges": [
+              "C1-C222"
+            ]
+          },
+          {
+            "line": 1435,
+            "length_codepoints": 382,
+            "ranges": [
+              "C1-C382"
+            ]
+          },
+          {
+            "line": 1443,
+            "length_codepoints": 262,
+            "ranges": [
+              "C1-C262"
+            ]
+          },
+          {
+            "line": 1475,
+            "length_codepoints": 287,
+            "ranges": [
+              "C1-C287"
+            ]
+          },
+          {
+            "line": 1497,
+            "length_codepoints": 195,
+            "ranges": [
+              "C1-C195"
+            ]
+          },
+          {
+            "line": 1499,
+            "length_codepoints": 358,
+            "ranges": [
+              "C1-C358"
+            ]
+          },
+          {
+            "line": 1509,
+            "length_codepoints": 224,
+            "ranges": [
+              "C1-C224"
+            ]
+          },
+          {
+            "line": 1521,
+            "length_codepoints": 791,
+            "ranges": [
+              "C1-C791"
+            ]
+          },
+          {
+            "line": 1547,
+            "length_codepoints": 311,
+            "ranges": [
+              "C1-C311"
+            ]
+          },
+          {
+            "line": 1555,
+            "length_codepoints": 432,
+            "ranges": [
+              "C1-C432"
+            ]
+          },
+          {
+            "line": 1561,
+            "length_codepoints": 570,
+            "ranges": [
+              "C1-C570"
+            ]
+          }
+        ],
+        "text_corrections": {
+          "groups": 15,
+          "occurrences": 22,
+          "confidence": "high",
+          "details": [
+            {
+              "line": 195,
+              "ranges": [
+                "C45-C49"
+              ],
+              "from": "青工业大学",
+              "to": "轻工业大学",
+              "count": 1,
+              "reason": "同句紧接着自我复述并完整说出“郑州轻工业大学”，可确定首处为同一校名。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 941,
+              "ranges": [
+                "C65-C67",
+                "C118-C120"
+              ],
+              "from": "一线癌",
+              "to": "胰腺癌",
+              "count": 2,
+              "reason": "本句先明确说“胰腺癌”，后两处均复指该病。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1067,
+              "ranges": [
+                "C18-C23"
+              ],
+              "from": "吃完不倒肉吗",
+              "to": "吃完不长肉吗",
+              "count": 1,
+              "reason": "紧接“直播吃完了睡觉了”，语义是担心吃后长肉。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1083,
+              "ranges": [
+                "C62-C66"
+              ],
+              "from": "事物的能量",
+              "to": "食物的能量",
+              "count": 1,
+              "reason": "上下文连续谈食物与能量，且“事物的能量”不合该处语义。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1119,
+              "ranges": [
+                "C53-C56"
+              ],
+              "from": "怎么批？",
+              "to": "怎么PK？",
+              "count": 1,
+              "reason": "相邻话轮正在商定双方连麦对战，后文明确说大型PK。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1135,
+              "ranges": [
+                "C115-C128"
+              ],
+              "from": "我以前的户子刷过礼物挺知识的",
+              "to": "我以前给户子刷过礼物挺支持的",
+              "count": 1,
+              "reason": "来电者谈自己曾给户晨风刷礼物、后来转为不满；“知识”与上下文不通。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1237,
+              "ranges": [
+                "C11-C14",
+                "C20-C23",
+                "C28-C31"
+              ],
+              "from": "星际气场",
+              "to": "星际起航",
+              "count": 3,
+              "reason": "同段主播明确读出完整礼物名“星际起航”，三处均为该礼物。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1249,
+              "ranges": [
+                "C1468-C1470"
+              ],
+              "from": "雪鱼宝",
+              "to": "鳕鱼堡",
+              "count": 1,
+              "reason": "该段正在讨论汉堡食品，通用商品名为鳕鱼堡。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1249,
+              "ranges": [
+                "C1857-C1858"
+              ],
+              "from": "见长",
+              "to": "舰长",
+              "count": 1,
+              "reason": "同句是直播礼物致谢，B站礼物/会员名为“舰长”。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1289,
+              "ranges": [
+                "C5-C7"
+              ],
+              "from": "快拉走",
+              "to": "快拉倒",
+              "count": 1,
+              "reason": "“快拉倒，我照不透人家”是与后句相接的口语表达。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1399,
+              "ranges": [
+                "C133-C134",
+                "C140-C141",
+                "C149-C150",
+                "C159-C160",
+                "C168-C169"
+              ],
+              "from": "见长",
+              "to": "舰长",
+              "count": 5,
+              "reason": "同句连续致谢直播礼物，语境明确指B站舰长。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1401,
+              "ranges": [
+                "C38-C39"
+              ],
+              "from": "见证",
+              "to": "舰长",
+              "count": 1,
+              "reason": "同一段礼物致谢中将“舰长”误识为“见证”。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1561,
+              "ranges": [
+                "C293-C300"
+              ],
+              "from": "刷了见证怎么加你",
+              "to": "刷了舰长怎么加你",
+              "count": 1,
+              "reason": "直播观众询问刷舰长后如何联系主播，礼物名与本段上下文一致。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 251,
+              "ranges": [
+                "C126-C132"
+              ],
+              "from": "联网想聊什么？",
+              "to": "连麦想聊什么？",
+              "count": 1,
+              "reason": "主持人正在接入连麦来电；L249也在安排连麦，非联网话题。",
+              "confidence": "high",
+              "status": "corrected"
+            },
+            {
+              "line": 1071,
+              "ranges": [
+                "C137-C140"
+              ],
+              "from": "刷俩见长",
+              "to": "刷俩舰长",
+              "count": 1,
+              "reason": "来电者同句明确说B站直播及收礼物，“刷俩舰长”符合该礼物语境。",
+              "confidence": "high",
+              "status": "corrected"
+            }
+          ]
+        },
+        "speaker_label_changes": {
+          "whole_line": 2,
+          "whole_line_details": [
+            {
+              "line": 203,
+              "from": "某网友",
+              "to": "户晨风",
+              "evidence_lines": [
+                201,
+                205
+              ],
+              "status": "corrected"
+            },
+            {
+              "line": 423,
+              "from": "某网友",
+              "to": "户晨风",
+              "evidence_lines": [
+                421,
+                425
+              ],
+              "status": "corrected"
+            }
+          ],
+          "mixed_lines_split": 3,
+          "new_turn_labels": 8,
+          "initial_label_changes_in_split_lines": 3,
+          "details": [
+            {
+              "line": 251,
+              "segments": [
+                {
+                  "speaker": "户晨风",
+                  "quote": "喂，x总，感谢蔡总的爱心，感谢x总爱心，感谢感谢。好，下一个啊，不着急啊，不着急，看下一个连谁啊。这个吧，地球的秘密，说话，地球的秘密，喂，讲说啊，稍等一下，稍等一下，讲你在哪个城市？"
+                },
+                {
+                  "speaker": "某网友",
+                  "quote": "我在杭州，"
+                },
+                {
+                  "speaker": "户晨风",
+                  "quote": "做什么工作的？"
+                },
+                {
+                  "speaker": "某网友",
+                  "quote": "我是科技行业吧，"
+                },
+                {
+                  "speaker": "户晨风",
+                  "quote": "科技行业好，你今天连麦想聊什么？"
+                },
+                {
+                  "speaker": "某网友",
+                  "quote": "我就是在抖音上刷到你了，然后我就又搜了一下你，发现怎么网上都是骂你的，那你怎么看呢？看几个骂你的视频吧，每个都有十来分钟。对我感觉你为什么别人说什么就反驳呢？"
+                }
+              ],
+              "evidence_lines": [
+                249,
+                253
+              ],
+              "status": "split_and_corrected"
+            },
+            {
+              "line": 239,
+              "segments": [
+                {
+                  "speaker": "户晨风",
+                  "quote": "这个叫x总，再次感谢右总的水晶球子，再次感谢x总。好，请讲，"
+                },
+                {
+                  "speaker": "某网友",
+                  "quote": "就没什么说的。"
+                }
+              ],
+              "evidence_lines": [
+                237,
+                241,
+                243
+              ],
+              "status": "split_and_corrected"
+            },
+            {
+              "line": 207,
+              "segments": [
+                {
+                  "speaker": "某网友",
+                  "quote": "我之前也SC发过问过你，我准备去俄罗斯留学，但是你不是很介意吗？然后我这边情况是这样的，我去俄罗斯会很便宜，可能几乎就不花钱。我更喜欢一些怎么说，"
+                },
+                {
+                  "speaker": "户晨风",
+                  "quote": "这样你哪个城市？"
+                },
+                {
+                  "speaker": "某网友",
+                  "quote": "我可能要去东北，我人是在成都的。"
+                }
+              ],
+              "evidence_lines": [
+                205,
+                209
+              ],
+              "status": "split_and_corrected"
+            }
+          ]
+        },
+        "cross_label_word_repairs": 0,
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 3,
+          "resolved_findings": 1,
+          "details": [
+            {
+              "line": 1339,
+              "chars": "C5-C4097",
+              "pattern": "我",
+              "count": 4093,
+              "status": "resolved_deleted_middle_run"
+            },
+            {
+              "line": 1555,
+              "chars": "C56-C219",
+              "pattern": "我",
+              "count": 164,
+              "status": "retained_boundary_uncertain"
+            },
+            {
+              "line": 1561,
+              "chars": "C5-C59",
+              "pattern": "嗯",
+              "count": 55,
+              "status": "retained_boundary_uncertain"
+            }
+          ],
+          "phrase_repeats_reviewed": 2,
+          "retained_phrase_repeats": [
+            {
+              "line": 1529,
+              "chars": "C5-C6、C7-C8、C9-C10、C11-C12、C13-C14、C15-C16、C17-C18、C19-C20、C21-C22、C23-C24、C25-C26、C27-C28、C29-C30、C31-C32、C33-C34、C35-C36、C37-C38、C39-C40、C41-C42、C43-C44、C45-C46、C47-C48、C49-C50、C51-C52、C53-C54、C55-C56、C57-C58、C59-C60、C61-C62、C63-C64、C65-C66、C67-C68、C69-C70、C71-C72、C73-C74、C75-C76、C77-C78、C79-C80、C81-C82、C83-C84、C85-C86、C87-C88、C89-C90、C91-C92、C93-C94、C95-C96、C97-C98、C99-C100、C101-C102、C103-C104、C105-C106、C107-C108、C109-C110、C111-C112、C113-C114、C115-C116、C117-C118、C119-C120、C121-C122、C123-C124、C125-C126、C127-C128",
+              "pattern": "这个",
+              "count": 62,
+              "status": "retained_possible_stammer"
+            },
+            {
+              "line": 1531,
+              "chars": "C5-C6、C7-C8、C9-C10、C11-C12、C13-C14、C15-C16、C17-C18、C19-C20、C21-C22、C23-C24、C25-C26、C27-C28、C29-C30、C31-C32、C33-C34、C35-C36、C37-C38、C39-C40、C41-C42、C43-C44、C45-C46、C47-C48、C49-C50、C51-C52、C68-C69、C98-C99",
+              "pattern": "这个",
+              "count": 26,
+              "status": "retained_possible_stammer"
+            }
+          ],
+          "retained_natural_repeats": [
+            {
+              "line": 675,
+              "pattern": "哎呀",
+              "count": 7,
+              "status": "live_reaction"
+            },
+            {
+              "line": 1561,
+              "pattern": "xxxx总",
+              "count": 16,
+              "status": "gift_thanks"
+            }
+          ]
+        },
+        "retained_candidates": [
+          {
+            "line": 207,
+            "chars": "C29-C35",
+            "quote": "你不是很介意吗",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "问句语气与“很介意”是否为“很建议”等近音无法仅凭上下文定案。"
+          },
+          {
+            "line": 855,
+            "chars": "C8-C9",
+            "quote": "提言",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "可能为医学词语近音；后续虽提到艾洛松，仍不足以唯一确定。"
+          },
+          {
+            "line": 855,
+            "chars": "C25-C29",
+            "quote": "原原药拜尔",
+            "type": "专名候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "疑似药品/厂牌名称，但原音与边界不足以唯一复原。"
+          },
+          {
+            "line": 995,
+            "chars": "C78-C84",
+            "quote": "泡面要满足食物",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "句意不顺，但无法确定漏字或原词。"
+          },
+          {
+            "line": 1011,
+            "chars": "C5-C15",
+            "quote": "在那你应该改成多少钱啊",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "疑似口语识别错误，缺少唯一修正依据。"
+          },
+          {
+            "line": 1043,
+            "chars": "C25-C29",
+            "quote": "机会就炸了",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "可能为近音词，前后语境不足以确定。"
+          },
+          {
+            "line": 1051,
+            "chars": "C50-C59",
+            "quote": "充电宝我吃也没给我还",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "借用充电宝的意思可辨，但中间短语无法唯一复原。"
+          },
+          {
+            "line": 1059,
+            "chars": "C38-C45",
+            "quote": "水数原来数数根的",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "此处语音识别明显不稳，未作猜测性改写。"
+          },
+          {
+            "line": 1081,
+            "chars": "C23-C24",
+            "quote": "吃桃",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "上下文谈牙齿，但原词不能唯一判定。"
+          },
+          {
+            "line": 1091,
+            "chars": "C11-C13",
+            "quote": "回千金",
+            "type": "地名/转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "无法由上下文确认是地名、目的地或其他词。"
+          },
+          {
+            "line": 1107,
+            "chars": "C35-C38",
+            "quote": "我不热批",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "无法确定是否为口语缩略或近音。"
+          },
+          {
+            "line": 1131,
+            "chars": "C18-C20",
+            "quote": "我播今",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "与下句“你播今”对应，可能为“播间/直播间”等，保留原文。"
+          },
+          {
+            "line": 1131,
+            "chars": "C25-C27",
+            "quote": "你播今",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "与“我播今”同样含混，未猜测修复。"
+          },
+          {
+            "line": 1177,
+            "chars": "C18-C25",
+            "quote": "我不认诚是哪个省",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "疑似“我不认识哪个省”等近音，但上下文不能确定。"
+          },
+          {
+            "line": 1185,
+            "chars": "C5-C17",
+            "quote": "那好不了，明在网友的呢说事",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "整句识别含混，未进行意译或补全。"
+          },
+          {
+            "line": 1239,
+            "chars": "C5-C11",
+            "quote": "护士，是我护士",
+            "type": "称呼/标签候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "“护士”可能是网名或职业自称，保留原话。"
+          },
+          {
+            "line": 1263,
+            "chars": "C5-C18",
+            "quote": "的只是眼里藏不住我对你说的话",
+            "type": "歌词/转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "像歌曲歌词但当前文本不足以确认原词或歌词边界。"
+          },
+          {
+            "line": 1311,
+            "chars": "C5-C13",
+            "quote": "那你别太道理多少钱",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "价格讨论可辨，但开头词组不能唯一复原。"
+          },
+          {
+            "line": 1337,
+            "chars": "C5-C16",
+            "quote": "他就说这话不是你不是喝茶",
+            "type": "转写候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "原句较含混，结合后文仍不能唯一复原。"
+          },
+          {
+            "line": 1435,
+            "chars": "C37-C39",
+            "quote": "侧膛仪",
+            "type": "专名候选",
+            "confidence": "low",
+            "status": "retained_for_user_review",
+            "reason": "疑似体检设备名称近音，但不能确认具体设备。"
+          }
+        ],
+        "record": "review/reverse/1059-live-2025-08-15-INC.md"
       }
     ],
     "next_position": {
-      "ordinal": 1059,
-      "original_path": "live/2025-08-15-INC.md",
+      "ordinal": 1058,
+      "original_path": "live/2025-08-14-INC.md",
       "line": 1,
       "character": 1
     }
   },
   "between_fronts": {
-    "uncovered_count": 287,
-    "date_gap_days": 522,
+    "uncovered_count": 285,
+    "uncovered_full_files_count": 285,
     "same_original_directory": true,
+    "date_gap_days": 521,
     "forward_front": {
       "ordinal": 773,
       "original_path": "live/2024-03-12-INC.md",
       "status": "partial",
-      "coverage": "L1-L1600",
+      "coverage": "L1-L2500",
+      "remaining_coverage": "L2501-L2593",
       "last_complete_ordinal": 772,
       "last_complete_original_path": "live/2024-03-07.md",
-      "next_position": "L1601 C1",
-      "coverage_record_commit": "313cfe6ebce2374f9af7325b6347a249905c6d2f"
+      "next_position": "L2501 C1",
+      "coverage_record_commit": "8f83ccb2dbc3b724346f6cbcc151d50bfbf61d68"
     },
     "reverse_front": {
-      "ordinal": 1060,
-      "original_path": "live/2025-08-16.md"
+      "ordinal": 1059,
+      "original_path": "live/2025-08-15-INC.md",
+      "status": "complete_modified",
+      "coverage": "L1-L1561",
+      "next_original_ordinal": 1058,
+      "next_original_path": "live/2025-08-14-INC.md"
     },
     "uncovered_original_ordinal_range": [
-      773,
-      1059
+      774,
+      1058
     ],
-    "completed_front_date_gap_days": 527,
-    "uncovered_note": "The latest per-file review record on the live forward branch confirms #772 complete and #773 partial through L1600; #773 is not complete. Reverse #1060 is fully complete. No confirmed overlap in body coverage. File gap is #773-#1059 (287 full files); the summary progress record is stale and the forward task may be further ahead."
+    "completed_front_date_gap_days": 526,
+    "uncovered_note": "The forward frontier #773 has an uncovered remainder L2501–L2593 (93 original lines). Between it and the complete reverse frontier #1059 are 285 fully unreviewed files, #774–#1058. No confirmed overlap. Same original directory; active-front filename dates differ by 521 days."
   },
   "state_counts": {
-    "complete_modified": 17,
+    "complete_modified": 18,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1059,
+    "unreviewed": 1058,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "313cfe6ebce2374f9af7325b6347a249905c6d2f",
+    "checked_forward_commit": "3b893ff419b2f71ed52f0ed563601efc362a9e2d",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 17,
-    "pre_edit_bytes": 2778039,
-    "pre_edit_physical_lines": 30633
+    "files": 18,
+    "pre_edit_bytes": 2953603,
+    "pre_edit_physical_lines": 32194
   },
   "reverse_actual_coverage": {
-    "complete_files": 17,
-    "complete_physical_lines": 30633,
+    "complete_files": 18,
+    "complete_physical_lines": 32194,
     "partial_files": 0,
     "partial_physical_lines": 0,
-    "total_physical_lines": 30633,
-    "note": "The prior out-of-sequence partial on #1060 was completed through L2585 and now advances the contiguous reverse front."
+    "total_physical_lines": 32194,
+    "note": "The reverse front is continuous through original ordinal #1059, L1561; every reviewed file in this range is complete."
   }
 }
