@@ -21,14 +21,14 @@
     "last_complete_original_path": "live/2024-02-18.md",
     "next_original_ordinal": 767,
     "next_original_path": "live/2024-02-20.md",
-    "note": "During #1067 review, read-only refreshes confirmed coverage through #765. After #1067 was complete and before starting another file, a fresh fetch confirmed coverage through #766. The #757 record still has 43 candidate citations to add; the earlier body-only commit on #764 is superseded by the later progress update. Remote records may lag the forward task real-time position."
+    "note": "A fresh read-only fetch before #1066 and another during its long read both confirmed coverage through #766. The #757 record still has 43 candidate citations to add; the earlier body-only commit on #764 is superseded by the later progress update. Remote records may lag the forward task real-time position."
   },
   "reverse": {
-    "complete_count": 10,
-    "last_complete_original_ordinal": 1067,
-    "last_complete_original_path": "live/2025-08-23.md",
-    "next_original_ordinal": 1066,
-    "next_original_path": "live/2025-08-22.md",
+    "complete_count": 11,
+    "last_complete_original_ordinal": 1066,
+    "last_complete_original_path": "live/2025-08-22.md",
+    "next_original_ordinal": 1065,
+    "next_original_path": "live/2025-08-21.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -511,38 +511,387 @@
           }
         ],
         "record": "review/reverse/1067-live-2025-08-23.md"
+      },
+      {
+        "ordinal": 1066,
+        "original_path": "live/2025-08-22.md",
+        "current_path": "live/2025-08-22.md",
+        "pre_edit_blob": "454b722f8ded85e688259af3fdf04931072248b8",
+        "post_edit_blob": "1108ef38985bc35e29c4bb48b3426a0c24d641e4",
+        "pre_edit_bytes": 132112,
+        "pre_edit_physical_lines": 1739,
+        "post_edit_bytes": 132559,
+        "post_edit_physical_lines": 1803,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1739,
+          "unread_ranges": [],
+          "read_line_chunks": [
+            [
+              1,
+              100
+            ],
+            [
+              101,
+              200
+            ],
+            [
+              201,
+              300
+            ],
+            [
+              301,
+              400
+            ],
+            [
+              401,
+              500
+            ],
+            [
+              501,
+              600
+            ],
+            [
+              601,
+              700
+            ],
+            [
+              701,
+              800
+            ],
+            [
+              801,
+              900
+            ],
+            [
+              901,
+              1000
+            ],
+            [
+              1001,
+              1100
+            ],
+            [
+              1101,
+              1200
+            ],
+            [
+              1201,
+              1300
+            ],
+            [
+              1301,
+              1400
+            ],
+            [
+              1401,
+              1500
+            ],
+            [
+              1501,
+              1600
+            ],
+            [
+              1601,
+              1700
+            ],
+            [
+              1701,
+              1739
+            ]
+          ],
+          "long_line_windows": [
+            {
+              "line": 49,
+              "length": 457,
+              "ranges": [
+                "C1-C300",
+                "C301-C457"
+              ]
+            },
+            {
+              "line": 57,
+              "length": 509,
+              "ranges": [
+                "C1-C300",
+                "C301-C509"
+              ]
+            },
+            {
+              "line": 65,
+              "length": 437,
+              "ranges": [
+                "C1-C300",
+                "C301-C437"
+              ]
+            },
+            {
+              "line": 203,
+              "length": 1125,
+              "ranges": [
+                "C1-C300",
+                "C301-C600",
+                "C601-C900",
+                "C901-C1125"
+              ]
+            },
+            {
+              "line": 351,
+              "length": 926,
+              "ranges": [
+                "C1-C300",
+                "C301-C600",
+                "C601-C900",
+                "C901-C926"
+              ]
+            },
+            {
+              "line": 483,
+              "length": 640,
+              "ranges": [
+                "C1-C300",
+                "C301-C600",
+                "C601-C640"
+              ]
+            },
+            {
+              "line": 607,
+              "length": 588,
+              "ranges": [
+                "C1-C300",
+                "C301-C588"
+              ]
+            },
+            {
+              "line": 639,
+              "length": 465,
+              "ranges": [
+                "C1-C300",
+                "C301-C465"
+              ]
+            },
+            {
+              "line": 671,
+              "length": 433,
+              "ranges": [
+                "C1-C300",
+                "C301-C433"
+              ]
+            },
+            {
+              "line": 815,
+              "length": 3092,
+              "ranges": [
+                "C1-C300",
+                "C301-C600",
+                "C601-C900",
+                "C901-C1200",
+                "C1201-C1500",
+                "C1501-C1800",
+                "C1801-C2100",
+                "C2101-C2400",
+                "C2401-C2700",
+                "C2701-C3000",
+                "C3001-C3092"
+              ]
+            },
+            {
+              "line": 947,
+              "length": 497,
+              "ranges": [
+                "C1-C300",
+                "C301-C497"
+              ]
+            },
+            {
+              "line": 1263,
+              "length": 1878,
+              "ranges": [
+                "C1-C300",
+                "C301-C600",
+                "C601-C900",
+                "C901-C1200",
+                "C1201-C1500",
+                "C1501-C1800",
+                "C1801-C1878"
+              ]
+            },
+            {
+              "line": 1735,
+              "length": 643,
+              "ranges": [
+                "C1-C300",
+                "C301-C600",
+                "C601-C643"
+              ]
+            },
+            {
+              "line": 1739,
+              "length": 974,
+              "ranges": [
+                "C1-C300",
+                "C301-C600",
+                "C601-C900",
+                "C901-C974"
+              ]
+            }
+          ]
+        },
+        "text_corrections": {
+          "groups": 26,
+          "occurrences": 38,
+          "confidence": "high",
+          "record": "review/reverse/1066-live-2025-08-22.md"
+        },
+        "speaker_label_changes": {
+          "whole_line": 7,
+          "mixed_lines_split": 8,
+          "new_turn_labels": 32,
+          "initial_label_changes_in_split_lines": 0
+        },
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 0,
+          "resolved_findings": 0,
+          "details": []
+        },
+        "retained_candidates": [
+          {
+            "line": 815,
+            "chars": "C1847-C1850",
+            "quote": "新轨列车",
+            "type": "uncertain_gift_name",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 815,
+            "chars": "C1926-C1927",
+            "quote": "拳击",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 49,
+            "chars": "C196-C197",
+            "quote": "技修",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 521,
+            "chars": "C5-C22",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 853,
+            "chars": "C18-C33",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 869,
+            "chars": "C5-C324",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 885,
+            "chars": "C5-C29",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 1113,
+            "chars": "C5-C61",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 1117,
+            "chars": "C5-C72",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 1167,
+            "chars": "C30-C33",
+            "quote": "东部股场",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 1263,
+            "chars": [
+              "C1042-C1046",
+              "C1057-C1061"
+            ],
+            "quote": "WiFi器",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 1351,
+            "chars": "C86-C87",
+            "quote": "兵力",
+            "type": "uncertain_brand_name",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          },
+          {
+            "line": 1387,
+            "chars": "C113-C115",
+            "quote": "空磕的",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1066-live-2025-08-22.md"
+          }
+        ],
+        "record": "review/reverse/1066-live-2025-08-22.md"
       }
     ],
     "next_position": {
-      "ordinal": 1066,
-      "original_path": "live/2025-08-22.md",
+      "ordinal": 1065,
+      "original_path": "live/2025-08-21.md",
       "line": 1,
       "character": 1
     }
   },
   "between_fronts": {
-    "uncovered_count": 300,
-    "date_gap_days": 552,
+    "uncovered_count": 299,
+    "date_gap_days": 551,
     "same_original_directory": true,
     "forward_front": {
       "ordinal": 766,
       "original_path": "live/2024-02-18.md"
     },
     "reverse_front": {
-      "ordinal": 1067,
-      "original_path": "live/2025-08-23.md"
+      "ordinal": 1066,
+      "original_path": "live/2025-08-22.md"
     },
     "uncovered_original_ordinal_range": [
       767,
-      1066
+      1065
     ],
     "uncovered_note": "No confirmed overlap in body coverage; remote forward progress may lag its live position."
   },
   "state_counts": {
-    "complete_modified": 10,
+    "complete_modified": 11,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1066,
+    "unreviewed": 1065,
     "unread_or_uncertain": 0
   },
   "stop": {
@@ -554,8 +903,8 @@
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 10,
-    "pre_edit_bytes": 1626525,
-    "pre_edit_physical_lines": 16256
+    "files": 11,
+    "pre_edit_bytes": 1758637,
+    "pre_edit_physical_lines": 17995
   }
 }
