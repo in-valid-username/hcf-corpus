@@ -13,24 +13,54 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "2badf963d761ee021e6582d8c7ad5d7793349dc1",
+    "remote_commit": "06dea634b83bf93ec0a562e605a5fd7d756876c8",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/2badf963d761ee021e6582d8c7ad5d7793349dc1/review/PROGRESS.md",
-    "confirmed_complete_count": 763,
-    "last_complete_ordinal": 763,
-    "last_complete_original_path": "live/2024-02-15.md",
-    "next_original_ordinal": 764,
-    "next_original_path": "live/2024-02-16.md",
-    "note": "Forward progress is contiguous through #763. Its record says 43 candidate citations in #757 still need to be added; this is a record gap for completed coverage."
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/06dea634b83bf93ec0a562e605a5fd7d756876c8/review/PROGRESS.md",
+    "confirmed_complete_count": 764,
+    "last_complete_ordinal": 764,
+    "last_complete_original_path": "live/2024-02-16.md",
+    "next_original_ordinal": 765,
+    "next_original_path": "live/2024-02-17.md",
+    "note": "Latest progress record confirms contiguous coverage through #764. The previous body-only commit 0725f3c08e35bced9c7e7394c641e69456a9fd60 touched #764 before coverage was recorded; completion is counted only from the later progress update. The #757 record still has 43 candidate citations to add."
   },
   "reverse": {
-    "complete_count": 7,
-    "last_complete_original_ordinal": 1070,
-    "last_complete_original_path": "live/2025-08-26.md",
-    "next_original_ordinal": 1069,
-    "next_original_path": "live/2025-08-25.md",
+    "complete_count": 8,
+    "last_complete_original_ordinal": 1069,
+    "last_complete_original_path": "live/2025-08-25.md",
+    "next_original_ordinal": 1068,
+    "next_original_path": "live/2025-08-24.md",
     "partial": null,
     "reviewed_files": [
+      {
+        "ordinal": 1069,
+        "original_path": "live/2025-08-25.md",
+        "current_path": "live/2025-08-25.md",
+        "pre_edit_bytes": 132620,
+        "pre_edit_physical_lines": 1479,
+        "post_edit_bytes": 133242,
+        "post_edit_physical_lines": 1527,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1479,
+          "unread_ranges": []
+        },
+        "text_corrections": {
+          "groups": 23,
+          "occurrences": 34
+        },
+        "speaker_label_changes": {
+          "whole_line": 0,
+          "mixed_lines_split": 19,
+          "new_turn_labels": 48,
+          "initial_label_changes_in_split_lines": 3
+        },
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 0
+        },
+        "record": "review/reverse/1069-live-2025-08-25.md"
+      },
       {
         "ordinal": 1070,
         "original_path": "live/2025-08-26.md",
@@ -230,28 +260,28 @@
     ]
   },
   "between_fronts": {
-    "uncovered_count": 306,
-    "date_gap_days": 558,
+    "uncovered_count": 304,
+    "date_gap_days": 556,
     "same_original_directory": true
   },
   "state_counts": {
-    "complete_modified": 7,
+    "complete_modified": 8,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1069,
+    "unreviewed": 1068,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "2badf963d761ee021e6582d8c7ad5d7793349dc1",
+    "checked_forward_commit": "06dea634b83bf93ec0a562e605a5fd7d756876c8",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 7,
-    "pre_edit_bytes": 1103952,
-    "pre_edit_physical_lines": 10107
+    "files": 8,
+    "pre_edit_bytes": 1236572,
+    "pre_edit_physical_lines": 11586
   }
 }
