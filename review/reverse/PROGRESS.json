@@ -13,22 +13,22 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "45cca140aa72ade556ed089a3b29945f5a1e105b",
+    "remote_commit": "8b78a1961feaee5a50f7bf444be340aaf28ef5eb",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/45cca140aa72ade556ed089a3b29945f5a1e105b/review/PROGRESS.md",
-    "confirmed_complete_count": 760,
-    "last_complete_ordinal": 760,
-    "last_complete_original_path": "live/2024-01-27.md",
-    "next_original_ordinal": 761,
-    "next_original_path": "live/2024-01-28.md",
-    "note": "Forward progress is contiguous through #760; its record says 43 candidate citations in #757 still need to be added."
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/8b78a1961feaee5a50f7bf444be340aaf28ef5eb/review/PROGRESS.md",
+    "confirmed_complete_count": 761,
+    "last_complete_ordinal": 761,
+    "last_complete_original_path": "live/2024-01-28.md",
+    "next_original_ordinal": 762,
+    "next_original_path": "live/2024-02-03-INC.md",
+    "note": "Forward progress is contiguous through #761. Its record says 43 candidate citations in #757 still need to be added; this is a record gap for completed coverage."
   },
   "reverse": {
-    "complete_count": 4,
-    "last_complete_original_ordinal": 1073,
-    "last_complete_original_path": "live/2025-09-10.md",
-    "next_original_ordinal": 1072,
-    "next_original_path": "live/2025-09-08-INC.md",
+    "complete_count": 5,
+    "last_complete_original_ordinal": 1072,
+    "last_complete_original_path": "live/2025-09-08-INC.md",
+    "next_original_ordinal": 1071,
+    "next_original_path": "live/2025-09-07.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -109,32 +109,58 @@
           "findings": 0
         },
         "record": "review/reverse/1073-live-2025-09-10.md"
+      },
+      {
+        "ordinal": 1072,
+        "original_path": "live/2025-09-08-INC.md",
+        "current_path": "live/2025-09-08-INC.md",
+        "pre_edit_bytes": 156152,
+        "pre_edit_physical_lines": 1417,
+        "post_edit_bytes": 149392,
+        "post_edit_physical_lines": 1527,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1417,
+          "unread_ranges": []
+        },
+        "repeat_edit": {
+          "line": 737,
+          "original_chars": "C5-C2493",
+          "pattern": "扔扔扔，",
+          "occurrences": 622,
+          "retained_chars": "C5-C7",
+          "punctuation_change": "C8: ， -> 。",
+          "deleted_chars": "C9-C2493",
+          "status": "resolved"
+        },
+        "record": "review/reverse/1072-live-2025-09-08.md"
       }
     ]
   },
   "between_fronts": {
-    "uncovered_count": 312,
-    "date_gap_days": 592,
+    "uncovered_count": 310,
+    "date_gap_days": 589,
     "same_original_directory": true
   },
   "state_counts": {
-    "complete_modified": 4,
+    "complete_modified": 5,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1072,
+    "unreviewed": 1071,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "45cca140aa72ade556ed089a3b29945f5a1e105b",
+    "checked_forward_commit": "8b78a1961feaee5a50f7bf444be340aaf28ef5eb",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 4,
-    "pre_edit_bytes": 639124,
-    "pre_edit_physical_lines": 6470
+    "files": 5,
+    "pre_edit_bytes": 795276,
+    "pre_edit_physical_lines": 7887
   }
 }
