@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "baseline_sha": "645ab97e60547474e4fad1a4e1f0067f96e28022",
+  "branch": "corpus-review-reverse",
+  "manifest": "review/reverse/MANIFEST.tsv",
+  "inventory": {
+    "file_count": 1076,
+    "bytes": 67130744,
+    "expected_file_count": 1076,
+    "expected_bytes": 67130744,
+    "matches_expected": true
+  },
+  "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
+  "forward_reference": {
+    "branch": "corpus-review",
+    "remote_commit": "e8022eb95a164d774b0cf69a1ebafebdaeb58f29",
+    "progress_file": "review/PROGRESS.md",
+    "confirmed_complete_count": 755,
+    "last_complete_ordinal": 755,
+    "last_complete_original_path": "live/2024-01-19.md",
+    "next_original_ordinal": 756,
+    "next_original_path": "live/2024-01-20.md"
+  },
+  "reverse": {
+    "complete_count": 0,
+    "next_original_ordinal": 1076,
+    "next_original_path": "live/2025-09-14.md",
+    "partial": null
+  },
+  "between_fronts": {
+    "uncovered_count": 320,
+    "date_gap_days": 604,
+    "same_original_directory": true
+  },
+  "state_counts": {
+    "complete_modified": 0,
+    "complete_no_change": 0,
+    "partial": 0,
+    "unreviewed": 1076,
+    "unread_or_uncertain": 0
+  },
+  "stop": {
+    "triggered": false,
+    "reason": null
+  },
+  "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected."
+}
