@@ -44,464 +44,12 @@
     "progress_commit": "bb5d82c7dfd3a44be3e1a3860e51e9a95a7dc588"
   },
   "reverse": {
-    "complete_count": 30,
-    "last_complete_original_ordinal": 1047,
-    "last_complete_original_path": "live/2025-07-19.md",
-    "next_original_ordinal": 1046,
-    "next_original_path": "live/2025-07-18.md",
-    "partial": {
-      "ordinal": 1046,
-      "original_path": "live/2025-07-18.md",
-      "current_path": "live/2025-07-18.md",
-      "baseline_blob": "c18ac6cfe322c1ea5a684b8f5c4bf01e5076147a",
-      "pre_edit_bytes": 154057,
-      "pre_edit_physical_lines": 1843,
-      "status": "partial",
-      "coverage": {
-        "first_line": 1,
-        "last_line": 1494,
-        "blank_lines": 747,
-        "read_windows": [
-          "L1-L50",
-          "L51-L100",
-          "L101-L120",
-          "L121-L122",
-          "L123 C1-C1000",
-          "L123 C1001-C1247",
-          "L124-L160",
-          "L161-L200",
-          "L201-L240",
-          "L241-L278",
-          "L279 C1-C1000",
-          "L279 C1001-C1170",
-          "L280-L306",
-          "L307 C1-C1000",
-          "L307 C1001-C2000",
-          "L307 C2001-C2110",
-          "L308-L350",
-          "L351-L362",
-          "L363-L400",
-          "L401-L434",
-          "L435-L442",
-          "L441-L466",
-          "L467-L486",
-          "L487-L510",
-          "L511-L554",
-          "L555-L598",
-          "L599-L628",
-          "L629-L650",
-          "L651-L662",
-          "L663-L690",
-          "L691-L720",
-          "L721-L760",
-          "L761-L790",
-          "L791-L815",
-          "L816-L850",
-          "L851-L890",
-          "L891-L934",
-          "L935-L980",
-          "L981-L1025",
-          "L1026-L1065",
-          "L1066-L1100",
-          "L1101-L1140",
-          "L1141-L1190",
-          "L1191 C1-C700",
-          "L1191 C701-C1400",
-          "L1191 C1401-C1935",
-          "L1192-L1225",
-          "L1226-L1260",
-          "L1261-L1300",
-          "L1301-L1358",
-          "L1359-L1390",
-          "L1391-L1425",
-          "L1426-L1460",
-          "L1461-L1472",
-          "L1473-L1494"
-        ],
-        "long_line_windows": [
-          {
-            "line": 27,
-            "length_codepoints": 224,
-            "ranges": [
-              "C1-C224"
-            ]
-          },
-          {
-            "line": 31,
-            "length_codepoints": 264,
-            "ranges": [
-              "C1-C264"
-            ]
-          },
-          {
-            "line": 35,
-            "length_codepoints": 418,
-            "ranges": [
-              "C1-C418"
-            ]
-          },
-          {
-            "line": 43,
-            "length_codepoints": 234,
-            "ranges": [
-              "C1-C234"
-            ]
-          },
-          {
-            "line": 83,
-            "length_codepoints": 222,
-            "ranges": [
-              "C1-C222"
-            ]
-          },
-          {
-            "line": 95,
-            "length_codepoints": 448,
-            "ranges": [
-              "C1-C448"
-            ]
-          },
-          {
-            "line": 107,
-            "length_codepoints": 424,
-            "ranges": [
-              "C1-C424"
-            ]
-          },
-          {
-            "line": 111,
-            "length_codepoints": 183,
-            "ranges": [
-              "C1-C183"
-            ]
-          },
-          {
-            "line": 123,
-            "length_codepoints": 1247,
-            "ranges": [
-              "C1-C1000",
-              "C1001-C1247"
-            ]
-          },
-          {
-            "line": 155,
-            "length_codepoints": 312,
-            "ranges": [
-              "C1-C312"
-            ]
-          },
-          {
-            "line": 161,
-            "length_codepoints": 530,
-            "ranges": [
-              "C1-C530"
-            ]
-          },
-          {
-            "line": 179,
-            "length_codepoints": 445,
-            "ranges": [
-              "C1-C445"
-            ]
-          },
-          {
-            "line": 279,
-            "length_codepoints": 1170,
-            "ranges": [
-              "C1-C1000",
-              "C1001-C1170"
-            ]
-          },
-          {
-            "line": 283,
-            "length_codepoints": 185,
-            "ranges": [
-              "C1-C185"
-            ]
-          },
-          {
-            "line": 285,
-            "length_codepoints": 232,
-            "ranges": [
-              "C1-C232"
-            ]
-          },
-          {
-            "line": 287,
-            "length_codepoints": 299,
-            "ranges": [
-              "C1-C299"
-            ]
-          },
-          {
-            "line": 291,
-            "length_codepoints": 308,
-            "ranges": [
-              "C1-C308"
-            ]
-          },
-          {
-            "line": 303,
-            "length_codepoints": 302,
-            "ranges": [
-              "C1-C302"
-            ]
-          },
-          {
-            "line": 307,
-            "length_codepoints": 2110,
-            "ranges": [
-              "C1-C1000",
-              "C1001-C2000",
-              "C2001-C2110"
-            ]
-          },
-          {
-            "line": 363,
-            "length_codepoints": 282,
-            "ranges": [
-              "C1-C282"
-            ]
-          },
-          {
-            "line": 375,
-            "length_codepoints": 336,
-            "ranges": [
-              "C1-C336"
-            ]
-          },
-          {
-            "line": 417,
-            "length_codepoints": 195,
-            "ranges": [
-              "C1-C195"
-            ]
-          },
-          {
-            "line": 435,
-            "length_codepoints": 803,
-            "ranges": [
-              "C1-C803"
-            ]
-          },
-          {
-            "line": 437,
-            "length_codepoints": 296,
-            "ranges": [
-              "C1-C296"
-            ]
-          },
-          {
-            "line": 443,
-            "length_codepoints": 563,
-            "ranges": [
-              "C1-C563"
-            ]
-          },
-          {
-            "line": 467,
-            "length_codepoints": 206,
-            "ranges": [
-              "C1-C206"
-            ]
-          },
-          {
-            "line": 487,
-            "length_codepoints": 538,
-            "ranges": [
-              "C1-C538"
-            ]
-          },
-          {
-            "line": 555,
-            "length_codepoints": 210,
-            "ranges": [
-              "C1-C210"
-            ]
-          },
-          {
-            "line": 567,
-            "length_codepoints": 298,
-            "ranges": [
-              "C1-C298"
-            ]
-          },
-          {
-            "line": 599,
-            "length_codepoints": 287,
-            "ranges": [
-              "C1-C287"
-            ]
-          },
-          {
-            "line": 629,
-            "length_codepoints": 181,
-            "ranges": [
-              "C1-C181"
-            ]
-          },
-          {
-            "line": 651,
-            "length_codepoints": 257,
-            "ranges": [
-              "C1-C257"
-            ]
-          },
-          {
-            "line": 655,
-            "length_codepoints": 406,
-            "ranges": [
-              "C1-C406"
-            ]
-          },
-          {
-            "line": 663,
-            "length_codepoints": 602,
-            "ranges": [
-              "C1-C602"
-            ]
-          },
-          {
-            "line": 791,
-            "length_codepoints": 255,
-            "ranges": [
-              "C1-C255"
-            ]
-          },
-          {
-            "line": 935,
-            "length_codepoints": 222,
-            "ranges": [
-              "C1-C222"
-            ]
-          },
-          {
-            "line": 1007,
-            "length_codepoints": 294,
-            "ranges": [
-              "C1-C294"
-            ]
-          },
-          {
-            "line": 1087,
-            "length_codepoints": 321,
-            "ranges": [
-              "C1-C321"
-            ]
-          },
-          {
-            "line": 1091,
-            "length_codepoints": 261,
-            "ranges": [
-              "C1-C261"
-            ]
-          },
-          {
-            "line": 1139,
-            "length_codepoints": 183,
-            "ranges": [
-              "C1-C183"
-            ]
-          },
-          {
-            "line": 1141,
-            "length_codepoints": 203,
-            "ranges": [
-              "C1-C203"
-            ]
-          },
-          {
-            "line": 1191,
-            "length_codepoints": 1935,
-            "ranges": [
-              "C1-C700",
-              "C701-C1400",
-              "C1401-C1935"
-            ]
-          },
-          {
-            "line": 1261,
-            "length_codepoints": 317,
-            "ranges": [
-              "C1-C317"
-            ]
-          },
-          {
-            "line": 1359,
-            "length_codepoints": 221,
-            "ranges": [
-              "C1-C221"
-            ]
-          },
-          {
-            "line": 1423,
-            "length_codepoints": 243,
-            "ranges": [
-              "C1-C243"
-            ]
-          },
-          {
-            "line": 1445,
-            "length_codepoints": 228,
-            "ranges": [
-              "C1-C228"
-            ]
-          },
-          {
-            "line": 1461,
-            "length_codepoints": 201,
-            "ranges": [
-              "C1-C201"
-            ]
-          },
-          {
-            "line": 1463,
-            "length_codepoints": 230,
-            "ranges": [
-              "C1-C230"
-            ]
-          },
-          {
-            "line": 1473,
-            "length_codepoints": 768,
-            "ranges": [
-              "C1-C768"
-            ]
-          },
-          {
-            "line": 1475,
-            "length_codepoints": 564,
-            "ranges": [
-              "C1-C564"
-            ]
-          },
-          {
-            "line": 1483,
-            "length_codepoints": 517,
-            "ranges": [
-              "C1-C517"
-            ]
-          }
-        ],
-        "unread_ranges": [
-          "L1495-L1843"
-        ]
-      },
-      "repeat_scan": {
-        "threshold_consecutive_identical_characters": 20,
-        "findings": 1,
-        "details": [
-          {
-            "line": 581,
-            "chars": "C5-C36",
-            "pattern": "诶",
-            "count": 32,
-            "retained": true,
-            "note": "接通时连续口语填充，尚无证据证明机械输出。"
-          }
-        ]
-      }
-    },
+    "complete_count": 31,
+    "last_complete_original_ordinal": 1046,
+    "last_complete_original_path": "live/2025-07-18.md",
+    "next_original_ordinal": 1045,
+    "next_original_path": "live/2025-07-17-INC.md",
+    "partial": null,
     "reviewed_files": [
       {
         "ordinal": 1076,
@@ -12037,20 +11585,888 @@
           "record": "review/reverse/1047-live-2025-07-19.md"
         },
         "record": "review/reverse/1047-live-2025-07-19.md"
+      },
+      {
+        "ordinal": 1046,
+        "original_path": "live/2025-07-18.md",
+        "current_path": "live/2025-07-18.md",
+        "baseline_blob": "c18ac6cfe322c1ea5a684b8f5c4bf01e5076147a",
+        "pre_edit_bytes": 154057,
+        "pre_edit_physical_lines": 1843,
+        "post_edit_bytes": 154248,
+        "post_edit_physical_lines": 1869,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1843,
+          "blank_lines": 921,
+          "read_windows": [
+            "L1-L50",
+            "L51-L100",
+            "L101-L120",
+            "L121-L122",
+            "L123 C1-C1000",
+            "L123 C1001-C1247",
+            "L124-L160",
+            "L161-L200",
+            "L201-L240",
+            "L241-L278",
+            "L279 C1-C1000",
+            "L279 C1001-C1170",
+            "L280-L306",
+            "L307 C1-C1000",
+            "L307 C1001-C2000",
+            "L307 C2001-C2110",
+            "L308-L350",
+            "L351-L362",
+            "L363-L400",
+            "L401-L434",
+            "L435-L442",
+            "L441-L466",
+            "L467-L486",
+            "L487-L510",
+            "L511-L554",
+            "L555-L598",
+            "L599-L628",
+            "L629-L650",
+            "L651-L662",
+            "L663-L690",
+            "L691-L720",
+            "L721-L760",
+            "L761-L790",
+            "L791-L815",
+            "L816-L850",
+            "L851-L890",
+            "L891-L934",
+            "L935-L980",
+            "L981-L1025",
+            "L1026-L1065",
+            "L1066-L1100",
+            "L1101-L1140",
+            "L1141-L1190",
+            "L1191 C1-C700",
+            "L1191 C701-C1400",
+            "L1191 C1401-C1935",
+            "L1192-L1225",
+            "L1226-L1260",
+            "L1261-L1300",
+            "L1301-L1358",
+            "L1359-L1390",
+            "L1391-L1425",
+            "L1426-L1460",
+            "L1461-L1472",
+            "L1473-L1494",
+            "L1495-L1510",
+            "L1511-L1534",
+            "L1535-L1550",
+            "L1551-L1590",
+            "L1591-L1630",
+            "L1631-L1660",
+            "L1661-L1700",
+            "L1701-L1740",
+            "L1741-L1780",
+            "L1781-L1810",
+            "L1811-L1843"
+          ],
+          "long_line_windows": [
+            {
+              "line": 27,
+              "length_codepoints": 224,
+              "ranges": [
+                "C1-C224"
+              ]
+            },
+            {
+              "line": 31,
+              "length_codepoints": 264,
+              "ranges": [
+                "C1-C264"
+              ]
+            },
+            {
+              "line": 35,
+              "length_codepoints": 418,
+              "ranges": [
+                "C1-C418"
+              ]
+            },
+            {
+              "line": 43,
+              "length_codepoints": 234,
+              "ranges": [
+                "C1-C234"
+              ]
+            },
+            {
+              "line": 83,
+              "length_codepoints": 222,
+              "ranges": [
+                "C1-C222"
+              ]
+            },
+            {
+              "line": 95,
+              "length_codepoints": 448,
+              "ranges": [
+                "C1-C448"
+              ]
+            },
+            {
+              "line": 107,
+              "length_codepoints": 424,
+              "ranges": [
+                "C1-C424"
+              ]
+            },
+            {
+              "line": 111,
+              "length_codepoints": 183,
+              "ranges": [
+                "C1-C183"
+              ]
+            },
+            {
+              "line": 123,
+              "length_codepoints": 1247,
+              "ranges": [
+                "C1-C1000",
+                "C1001-C1247"
+              ]
+            },
+            {
+              "line": 155,
+              "length_codepoints": 312,
+              "ranges": [
+                "C1-C312"
+              ]
+            },
+            {
+              "line": 161,
+              "length_codepoints": 530,
+              "ranges": [
+                "C1-C530"
+              ]
+            },
+            {
+              "line": 179,
+              "length_codepoints": 445,
+              "ranges": [
+                "C1-C445"
+              ]
+            },
+            {
+              "line": 279,
+              "length_codepoints": 1170,
+              "ranges": [
+                "C1-C1000",
+                "C1001-C1170"
+              ]
+            },
+            {
+              "line": 283,
+              "length_codepoints": 185,
+              "ranges": [
+                "C1-C185"
+              ]
+            },
+            {
+              "line": 285,
+              "length_codepoints": 232,
+              "ranges": [
+                "C1-C232"
+              ]
+            },
+            {
+              "line": 287,
+              "length_codepoints": 299,
+              "ranges": [
+                "C1-C299"
+              ]
+            },
+            {
+              "line": 291,
+              "length_codepoints": 308,
+              "ranges": [
+                "C1-C308"
+              ]
+            },
+            {
+              "line": 303,
+              "length_codepoints": 302,
+              "ranges": [
+                "C1-C302"
+              ]
+            },
+            {
+              "line": 307,
+              "length_codepoints": 2110,
+              "ranges": [
+                "C1-C1000",
+                "C1001-C2000",
+                "C2001-C2110"
+              ]
+            },
+            {
+              "line": 363,
+              "length_codepoints": 282,
+              "ranges": [
+                "C1-C282"
+              ]
+            },
+            {
+              "line": 375,
+              "length_codepoints": 336,
+              "ranges": [
+                "C1-C336"
+              ]
+            },
+            {
+              "line": 417,
+              "length_codepoints": 195,
+              "ranges": [
+                "C1-C195"
+              ]
+            },
+            {
+              "line": 435,
+              "length_codepoints": 803,
+              "ranges": [
+                "C1-C803"
+              ]
+            },
+            {
+              "line": 437,
+              "length_codepoints": 296,
+              "ranges": [
+                "C1-C296"
+              ]
+            },
+            {
+              "line": 443,
+              "length_codepoints": 563,
+              "ranges": [
+                "C1-C563"
+              ]
+            },
+            {
+              "line": 467,
+              "length_codepoints": 206,
+              "ranges": [
+                "C1-C206"
+              ]
+            },
+            {
+              "line": 487,
+              "length_codepoints": 538,
+              "ranges": [
+                "C1-C538"
+              ]
+            },
+            {
+              "line": 555,
+              "length_codepoints": 210,
+              "ranges": [
+                "C1-C210"
+              ]
+            },
+            {
+              "line": 567,
+              "length_codepoints": 298,
+              "ranges": [
+                "C1-C298"
+              ]
+            },
+            {
+              "line": 599,
+              "length_codepoints": 287,
+              "ranges": [
+                "C1-C287"
+              ]
+            },
+            {
+              "line": 629,
+              "length_codepoints": 181,
+              "ranges": [
+                "C1-C181"
+              ]
+            },
+            {
+              "line": 651,
+              "length_codepoints": 257,
+              "ranges": [
+                "C1-C257"
+              ]
+            },
+            {
+              "line": 655,
+              "length_codepoints": 406,
+              "ranges": [
+                "C1-C406"
+              ]
+            },
+            {
+              "line": 663,
+              "length_codepoints": 602,
+              "ranges": [
+                "C1-C602"
+              ]
+            },
+            {
+              "line": 791,
+              "length_codepoints": 255,
+              "ranges": [
+                "C1-C255"
+              ]
+            },
+            {
+              "line": 935,
+              "length_codepoints": 222,
+              "ranges": [
+                "C1-C222"
+              ]
+            },
+            {
+              "line": 1007,
+              "length_codepoints": 294,
+              "ranges": [
+                "C1-C294"
+              ]
+            },
+            {
+              "line": 1087,
+              "length_codepoints": 321,
+              "ranges": [
+                "C1-C321"
+              ]
+            },
+            {
+              "line": 1091,
+              "length_codepoints": 261,
+              "ranges": [
+                "C1-C261"
+              ]
+            },
+            {
+              "line": 1139,
+              "length_codepoints": 183,
+              "ranges": [
+                "C1-C183"
+              ]
+            },
+            {
+              "line": 1141,
+              "length_codepoints": 203,
+              "ranges": [
+                "C1-C203"
+              ]
+            },
+            {
+              "line": 1191,
+              "length_codepoints": 1935,
+              "ranges": [
+                "C1-C700",
+                "C701-C1400",
+                "C1401-C1935"
+              ]
+            },
+            {
+              "line": 1261,
+              "length_codepoints": 317,
+              "ranges": [
+                "C1-C317"
+              ]
+            },
+            {
+              "line": 1359,
+              "length_codepoints": 221,
+              "ranges": [
+                "C1-C221"
+              ]
+            },
+            {
+              "line": 1423,
+              "length_codepoints": 243,
+              "ranges": [
+                "C1-C243"
+              ]
+            },
+            {
+              "line": 1445,
+              "length_codepoints": 228,
+              "ranges": [
+                "C1-C228"
+              ]
+            },
+            {
+              "line": 1461,
+              "length_codepoints": 201,
+              "ranges": [
+                "C1-C201"
+              ]
+            },
+            {
+              "line": 1463,
+              "length_codepoints": 230,
+              "ranges": [
+                "C1-C230"
+              ]
+            },
+            {
+              "line": 1473,
+              "length_codepoints": 768,
+              "ranges": [
+                "C1-C768"
+              ]
+            },
+            {
+              "line": 1475,
+              "length_codepoints": 564,
+              "ranges": [
+                "C1-C564"
+              ]
+            },
+            {
+              "line": 1483,
+              "length_codepoints": 517,
+              "ranges": [
+                "C1-C517"
+              ]
+            },
+            {
+              "line": 1495,
+              "length_codepoints": 435,
+              "ranges": [
+                "C1-C435"
+              ]
+            },
+            {
+              "line": 1511,
+              "length_codepoints": 395,
+              "ranges": [
+                "C1-C395"
+              ]
+            },
+            {
+              "line": 1515,
+              "length_codepoints": 225,
+              "ranges": [
+                "C1-C225"
+              ]
+            },
+            {
+              "line": 1519,
+              "length_codepoints": 589,
+              "ranges": [
+                "C1-C589"
+              ]
+            },
+            {
+              "line": 1843,
+              "length_codepoints": 213,
+              "ranges": [
+                "C1-C213"
+              ]
+            }
+          ],
+          "unread_ranges": []
+        },
+        "text_corrections": {
+          "groups": 22,
+          "occurrences": 28,
+          "details": [
+            {
+              "line": 279,
+              "before": "输而不是赌",
+              "after": "疏而不是堵",
+              "occurrences": 1,
+              "reason": "孩子教育语境中“疏而不是堵”与前后文明确相合。"
+            },
+            {
+              "line": 307,
+              "before": "一顿纸子",
+              "after": "一顿指责",
+              "occurrences": 1,
+              "reason": "谈孩子点菜后不应受到批评；与“不要这样讲”相接。"
+            },
+            {
+              "line": 359,
+              "before": "不用快想了",
+              "after": "不用幻想了",
+              "occurrences": 1,
+              "reason": "主播前句刚说“你不用幻想了”，此处重复。"
+            },
+            {
+              "line": 1059,
+              "before": "保录到这大吗",
+              "after": "保录到浙大吗",
+              "occurrences": 1,
+              "reason": "上下文明确谈浙江大学及其简称。"
+            },
+            {
+              "line": 1191,
+              "before": "少语",
+              "after": "少羽",
+              "occurrences": 1,
+              "reason": "同一文件L567已明确反复说“少羽”，此处是同一梗。"
+            },
+            {
+              "line": 1237,
+              "before": "不是有钱，我不想读",
+              "after": "不是没钱，我不想读",
+              "occurrences": 1,
+              "reason": "前句问家里是否没钱供读，回答意为并非没钱、本人不想读。"
+            },
+            {
+              "line": 1261,
+              "before": "有一些舞蹈成分",
+              "after": "有一些误导成分",
+              "occurrences": 1,
+              "reason": "同一来电者后文直接以“误导”概括其指控，语义相合。"
+            },
+            {
+              "line": 1383,
+              "before": "二眼科",
+              "after": "爱尔眼科",
+              "occurrences": 1,
+              "reason": "相邻L1385来电者明确复述为“爱尔眼科”。"
+            },
+            {
+              "line": 1393,
+              "before": "5.0的眼镜",
+              "after": "5.0的眼睛",
+              "occurrences": 1,
+              "reason": "5.0为视力数值，且本句说不戴眼镜。"
+            },
+            {
+              "line": 1423,
+              "before": "二眼科",
+              "after": "爱尔眼科",
+              "occurrences": 2,
+              "reason": "同一眼科检查叙述，L1385的相邻复述确定专名。"
+            },
+            {
+              "line": 1423,
+              "before": "公鸡不公鸡，不公鸡",
+              "after": "攻击不攻击，不攻击",
+              "occurrences": 3,
+              "reason": "前文围绕“人身攻击”争论；此处并非讨论公鸡。"
+            },
+            {
+              "line": 1451,
+              "before": "单笔数据",
+              "after": "单比数据",
+              "occurrences": 1,
+              "reason": "评论正在比较苹果与安卓的数据指标。"
+            },
+            {
+              "line": 1495,
+              "before": "绿莲",
+              "after": "绿联",
+              "occurrences": 3,
+              "reason": "充电宝品牌语境，指UGREEN“绿联”。"
+            },
+            {
+              "line": 1519,
+              "before": "高效私有化",
+              "after": "高校私有化",
+              "occurrences": 1,
+              "reason": "全段讨论公立/私立大学。"
+            },
+            {
+              "line": 1519,
+              "before": "高效是不是要按照服务业看待",
+              "after": "高校是不是要按照服务业看待",
+              "occurrences": 1,
+              "reason": "同段大学服务业讨论。"
+            },
+            {
+              "line": 1519,
+              "before": "工艺大学",
+              "after": "公立大学",
+              "occurrences": 1,
+              "reason": "同句刚说“公立大学”，随后继续与私立大学对比。"
+            },
+            {
+              "line": 1581,
+              "before": "那肯定比我家近好",
+              "after": "那肯定比我家境好",
+              "occurrences": 1,
+              "reason": "回答女友家是否有钱，“家境好”与问题相应。"
+            },
+            {
+              "line": 1681,
+              "before": "明年要进家长",
+              "after": "明年要见家长",
+              "occurrences": 1,
+              "reason": "情侣计划见父母的常用说法。"
+            },
+            {
+              "line": 1747,
+              "before": "揽胜家常",
+              "after": "揽胜加长",
+              "occurrences": 1,
+              "reason": "同一文件L1745已明确说“揽胜加长版”。"
+            },
+            {
+              "line": 1749,
+              "before": "揽胜家常",
+              "after": "揽胜加长",
+              "occurrences": 1,
+              "reason": "承接L1747车型。"
+            },
+            {
+              "line": 1763,
+              "before": "揽胜家常",
+              "after": "揽胜加长",
+              "occurrences": 1,
+              "reason": "同一建议中的车型，前后文明确。"
+            },
+            {
+              "line": 1765,
+              "before": "揽胜家常",
+              "after": "揽胜加长",
+              "occurrences": 2,
+              "reason": "来电者复述前述车型，L1719及相邻语境明确。"
+            }
+          ]
+        },
+        "speaker_label_changes": {
+          "whole_line": 12,
+          "whole_line_original_positions": [
+            489,
+            569,
+            693,
+            793,
+            1253,
+            1473,
+            1477,
+            1497,
+            1513,
+            1517,
+            1521,
+            1649
+          ],
+          "mixed_lines_split": 3,
+          "mixed_original_positions": [
+            665,
+            1057,
+            1445
+          ],
+          "new_turn_labels": 13,
+          "initial_label_changes_in_split_lines": 1
+        },
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 1,
+          "retained_findings": 1,
+          "details": [
+            {
+              "line": 581,
+              "chars": "C5-C36",
+              "pattern": "诶",
+              "count": 32,
+              "retained": true,
+              "reason": "连麦接通时的口语填充，不能证明是机械输出。"
+            }
+          ]
+        },
+        "unresolved_candidates": [
+          {
+            "line": 13,
+            "quote": "我看连谁啊……哈喽……你上班？你想讲什么？",
+            "candidate": "可能混有主播叫号与来电者问候",
+            "reason": "行内边界及相邻语气不能唯一确定。",
+            "confidence": "medium-low"
+          },
+          {
+            "line": 43,
+            "quote": "咱们都聊时代科嘛，闹时代科",
+            "candidate": "可能为专名或语音识别错误",
+            "reason": "无法唯一还原原词。",
+            "confidence": "low"
+          },
+          {
+            "line": 89,
+            "quote": "你为什么不喜欢粗粮？我是挺喜欢粗粮的",
+            "candidate": "可能有话轮/标签交界",
+            "reason": "相邻对话不足以证明贴反。",
+            "confidence": "medium"
+          },
+          {
+            "line": 123,
+            "quote": "我先给你卖……我先对IC你卖有回忆",
+            "candidate": "连麦控制和SC内容混淆",
+            "reason": "原话不唯一。",
+            "confidence": "low"
+          },
+          {
+            "line": 147,
+            "quote": "相机它不就差一点的学校；保录取的是哪个学校",
+            "candidate": "专业/学校措辞可能失真",
+            "reason": "无法从上下文确定确切词。",
+            "confidence": "medium"
+          },
+          {
+            "line": 155,
+            "quote": "北上广深的帮我抠拨字",
+            "candidate": "可能是另一词组",
+            "reason": "语义和语音均无法唯一确定。",
+            "confidence": "low"
+          },
+          {
+            "line": 283,
+            "quote": "打骂；痞子盲流",
+            "candidate": "可能有识别错误",
+            "reason": "具体修正不唯一。",
+            "confidence": "medium"
+          },
+          {
+            "line": 303,
+            "quote": "他不需要鱼了",
+            "candidate": "可能为“娱乐”等词",
+            "reason": "无法确定原词。",
+            "confidence": "low"
+          },
+          {
+            "line": 577,
+            "quote": "直接挂啊。小牛说话",
+            "candidate": "可能是主播控场或来电者插话",
+            "reason": "话轮边界不足以确定。",
+            "confidence": "medium"
+          },
+          {
+            "line": 581,
+            "quote": "诶连续32次",
+            "candidate": "疑似重复输出",
+            "reason": "接通时口语填充/卡顿的可能性较高，保留。",
+            "confidence": "low"
+          },
+          {
+            "line": 625,
+            "quote": "下一个好，不急，传统文化儒家美德讲",
+            "candidate": "可能有主播叫号与来电者话语混合",
+            "reason": "无法确定断点。",
+            "confidence": "low"
+          },
+          {
+            "line": 629,
+            "quote": "你说我这是把我家养一只狗一只猫别吵了……没吵完在他",
+            "candidate": "宠物问题中的语音识别错误",
+            "reason": "上下文不足以恢复确切措辞。",
+            "confidence": "low"
+          },
+          {
+            "line": 651,
+            "quote": "卖下人说把狗卖了不行",
+            "candidate": "可能在读观众评论",
+            "reason": "“卖下人”无法唯一辨认。",
+            "confidence": "medium-low"
+          },
+          {
+            "line": 655,
+            "quote": "你住个三十两天",
+            "candidate": "可能为“三天两天”等",
+            "reason": "没有唯一修正。",
+            "confidence": "medium-low"
+          },
+          {
+            "line": 813,
+            "quote": "下一个主播请讲……说吧",
+            "candidate": "多名说话人快速交替",
+            "reason": "精确边界和归属不明。",
+            "confidence": "medium"
+          },
+          {
+            "line": 1159,
+            "quote": "葛家背单词就放瞌睡",
+            "candidate": "可能为“搁家……”等",
+            "reason": "未找到唯一且可证明的修正。",
+            "confidence": "medium-low"
+          },
+          {
+            "line": 1213,
+            "quote": "布里斯科",
+            "candidate": "可能为布里斯托",
+            "reason": "英本及QS排名语境支持，但专名听辨未能完全确认。",
+            "confidence": "medium-high"
+          },
+          {
+            "line": 1223,
+            "quote": "那就是水专业呗，这个专业不水",
+            "candidate": "可能存在反问或漏词",
+            "reason": "按原话保留，不作润色。",
+            "confidence": "medium-low"
+          },
+          {
+            "line": 1387,
+            "quote": "您填过眼镜",
+            "candidate": "可能为“配过/戴过眼镜”",
+            "reason": "不能唯一确认。",
+            "confidence": "low"
+          },
+          {
+            "line": 1447,
+            "quote": "别碾牙了",
+            "candidate": "与前后“黏牙”说法相关",
+            "reason": "原词不确定，保留。",
+            "confidence": "low"
+          },
+          {
+            "line": 1481,
+            "quote": "说讲啊，直接表达观点……AI能够减少95%的门诊量",
+            "candidate": "可能混有主播引导语与来电者观点",
+            "reason": "无法准确确认行内切分边界，未拆。",
+            "confidence": "medium"
+          },
+          {
+            "line": 1511,
+            "quote": "卖下典型学生思维；汽车保足",
+            "candidate": "可能为主播对麦上/品牌的用语",
+            "reason": "具体原词不能唯一还原。",
+            "confidence": "low"
+          },
+          {
+            "line": 1519,
+            "quote": "大学又不是装了宿舍的",
+            "candidate": "可能存在识别错误",
+            "reason": "“装了”在上下文中仍可能是原话，保留。",
+            "confidence": "low"
+          },
+          {
+            "line": 1673,
+            "quote": "就一定关肚子了",
+            "candidate": "可能为“光肚子”等",
+            "reason": "没有清楚的改法。",
+            "confidence": "low"
+          },
+          {
+            "line": 1771,
+            "quote": "最揽胜的话",
+            "candidate": "可能为“买揽胜的话”等",
+            "reason": "不能唯一判断。",
+            "confidence": "low"
+          },
+          {
+            "line": 1781,
+            "quote": "公条论",
+            "candidate": "术语/口误不明",
+            "reason": "没有足够上下文。",
+            "confidence": "low"
+          }
+        ],
+        "rename": null,
+        "inc_marker_change": false,
+        "repeat_deletion": null,
+        "record": "review/reverse/1046-live-2025-07-18.md"
       }
     ],
-    "next_position": {
-      "ordinal": 1046,
-      "original_path": "live/2025-07-18.md",
-      "line": 308,
-      "character": 1
-    }
+    "next_position": "#1045 L1 C1"
   },
   "between_fronts": {
-    "uncovered_count": 264,
+    "uncovered_count": 263,
     "uncovered_full_files_count": 262,
     "same_original_directory": true,
-    "date_gap_days": 482,
+    "date_gap_days": 481,
     "forward_front": {
       "ordinal": 783,
       "original_path": "live/2024-03-23.md",
@@ -12064,26 +12480,26 @@
       "coverage_record_blob_sha": "58f98757a7c58bfde201b6b2753ecb9575e5467e"
     },
     "reverse_front": {
-      "ordinal": 1046,
-      "original_path": "live/2025-07-18.md",
-      "status": "partial",
-      "coverage": "L1-L1494",
-      "remaining_coverage": "L1495-L1843",
-      "last_complete_ordinal": 1047,
-      "last_complete_original_path": "live/2025-07-19.md",
-      "next_position": "#1046 L1495 C1"
+      "ordinal": 1045,
+      "original_path": "live/2025-07-17-INC.md",
+      "status": "unreviewed",
+      "coverage": "none",
+      "remaining_coverage": "L1-L2025",
+      "last_complete_ordinal": 1046,
+      "last_complete_original_path": "live/2025-07-18.md",
+      "next_position": "#1045 L1 C1"
     },
     "uncovered_original_ordinal_range": [
       783,
-      1046
+      1045
     ],
-    "completed_front_date_gap_days": 484,
-    "uncovered_note": "正序#783 live/2024-03-23.md已连续覆盖L1–L1560，余L1561–L2807；倒序#1047 live/2025-07-19.md已完整审校，#1046 live/2025-07-18.md已覆盖L1–L1494、余L1495–L1843。#784–#1045共262份完整文件未审，两端#783和#1046均部分审校，共264份仍有未覆盖工作。当前前沿日期差482天，均属live/，无已确认重叠；正序可能有未推送进度。"
+    "completed_front_date_gap_days": 483,
+    "uncovered_note": "正序#783 live/2024-03-23.md已连续覆盖L1–L1560，余L1561–L2807；倒序#1046 live/2025-07-18.md已完整审校，下一份#1045 live/2025-07-17-INC.md未开始。#784–#1045共262份文件尚未开始，连同正序部分审校的#783，共263份仍有未覆盖工作。当前前沿均属live/，日期相差481天，无已确认重叠。正序可能有未推送进度。"
   },
   "state_counts": {
-    "complete_modified": 30,
+    "complete_modified": 31,
     "complete_no_change": 0,
-    "partial": 1,
+    "partial": 0,
     "unreviewed": 1045,
     "unread_or_uncertain": 0
   },
@@ -12096,16 +12512,16 @@
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 30,
-    "pre_edit_bytes": 4778288,
-    "pre_edit_physical_lines": 51246
+    "files": 31,
+    "pre_edit_bytes": 4932345,
+    "pre_edit_physical_lines": 53089
   },
   "reverse_actual_coverage": {
-    "complete_files": 30,
-    "complete_physical_lines": 51246,
-    "partial_files": 1,
-    "partial_physical_lines": 1494,
-    "total_physical_lines": 52740,
-    "note": "倒序已完整覆盖至#1047；#1046 live/2025-07-18.md部分覆盖L1–L1494，下一处L1495 C1。"
+    "complete_files": 31,
+    "complete_physical_lines": 53089,
+    "partial_files": 0,
+    "partial_physical_lines": 0,
+    "total_physical_lines": 53089,
+    "note": "倒序已完整覆盖至#1046 live/2025-07-18.md；下一份#1045 live/2025-07-17-INC.md尚未审校。"
   }
 }
