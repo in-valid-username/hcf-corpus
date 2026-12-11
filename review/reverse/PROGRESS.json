@@ -13,21 +13,27 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "465069004012707318f9e4d9cf5aa70bf194125e",
+    "remote_commit": "9913b45d8497afc46e0ed1c0a322c6a17a9d7213",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/465069004012707318f9e4d9cf5aa70bf194125e/review/PROGRESS.md",
-    "progress_file_blob_sha": "609fdff3ccf9c4b63561c1be398d13edb1bc4593",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/9913b45d8497afc46e0ed1c0a322c6a17a9d7213/review/PROGRESS.md",
+    "progress_file_blob_sha": "9341b8c6149375039fc12b394456c7c1b9b34845",
     "confirmed_complete_count": 780,
     "last_complete_ordinal": 780,
     "last_complete_original_path": "live/2024-03-20.md",
     "next_original_ordinal": 781,
     "next_original_path": "live/2024-03-21.md",
-    "current_partial": null,
-    "coverage_record_commit": "1c5799bd5a9eae5dc2d4e264cd6a3c1524534a72",
-    "coverage_record_path": "review/2024-03-20.md",
-    "coverage_record_blob_sha": "545b3ddcfaba9da28c7783977a248b71d6cc239b",
-    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/1c5799bd5a9eae5dc2d4e264cd6a3c1524534a72/review/2024-03-20.md",
-    "note": "只读刷新远程HEAD、review/PROGRESS.md及第780份逐文件记录；进度摘要与逐文件记录确认#780原始L1–L2555连续完整覆盖（53个窗口）。远程记录只确认已推送进度，不能确认正序任务未推送的实时位置。"
+    "current_partial": {
+      "ordinal": 781,
+      "original_path": "live/2024-03-21.md",
+      "coverage": "L1-L400",
+      "next_position": "L401 C1",
+      "record_commit": "9913b45d8497afc46e0ed1c0a322c6a17a9d7213"
+    },
+    "coverage_record_commit": "9913b45d8497afc46e0ed1c0a322c6a17a9d7213",
+    "coverage_record_path": "review/2024-03-21.md",
+    "coverage_record_blob_sha": "1fdd7f3923e24d57f5abfccd1f370ecc7a2b05f7",
+    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/9913b45d8497afc46e0ed1c0a322c6a17a9d7213/review/2024-03-21.md",
+    "note": "只读刷新远程HEAD、review/PROGRESS.md及第781份阶段记录；远程进度确认#780完整、#781原始L1–L400已覆盖并从L401 C1续读。远程记录只确认已推送进度，不能确认正序任务未推送的实时位置。"
   },
   "reverse": {
     "complete_count": 27,
@@ -35,7 +41,27 @@
     "last_complete_original_path": "live/2025-07-22.md",
     "next_original_ordinal": 1049,
     "next_original_path": "live/2025-07-21-INC.md",
-    "partial": null,
+    "partial": {
+      "ordinal": 1049,
+      "original_path": "live/2025-07-21-INC.md",
+      "current_path": "live/2025-07-21-INC.md",
+      "baseline_blob": "38a880e1931bc06d63edbcd56b9865cf543a5046",
+      "pre_edit_bytes": 175178,
+      "pre_edit_physical_lines": 2429,
+      "status": "partial",
+      "coverage": {
+        "first_line": 1,
+        "last_line": 380,
+        "unread_ranges": [
+          "L381-L2429"
+        ]
+      },
+      "next_position": {
+        "line": 381,
+        "character": 1
+      },
+      "record": "review/reverse/1049-live-2025-07-21-INC.md"
+    },
     "reviewed_files": [
       {
         "ordinal": 1068,
@@ -10705,52 +10731,54 @@
     "next_position": {
       "ordinal": 1049,
       "original_path": "live/2025-07-21-INC.md",
-      "line": 1,
+      "line": 381,
       "character": 1
     }
   },
   "between_fronts": {
     "uncovered_count": 269,
-    "uncovered_full_files_count": 269,
+    "uncovered_full_files_count": 267,
     "same_original_directory": true,
-    "date_gap_days": 489,
+    "date_gap_days": 487,
     "forward_front": {
-      "ordinal": 780,
-      "original_path": "live/2024-03-20.md",
-      "status": "complete_modified",
-      "coverage": "L1-L2555",
-      "remaining_coverage": null,
+      "ordinal": 781,
+      "original_path": "live/2024-03-21.md",
+      "status": "partial",
+      "coverage": "L1-L400",
+      "remaining_coverage": "L401-L2679",
       "last_complete_ordinal": 780,
       "last_complete_original_path": "live/2024-03-20.md",
-      "next_position": "#781 L1 C1",
-      "coverage_record_commit": "1c5799bd5a9eae5dc2d4e264cd6a3c1524534a72"
+      "next_position": "#781 L401 C1",
+      "coverage_record_commit": "9913b45d8497afc46e0ed1c0a322c6a17a9d7213"
     },
     "reverse_front": {
-      "ordinal": 1050,
-      "original_path": "live/2025-07-22.md",
-      "status": "complete_modified",
-      "coverage": "L1-L1421",
-      "next_original_ordinal": 1049,
-      "next_original_path": "live/2025-07-21-INC.md"
+      "ordinal": 1049,
+      "original_path": "live/2025-07-21-INC.md",
+      "status": "partial",
+      "coverage": "L1-L380",
+      "remaining_coverage": "L381-L2429",
+      "last_complete_ordinal": 1050,
+      "last_complete_original_path": "live/2025-07-22.md",
+      "next_position": "#1049 L381 C1"
     },
     "uncovered_original_ordinal_range": [
       781,
       1049
     ],
-    "completed_front_date_gap_days": 489,
-    "uncovered_note": "正序#780与倒序#1050同属live目录，前沿日期相差489天；#781–#1049尚有269份完整文件未覆盖，未发现重叠审校。"
+    "completed_front_date_gap_days": 487,
+    "uncovered_note": "正序#781部分覆盖L1–L400，倒序#1049部分覆盖L1–L380；同属live目录且日期相差487天。#782–#1048之间有267份完整未读文件，另有两侧当前文件剩余正文未覆盖。"
   },
   "state_counts": {
     "complete_modified": 27,
     "complete_no_change": 0,
-    "partial": 0,
-    "unreviewed": 1049,
+    "partial": 1,
+    "unreviewed": 1048,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "465069004012707318f9e4d9cf5aa70bf194125e",
+    "checked_forward_commit": "9913b45d8497afc46e0ed1c0a322c6a17a9d7213",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
@@ -10763,9 +10791,9 @@
   "reverse_actual_coverage": {
     "complete_files": 27,
     "complete_physical_lines": 44891,
-    "partial_files": 0,
-    "partial_physical_lines": 0,
-    "total_physical_lines": 44891,
-    "note": "倒序连续完整覆盖至原始清单序号#1050、L1421；当前27份均完整。"
+    "partial_files": 1,
+    "partial_physical_lines": 380,
+    "total_physical_lines": 45271,
+    "note": "倒序已完整覆盖至#1050 L1421；#1049 live/2025-07-21-INC.md部分覆盖L1–L380，下一处L381 C1。"
   }
 }
