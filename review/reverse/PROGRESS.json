@@ -27,7 +27,7 @@
     "coverage_record_path": "review/2024-03-25.md",
     "coverage_record_blob_sha": "4786b4c4d39332eca39c47a09f1c0fcbd1c35771",
     "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/60daa6fb0f9dbdc1534e4f4488a5988a2a4c1da0/review/2024-03-25.md",
-    "note": "2026-12-11刷新远程corpus-review至913536afdb0f61e206fb7838e5dd76a5c7eceea4；review/PROGRESS.md仍确认#785 live/2024-03-25.md完整、下一份#786 live/2024-03-27.md L1 C1；未发现#786覆盖记录。正序可能仍有未推送进度。倒序#1044 live/2025-07-16.md现已覆盖L1-L630，前沿日期差478天，未覆盖文件仍为#786–#1043及#1044后续，不触发停止条件。",
+    "note": "2026-12-11再次刷新远程corpus-review，HEAD仍为913536afdb0f61e206fb7838e5dd76a5c7eceea4；review/PROGRESS.md仍确认#785 live/2024-03-25.md完整覆盖L1-L2209，下一份#786 live/2024-03-27.md从L1 C1开始；远程review树未发现#786逐文件记录。正序可能仍有未推送进度。倒序#1044现覆盖L1-L1130，前沿日期差478天；#786–#1043共258份完整文件和#1044后续尚未覆盖，停止条件未触发。",
     "remote_head": "913536afdb0f61e206fb7838e5dd76a5c7eceea4",
     "front_ordinal": 785,
     "front_path": "live/2024-03-25.md",
@@ -54,8 +54,8 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 630,
-        "blank_lines": 315,
+        "last_line": 1130,
+        "blank_lines": 565,
         "read_windows": [
           "L1-L80",
           "L81-L150",
@@ -67,7 +67,17 @@
           "L431-L480",
           "L481-L530",
           "L531-L580",
-          "L581-L630"
+          "L581-L630",
+          "L631-L680",
+          "L681-L730",
+          "L731-L780",
+          "L781-L830",
+          "L831-L880",
+          "L881-L930",
+          "L931-L980",
+          "L981-L1030",
+          "L1031-L1080",
+          "L1081-L1130"
         ],
         "long_line_windows": [
           {
@@ -198,13 +208,55 @@
             "ranges": [
               "C1-C293"
             ]
+          },
+          {
+            "line": 685,
+            "length_codepoints": 377,
+            "ranges": [
+              "C1-C377"
+            ]
+          },
+          {
+            "line": 699,
+            "length_codepoints": 299,
+            "ranges": [
+              "C1-C299"
+            ]
+          },
+          {
+            "line": 885,
+            "length_codepoints": 1008,
+            "ranges": [
+              "C1-C1008"
+            ]
+          },
+          {
+            "line": 987,
+            "length_codepoints": 236,
+            "ranges": [
+              "C1-C236"
+            ]
+          },
+          {
+            "line": 1013,
+            "length_codepoints": 912,
+            "ranges": [
+              "C1-C912"
+            ]
+          },
+          {
+            "line": 1061,
+            "length_codepoints": 507,
+            "ranges": [
+              "C1-C507"
+            ]
           }
         ],
         "unread_ranges": [
-          "L631-L1825"
+          "L1131-L1825"
         ]
       },
-      "next_position": "#1044 L631 C1"
+      "next_position": "#1044 L1131 C1"
     },
     "reviewed_files": [
       {
