@@ -41,7 +41,52 @@
     "last_complete_original_path": "live/2025-07-21-INC.md",
     "next_original_ordinal": 1048,
     "next_original_path": "live/2025-07-20.md",
-    "partial": null,
+    "partial": {
+      "ordinal": 1048,
+      "original_path": "live/2025-07-20.md",
+      "current_path": "live/2025-07-20.md",
+      "baseline_blob": "e5f9a7376c8aa1045a3c0d35470e01c8cc8a1a75",
+      "pre_edit_bytes": 164852,
+      "pre_edit_physical_lines": 1923,
+      "status": "partial",
+      "coverage": {
+        "first_line": 1,
+        "last_line": 130,
+        "blank_lines": 65,
+        "read_windows": [
+          "L1-L40",
+          "L41-L80",
+          "L81-L130"
+        ],
+        "long_line_windows": [
+          {
+            "line": 1,
+            "length_codepoints": 291,
+            "ranges": [
+              "C1-C291"
+            ]
+          }
+        ],
+        "unread_ranges": [
+          "L131-L1923"
+        ]
+      },
+      "next_position": {
+        "line": 131,
+        "character": 1
+      },
+      "text_corrections": {
+        "groups": 0,
+        "occurrences": 0
+      },
+      "speaker_label_changes": {
+        "whole_line": 0,
+        "mixed_lines_split": 0,
+        "new_turn_labels": 0,
+        "initial_label_changes_in_split_lines": 0
+      },
+      "record": "review/reverse/1048-live-2025-07-20.md"
+    },
     "reviewed_files": [
       {
         "ordinal": 1068,
@@ -11133,13 +11178,13 @@
     "next_position": {
       "ordinal": 1048,
       "original_path": "live/2025-07-20.md",
-      "line": 1,
+      "line": 131,
       "character": 1
     }
   },
   "between_fronts": {
     "uncovered_count": 267,
-    "uncovered_full_files_count": 266,
+    "uncovered_full_files_count": 265,
     "same_original_directory": true,
     "date_gap_days": 485,
     "forward_front": {
@@ -11147,7 +11192,7 @@
       "original_path": "live/2024-03-22.md",
       "status": "partial",
       "coverage": "L1-L2400",
-      "remaining_coverage": "L2401–end (physical line count not recorded)",
+      "remaining_coverage": "L2401–end (line count unknown)",
       "last_complete_ordinal": 781,
       "last_complete_original_path": "live/2024-03-21.md",
       "next_position": "#782 L2401 C1",
@@ -11156,24 +11201,25 @@
     "reverse_front": {
       "ordinal": 1048,
       "original_path": "live/2025-07-20.md",
-      "status": "unreviewed",
-      "coverage": "none",
-      "next_position": "#1048 L1 C1",
+      "status": "partial",
+      "coverage": "L1-L130",
+      "remaining_coverage": "L131-L1923",
       "last_complete_ordinal": 1049,
-      "last_complete_original_path": "live/2025-07-21-INC.md"
+      "last_complete_original_path": "live/2025-07-21-INC.md",
+      "next_position": "#1048 L131 C1"
     },
     "uncovered_original_ordinal_range": [
       782,
       1048
     ],
     "completed_front_date_gap_days": 487,
-    "uncovered_note": "正序#782 live/2024-03-22.md已确认覆盖L1–L2400，下一处L2401 C1；该文件总行数尚未在远程记录中确认。倒序已完成#1049，下一份#1048 live/2025-07-20.md尚未审校。#783–#1048共266份完整未审文件；另有正序#782剩余正文。正序当前文件2024-03-22与倒序下一文件2025-07-20同属live目录，日期差485天；已覆盖前沿#781与#1049日期差487天。无已确认重叠。"
+    "uncovered_note": "正序#782 live/2024-03-22.md已确认覆盖L1–L2400，余L2401至末行（原文件行数未确认）；倒序#1048 live/2025-07-20.md已覆盖L1–L130，余L131–L1923。#783–#1047共265份完整未审文件。两侧日期差485天，无已确认重叠。"
   },
   "state_counts": {
     "complete_modified": 28,
     "complete_no_change": 0,
-    "partial": 0,
-    "unreviewed": 1048,
+    "partial": 1,
+    "unreviewed": 1047,
     "unread_or_uncertain": 0
   },
   "stop": {
@@ -11192,9 +11238,9 @@
   "reverse_actual_coverage": {
     "complete_files": 28,
     "complete_physical_lines": 47320,
-    "partial_files": 0,
-    "partial_physical_lines": 0,
-    "total_physical_lines": 47320,
-    "note": "倒序已完整覆盖至#1049 live/2025-07-21-INC.md（L1–L2429），下一份#1048 live/2025-07-20.md从L1 C1开始；两个并行前沿尚未接近，自动停止条件未触发。"
+    "partial_files": 1,
+    "partial_physical_lines": 130,
+    "total_physical_lines": 47450,
+    "note": "倒序已完整覆盖至#1049；#1048 live/2025-07-20.md部分覆盖L1–L130，下一处L131 C1。"
   }
 }
