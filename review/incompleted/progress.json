@@ -15,8 +15,8 @@
       "review_record": "review/incompleted/2023-03-12.md",
       "mechanical_repeat_events": 3,
       "removed_repeat_characters": 2260,
-      "final_bytes": 84934,
-      "final_physical_lines": 2007,
+      "final_bytes": 84860,
+      "final_physical_lines": 2005,
       "second_pass_record": "review/incompleted/second-pass-changes.csv",
       "second_pass_status": "completed"
     },
@@ -68,7 +68,7 @@
       "removed_repeat_characters": 15870,
       "source_files_deleted_after_merge": 5,
       "high_confidence_text_corrections": 1,
-      "final_bytes": 26495,
+      "final_bytes": 26489,
       "final_physical_lines": 473,
       "second_pass_record": "review/incompleted/second-pass-changes.csv",
       "second_pass_status": "completed"
@@ -147,8 +147,8 @@
       "mechanical_repeat_events": 0,
       "removed_repeat_characters": 0,
       "source_files_deleted_after_merge": 0,
-      "final_bytes": 62257,
-      "final_physical_lines": 537,
+      "final_bytes": 61838,
+      "final_physical_lines": 529,
       "second_pass_record": "review/incompleted/second-pass-changes.csv",
       "second_pass_status": "completed"
     }
@@ -170,8 +170,8 @@
     "baseline_total_bytes": 423784,
     "baseline_physical_lines": 5994,
     "final_file_count": 8,
-    "final_total_bytes": 309310,
-    "final_physical_lines": 5936,
+    "final_total_bytes": 308811,
+    "final_physical_lines": 5926,
     "confirmed_mechanical_repeat_events": 10,
     "removed_repeat_characters": 37351,
     "other_residual_content_deleted": "Several isolated fragments; each deletion is documented with a reason.",
@@ -185,8 +185,11 @@
     "unconnected_source_blocks_merged": 25,
     "speaker_label_corrections": 0,
     "second_pass_changed_date_groups": 8,
-    "second_pass_low_information_physical_rows_removed_or_consolidated": 78,
-    "second_pass_removed_standalone_fragments": "See second-pass-changes.csv; exact whole-turn deletions are listed by baseline line."
+    "second_pass_low_information_physical_rows_removed_or_consolidated": 88,
+    "second_pass_removed_standalone_fragments": "See second-pass-changes.csv; exact whole-turn deletions are listed by baseline line.",
+    "ellipsis_cleanup_standalone_turns_deleted": 5,
+    "ellipsis_cleanup_incomplete_tails_trimmed": 8,
+    "ellipsis_cleanup_recoverable_turns_restored": 1
   },
   "final_summary": "review/incompleted/summary.md",
   "second_pass": {
@@ -195,5 +198,15 @@
     "trigger": "User feedback that the initial pass missed transcription errors and low-value fragments.",
     "review_record": "review/incompleted/second-pass-changes.csv",
     "method": "High-confidence context-based transcription corrections; removal of isolated fragments with no recoverable meaning; preservation of useful exchanges and uncertain names."
+  },
+  "ellipsis_cleanup": {
+    "status": "completed",
+    "completed_date": "2026-12-11",
+    "trigger": "User requested direct deletion of corpus with excessive ellipses.",
+    "review_record": "review/incompleted/ellipsis-cleanup-changes.csv",
+    "standalone_turns_deleted": 5,
+    "incomplete_tails_trimmed": 8,
+    "recoverable_turns_restored": 1,
+    "method": "Remove turns whose content is mostly ellipsis-marked fragments; trim abandoned ellipsis tails from otherwise useful turns; preserve readable exchanges."
   }
 }
