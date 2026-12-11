@@ -13,35 +13,62 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "e8022eb95a164d774b0cf69a1ebafebdaeb58f29",
+    "remote_commit": "6b917fa7e88817d85b77eda84e152f8b1a2aa581",
     "progress_file": "review/PROGRESS.md",
-    "confirmed_complete_count": 755,
-    "last_complete_ordinal": 755,
-    "last_complete_original_path": "live/2024-01-19.md",
-    "next_original_ordinal": 756,
-    "next_original_path": "live/2024-01-20.md"
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/6b917fa7e88817d85b77eda84e152f8b1a2aa581/review/PROGRESS.md",
+    "confirmed_complete_count": 756,
+    "last_complete_ordinal": 756,
+    "last_complete_original_path": "live/2024-01-20.md",
+    "next_original_ordinal": 757,
+    "next_original_path": "live/2024-01-21.md"
   },
   "reverse": {
-    "complete_count": 0,
-    "next_original_ordinal": 1076,
-    "next_original_path": "live/2025-09-14.md",
-    "partial": null
+    "complete_count": 1,
+    "last_complete_original_ordinal": 1076,
+    "last_complete_original_path": "live/2025-09-14.md",
+    "next_original_ordinal": 1075,
+    "next_original_path": "live/2025-09-12.md",
+    "partial": null,
+    "reviewed_files": [
+      {
+        "ordinal": 1076,
+        "original_path": "live/2025-09-14.md",
+        "current_path": "live/2025-09-14.md",
+        "pre_edit_bytes": 161967,
+        "pre_edit_physical_lines": 1379,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1379,
+          "unread_ranges": []
+        },
+        "record": "review/reverse/1076-live-2025-09-14.md"
+      }
+    ]
   },
   "between_fronts": {
-    "uncovered_count": 320,
-    "date_gap_days": 604,
+    "uncovered_count": 319,
+    "date_gap_days": 603,
     "same_original_directory": true
   },
   "state_counts": {
-    "complete_modified": 0,
+    "complete_modified": 1,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1076,
+    "unreviewed": 1075,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
-    "reason": null
+    "reason": null,
+    "checked_forward_commit": "6b917fa7e88817d85b77eda84e152f8b1a2aa581",
+    "date_condition_met": false,
+    "file_gap_condition_met": false
   },
-  "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected."
+  "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
+  "reverse_reviewed_totals": {
+    "files": 1,
+    "pre_edit_bytes": 161967,
+    "pre_edit_physical_lines": 1379
+  }
 }
