@@ -27,7 +27,7 @@
     "coverage_record_path": "review/2024-03-27.md",
     "coverage_record_blob_sha": "b56969b7e70f8b127249db056ad9b391a491f679",
     "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/85709c3a807e2c5f2570d6e597f1a7796718596b/review/2024-03-27.md",
-    "note": "2026-12-11复查时远程corpus-review已推进至627c0ba4df78624d7857cad4e90c8f1436a47726；review/PROGRESS.md确认#786 live/2024-03-27.md完整覆盖L1-L2235，下一份#787 live/2024-03-28.md从L1 C1开始。#786详细覆盖记录提交85709c3a807e2c5f2570d6e597f1a7796718596b、正文提交d4b0bd1c13f7affa724b5ebc1ee20d10f3ba0439。远程进度可能落后于正序未推送工作。",
+    "note": "开始#1043前刷新远程corpus-review至627c0ba4df78624d7857cad4e90c8f1436a47726，仍确认786份完整、下一份#787 live/2024-03-28.md L1 C1；#786覆盖记录提交85709c3a807e2c5f2570d6e597f1a7796718596b。正序可能仍有未推送进度。倒序#1044刚完成，#1043尚未覆盖。",
     "remote_head": "627c0ba4df78624d7857cad4e90c8f1436a47726",
     "front_ordinal": 786,
     "front_path": "live/2024-03-27.md",
@@ -45,7 +45,26 @@
     "last_complete_original_path": "live/2025-07-16.md",
     "next_original_ordinal": 1043,
     "next_original_path": "live/2025-07-15-INC.md",
-    "partial": null,
+    "partial": {
+      "ordinal": 1043,
+      "original_path": "live/2025-07-15-INC.md",
+      "current_path": "live/2025-07-15-INC.md",
+      "baseline_blob": "0901744e05050b9cb6b0ca32b9937a2c6cfd1c6c",
+      "pre_edit_bytes": 185192,
+      "pre_edit_physical_lines": 1793,
+      "status": "partial",
+      "coverage": {
+        "first_line": null,
+        "last_line": 0,
+        "blank_lines": 0,
+        "read_windows": [],
+        "long_line_windows": [],
+        "unread_ranges": [
+          "L1-L1793"
+        ]
+      },
+      "next_position": "#1043 L1 C1"
+    },
     "reviewed_files": [
       {
         "ordinal": 1076,
