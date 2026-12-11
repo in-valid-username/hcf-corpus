@@ -13,22 +13,23 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "95914347c73c5e11800180601a4909bf54528bb1",
+    "remote_commit": "ed31eb14da359be876d0a62df67743e09023ace9",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/95914347c73c5e11800180601a4909bf54528bb1/review/PROGRESS.md",
-    "confirmed_complete_count": 768,
-    "last_complete_ordinal": 768,
-    "last_complete_original_path": "live/2024-02-22.md",
-    "next_original_ordinal": 769,
-    "next_original_path": "live/2024-02-29.md",
-    "note": "Read-only remote progress at this commit confirms complete continuous coverage through #768. The progress document appends older history below the latest snapshot; the latest top entry is authoritative for this check. The remote record may lag the forward task live position."
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/ed31eb14da359be876d0a62df67743e09023ace9/review/PROGRESS.md",
+    "confirmed_complete_count": 769,
+    "last_complete_ordinal": 769,
+    "last_complete_original_path": "live/2024-02-29.md",
+    "next_original_ordinal": 770,
+    "next_original_path": "live/2024-03-02.md",
+    "note": "Read-only remote progress at this commit confirms complete continuous coverage through #769. The latest top entry is authoritative for this check. The remote record may lag the forward task live position.",
+    "progress_file_blob_sha": "c1c8f08c62165bfe3b9b15a24b858cf12f1ccb13"
   },
   "reverse": {
-    "complete_count": 12,
-    "last_complete_original_ordinal": 1065,
-    "last_complete_original_path": "live/2025-08-21.md",
-    "next_original_ordinal": 1064,
-    "next_original_path": "live/2025-08-20.md",
+    "complete_count": 13,
+    "last_complete_original_ordinal": 1064,
+    "last_complete_original_path": "live/2025-08-20.md",
+    "next_original_ordinal": 1063,
+    "next_original_path": "live/2025-08-19.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -1363,51 +1364,428 @@
           }
         ],
         "record": "review/reverse/1065-live-2025-08-21.md"
+      },
+      {
+        "ordinal": 1064,
+        "original_path": "live/2025-08-20.md",
+        "current_path": "live/2025-08-20.md",
+        "baseline_blob": "1870c1910b97060f3c2aa9d573f370798e5936ce",
+        "pre_edit_bytes": 116113,
+        "pre_edit_physical_lines": 1381,
+        "post_edit_bytes": 116152,
+        "post_edit_physical_lines": 1387,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1381,
+          "unread_ranges": []
+        },
+        "long_line_windows": [
+          {
+            "line": 3,
+            "length_codepoints": 684,
+            "ranges": [
+              "C1-C684"
+            ]
+          },
+          {
+            "line": 35,
+            "length_codepoints": 615,
+            "ranges": [
+              "C1-C615"
+            ]
+          },
+          {
+            "line": 81,
+            "length_codepoints": 354,
+            "ranges": [
+              "C1-C354"
+            ]
+          },
+          {
+            "line": 91,
+            "length_codepoints": 304,
+            "ranges": [
+              "C1-C304"
+            ]
+          },
+          {
+            "line": 93,
+            "length_codepoints": 267,
+            "ranges": [
+              "C1-C267"
+            ]
+          },
+          {
+            "line": 95,
+            "length_codepoints": 1346,
+            "ranges": [
+              "C1-C1346"
+            ]
+          },
+          {
+            "line": 123,
+            "length_codepoints": 1070,
+            "ranges": [
+              "C1-C1070"
+            ]
+          },
+          {
+            "line": 219,
+            "length_codepoints": 958,
+            "ranges": [
+              "C1-C958"
+            ]
+          },
+          {
+            "line": 247,
+            "length_codepoints": 394,
+            "ranges": [
+              "C1-C394"
+            ]
+          },
+          {
+            "line": 251,
+            "length_codepoints": 402,
+            "ranges": [
+              "C1-C402"
+            ]
+          },
+          {
+            "line": 263,
+            "length_codepoints": 610,
+            "ranges": [
+              "C1-C610"
+            ]
+          },
+          {
+            "line": 277,
+            "length_codepoints": 187,
+            "ranges": [
+              "C1-C187"
+            ]
+          },
+          {
+            "line": 279,
+            "length_codepoints": 233,
+            "ranges": [
+              "C1-C233"
+            ]
+          },
+          {
+            "line": 335,
+            "length_codepoints": 945,
+            "ranges": [
+              "C1-C945"
+            ]
+          },
+          {
+            "line": 339,
+            "length_codepoints": 328,
+            "ranges": [
+              "C1-C328"
+            ]
+          },
+          {
+            "line": 347,
+            "length_codepoints": 586,
+            "ranges": [
+              "C1-C586"
+            ]
+          },
+          {
+            "line": 387,
+            "length_codepoints": 183,
+            "ranges": [
+              "C1-C183"
+            ]
+          },
+          {
+            "line": 459,
+            "length_codepoints": 247,
+            "ranges": [
+              "C1-C247"
+            ]
+          },
+          {
+            "line": 463,
+            "length_codepoints": 194,
+            "ranges": [
+              "C1-C194"
+            ]
+          },
+          {
+            "line": 681,
+            "length_codepoints": 221,
+            "ranges": [
+              "C1-C221"
+            ]
+          },
+          {
+            "line": 711,
+            "length_codepoints": 213,
+            "ranges": [
+              "C1-C213"
+            ]
+          },
+          {
+            "line": 729,
+            "length_codepoints": 197,
+            "ranges": [
+              "C1-C197"
+            ]
+          },
+          {
+            "line": 787,
+            "length_codepoints": 194,
+            "ranges": [
+              "C1-C194"
+            ]
+          },
+          {
+            "line": 911,
+            "length_codepoints": 638,
+            "ranges": [
+              "C1-C638"
+            ]
+          },
+          {
+            "line": 919,
+            "length_codepoints": 269,
+            "ranges": [
+              "C1-C269"
+            ]
+          },
+          {
+            "line": 931,
+            "length_codepoints": 204,
+            "ranges": [
+              "C1-C204"
+            ]
+          },
+          {
+            "line": 935,
+            "length_codepoints": 387,
+            "ranges": [
+              "C1-C387"
+            ]
+          },
+          {
+            "line": 943,
+            "length_codepoints": 220,
+            "ranges": [
+              "C1-C220"
+            ]
+          },
+          {
+            "line": 947,
+            "length_codepoints": 252,
+            "ranges": [
+              "C1-C252"
+            ]
+          },
+          {
+            "line": 951,
+            "length_codepoints": 457,
+            "ranges": [
+              "C1-C457"
+            ]
+          },
+          {
+            "line": 959,
+            "length_codepoints": 536,
+            "ranges": [
+              "C1-C536"
+            ]
+          },
+          {
+            "line": 1015,
+            "length_codepoints": 314,
+            "ranges": [
+              "C1-C314"
+            ]
+          },
+          {
+            "line": 1283,
+            "length_codepoints": 229,
+            "ranges": [
+              "C1-C229"
+            ]
+          }
+        ],
+        "text_corrections": {
+          "groups": 14,
+          "occurrences": 20,
+          "confidence": "high",
+          "record": "review/reverse/1064-live-2025-08-20.md"
+        },
+        "speaker_label_changes": {
+          "whole_line": 2,
+          "mixed_lines_split": 3,
+          "new_turn_labels": 4,
+          "initial_label_changes_in_split_lines": 0
+        },
+        "cross_label_word_repairs": 6,
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 0
+        },
+        "retained_candidates": [
+          {
+            "original_lines": [
+              405,
+              415
+            ],
+            "quote": "学生存款、“有几个子”、生活费等碎片",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              417,
+              419
+            ],
+            "quote": "基本基本一本学什么专业的？化工？",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              523,
+              531
+            ],
+            "quote": "父母职业、上学与城市回答片段；L531末尾“985”",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              569,
+              573
+            ],
+            "quote": "用私家。家。写一些软件来",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              827,
+              831
+            ],
+            "quote": "小地方各立",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              885,
+              885
+            ],
+            "quote": "不是灵活就业，灵活就业对对",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              891,
+              891
+            ],
+            "quote": "这边干价了",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              951,
+              951
+            ],
+            "quote": "早点现金老人",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              1097,
+              1097
+            ],
+            "quote": "播不漏了",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              1140,
+              1140
+            ],
+            "quote": "两个枕头两？；哈吉/米呢",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              1201,
+              1269
+            ],
+            "quote": "直播家的事、那小动及其他断裂片段",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "original_lines": [
+              1353,
+              1353
+            ],
+            "quote": "西安州",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          }
+        ],
+        "record": "review/reverse/1064-live-2025-08-20.md"
       }
     ],
     "next_position": {
-      "ordinal": 1064,
-      "original_path": "live/2025-08-20.md",
+      "ordinal": 1063,
+      "original_path": "live/2025-08-19.md",
       "line": 1,
       "character": 1
     }
   },
   "between_fronts": {
-    "uncovered_count": 296,
-    "date_gap_days": 546,
+    "uncovered_count": 294,
+    "date_gap_days": 538,
     "same_original_directory": true,
     "forward_front": {
-      "ordinal": 768,
-      "original_path": "live/2024-02-22.md"
+      "ordinal": 769,
+      "original_path": "live/2024-02-29.md"
     },
     "reverse_front": {
-      "ordinal": 1065,
-      "original_path": "live/2025-08-21.md"
+      "ordinal": 1064,
+      "original_path": "live/2025-08-20.md"
     },
     "uncovered_original_ordinal_range": [
-      769,
-      1064
+      770,
+      1063
     ],
     "uncovered_note": "No confirmed overlap in body coverage; the forward remote record may lag its live position."
   },
   "state_counts": {
-    "complete_modified": 12,
+    "complete_modified": 13,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1064,
+    "unreviewed": 1063,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "95914347c73c5e11800180601a4909bf54528bb1",
+    "checked_forward_commit": "ed31eb14da359be876d0a62df67743e09023ace9",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 12,
-    "pre_edit_bytes": 1928172,
-    "pre_edit_physical_lines": 20480
+    "files": 13,
+    "pre_edit_bytes": 2044285,
+    "pre_edit_physical_lines": 21861
   }
 }
