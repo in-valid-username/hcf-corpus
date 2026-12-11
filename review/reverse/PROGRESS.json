@@ -13,28 +13,28 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "993cc59992c9effab2355074bda5c1e961db41bc",
+    "remote_commit": "1d40f0cc6318776273ad53276098309c82bce5b8",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/993cc59992c9effab2355074bda5c1e961db41bc/review/PROGRESS.md",
-    "progress_file_blob_sha": "081a2885f1c285b3ea9f9f696ea00b754fa8953d",
-    "confirmed_complete_count": 773,
-    "last_complete_ordinal": 773,
-    "last_complete_original_path": "live/2024-03-12-INC.md",
-    "next_original_ordinal": 774,
-    "next_original_path": "live/2024-03-13-INC.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/1d40f0cc6318776273ad53276098309c82bce5b8/review/PROGRESS.md",
+    "progress_file_blob_sha": "3cc19ec5ec11a147eeb737784877299d7d759b43",
+    "confirmed_complete_count": 774,
+    "last_complete_ordinal": 774,
+    "last_complete_original_path": "live/2024-03-13-INC.md",
+    "next_original_ordinal": 775,
+    "next_original_path": "live/2024-03-14-INC.md",
     "current_partial": null,
-    "coverage_record_commit": "3a30f91037d014d4dcd0ce79caa940d18011af9c",
-    "coverage_record_path": "review/2024-03-12-INC.md",
-    "coverage_record_blob_sha": "12fe14e244a4a35ea5973b0f39d335d4c72f3869",
-    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/3a30f91037d014d4dcd0ce79caa940d18011af9c/review/2024-03-12-INC.md",
-    "note": "最新远程HEAD确认#773从L1至L2593完整连续审校，当前下一份为#774；逐文件记录和进度摘要一致。"
+    "coverage_record_commit": "1d40f0cc6318776273ad53276098309c82bce5b8",
+    "coverage_record_path": "review/2024-03-13-INC.md",
+    "coverage_record_blob_sha": "cdef54a9e3415e1edd8b04065d7439442038ad36",
+    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/1d40f0cc6318776273ad53276098309c82bce5b8/review/2024-03-13-INC.md",
+    "note": "最新远程HEAD确认#774从L1至L1597完整连续审校；进度摘要与逐文件覆盖记录一致，当前下一份为#775。"
   },
   "reverse": {
-    "complete_count": 19,
-    "last_complete_original_ordinal": 1058,
-    "last_complete_original_path": "live/2025-08-14-INC.md",
-    "next_original_ordinal": 1057,
-    "next_original_path": "live/2025-08-13.md",
+    "complete_count": 20,
+    "last_complete_original_ordinal": 1057,
+    "last_complete_original_path": "live/2025-08-13.md",
+    "next_original_ordinal": 1056,
+    "next_original_path": "live/2025-08-12.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -5749,72 +5749,658 @@
           }
         ],
         "record": "review/reverse/1058-live-2025-08-14-INC.md"
+      },
+      {
+        "ordinal": 1057,
+        "original_path": "live/2025-08-13.md",
+        "current_path": "live/2025-08-13.md",
+        "baseline_blob": "f00a43afabbbd293d00527a51972e2e56457e246",
+        "pre_edit_bytes": 152592,
+        "pre_edit_physical_lines": 1185,
+        "post_edit_bytes": 152689,
+        "post_edit_physical_lines": 1199,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1185,
+          "unread_ranges": []
+        },
+        "long_line_windows": [
+          {
+            "line": 5,
+            "length_codepoints": 426,
+            "ranges": [
+              "C1-C426"
+            ]
+          },
+          {
+            "line": 169,
+            "length_codepoints": 2739,
+            "ranges": [
+              "C1-C1000",
+              "C1001-C2000",
+              "C2001-C2739"
+            ]
+          },
+          {
+            "line": 179,
+            "length_codepoints": 197,
+            "ranges": [
+              "C1-C197"
+            ]
+          },
+          {
+            "line": 255,
+            "length_codepoints": 188,
+            "ranges": [
+              "C1-C188"
+            ]
+          },
+          {
+            "line": 301,
+            "length_codepoints": 319,
+            "ranges": [
+              "C1-C319"
+            ]
+          },
+          {
+            "line": 361,
+            "length_codepoints": 224,
+            "ranges": [
+              "C1-C224"
+            ]
+          },
+          {
+            "line": 449,
+            "length_codepoints": 8026,
+            "ranges": [
+              "C1-C1000",
+              "C1001-C2000",
+              "C2001-C3000",
+              "C3001-C4000",
+              "C4001-C5000",
+              "C5001-C6000",
+              "C6001-C7000",
+              "C7001-C8000",
+              "C8001-C8026"
+            ]
+          },
+          {
+            "line": 453,
+            "length_codepoints": 7232,
+            "ranges": [
+              "C1-C1000",
+              "C1001-C2000",
+              "C2001-C3000",
+              "C3001-C4000",
+              "C4001-C5000",
+              "C5001-C6000",
+              "C6001-C7000",
+              "C7001-C7232"
+            ]
+          },
+          {
+            "line": 457,
+            "length_codepoints": 324,
+            "ranges": [
+              "C1-C324"
+            ]
+          },
+          {
+            "line": 465,
+            "length_codepoints": 790,
+            "ranges": [
+              "C1-C790"
+            ]
+          },
+          {
+            "line": 469,
+            "length_codepoints": 475,
+            "ranges": [
+              "C1-C475"
+            ]
+          },
+          {
+            "line": 473,
+            "length_codepoints": 605,
+            "ranges": [
+              "C1-C605"
+            ]
+          },
+          {
+            "line": 477,
+            "length_codepoints": 616,
+            "ranges": [
+              "C1-C616"
+            ]
+          },
+          {
+            "line": 481,
+            "length_codepoints": 390,
+            "ranges": [
+              "C1-C390"
+            ]
+          },
+          {
+            "line": 829,
+            "length_codepoints": 863,
+            "ranges": [
+              "C1-C863"
+            ]
+          },
+          {
+            "line": 849,
+            "length_codepoints": 358,
+            "ranges": [
+              "C1-C358"
+            ]
+          },
+          {
+            "line": 883,
+            "length_codepoints": 330,
+            "ranges": [
+              "C1-C330"
+            ]
+          },
+          {
+            "line": 929,
+            "length_codepoints": 2027,
+            "ranges": [
+              "C1-C1000",
+              "C1001-C2000",
+              "C2001-C2027"
+            ]
+          },
+          {
+            "line": 935,
+            "length_codepoints": 209,
+            "ranges": [
+              "C1-C209"
+            ]
+          },
+          {
+            "line": 937,
+            "length_codepoints": 633,
+            "ranges": [
+              "C1-C633"
+            ]
+          },
+          {
+            "line": 947,
+            "length_codepoints": 262,
+            "ranges": [
+              "C1-C262"
+            ]
+          },
+          {
+            "line": 951,
+            "length_codepoints": 241,
+            "ranges": [
+              "C1-C241"
+            ]
+          },
+          {
+            "line": 953,
+            "length_codepoints": 379,
+            "ranges": [
+              "C1-C379"
+            ]
+          },
+          {
+            "line": 965,
+            "length_codepoints": 245,
+            "ranges": [
+              "C1-C245"
+            ]
+          },
+          {
+            "line": 1015,
+            "length_codepoints": 227,
+            "ranges": [
+              "C1-C227"
+            ]
+          },
+          {
+            "line": 1029,
+            "length_codepoints": 308,
+            "ranges": [
+              "C1-C308"
+            ]
+          },
+          {
+            "line": 1033,
+            "length_codepoints": 191,
+            "ranges": [
+              "C1-C191"
+            ]
+          },
+          {
+            "line": 1039,
+            "length_codepoints": 186,
+            "ranges": [
+              "C1-C186"
+            ]
+          },
+          {
+            "line": 1055,
+            "length_codepoints": 226,
+            "ranges": [
+              "C1-C226"
+            ]
+          },
+          {
+            "line": 1085,
+            "length_codepoints": 1726,
+            "ranges": [
+              "C1-C1000",
+              "C1001-C1726"
+            ]
+          },
+          {
+            "line": 1089,
+            "length_codepoints": 528,
+            "ranges": [
+              "C1-C528"
+            ]
+          },
+          {
+            "line": 1185,
+            "length_codepoints": 524,
+            "ranges": [
+              "C1-C300",
+              "C301-C524"
+            ]
+          }
+        ],
+        "text_corrections": {
+          "groups": 10,
+          "occurrences": 25,
+          "confidence": "high",
+          "details": [
+            {
+              "from": "上班",
+              "to": "上麦",
+              "count": 2,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 409,
+                  "range": "C21-C22"
+                },
+                {
+                  "line": 453,
+                  "range": "C4628-C4631"
+                }
+              ]
+            },
+            {
+              "line": 449,
+              "ranges": [
+                "C6444-C6446",
+                "C6459-C6461"
+              ],
+              "from": "麦凯伦",
+              "to": "迈凯伦",
+              "count": 2,
+              "status": "applied"
+            },
+            {
+              "line": 449,
+              "range": "C6743-C6746",
+              "from": "比上海贵",
+              "to": "比山姆贵",
+              "count": 1,
+              "status": "applied"
+            },
+            {
+              "line": 453,
+              "ranges": [
+                "C3180-C3181",
+                "C3196-C3197",
+                "C3202-C3203",
+                "C3247-C3248",
+                "C3255-C3256",
+                "C3263-C3264",
+                "C3285-C3286"
+              ],
+              "from": "勇望",
+              "to": "永旺",
+              "count": 7,
+              "status": "applied"
+            },
+            {
+              "line": 555,
+              "range": "C16-C17",
+              "from": "提前",
+              "to": "体检",
+              "count": 1,
+              "status": "applied"
+            },
+            {
+              "from": "见长",
+              "to": "舰长",
+              "count": 4,
+              "status": "applied",
+              "occurrences": [
+                {
+                  "line": 805,
+                  "range": "C15-C16"
+                },
+                {
+                  "line": 1159,
+                  "range": "C17-C18"
+                },
+                {
+                  "line": 1161,
+                  "range": "C15-C16"
+                },
+                {
+                  "line": 1181,
+                  "range": "C25-C26"
+                }
+              ]
+            },
+            {
+              "line": 805,
+              "ranges": [
+                "C21-C22",
+                "C27-C28"
+              ],
+              "from": "不批",
+              "to": "不PK",
+              "count": 2,
+              "status": "applied"
+            },
+            {
+              "line": 1089,
+              "range": "C140-C143",
+              "from": "恰GPT",
+              "to": "ChatGPT",
+              "count": 1,
+              "status": "applied"
+            },
+            {
+              "line": 1089,
+              "range": "C157-C159",
+              "from": "生机蛋",
+              "to": "生鸡蛋",
+              "count": 1,
+              "status": "applied"
+            },
+            {
+              "line": 1153,
+              "ranges": [
+                "C17-C18",
+                "C31-C32",
+                "C39-C40",
+                "C46-C47"
+              ],
+              "from": "提图",
+              "to": "提督",
+              "count": 4,
+              "status": "applied"
+            }
+          ]
+        },
+        "speaker_label_changes": {
+          "whole_line": 0,
+          "mixed_lines_split": 5,
+          "new_turn_labels": 7,
+          "initial_label_changes_in_split_lines": 0
+        },
+        "cross_label_word_repairs": 0,
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 0,
+          "max_consecutive_identical_characters": 5,
+          "phrase_repeats_reviewed": 1,
+          "retained_natural_repeats": [
+            {
+              "line": 883,
+              "chars": "C5-C151",
+              "pattern": "你这些词我这辈子活这么大，我都是第一次听。",
+              "count": 7,
+              "status": "retained_teasing_mimicry"
+            }
+          ]
+        },
+        "retained_candidates": [
+          {
+            "line": 21,
+            "chars": "C5-C14",
+            "quote": "我在上海，多大岁数？",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 137,
+            "chars": "C5-C18",
+            "quote": "二分之一G地方我公司能记起来",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 151,
+            "chars": "C28-C35",
+            "quote": "你连记忆等于多少",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 157,
+            "chars": "C28-C29",
+            "quote": "王管",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 387,
+            "chars": "C143-C150",
+            "quote": "美丽精最丰盛的剑",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 419,
+            "chars": "C8-C14",
+            "quote": "终于能领到你的",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 449,
+            "chars": "C722-C729",
+            "quote": "咨询下班托的问题",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 451,
+            "chars": "C5-C5",
+            "quote": "道",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 453,
+            "chars": "C439-C447",
+            "quote": "你卖下的学生别碰我",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 555,
+            "chars": "C30-C34",
+            "quote": "我提直接录",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 607,
+            "chars": "C20-C40",
+            "quote": "我二十年我我二十年我挣挣五十万呢",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 717,
+            "chars": "C77-C83",
+            "quote": "身高1米8别急",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 773,
+            "chars": "C29-C37",
+            "quote": "我明天我跟你批你家",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 803,
+            "chars": "C10-C15",
+            "quote": "我不到一小日",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 829,
+            "chars": "C158-C162",
+            "quote": "毛爱心抱枕",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 849,
+            "chars": "C154-C160",
+            "quote": "谢我将给你闭麦",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 929,
+            "chars": "C1732-C1740",
+            "quote": "BUIN暂时性升高",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 971,
+            "chars": "C18-C24",
+            "quote": "你是学什么大学",
+            "confidence": "low",
+            "status": "speaker_boundary_uncertain"
+          },
+          {
+            "line": 973,
+            "chars": "C5-C8",
+            "quote": "我学医的",
+            "confidence": "low",
+            "status": "speaker_boundary_uncertain"
+          },
+          {
+            "line": 1039,
+            "chars": "C23-C28",
+            "quote": "猪丝溜不见了",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 1039,
+            "chars": "C68-C72",
+            "quote": "买的肚丝料",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 1059,
+            "chars": "C23-C28",
+            "quote": "吃带食土鸡蛋",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 1183,
+            "chars": "C11-C21",
+            "quote": "杨子你别信他把你当猴爽",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          },
+          {
+            "line": 1185,
+            "chars": "C373-C380",
+            "quote": "极度适答极度利己",
+            "confidence": "low",
+            "status": "retained_for_user_review"
+          }
+        ],
+        "record": "review/reverse/1057-live-2025-08-13.md"
       }
     ],
     "next_position": {
-      "ordinal": 1057,
-      "original_path": "live/2025-08-13.md",
+      "ordinal": 1056,
+      "original_path": "live/2025-08-12.md",
       "line": 1,
       "character": 1
     }
   },
   "between_fronts": {
-    "uncovered_count": 284,
-    "uncovered_full_files_count": 284,
+    "uncovered_count": 282,
+    "uncovered_full_files_count": 282,
     "same_original_directory": true,
-    "date_gap_days": 520,
+    "date_gap_days": 518,
     "forward_front": {
-      "ordinal": 773,
-      "original_path": "live/2024-03-12-INC.md",
+      "ordinal": 774,
+      "original_path": "live/2024-03-13-INC.md",
       "status": "complete_modified",
-      "coverage": "L1-L2593",
+      "coverage": "L1-L1597",
       "remaining_coverage": null,
-      "last_complete_ordinal": 773,
-      "last_complete_original_path": "live/2024-03-12-INC.md",
-      "next_position": "#774 L1 C1",
-      "coverage_record_commit": "3a30f91037d014d4dcd0ce79caa940d18011af9c"
+      "last_complete_ordinal": 774,
+      "last_complete_original_path": "live/2024-03-13-INC.md",
+      "next_position": "#775 L1 C1",
+      "coverage_record_commit": "1d40f0cc6318776273ad53276098309c82bce5b8"
     },
     "reverse_front": {
-      "ordinal": 1058,
-      "original_path": "live/2025-08-14-INC.md",
+      "ordinal": 1057,
+      "original_path": "live/2025-08-13.md",
       "status": "complete_modified",
-      "coverage": "L1-L2649",
-      "next_original_ordinal": 1057,
-      "next_original_path": "live/2025-08-13.md"
+      "coverage": "L1-L1185",
+      "next_original_ordinal": 1056,
+      "next_original_path": "live/2025-08-12.md"
     },
     "uncovered_original_ordinal_range": [
-      774,
-      1057
+      775,
+      1056
     ],
-    "completed_front_date_gap_days": 520,
-    "uncovered_note": "正序完整前沿#773与倒序完整前沿#1058之间有284份完整未审文件，即#774–#1057；同属live目录，前沿日期相差520天；没有确认的重叠范围。"
+    "completed_front_date_gap_days": 518,
+    "uncovered_note": "正序完整前沿#774与倒序完整前沿#1057之间有282份完整未审文件，即#775–#1056；同属live目录，前沿日期相差518天；没有确认的重叠范围。"
   },
   "state_counts": {
-    "complete_modified": 19,
+    "complete_modified": 20,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1057,
+    "unreviewed": 1056,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "993cc59992c9effab2355074bda5c1e961db41bc",
+    "checked_forward_commit": "1d40f0cc6318776273ad53276098309c82bce5b8",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 19,
-    "pre_edit_bytes": 3153284,
-    "pre_edit_physical_lines": 34843
+    "files": 20,
+    "pre_edit_bytes": 3305876,
+    "pre_edit_physical_lines": 36028
   },
   "reverse_actual_coverage": {
-    "complete_files": 19,
-    "complete_physical_lines": 34843,
+    "complete_files": 20,
+    "complete_physical_lines": 36028,
     "partial_files": 0,
     "partial_physical_lines": 0,
-    "total_physical_lines": 34843,
-    "note": "倒序连续完整覆盖至原始清单序号#1058、L2649；当前19份均完整。"
+    "total_physical_lines": 36028,
+    "note": "倒序连续完整覆盖至原始清单序号#1057、L1185；当前20份均完整。"
   }
 }
