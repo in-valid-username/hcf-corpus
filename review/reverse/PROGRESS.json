@@ -27,7 +27,7 @@
     "coverage_record_path": "review/2024-03-25.md",
     "coverage_record_blob_sha": "4786b4c4d39332eca39c47a09f1c0fcbd1c35771",
     "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/60daa6fb0f9dbdc1534e4f4488a5988a2a4c1da0/review/2024-03-25.md",
-    "note": "远程review/PROGRESS.md确认#785 live/2024-03-25.md已完整、下一份#786 live/2024-03-27.md L1 C1；未发现#786覆盖范围记录，未推送的正序进度可能领先。",
+    "note": "远程review/PROGRESS.md确认#785 live/2024-03-25.md完整、下一份#786 live/2024-03-27.md L1 C1；未发现#786覆盖记录。正序可能仍有未推送进度。",
     "remote_head": "913536afdb0f61e206fb7838e5dd76a5c7eceea4",
     "front_ordinal": 785,
     "front_path": "live/2024-03-25.md",
@@ -44,7 +44,26 @@
     "last_complete_original_path": "live/2025-07-17-INC.md",
     "next_original_ordinal": 1044,
     "next_original_path": "live/2025-07-16.md",
-    "partial": null,
+    "partial": {
+      "ordinal": 1044,
+      "original_path": "live/2025-07-16.md",
+      "current_path": "live/2025-07-16.md",
+      "baseline_blob": "bd8930beebdef54ff1978354c12e0b76e7cd45dc",
+      "pre_edit_bytes": 170974,
+      "pre_edit_physical_lines": 1825,
+      "status": "partial",
+      "coverage": {
+        "first_line": null,
+        "last_line": 0,
+        "blank_lines": 0,
+        "read_windows": [],
+        "long_line_windows": [],
+        "unread_ranges": [
+          "L1-L1825"
+        ]
+      },
+      "next_position": "#1044 L1 C1"
+    },
     "reviewed_files": [
       {
         "ordinal": 1076,
@@ -13408,9 +13427,9 @@
   },
   "between_fronts": {
     "uncovered_count": 259,
-    "uncovered_full_files_count": 259,
+    "uncovered_full_files_count": 258,
     "same_original_directory": true,
-    "date_gap_days": 479,
+    "date_gap_days": 478,
     "forward_front": {
       "ordinal": 785,
       "original_path": "live/2024-03-25.md",
@@ -13424,11 +13443,11 @@
       "coverage_record_blob_sha": "4786b4c4d39332eca39c47a09f1c0fcbd1c35771"
     },
     "reverse_front": {
-      "ordinal": 1045,
-      "original_path": "live/2025-07-17-INC.md",
-      "status": "complete",
-      "coverage": "L1-L2025",
-      "remaining_coverage": "none",
+      "ordinal": 1044,
+      "original_path": "live/2025-07-16.md",
+      "status": "partial",
+      "coverage": "none yet",
+      "remaining_coverage": "L1-L1825",
       "last_complete_ordinal": 1045,
       "last_complete_original_path": "live/2025-07-17-INC.md",
       "next_position": "#1044 L1 C1"
@@ -13438,13 +13457,13 @@
       1044
     ],
     "completed_front_date_gap_days": 479,
-    "uncovered_note": "正序最新可确认HEAD 913536afdb0f61e206fb7838e5dd76a5c7eceea4 确认#785 live/2024-03-25.md完整L1–L2209，下一份#786 live/2024-03-27.md；未找到#786覆盖范围，正序未推送进度可能领先。倒序#1046 live/2025-07-18.md及#1045 live/2025-07-17-INC.md均完整；#786–#1044共259份完整文件未覆盖。两端前沿#785与#1045均属live/，日期相差479天，无已确认重叠。"
+    "uncovered_note": "正序HEAD 913536afdb0f61e206fb7838e5dd76a5c7eceea4确认#785 live/2024-03-25.md完整L1–L2209，下一份#786 live/2024-03-27.md；未找到#786覆盖范围，正序未推送进度可能领先。倒序#1045 live/2025-07-17-INC.md已完整；当前#1044 live/2025-07-16.md已建记录但尚未阅读。#786–#1043共258份完整文件未开始，另有#1044，共259份仍有未覆盖内容。当前前沿#785与#1044均属live/，日期相差478天，无已确认重叠。"
   },
   "state_counts": {
     "complete_modified": 32,
     "complete_no_change": 0,
-    "partial": 0,
-    "unreviewed": 1044,
+    "partial": 1,
+    "unreviewed": 1043,
     "unread_or_uncertain": 0
   },
   "stop": {
@@ -13463,9 +13482,9 @@
   "reverse_actual_coverage": {
     "complete_files": 32,
     "complete_physical_lines": 55114,
-    "partial_files": 0,
+    "partial_files": 1,
     "partial_physical_lines": 0,
     "total_physical_lines": 55114,
-    "note": "倒序已完整覆盖至#1045 live/2025-07-17-INC.md；下一份#1044 live/2025-07-16.md从L1 C1开始。"
+    "note": "倒序完整覆盖至#1045；当前#1044 live/2025-07-16.md已建立部分审校记录，正文尚未阅读，下一处L1 C1。"
   }
 }
