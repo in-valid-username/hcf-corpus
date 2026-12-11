@@ -13,9 +13,9 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "6b917fa7e88817d85b77eda84e152f8b1a2aa581",
+    "remote_commit": "d202909c14a645674112cfbd10ad27e6a37d508d",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/6b917fa7e88817d85b77eda84e152f8b1a2aa581/review/PROGRESS.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/d202909c14a645674112cfbd10ad27e6a37d508d/review/PROGRESS.md",
     "confirmed_complete_count": 756,
     "last_complete_ordinal": 756,
     "last_complete_original_path": "live/2024-01-20.md",
@@ -23,11 +23,11 @@
     "next_original_path": "live/2024-01-21.md"
   },
   "reverse": {
-    "complete_count": 1,
-    "last_complete_original_ordinal": 1076,
-    "last_complete_original_path": "live/2025-09-14.md",
-    "next_original_ordinal": 1075,
-    "next_original_path": "live/2025-09-12.md",
+    "complete_count": 2,
+    "last_complete_original_ordinal": 1075,
+    "last_complete_original_path": "live/2025-09-12.md",
+    "next_original_ordinal": 1074,
+    "next_original_path": "live/2025-09-11-INC.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -43,32 +43,54 @@
           "unread_ranges": []
         },
         "record": "review/reverse/1076-live-2025-09-14.md"
+      },
+      {
+        "ordinal": 1075,
+        "original_path": "live/2025-09-12.md",
+        "current_path": "live/2025-09-12-INC.md",
+        "pre_edit_bytes": 187895,
+        "pre_edit_physical_lines": 1725,
+        "post_edit_bytes": 187459,
+        "post_edit_physical_lines": 1733,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1725,
+          "unread_ranges": []
+        },
+        "unresolved_repeat": {
+          "line": 1279,
+          "chars": "C33-C179",
+          "count": 147,
+          "retained": true
+        },
+        "record": "review/reverse/1075-live-2025-09-12.md"
       }
     ]
   },
   "between_fronts": {
-    "uncovered_count": 319,
-    "date_gap_days": 603,
+    "uncovered_count": 318,
+    "date_gap_days": 600,
     "same_original_directory": true
   },
   "state_counts": {
-    "complete_modified": 1,
+    "complete_modified": 2,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1075,
+    "unreviewed": 1074,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "6b917fa7e88817d85b77eda84e152f8b1a2aa581",
+    "checked_forward_commit": "d202909c14a645674112cfbd10ad27e6a37d508d",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 1,
-    "pre_edit_bytes": 161967,
-    "pre_edit_physical_lines": 1379
+    "files": 2,
+    "pre_edit_bytes": 349862,
+    "pre_edit_physical_lines": 3104
   }
 }
