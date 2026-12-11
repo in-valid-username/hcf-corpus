@@ -13,22 +13,22 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "744438cb1088cde07baaf116f9fad074471d5bc6",
+    "remote_commit": "95914347c73c5e11800180601a4909bf54528bb1",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/744438cb1088cde07baaf116f9fad074471d5bc6/review/PROGRESS.md",
-    "confirmed_complete_count": 766,
-    "last_complete_ordinal": 766,
-    "last_complete_original_path": "live/2024-02-18.md",
-    "next_original_ordinal": 767,
-    "next_original_path": "live/2024-02-20.md",
-    "note": "A fresh read-only fetch before #1066 and another during its long read both confirmed coverage through #766. The #757 record still has 43 candidate citations to add; the earlier body-only commit on #764 is superseded by the later progress update. Remote records may lag the forward task real-time position."
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/95914347c73c5e11800180601a4909bf54528bb1/review/PROGRESS.md",
+    "confirmed_complete_count": 768,
+    "last_complete_ordinal": 768,
+    "last_complete_original_path": "live/2024-02-22.md",
+    "next_original_ordinal": 769,
+    "next_original_path": "live/2024-02-29.md",
+    "note": "Read-only remote progress at this commit confirms complete continuous coverage through #768. The progress document appends older history below the latest snapshot; the latest top entry is authoritative for this check. The remote record may lag the forward task live position."
   },
   "reverse": {
-    "complete_count": 11,
-    "last_complete_original_ordinal": 1066,
-    "last_complete_original_path": "live/2025-08-22.md",
-    "next_original_ordinal": 1065,
-    "next_original_path": "live/2025-08-21.md",
+    "complete_count": 12,
+    "last_complete_original_ordinal": 1065,
+    "last_complete_original_path": "live/2025-08-21.md",
+    "next_original_ordinal": 1064,
+    "next_original_path": "live/2025-08-20.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -860,51 +860,554 @@
           }
         ],
         "record": "review/reverse/1066-live-2025-08-22.md"
+      },
+      {
+        "ordinal": 1065,
+        "original_path": "live/2025-08-21.md",
+        "current_path": "live/2025-08-21.md",
+        "baseline_blob": "68015aa2c37e40ddad18242e9d6e5e741229a898",
+        "pre_edit_bytes": 169535,
+        "pre_edit_physical_lines": 2485,
+        "post_edit_bytes": 169967,
+        "post_edit_physical_lines": 2549,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 2485,
+          "unread_ranges": [],
+          "long_line_windows": [
+            {
+              "line": 1,
+              "length": 438,
+              "ranges": [
+                "C1-C438"
+              ]
+            },
+            {
+              "line": 49,
+              "length": 223,
+              "ranges": [
+                "C1-C223"
+              ]
+            },
+            {
+              "line": 57,
+              "length": 324,
+              "ranges": [
+                "C1-C324"
+              ]
+            },
+            {
+              "line": 73,
+              "length": 569,
+              "ranges": [
+                "C1-C569"
+              ]
+            },
+            {
+              "line": 205,
+              "length": 223,
+              "ranges": [
+                "C1-C223"
+              ]
+            },
+            {
+              "line": 237,
+              "length": 204,
+              "ranges": [
+                "C1-C204"
+              ]
+            },
+            {
+              "line": 281,
+              "length": 247,
+              "ranges": [
+                "C1-C247"
+              ]
+            },
+            {
+              "line": 301,
+              "length": 614,
+              "ranges": [
+                "C1-C614"
+              ]
+            },
+            {
+              "line": 487,
+              "length": 231,
+              "ranges": [
+                "C1-C231"
+              ]
+            },
+            {
+              "line": 525,
+              "length": 216,
+              "ranges": [
+                "C1-C216"
+              ]
+            },
+            {
+              "line": 551,
+              "length": 204,
+              "ranges": [
+                "C1-C204"
+              ]
+            },
+            {
+              "line": 553,
+              "length": 392,
+              "ranges": [
+                "C1-C392"
+              ]
+            },
+            {
+              "line": 557,
+              "length": 231,
+              "ranges": [
+                "C1-C231"
+              ]
+            },
+            {
+              "line": 561,
+              "length": 431,
+              "ranges": [
+                "C1-C431"
+              ]
+            },
+            {
+              "line": 563,
+              "length": 600,
+              "ranges": [
+                "C1-C600"
+              ]
+            },
+            {
+              "line": 617,
+              "length": 327,
+              "ranges": [
+                "C1-C327"
+              ]
+            },
+            {
+              "line": 649,
+              "length": 209,
+              "ranges": [
+                "C1-C209"
+              ]
+            },
+            {
+              "line": 655,
+              "length": 214,
+              "ranges": [
+                "C1-C214"
+              ]
+            },
+            {
+              "line": 881,
+              "length": 1965,
+              "ranges": [
+                "C1-C1965"
+              ]
+            },
+            {
+              "line": 885,
+              "length": 1424,
+              "ranges": [
+                "C1-C1424"
+              ]
+            },
+            {
+              "line": 1193,
+              "length": 301,
+              "ranges": [
+                "C1-C301"
+              ]
+            },
+            {
+              "line": 1225,
+              "length": 282,
+              "ranges": [
+                "C1-C282"
+              ]
+            },
+            {
+              "line": 1253,
+              "length": 245,
+              "ranges": [
+                "C1-C245"
+              ]
+            },
+            {
+              "line": 1257,
+              "length": 296,
+              "ranges": [
+                "C1-C296"
+              ]
+            },
+            {
+              "line": 1289,
+              "length": 210,
+              "ranges": [
+                "C1-C210"
+              ]
+            },
+            {
+              "line": 1325,
+              "length": 189,
+              "ranges": [
+                "C1-C189"
+              ]
+            },
+            {
+              "line": 1385,
+              "length": 197,
+              "ranges": [
+                "C1-C197"
+              ]
+            },
+            {
+              "line": 1409,
+              "length": 188,
+              "ranges": [
+                "C1-C188"
+              ]
+            },
+            {
+              "line": 1505,
+              "length": 220,
+              "ranges": [
+                "C1-C220"
+              ]
+            },
+            {
+              "line": 1615,
+              "length": 228,
+              "ranges": [
+                "C1-C228"
+              ]
+            },
+            {
+              "line": 1621,
+              "length": 192,
+              "ranges": [
+                "C1-C192"
+              ]
+            },
+            {
+              "line": 1631,
+              "length": 214,
+              "ranges": [
+                "C1-C214"
+              ]
+            },
+            {
+              "line": 1713,
+              "length": 576,
+              "ranges": [
+                "C1-C576"
+              ]
+            },
+            {
+              "line": 1717,
+              "length": 616,
+              "ranges": [
+                "C1-C616"
+              ]
+            },
+            {
+              "line": 1739,
+              "length": 242,
+              "ranges": [
+                "C1-C242"
+              ]
+            },
+            {
+              "line": 1777,
+              "length": 226,
+              "ranges": [
+                "C1-C226"
+              ]
+            },
+            {
+              "line": 1885,
+              "length": 212,
+              "ranges": [
+                "C1-C212"
+              ]
+            },
+            {
+              "line": 1977,
+              "length": 187,
+              "ranges": [
+                "C1-C187"
+              ]
+            },
+            {
+              "line": 2061,
+              "length": 206,
+              "ranges": [
+                "C1-C206"
+              ]
+            },
+            {
+              "line": 2119,
+              "length": 195,
+              "ranges": [
+                "C1-C195"
+              ]
+            },
+            {
+              "line": 2159,
+              "length": 208,
+              "ranges": [
+                "C1-C208"
+              ]
+            },
+            {
+              "line": 2165,
+              "length": 208,
+              "ranges": [
+                "C1-C208"
+              ]
+            },
+            {
+              "line": 2209,
+              "length": 207,
+              "ranges": [
+                "C1-C207"
+              ]
+            },
+            {
+              "line": 2285,
+              "length": 342,
+              "ranges": [
+                "C1-C342"
+              ]
+            },
+            {
+              "line": 2359,
+              "length": 201,
+              "ranges": [
+                "C1-C201"
+              ]
+            },
+            {
+              "line": 2361,
+              "length": 278,
+              "ranges": [
+                "C1-C278"
+              ]
+            },
+            {
+              "line": 2405,
+              "length": 604,
+              "ranges": [
+                "C1-C604"
+              ]
+            },
+            {
+              "line": 2485,
+              "length": 665,
+              "ranges": [
+                "C1-C665"
+              ]
+            }
+          ]
+        },
+        "text_corrections": {
+          "groups": 35,
+          "occurrences": 52,
+          "confidence": "high",
+          "record": "review/reverse/1065-live-2025-08-21.md"
+        },
+        "speaker_label_changes": {
+          "whole_line": 0,
+          "mixed_lines_split": 6,
+          "new_turn_labels": 32,
+          "initial_label_changes_in_split_lines": 1
+        },
+        "cross_label_word_repairs": 2,
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "findings": 3,
+          "resolved_findings": 1,
+          "retained_findings": 2,
+          "details": [
+            {
+              "line": 1913,
+              "chars": "C5-C31",
+              "pattern": "哎",
+              "count": 27,
+              "status": "retained_live_reaction"
+            },
+            {
+              "line": 1915,
+              "chars": "C5-C38",
+              "pattern": "哎",
+              "count": 34,
+              "status": "retained_live_reaction"
+            },
+            {
+              "line": 2485,
+              "chars": "C476-C525",
+              "pattern": "稍",
+              "count": 50,
+              "status": "deleted_mechanical_output"
+            }
+          ]
+        },
+        "retained_candidates": [
+          {
+            "line": 371,
+            "chars": "C",
+            "quote": "再加那个就发现治疗嘛",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 563,
+            "chars": "C",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 795,
+            "chars": "C",
+            "quote": "你收藏就纹身",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 811,
+            "chars": "C",
+            "quote": "一看到收藏就要攻击",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 885,
+            "chars": "C",
+            "quote": "医疗中断报告",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 1635,
+            "chars": "C",
+            "quote": "我成名了",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 1779,
+            "chars": "C",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 1791,
+            "chars": "C",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 1923,
+            "chars": "C",
+            "quote": "交不发小姐姐你好",
+            "type": "uncertain_transcription",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 1971,
+            "chars": "C",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 1977,
+            "chars": "C",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 2137,
+            "chars": "C",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 2145,
+            "chars": "C",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          },
+          {
+            "line": 2155,
+            "chars": "C",
+            "type": "uncertain_mixed_speakers",
+            "status": "retained_uncertain",
+            "record": "review/reverse/1065-live-2025-08-21.md"
+          }
+        ],
+        "record": "review/reverse/1065-live-2025-08-21.md"
       }
     ],
     "next_position": {
-      "ordinal": 1065,
-      "original_path": "live/2025-08-21.md",
+      "ordinal": 1064,
+      "original_path": "live/2025-08-20.md",
       "line": 1,
       "character": 1
     }
   },
   "between_fronts": {
-    "uncovered_count": 299,
-    "date_gap_days": 551,
+    "uncovered_count": 296,
+    "date_gap_days": 546,
     "same_original_directory": true,
     "forward_front": {
-      "ordinal": 766,
-      "original_path": "live/2024-02-18.md"
+      "ordinal": 768,
+      "original_path": "live/2024-02-22.md"
     },
     "reverse_front": {
-      "ordinal": 1066,
-      "original_path": "live/2025-08-22.md"
+      "ordinal": 1065,
+      "original_path": "live/2025-08-21.md"
     },
     "uncovered_original_ordinal_range": [
-      767,
-      1065
+      769,
+      1064
     ],
-    "uncovered_note": "No confirmed overlap in body coverage; remote forward progress may lag its live position."
+    "uncovered_note": "No confirmed overlap in body coverage; the forward remote record may lag its live position."
   },
   "state_counts": {
-    "complete_modified": 11,
+    "complete_modified": 12,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1065,
+    "unreviewed": 1064,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "744438cb1088cde07baaf116f9fad074471d5bc6",
+    "checked_forward_commit": "95914347c73c5e11800180601a4909bf54528bb1",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 11,
-    "pre_edit_bytes": 1758637,
-    "pre_edit_physical_lines": 17995
+    "files": 12,
+    "pre_edit_bytes": 1928172,
+    "pre_edit_physical_lines": 20480
   }
 }
