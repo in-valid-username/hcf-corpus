@@ -13,56 +13,55 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "cbb28438778e2e1f5bde7d69850c4e3f00269846",
-    "remote_head": "cbb28438778e2e1f5bde7d69850c4e3f00269846",
+    "remote_commit": "204398da1ce2d22f7a567bb966afeaafd385079d",
+    "remote_head": "204398da1ce2d22f7a567bb966afeaafd385079d",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/cbb28438778e2e1f5bde7d69850c4e3f00269846/review/PROGRESS.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/204398da1ce2d22f7a567bb966afeaafd385079d/review/PROGRESS.md",
     "progress_file_blob_sha": "ebffa3e1232d99a64d69cdd7018c68b0c68dd280",
-    "confirmed_complete_count": 821,
-    "last_complete_ordinal": 821,
-    "last_complete_original_path": "live/2024-05-27.md",
-    "next_original_ordinal": 822,
-    "next_original_path": "live/2024-05-28.md",
+    "confirmed_complete_count": 822,
+    "last_complete_ordinal": 822,
+    "last_complete_original_path": "live/2024-05-28.md",
+    "next_original_ordinal": 823,
+    "next_original_path": "live/2024-05-29.md",
     "current_partial": {
-      "ordinal": 822,
-      "original_path": "live/2024-05-28.md",
+      "ordinal": 823,
+      "original_path": "live/2024-05-29.md",
       "coverage_status": "unknown",
       "confirmed_covered_ranges": null,
       "coverage_record": null,
       "related_body_commits": [],
-      "note": "最新正序review/PROGRESS.md将#822列为下一份；未见逐文件覆盖记录，实际范围未知。"
+      "note": "HEAD上有#822的完整逐文件记录；review/PROGRESS.md尚未更新，仍列#822为下一份。#823是固定清单下一份，未见覆盖记录，实际范围未知。"
     },
-    "coverage_record_commit": "ffb0072439be4424f147d443672812715c5bf177",
-    "coverage_record_path": "review/2024-05-27.md",
-    "coverage_record_blob_sha": "89dbb59dd73f038c1b38e660aa5d33845289fd05",
-    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/ffb0072439be4424f147d443672812715c5bf177/review/2024-05-27.md",
-    "front_coverage": "L1-L1287 complete",
-    "next_position": "#822 L1 C1",
-    "front_ordinal": 821,
-    "front_path": "live/2024-05-27.md",
-    "front_date": "2024-05-27",
-    "pre_edit_bytes": 173567,
-    "pre_edit_physical_lines": 1287,
-    "body_blob": "1ac96c16e5a31c0876fb87acdbd06ca674812426",
-    "body_commit": "bdbffb686d41f6730aaee2c36309ade531e37b5c",
-    "completion_record_commit": "ffb0072439be4424f147d443672812715c5bf177",
+    "coverage_record_commit": "204398da1ce2d22f7a567bb966afeaafd385079d",
+    "coverage_record_path": "review/2024-05-28.md",
+    "coverage_record_blob_sha": "e49e071d16c10247ffb76cc93fc36d4a99edfb04",
+    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/204398da1ce2d22f7a567bb966afeaafd385079d/review/2024-05-28.md",
+    "front_coverage": "L1-L1273 complete",
+    "next_position": "#823 L1 C1",
+    "front_ordinal": 822,
+    "front_path": "live/2024-05-28.md",
+    "front_date": "2024-05-28",
+    "pre_edit_bytes": 97992,
+    "pre_edit_physical_lines": 1273,
+    "body_blob": "02190c4d44e288155ca1d2aa479b4b580d0fba20",
+    "body_commit": "8d2a4a3dbe9b0059da6b044f533f751bf91b6361",
+    "completion_record_commit": "204398da1ce2d22f7a567bb966afeaafd385079d",
     "progress_commit": "cbb28438778e2e1f5bde7d69850c4e3f00269846",
     "progress_file_content_through_ordinal": 821,
     "checked_at": "2026-12-12",
-    "previous_check_commit": "41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf",
-    "previous_confirmed_complete_count": 820,
-    "previous_front_path": "live/2024-05-26.md",
-    "history_note": "2026-12-12刷新远端corpus-review至HEAD c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4。review/PROGRESS.md确认#811 live/2024-05-15.md L1–L1323完整；逐文件记录提交ce6b9e02707149b6e4fe9ad6c8f5c85d31226829，正文提交bfc866bb97d1db04f6904279c14daf157b7fa6c4。#812 live/2024-05-16-INC.md无覆盖记录，可能有未推送或未记录进度。倒序#1025 live/2025-06-15.md完整，#1024 live/2025-06-14.md现部分覆盖L1–L400。按当前部分前沿日期差395天；#812–#1023共212份完整文件未审，另有#1024的L401–L1579待读。停止条件未触发。 L800后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1000后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1200后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1400后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1511后再次刷新远端corpus-review，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4；#811 live/2024-05-15.md L1–L1323仍是最近一次可确认完整覆盖，#812 live/2024-05-16-INC.md覆盖仍未知。 上次检查时远端为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4；本次显式更新origin/corpus-review跟踪引用至ed06ed0f71bae6452b0e310ae5ec283e456b1033，发现#812 live/2024-05-16-INC.md、#813 live/2024-05-17.md、#814 live/2024-05-19.md均有L1至末行的完整覆盖记录。#812删除原L1811–L1825末尾问答，记录称其中L1825有4,093个重复“嗯”，并保留-INC。最近的正序逐文件记录为86bbb7bc201f7e22b28c56dcd67d1c1f79c58518；#815 live/2024-05-20.md无覆盖记录，范围未知。倒序#1023完整；同目录已完成前沿日期差390天，#815–#1022有208份路径，自动停止条件未触发。 L2067后再次刷新origin/corpus-review，HEAD仍为ed06ed0f71bae6452b0e310ae5ec283e456b1033；review/PROGRESS.md仍确认正序#814 live/2024-05-19.md L1–L1453完整，#815 live/2024-05-20.md覆盖范围未知。倒序#1022 live/2025-06-12.md已完整覆盖L1–L2067；两完成前沿同目录日期差389天，#815–#1021有207条路径未获双方连续覆盖确认。停止条件未触发。 随后显式抓取refs/heads/corpus-review更新origin/corpus-review至3cd0036bd0e562fe1411b044b0138c42273be182；review/PROGRESS.md确认正序#815 live/2024-05-20.md L1–L2111完整，下一份#816 live/2024-05-21.md覆盖未知。逐文件覆盖记录提交377415b3ed025c1d907d1e35c858bead3734d2d9，正文提交353d564233ed054f55aeceea08e80d5eea15c59e。倒序#1022 live/2025-06-12.md L1–L2067完整；同目录完成前沿日期差388天，#816–#1021有206条路径未获双方连续覆盖确认，停止条件未触发。 本次再次显式fetch origin/corpus-review，HEAD更新为5221a0e3ca7c35c7b86c52f7021a806e9b6b93de。review/PROGRESS.md确认#816原始路径live/2024-05-21.md L1–L2339完整，现路径live/2024-05-21-INC.md；逐文件记录提交8e75e2facea2fb4709c472eefe55988e1961f5fa，正文提交39258448a215a9e2c91b44f393a7fbb34777d5f0，改名提交befd812ed060ef727cd0d92a35947472044d3810。#816原L811 C115–C154有40个连续“真”，边界不明，保留并加-INC；#817 live/2024-05-23.md无覆盖记录，范围未知。倒序#1021 live/2025-06-11.md L1–L2501完整。两完成前沿同属live，日期差386天；#817–#1020共204条路径尚未获双方连续覆盖证明；停止条件未触发。 本次再次显式fetch origin/corpus-review，HEAD更新为957502249a2013b752fb87f699b5db627e4851a4。review/PROGRESS.md仍确认正序#816 live/2024-05-21.md L1–L2339完整，现路径live/2024-05-21-INC.md，下一份仍列#817 live/2024-05-23.md。新提交9575022仅修改live/2024-05-23.md正文，无逐文件覆盖记录；覆盖范围记为未知，不根据正文改动推断审校范围。最近可确认的正序完整前沿仍为#816。倒序#1021完整；同目录完整前沿日期差386天，#817–#1020共204条路径尚未获双方连续覆盖证明；停止条件未触发。 2026-12-12再次刷新origin/corpus-review，HEAD更新为2a6ed0b5bc3e362d68731e22867e11f6f192b780。该HEAD的review/PROGRESS.md确认正序#817原始路径live/2024-05-23.md L1–L1769连续完整覆盖，原文162,288字节、1,769行；逐文件覆盖记录提交cc5bae9e7dff05f369bdd60ff79ff6ee14c39592，正文修改提交957502249a2013b752fb87f699b5db627e4851a4，进度提交2a6ed0b5bc3e362d68731e22867e11f6f192b780。#818 live/2024-05-24.md为下一份，未见其覆盖记录，当前覆盖未知。倒序#1021 live/2025-06-11.md L1–L2501完整。同属live目录的已完成前沿日期差384天；#818–#1020共203份路径尚未获双方连续覆盖确认。下一倒序#1020日期2025-06-10与正序下一份#818日期2024-05-24相差382天；停止条件未触发。 本次在准备下一倒序文件前显式fetch origin/corpus-review，HEAD从2a6ed0b更新至e61cb78d22bf45b88af7053fb88e27ed3fb0ed2d。该HEAD的review/PROGRESS.md明确确认#818 live/2024-05-24.md L1–L1473完整，进度文档提交348e45613e17b36126638047bc6a7d37d3d0ed0c；#819仍被文档列作下一份。但远端同时存在正文提交2e4fd463b8ee2a45ab5849cb015583717adf6ddf及逐文件记录提交e61cb78d22bf45b88af7053fb88e27ed3fb0ed2d；记录明确确认#819 live/2024-05-25.md L1–L1549连续完整覆盖、原文110475字节/1549行。故以该实际覆盖记录将正序确认前沿推进至#819；#820 live/2024-05-26.md没有远端覆盖记录，实际覆盖未知。倒序#1020 live/2025-06-10.md完整；双方完成前沿日期差381天，#820–#1019共200条路径，停止条件未触发。 随后再次显式fetch origin/corpus-review至05b40aaf84906fa142088c292ca1e9c3d531ca96；新进度提交05b40aa将review/PROGRESS.md更新为#819完整、下一份#820 live/2024-05-26.md，与#819正文及覆盖记录相符。#820仍无远端逐文件覆盖记录，是否有未推送或未记录的部分审校未知。两个已确认前沿仍为正序#819 live/2024-05-25.md与倒序#1020 live/2025-06-10.md，日期差381天，#820–#1019共200条路径；停止条件未触发。 本次于2026-12-12显式fetch origin/corpus-review至41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；该HEAD的review/PROGRESS.md确认#820 live/2024-05-26.md L1–L1257完整，原文140549字节/1257行；正文提交c1bf70be0c6a6fcbfcf260de107a5cb6cdc059af，逐文件记录提交1869631c1a3cd1d2d52560d661127e4d54ceffe1。#821 live/2024-05-27.md是下一份，覆盖未知。倒序#1019 live/2025-06-09.md现已完整覆盖L1–L1681；两确认前沿日期差379天，#821–#1018有198份路径未获双方连续覆盖确认。停止条件未触发。 在倒序#1018覆盖到L475后再次刷新，origin/corpus-review HEAD仍为41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；review/PROGRESS.md仍确认#820完整，#821下一份，未见新提交。 在倒序#1018覆盖到L875后再次刷新，origin/corpus-review HEAD仍为41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；review/PROGRESS.md仍确认#820完整，#821下一份，未见新提交。 在倒序#1018覆盖到L1125后再次刷新，origin/corpus-review HEAD仍为41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；review/PROGRESS.md仍确认#820完整、#821下一份，未见新提交。 在倒序#1018覆盖到L1725后再次刷新，origin/corpus-review HEAD仍为41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；review/PROGRESS.md仍确认#820完整、#821下一份，未见新提交。 在倒序#1018覆盖到L1975后再次刷新，origin/corpus-review HEAD仍为41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；review/PROGRESS.md仍确认#820完整、#821下一份，未见新提交。 本次于2026-12-12再次显式fetch origin/corpus-review至cbb28438778e2e1f5bde7d69850c4e3f00269846。该HEAD的review/PROGRESS.md确认正序#821 live/2024-05-27.md L1–L1287完整，原文173567字节/1287行；正文提交bdbffb686d41f6730aaee2c36309ade531e37b5c，逐文件记录提交ffb0072439be4424f147d443672812715c5bf177，进度提交cbb28438778e2e1f5bde7d69850c4e3f00269846。#822 live/2024-05-28.md为下一份，覆盖未知。倒序#1018 live/2025-06-08.md L1–L2085已完整覆盖；同属live目录的完成前沿日期差377天，#822–#1017共196份路径未获双方连续覆盖证明，停止条件未触发。",
+    "previous_check_commit": "cbb28438778e2e1f5bde7d69850c4e3f00269846",
+    "previous_confirmed_complete_count": 821,
+    "previous_front_path": "live/2024-05-27.md",
+    "history_note": "2026-12-12刷新远端corpus-review至HEAD c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4。review/PROGRESS.md确认#811 live/2024-05-15.md L1–L1323完整；逐文件记录提交ce6b9e02707149b6e4fe9ad6c8f5c85d31226829，正文提交bfc866bb97d1db04f6904279c14daf157b7fa6c4。#812 live/2024-05-16-INC.md无覆盖记录，可能有未推送或未记录进度。倒序#1025 live/2025-06-15.md完整，#1024 live/2025-06-14.md现部分覆盖L1–L400。按当前部分前沿日期差395天；#812–#1023共212份完整文件未审，另有#1024的L401–L1579待读。停止条件未触发。 L800后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1000后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1200后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1400后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1511后再次刷新远端corpus-review，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4；#811 live/2024-05-15.md L1–L1323仍是最近一次可确认完整覆盖，#812 live/2024-05-16-INC.md覆盖仍未知。 上次检查时远端为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4；本次显式更新origin/corpus-review跟踪引用至ed06ed0f71bae6452b0e310ae5ec283e456b1033，发现#812 live/2024-05-16-INC.md、#813 live/2024-05-17.md、#814 live/2024-05-19.md均有L1至末行的完整覆盖记录。#812删除原L1811–L1825末尾问答，记录称其中L1825有4,093个重复“嗯”，并保留-INC。最近的正序逐文件记录为86bbb7bc201f7e22b28c56dcd67d1c1f79c58518；#815 live/2024-05-20.md无覆盖记录，范围未知。倒序#1023完整；同目录已完成前沿日期差390天，#815–#1022有208份路径，自动停止条件未触发。 L2067后再次刷新origin/corpus-review，HEAD仍为ed06ed0f71bae6452b0e310ae5ec283e456b1033；review/PROGRESS.md仍确认正序#814 live/2024-05-19.md L1–L1453完整，#815 live/2024-05-20.md覆盖范围未知。倒序#1022 live/2025-06-12.md已完整覆盖L1–L2067；两完成前沿同目录日期差389天，#815–#1021有207条路径未获双方连续覆盖确认。停止条件未触发。 随后显式抓取refs/heads/corpus-review更新origin/corpus-review至3cd0036bd0e562fe1411b044b0138c42273be182；review/PROGRESS.md确认正序#815 live/2024-05-20.md L1–L2111完整，下一份#816 live/2024-05-21.md覆盖未知。逐文件覆盖记录提交377415b3ed025c1d907d1e35c858bead3734d2d9，正文提交353d564233ed054f55aeceea08e80d5eea15c59e。倒序#1022 live/2025-06-12.md L1–L2067完整；同目录完成前沿日期差388天，#816–#1021有206条路径未获双方连续覆盖确认，停止条件未触发。 本次再次显式fetch origin/corpus-review，HEAD更新为5221a0e3ca7c35c7b86c52f7021a806e9b6b93de。review/PROGRESS.md确认#816原始路径live/2024-05-21.md L1–L2339完整，现路径live/2024-05-21-INC.md；逐文件记录提交8e75e2facea2fb4709c472eefe55988e1961f5fa，正文提交39258448a215a9e2c91b44f393a7fbb34777d5f0，改名提交befd812ed060ef727cd0d92a35947472044d3810。#816原L811 C115–C154有40个连续“真”，边界不明，保留并加-INC；#817 live/2024-05-23.md无覆盖记录，范围未知。倒序#1021 live/2025-06-11.md L1–L2501完整。两完成前沿同属live，日期差386天；#817–#1020共204条路径尚未获双方连续覆盖证明；停止条件未触发。 本次再次显式fetch origin/corpus-review，HEAD更新为957502249a2013b752fb87f699b5db627e4851a4。review/PROGRESS.md仍确认正序#816 live/2024-05-21.md L1–L2339完整，现路径live/2024-05-21-INC.md，下一份仍列#817 live/2024-05-23.md。新提交9575022仅修改live/2024-05-23.md正文，无逐文件覆盖记录；覆盖范围记为未知，不根据正文改动推断审校范围。最近可确认的正序完整前沿仍为#816。倒序#1021完整；同目录完整前沿日期差386天，#817–#1020共204条路径尚未获双方连续覆盖证明；停止条件未触发。 2026-12-12再次刷新origin/corpus-review，HEAD更新为2a6ed0b5bc3e362d68731e22867e11f6f192b780。该HEAD的review/PROGRESS.md确认正序#817原始路径live/2024-05-23.md L1–L1769连续完整覆盖，原文162,288字节、1,769行；逐文件覆盖记录提交cc5bae9e7dff05f369bdd60ff79ff6ee14c39592，正文修改提交957502249a2013b752fb87f699b5db627e4851a4，进度提交2a6ed0b5bc3e362d68731e22867e11f6f192b780。#818 live/2024-05-24.md为下一份，未见其覆盖记录，当前覆盖未知。倒序#1021 live/2025-06-11.md L1–L2501完整。同属live目录的已完成前沿日期差384天；#818–#1020共203份路径尚未获双方连续覆盖确认。下一倒序#1020日期2025-06-10与正序下一份#818日期2024-05-24相差382天；停止条件未触发。 本次在准备下一倒序文件前显式fetch origin/corpus-review，HEAD从2a6ed0b更新至e61cb78d22bf45b88af7053fb88e27ed3fb0ed2d。该HEAD的review/PROGRESS.md明确确认#818 live/2024-05-24.md L1–L1473完整，进度文档提交348e45613e17b36126638047bc6a7d37d3d0ed0c；#819仍被文档列作下一份。但远端同时存在正文提交2e4fd463b8ee2a45ab5849cb015583717adf6ddf及逐文件记录提交e61cb78d22bf45b88af7053fb88e27ed3fb0ed2d；记录明确确认#819 live/2024-05-25.md L1–L1549连续完整覆盖、原文110475字节/1549行。故以该实际覆盖记录将正序确认前沿推进至#819；#820 live/2024-05-26.md没有远端覆盖记录，实际覆盖未知。倒序#1020 live/2025-06-10.md完整；双方完成前沿日期差381天，#820–#1019共200条路径，停止条件未触发。 随后再次显式fetch origin/corpus-review至05b40aaf84906fa142088c292ca1e9c3d531ca96；新进度提交05b40aa将review/PROGRESS.md更新为#819完整、下一份#820 live/2024-05-26.md，与#819正文及覆盖记录相符。#820仍无远端逐文件覆盖记录，是否有未推送或未记录的部分审校未知。两个已确认前沿仍为正序#819 live/2024-05-25.md与倒序#1020 live/2025-06-10.md，日期差381天，#820–#1019共200条路径；停止条件未触发。 本次于2026-12-12显式fetch origin/corpus-review至41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；该HEAD的review/PROGRESS.md确认#820 live/2024-05-26.md L1–L1257完整，原文140549字节/1257行；正文提交c1bf70be0c6a6fcbfcf260de107a5cb6cdc059af，逐文件记录提交1869631c1a3cd1d2d52560d661127e4d54ceffe1。#821 live/2024-05-27.md是下一份，覆盖未知。倒序#1019 live/2025-06-09.md现已完整覆盖L1–L1681；两确认前沿日期差379天，#821–#1018有198份路径未获双方连续覆盖确认。停止条件未触发。 在倒序#1018覆盖到L475后再次刷新，origin/corpus-review HEAD仍为41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；review/PROGRESS.md仍确认#820完整，#821下一份，未见新提交。 在倒序#1018覆盖到L875后再次刷新，origin/corpus-review HEAD仍为41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；review/PROGRESS.md仍确认#820完整，#821下一份，未见新提交。 在倒序#1018覆盖到L1125后再次刷新，origin/corpus-review HEAD仍为41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；review/PROGRESS.md仍确认#820完整、#821下一份，未见新提交。 在倒序#1018覆盖到L1725后再次刷新，origin/corpus-review HEAD仍为41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；review/PROGRESS.md仍确认#820完整、#821下一份，未见新提交。 在倒序#1018覆盖到L1975后再次刷新，origin/corpus-review HEAD仍为41427ec918a6d9fcc40cc8cb748c80f7cc3ff7cf；review/PROGRESS.md仍确认#820完整、#821下一份，未见新提交。 本次于2026-12-12再次显式fetch origin/corpus-review至cbb28438778e2e1f5bde7d69850c4e3f00269846。该HEAD的review/PROGRESS.md确认正序#821 live/2024-05-27.md L1–L1287完整，原文173567字节/1287行；正文提交bdbffb686d41f6730aaee2c36309ade531e37b5c，逐文件记录提交ffb0072439be4424f147d443672812715c5bf177，进度提交cbb28438778e2e1f5bde7d69850c4e3f00269846。#822 live/2024-05-28.md为下一份，覆盖未知。倒序#1018 live/2025-06-08.md L1–L2085已完整覆盖；同属live目录的完成前沿日期差377天，#822–#1017共196份路径未获双方连续覆盖证明，停止条件未触发。 随后再次刷新origin/corpus-review，远端HEAD从cbb28438778e2e1f5bde7d69850c4e3f00269846推进至204398da1ce2d22f7a567bb966afeaafd385079d。该HEAD的review/PROGRESS.md尚未更新，仍列#822为下一份；但HEAD上的逐文件记录review/2024-05-28.md明确确认#822 live/2024-05-28.md L1–L1273完整覆盖（原文97992字节/1273行），正文提交8d2a4a3dbe9b0059da6b044f533f751bf91b6361，覆盖记录提交204398da1ce2d22f7a567bb966afeaafd385079d。据实际记录将正序前沿推进至#822；#823 live/2024-05-29.md覆盖未知。倒序#1018 live/2025-06-08.md完整，同属live目录的完成前沿日期差376天，#823–#1017共195份路径未获双方连续覆盖确认，停止条件未触发。",
     "related_commits_since_progress": [
-      "bdbffb686d41f6730aaee2c36309ade531e37b5c",
-      "ffb0072439be4424f147d443672812715c5bf177"
+      "8d2a4a3dbe9b0059da6b044f533f751bf91b6361",
+      "204398da1ce2d22f7a567bb966afeaafd385079d"
     ],
     "related_commits_since_previous_check": [
-      "bdbffb686d41f6730aaee2c36309ade531e37b5c",
-      "ffb0072439be4424f147d443672812715c5bf177",
-      "cbb28438778e2e1f5bde7d69850c4e3f00269846"
+      "8d2a4a3dbe9b0059da6b044f533f751bf91b6361",
+      "204398da1ce2d22f7a567bb966afeaafd385079d"
     ],
-    "front_current_path": "live/2024-05-27.md",
+    "front_current_path": "live/2024-05-28.md",
     "rename_commit": null
   },
   "reverse": {
@@ -26993,30 +26992,32 @@
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 377,
+    "date_gap_days": 376,
     "forward_front": {
-      "ordinal": 821,
-      "last_complete_ordinal": 821,
-      "original_path": "live/2024-05-27.md",
-      "current_path": "live/2024-05-27.md",
+      "ordinal": 822,
+      "last_complete_ordinal": 822,
+      "original_path": "live/2024-05-28.md",
+      "current_path": "live/2024-05-28.md",
       "status": "complete_modified",
-      "coverage": "L1-L1287",
+      "coverage": "L1-L1273",
       "remaining_coverage": "none",
-      "pre_edit_bytes": 173567,
-      "pre_edit_physical_lines": 1287,
-      "body_commit": "bdbffb686d41f6730aaee2c36309ade531e37b5c",
-      "coverage_record_commit": "ffb0072439be4424f147d443672812715c5bf177",
+      "pre_edit_bytes": 97992,
+      "pre_edit_physical_lines": 1273,
+      "body_commit": "8d2a4a3dbe9b0059da6b044f533f751bf91b6361",
+      "coverage_record_commit": "204398da1ce2d22f7a567bb966afeaafd385079d",
       "rename_commit": null,
-      "remote_head_when_confirmed": "cbb28438778e2e1f5bde7d69850c4e3f00269846",
-      "next_position": "#822 L1 C1"
+      "remote_head_when_confirmed": "204398da1ce2d22f7a567bb966afeaafd385079d",
+      "next_position": "#823 L1 C1"
     },
     "current_forward_ref": {
-      "remote_head": "cbb28438778e2e1f5bde7d69850c4e3f00269846",
+      "remote_head": "204398da1ce2d22f7a567bb966afeaafd385079d",
+      "progress_file_content_through_ordinal": 821,
       "reported_complete_count": 821,
       "reported_last_complete": "live/2024-05-27.md",
       "reported_last_current_path": "live/2024-05-27.md",
       "reported_next": "live/2024-05-28.md",
-      "note": "最新review/PROGRESS.md确认正序#821 L1–L1287完整；#822 live/2024-05-28.md覆盖范围未知。"
+      "confirmed_by_later_record": "live/2024-05-28.md L1-L1273 complete",
+      "note": "HEAD上的逐文件记录确认#822完整，但review/PROGRESS.md仍停留在#821；未见#823覆盖记录。"
     },
     "reverse_front": {
       "ordinal": 1018,
@@ -27034,20 +27035,20 @@
       "next_position": "#1017 L1 C1"
     },
     "current_reverse_partial": null,
-    "uncovered_count": 196,
-    "uncovered_full_files_count": 196,
+    "uncovered_count": 195,
+    "uncovered_full_files_count": 195,
     "uncovered_partial_files_count": 0,
     "uncovered_original_ordinal_range": [
-      822,
+      823,
       1017
     ],
-    "completed_front_date_gap_days": 377,
+    "completed_front_date_gap_days": 376,
     "next_frontier_dates": {
-      "forward_next": "2024-05-28",
+      "forward_next": "2024-05-29",
       "reverse_next": "2025-06-07",
-      "gap_days": 375
+      "gap_days": 374
     },
-    "uncovered_note": "origin/corpus-review HEAD cbb28438778e2e1f5bde7d69850c4e3f00269846确认正序#821 live/2024-05-27.md L1–L1287完整，下一份#822 live/2024-05-28.md覆盖未知。倒序#1018 live/2025-06-08.md L1–L2085完整；#822至#1017之间有196份路径尚未获双方连续覆盖确认。两个完成前沿日期差377天，停止条件未触发。"
+    "uncovered_note": "origin/corpus-review HEAD 204398da1ce2d22f7a567bb966afeaafd385079d的逐文件记录确认正序#822 live/2024-05-28.md L1–L1273完整；该分支review/PROGRESS.md仍滞后列#822为下一份。倒序#1018 live/2025-06-08.md L1–L2085完整。#823至#1017之间有195份路径尚未获双方连续覆盖确认。两个完成前沿日期差376天，停止条件未触发。"
   },
   "state_counts": {
     "complete_modified": 59,
@@ -27058,11 +27059,11 @@
   },
   "stop": {
     "triggered": false,
-    "reason": "正序#821与倒序#1018均已完整覆盖且同属live目录，但前沿文件日期相差377天；两前沿之间仍有196份未覆盖清单文件。日期差和文件数都未达到自动停止阈值。",
-    "checked_forward_commit": "cbb28438778e2e1f5bde7d69850c4e3f00269846",
+    "reason": "正序#822与倒序#1018均已完整覆盖且同属live目录，但前沿文件日期相差376天；两前沿之间仍有195份未覆盖清单文件。日期差和文件数都未达到自动停止阈值。",
+    "checked_forward_commit": "204398da1ce2d22f7a567bb966afeaafd385079d",
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "basis": "正序#821 L1–L1287有完整覆盖记录，下一份#822覆盖未知；倒序#1018 L1–L2085完整，下一份#1017。完成前沿日期差377天，#822–#1017共196份路径；停止条件未触发。"
+    "basis": "正序review/PROGRESS.md停留于#821；但HEAD上的#822逐文件记录确认L1–L1273完整，#823覆盖未知。倒序#1018 L1–L2085完整，下一份#1017。完成前沿日期差376天，#823–#1017共195份路径；停止条件未触发。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
