@@ -27,7 +27,7 @@
     "coverage_record_path": "review/2024-03-29.md",
     "coverage_record_blob_sha": "0ee2b48f59fedae13b37468969a5ecae3edf206f",
     "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/3b3efbc285aec38da7a68d02f382a26b2f0316ad/review/2024-03-29.md",
-    "note": "2026-12-12两次只读刷新origin/corpus-review（开始#1041前及完成L400后），HEAD均为3cea66e2764def0f2329aea043cad369c5d32e85。review/PROGRESS.md确认#788 live/2024-03-29.md已完整覆盖L1-L2809，下一份#789 live/2024-03-30.md从L1 C1开始；覆盖记录review/2024-03-29.md blob 0ee2b48f59fedae13b37468969a5ecae3edf206f，记录提交3b3efbc285aec38da7a68d02f382a26b2f0316ad，正文提交67066975dfe4afe59c9bdd75e8df64bbd650a9fb。",
+    "note": "2026-12-12三次只读刷新origin/corpus-review（开始#1041前、L200及L400/L600检查点），HEAD均为3cea66e2764def0f2329aea043cad369c5d32e85。review/PROGRESS.md确认#788 live/2024-03-29.md已完整覆盖L1-L2809，下一份#789 live/2024-03-30.md从L1 C1开始；覆盖记录review/2024-03-29.md blob 0ee2b48f59fedae13b37468969a5ecae3edf206f，记录提交3b3efbc285aec38da7a68d02f382a26b2f0316ad，正文提交67066975dfe4afe59c9bdd75e8df64bbd650a9fb。",
     "remote_head": "3cea66e2764def0f2329aea043cad369c5d32e85",
     "front_ordinal": 788,
     "front_path": "live/2024-03-29.md",
@@ -83,14 +83,14 @@
       "baseline_blob": "9ec776991636be12f4cbcf941f8f5a0d0867ea6d",
       "pre_edit_bytes": 159830,
       "pre_edit_physical_lines": 2071,
-      "post_edit_bytes": 159838,
+      "post_edit_bytes": 159823,
       "post_edit_physical_lines": 2071,
-      "post_edit_blob": "b87b7519bd01988f593089180de4e71a2e225283",
+      "post_edit_blob": "4d2e7c2ca56e13c26bfb11c1ae315c9a2d9ead9f",
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 400,
-        "covered_physical_lines": 400,
+        "last_line": 600,
+        "covered_physical_lines": 600,
         "blank_lines_in_file": 1035,
         "read_windows": [
           "L1-L20",
@@ -112,7 +112,17 @@
           "L321-L340",
           "L341-L360",
           "L361-L380",
-          "L381-L400"
+          "L381-L400",
+          "L401-L420",
+          "L421-L440",
+          "L441-L460",
+          "L461-L480",
+          "L481-L500",
+          "L501-L520",
+          "L521-L540",
+          "L541-L560",
+          "L561-L580",
+          "L581-L600"
         ],
         "long_line_windows": [
           {
@@ -243,21 +253,33 @@
               "C121-C240",
               "C241-C344"
             ]
+          },
+          {
+            "line": 543,
+            "length_codepoints": 689,
+            "ranges": [
+              "C1-C120",
+              "C121-C240",
+              "C241-C360",
+              "C361-C480",
+              "C481-C600",
+              "C601-C689"
+            ]
           }
         ],
         "unread_ranges": [
-          "L401-L2071"
+          "L601-L2071"
         ],
-        "next_position": "#1041 L401 C1",
-        "covered_blank_lines": 200
+        "next_position": "#1041 L601 C1",
+        "covered_blank_lines": 300
       },
-      "replacement_occurrences": 15,
-      "modified_original_line_count": 11,
+      "replacement_occurrences": 23,
+      "modified_original_line_count": 16,
       "speaker_label_changes": 0,
       "renamed": false,
       "deleted_rounds": false,
       "record": "review/reverse/1041-live-2025-07-11.md",
-      "note": "部分覆盖；原始L1-L400连续逐字读全，空行计入；下一位置L401 C1。高置信度修正15处，涉及11个原始话语行位置：L13/L57 Claude，L179讲，L231河南人，L239/L245离异家庭，L245/L281年夜饭，L365每天，L369汽修工，L371/L373臆想。无标签修改、改名、整轮删除或机械重复删除。",
+      "note": "部分覆盖；原始L1-L600连续逐字读全，空行计入；下一位置L601 C1。高置信度修正23处，涉及16个原始话语行位置：AI模型Claude、我跟你讲、河南人、离异家庭、年夜饭、每天、汽修工、臆想、服从性测试、年夜饭/不好吃、否认/两分钟、龟仙人、夹子音。无标签修改、改名、整轮删除或机械重复删除。",
       "inserted_phrase_occurrences": 0,
       "deleted_mechanical_repeat_chars": 0,
       "repeat_cleanup": null
@@ -15411,7 +15433,7 @@
         "note": "原始L1-L1941连续逐字覆盖，空行计入；新增14处高置信度替换，累计63处替换并恢复1个可由同段复述确认的漏词，涉及44个原始行位置。L795保留首个“对”并删除额外190个机械重复字。无标签修改、问答删除、改名或-inc标记变化。重复检查仅发现L1765“年龄”连续六次，无法确认属机械输出，保留待核。"
       }
     ],
-    "next_position": "#1041 L401 C1",
+    "next_position": "#1041 L601 C1",
     "complete_source_bytes_cumulative": 5632187,
     "complete_source_physical_lines_cumulative": 60673
   },
@@ -15434,11 +15456,11 @@
       "ordinal": 1041,
       "original_path": "live/2025-07-11.md",
       "status": "partial",
-      "coverage": "L1-L400",
-      "remaining_coverage": "L401-L2071",
+      "coverage": "L1-L600",
+      "remaining_coverage": "L601-L2071",
       "last_complete_ordinal": 1042,
       "last_complete_original_path": "live/2025-07-14.md",
-      "next_position": "#1041 L401 C1"
+      "next_position": "#1041 L601 C1"
     },
     "uncovered_count": 253,
     "uncovered_full_files_count": 252,
@@ -15452,7 +15474,7 @@
       "reverse_next": "2025-07-11",
       "gap_days": 468
     },
-    "uncovered_note": "2026-12-12只读刷新正序HEAD 3cea66e2764def0f2329aea043cad369c5d32e85，review/PROGRESS.md确认#788 live/2024-03-29.md完整L1-L2809，下一份#789 live/2024-03-30.md。倒序#1042 live/2025-07-14.md完整；当前#1041 live/2025-07-11.md部分覆盖L1-L400，下一位置L401 C1。当前文件前沿日期差469天；下一候选文件差468天。固定清单#789–#1041共253个位置尚未连续覆盖，其中252份为整份未审校，#1041剩余L401–L2071；未发现重叠。"
+    "uncovered_note": "2026-12-12只读刷新正序HEAD 3cea66e2764def0f2329aea043cad369c5d32e85，review/PROGRESS.md确认#788 live/2024-03-29.md完整L1-L2809，下一份#789 live/2024-03-30.md。倒序#1042 live/2025-07-14.md完整；当前#1041 live/2025-07-11.md部分覆盖L1-L600，下一位置L601 C1。当前文件前沿日期差469天；下一候选文件差468天。固定清单#789–#1041共253个位置尚未连续覆盖，其中252份为整份未审校，#1041剩余L601–L2071；未发现重叠。"
   },
   "state_counts": {
     "complete_modified": 35,
@@ -15478,8 +15500,8 @@
     "complete_files": 35,
     "complete_physical_lines": 60673,
     "partial_files": 1,
-    "partial_physical_lines": 400,
-    "total_physical_lines": 61073,
-    "note": "截至当前完整覆盖35份，另对#1041 live/2025-07-11.md部分覆盖L1-L400；下一位置#1041 L401 C1。"
+    "partial_physical_lines": 600,
+    "total_physical_lines": 61273,
+    "note": "截至当前完整覆盖35份，另对#1041 live/2025-07-11.md部分覆盖L1-L600；下一位置#1041 L601 C1。"
   }
 }
