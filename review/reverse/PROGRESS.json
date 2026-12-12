@@ -48,21 +48,12 @@
     "progress_commit": "4e91c015b7595147861c41f83a692d231089abb4",
     "progress_file_content_through_ordinal": 805,
     "checked_at": "2026-12-12",
-    "previous_check_commit": "6370edb90c33af78ae64bd6df64828ddc39daaf6",
-    "previous_confirmed_complete_count": 804,
-    "previous_front_path": "live/2024-05-08.md",
-    "history_note": "2026-12-12在准备倒序#1028前再次刷新origin/corpus-review至HEAD 4e91c015b7595147861c41f83a692d231089abb4。review/PROGRESS.md确认#805 live/2024-05-09.md L1–L2215完整覆盖，下一份#806 live/2024-05-10.md L1/C1；#806实际覆盖未知。#805正文commit 6370edb90c33af78ae64bd6df64828ddc39daaf6，记录commit 12b6ee4bc28fca527832205bbf5b5d19cc4b9798。",
+    "previous_check_commit": "4e91c015b7595147861c41f83a692d231089abb4",
+    "previous_confirmed_complete_count": 805,
+    "previous_front_path": "live/2024-05-09.md",
+    "history_note": "2026-12-12在准备倒序#1028前再次刷新origin/corpus-review至HEAD 4e91c015b7595147861c41f83a692d231089abb4。review/PROGRESS.md确认#805 live/2024-05-09.md L1–L2215完整覆盖，下一份#806 live/2024-05-10.md L1/C1；#806实际覆盖未知。#805正文commit 6370edb90c33af78ae64bd6df64828ddc39daaf6，记录commit 12b6ee4bc28fca527832205bbf5b5d19cc4b9798。 #1028完成并推送后、开始倒序#1027前再次刷新origin/corpus-review；HEAD仍为4e91c015b7595147861c41f83a692d231089abb4，review/PROGRESS.md仍确认#805完整、下一份#806，#806实际覆盖未知。",
     "related_commits_since_progress": [],
-    "related_commits_since_previous_check": [
-      {
-        "commit": "12b6ee4bc28fca527832205bbf5b5d19cc4b9798",
-        "subject": "Add review record for live/2024-05-09.md"
-      },
-      {
-        "commit": "4e91c015b7595147861c41f83a692d231089abb4",
-        "subject": "Record corpus review progress through file 805"
-      }
-    ]
+    "related_commits_since_previous_check": []
   },
   "reverse": {
     "complete_count": 49,
@@ -22527,7 +22518,7 @@
   },
   "stop": {
     "triggered": false,
-    "reason": "两个自动停止条件均未触发；在下一文件开始前刷新正序远端进度。",
+    "reason": "#1028完成后再次刷新正序远端，仍未触发任一自动停止条件。",
     "checked_forward_commit": "4e91c015b7595147861c41f83a692d231089abb4",
     "date_condition_met": false,
     "file_gap_condition_met": false,
