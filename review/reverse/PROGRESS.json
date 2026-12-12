@@ -41,7 +41,7 @@
     "previous_check_commit": "c798b5fae91b8e9429f8cbbe64e85df86eb5986a",
     "previous_confirmed_complete_count": 796,
     "previous_front_path": "live/2024-04-08.md",
-    "history_note": "2026-12-12再次明确刷新远程corpus-review；从上次确认HEAD c798b5f前进到9263104。review/PROGRESS.md确认正序完成798份；#797 live/2024-04-09.md基线L1-L1521完整，#798 live/2024-04-10.md基线L1-L1259完整；#798逐文件记录提交e26c826，正文提交bf7eac7；下一份#799 live/2024-04-11.md。正序未推送的实时位置仍可能领先。",
+    "history_note": "2026-12-12刷新远程corpus-review；远端HEAD 92631049c165d930bb60b29001a66a34e317b097，review/PROGRESS.md确认正序完成798份；#797 live/2024-04-09.md及#798 live/2024-04-10.md均有连续完整覆盖记录；#798记录提交e26c826048a330ad8e71050ca9ac1f25768ff05b、正文提交bf7eac7fa4f5ffa515f3571ddb16f2c6a40530d7；下一份#799 live/2024-04-11.md。#1034审读中段及读完后均复查，HEAD无变化。正序未推送的实时位置仍可能领先。",
     "related_commits_since_progress": [
       {
         "commit": "268f6dea40ae7f21130096dd8dbadd54ed6f6803",
@@ -148,14 +148,14 @@
     ],
     "last_rechecked_at": "2026-12-12",
     "last_rechecked_head": "92631049c165d930bb60b29001a66a34e317b097",
-    "last_recheck_note": "本轮完成#1035并提交推送后重新明确刷新origin/corpus-review；远端HEAD前进到9263104，正序最新可确认覆盖到#798，逐文件记录确认L1-L1259完整。"
+    "last_recheck_note": "完成#1034原始L1-L1971逐字覆盖后再次刷新origin/corpus-review；HEAD仍为92631049c165d930bb60b29001a66a34e317b097，review/PROGRESS.md仍确认正序#798 live/2024-04-10.md L1-L1259完整，下一份#799 live/2024-04-11.md。"
   },
   "reverse": {
-    "complete_count": 42,
-    "last_complete_original_ordinal": 1035,
-    "last_complete_original_path": "live/2025-06-29-INC.md",
-    "next_original_ordinal": 1034,
-    "next_original_path": "live/2025-06-28.md",
+    "complete_count": 43,
+    "last_complete_original_ordinal": 1034,
+    "last_complete_original_path": "live/2025-06-28.md",
+    "next_original_ordinal": 1033,
+    "next_original_path": "live/2025-06-27.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -19302,15 +19302,479 @@
         "post_edit_physical_lines": 2035,
         "post_edit_blank_lines": 1017,
         "post_edit_blob": "ce2356bb59684f2c3c309713a44a5e7b98ae7418"
+      },
+      {
+        "ordinal": 1034,
+        "original_path": "live/2025-06-28.md",
+        "current_path": "live/2025-06-28.md",
+        "baseline_blob": "8d48010c963779f0d3d890692b1f37534130f0c5",
+        "pre_edit_bytes": 155082,
+        "pre_edit_physical_lines": 1971,
+        "blank_lines_in_file": 985,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1971,
+          "long_line_windows": [
+            {
+              "line": 243,
+              "length_codepoints": 194,
+              "ranges": [
+                "C1-C140",
+                "C141-C194"
+              ]
+            },
+            {
+              "line": 373,
+              "length_codepoints": 185,
+              "ranges": [
+                "C1-C140",
+                "C141-C185"
+              ]
+            },
+            {
+              "line": 377,
+              "length_codepoints": 189,
+              "ranges": [
+                "C1-C140",
+                "C141-C189"
+              ]
+            },
+            {
+              "line": 487,
+              "length_codepoints": 432,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C420",
+                "C421-C432"
+              ]
+            },
+            {
+              "line": 493,
+              "length_codepoints": 278,
+              "ranges": [
+                "C1-C140",
+                "C141-C278"
+              ]
+            },
+            {
+              "line": 519,
+              "length_codepoints": 193,
+              "ranges": [
+                "C1-C140",
+                "C141-C193"
+              ]
+            },
+            {
+              "line": 559,
+              "length_codepoints": 4392,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C420",
+                "C421-C560",
+                "C561-C700",
+                "C701-C840",
+                "C841-C980",
+                "C981-C1120",
+                "C1121-C1260",
+                "C1261-C1400",
+                "C1401-C1540",
+                "C1541-C1680",
+                "C1681-C1820",
+                "C1821-C1960",
+                "C1961-C2100",
+                "C2101-C2240",
+                "C2241-C2380",
+                "C2381-C2520",
+                "C2521-C2660",
+                "C2661-C2800",
+                "C2801-C2940",
+                "C2941-C3080",
+                "C3081-C3220",
+                "C3221-C3360",
+                "C3361-C3500",
+                "C3501-C3640",
+                "C3641-C3780",
+                "C3781-C3920",
+                "C3921-C4060",
+                "C4061-C4200",
+                "C4201-C4340",
+                "C4341-C4392"
+              ]
+            },
+            {
+              "line": 679,
+              "length_codepoints": 359,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C359"
+              ]
+            },
+            {
+              "line": 683,
+              "length_codepoints": 775,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C420",
+                "C421-C560",
+                "C561-C700",
+                "C701-C775"
+              ]
+            },
+            {
+              "line": 709,
+              "length_codepoints": 184,
+              "ranges": [
+                "C1-C140",
+                "C141-C184"
+              ]
+            },
+            {
+              "line": 925,
+              "length_codepoints": 282,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C282"
+              ]
+            },
+            {
+              "line": 1067,
+              "length_codepoints": 235,
+              "ranges": [
+                "C1-C140",
+                "C141-C235"
+              ]
+            },
+            {
+              "line": 1097,
+              "length_codepoints": 211,
+              "ranges": [
+                "C1-C140",
+                "C141-C211"
+              ]
+            },
+            {
+              "line": 1135,
+              "length_codepoints": 257,
+              "ranges": [
+                "C1-C140",
+                "C141-C257"
+              ]
+            },
+            {
+              "line": 1159,
+              "length_codepoints": 259,
+              "ranges": [
+                "C1-C140",
+                "C141-C259"
+              ]
+            },
+            {
+              "line": 1177,
+              "length_codepoints": 315,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C315"
+              ]
+            },
+            {
+              "line": 1179,
+              "length_codepoints": 256,
+              "ranges": [
+                "C1-C140",
+                "C141-C256"
+              ]
+            },
+            {
+              "line": 1181,
+              "length_codepoints": 205,
+              "ranges": [
+                "C1-C140",
+                "C141-C205"
+              ]
+            },
+            {
+              "line": 1189,
+              "length_codepoints": 213,
+              "ranges": [
+                "C1-C140",
+                "C141-C213"
+              ]
+            },
+            {
+              "line": 1193,
+              "length_codepoints": 187,
+              "ranges": [
+                "C1-C140",
+                "C141-C187"
+              ]
+            },
+            {
+              "line": 1227,
+              "length_codepoints": 203,
+              "ranges": [
+                "C1-C140",
+                "C141-C203"
+              ]
+            },
+            {
+              "line": 1287,
+              "length_codepoints": 286,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C286"
+              ]
+            },
+            {
+              "line": 1379,
+              "length_codepoints": 331,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C331"
+              ]
+            },
+            {
+              "line": 1401,
+              "length_codepoints": 249,
+              "ranges": [
+                "C1-C140",
+                "C141-C249"
+              ]
+            },
+            {
+              "line": 1407,
+              "length_codepoints": 421,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C420",
+                "C421-C421"
+              ]
+            },
+            {
+              "line": 1411,
+              "length_codepoints": 182,
+              "ranges": [
+                "C1-C140",
+                "C141-C182"
+              ]
+            },
+            {
+              "line": 1439,
+              "length_codepoints": 348,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C348"
+              ]
+            },
+            {
+              "line": 1511,
+              "length_codepoints": 192,
+              "ranges": [
+                "C1-C140",
+                "C141-C192"
+              ]
+            },
+            {
+              "line": 1689,
+              "length_codepoints": 198,
+              "ranges": [
+                "C1-C140",
+                "C141-C198"
+              ]
+            },
+            {
+              "line": 1695,
+              "length_codepoints": 347,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C347"
+              ]
+            },
+            {
+              "line": 1775,
+              "length_codepoints": 201,
+              "ranges": [
+                "C1-C140",
+                "C141-C201"
+              ]
+            },
+            {
+              "line": 1843,
+              "length_codepoints": 232,
+              "ranges": [
+                "C1-C140",
+                "C141-C232"
+              ]
+            },
+            {
+              "line": 1851,
+              "length_codepoints": 261,
+              "ranges": [
+                "C1-C140",
+                "C141-C261"
+              ]
+            },
+            {
+              "line": 1853,
+              "length_codepoints": 239,
+              "ranges": [
+                "C1-C140",
+                "C141-C239"
+              ]
+            },
+            {
+              "line": 1891,
+              "length_codepoints": 605,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C420",
+                "C421-C560",
+                "C561-C605"
+              ]
+            },
+            {
+              "line": 1893,
+              "length_codepoints": 518,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C420",
+                "C421-C518"
+              ]
+            },
+            {
+              "line": 1939,
+              "length_codepoints": 520,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C420",
+                "C421-C520"
+              ]
+            },
+            {
+              "line": 1941,
+              "length_codepoints": 187,
+              "ranges": [
+                "C1-C140",
+                "C141-C187"
+              ]
+            },
+            {
+              "line": 1943,
+              "length_codepoints": 185,
+              "ranges": [
+                "C1-C140",
+                "C141-C185"
+              ]
+            },
+            {
+              "line": 1951,
+              "length_codepoints": 448,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C420",
+                "C421-C448"
+              ]
+            },
+            {
+              "line": 1959,
+              "length_codepoints": 206,
+              "ranges": [
+                "C1-C140",
+                "C141-C206"
+              ]
+            },
+            {
+              "line": 1967,
+              "length_codepoints": 1208,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C420",
+                "C421-C560",
+                "C561-C700",
+                "C701-C840",
+                "C841-C980",
+                "C981-C1120",
+                "C1121-C1208"
+              ]
+            },
+            {
+              "line": 1971,
+              "length_codepoints": 1426,
+              "ranges": [
+                "C1-C140",
+                "C141-C280",
+                "C281-C420",
+                "C421-C560",
+                "C561-C700",
+                "C701-C840",
+                "C841-C980",
+                "C981-C1120",
+                "C1121-C1260",
+                "C1261-C1400",
+                "C1401-C1426"
+              ]
+            }
+          ],
+          "unread_ranges": []
+        },
+        "text_corrections": {
+          "groups": 14,
+          "occurrences": 33,
+          "confidence": "high",
+          "record": "review/reverse/1034-live-2025-06-28.md"
+        },
+        "unresolved_candidate_count": 29,
+        "speaker_label_changes": {
+          "whole_line": 5,
+          "mixed_lines_split": 8,
+          "new_turn_labels": 15,
+          "cross_line_boundary_adjustments": 0,
+          "initial_label_changes_in_split_lines": 2,
+          "record": "review/reverse/1034-live-2025-06-28.md"
+        },
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "same_character_findings": 0,
+          "short_pattern_min_codepoints": 2,
+          "short_pattern_max_codepoints": 6,
+          "short_pattern_min_repetitions": 10,
+          "short_pattern_findings": 0,
+          "findings": 0,
+          "retained_findings": 0,
+          "covered_through_line": 1971
+        },
+        "filename_change": null,
+        "next_position": "#1033 L1 C1",
+        "record": "review/reverse/1034-live-2025-06-28.md",
+        "post_edit_bytes": 155313,
+        "post_edit_physical_lines": 2001,
+        "post_edit_blank_lines": 1000,
+        "post_edit_blob": "aa5c8219fa358d4defe97fff546a833bfd5a98aa"
       }
     ],
-    "next_position": "#1034 L1 C1",
-    "complete_source_bytes_cumulative": 6846325,
-    "complete_source_physical_lines_cumulative": 74586
+    "next_position": "#1033 L1 C1",
+    "complete_source_bytes_cumulative": 7001407,
+    "complete_source_physical_lines_cumulative": 76557
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 445,
+    "date_gap_days": 444,
     "forward_front": {
       "ordinal": 798,
       "original_path": "live/2024-04-10.md",
@@ -19324,35 +19788,35 @@
       "coverage_record_blob_sha": "5409397d02899c80828716f6a65137f57130218c"
     },
     "reverse_front": {
-      "ordinal": 1035,
-      "original_path": "live/2025-06-29-INC.md",
-      "current_path": "live/2025-06-29.md",
+      "ordinal": 1034,
+      "original_path": "live/2025-06-28.md",
+      "current_path": "live/2025-06-28.md",
       "status": "complete_modified",
-      "coverage": "L1-L1997",
+      "coverage": "L1-L1971",
       "remaining_coverage": "none",
-      "last_complete_ordinal": 1035,
-      "last_complete_original_path": "live/2025-06-29-INC.md",
-      "next_position": "#1034 L1 C1"
+      "last_complete_ordinal": 1034,
+      "last_complete_original_path": "live/2025-06-28.md",
+      "next_position": "#1033 L1 C1"
     },
-    "uncovered_count": 236,
-    "uncovered_full_files_count": 236,
+    "uncovered_count": 235,
+    "uncovered_full_files_count": 235,
     "uncovered_original_ordinal_range": [
       799,
-      1034
+      1033
     ],
-    "completed_front_date_gap_days": 445,
+    "completed_front_date_gap_days": 444,
     "next_frontier_dates": {
       "forward_next": "2024-04-11",
-      "reverse_next": "2025-06-28",
-      "gap_days": 443
+      "reverse_next": "2025-06-27",
+      "gap_days": 442
     },
-    "uncovered_note": "2026-12-12刷新远程corpus-review HEAD 9263104；review/PROGRESS.md确认正序#798 live/2024-04-10.md基线L1-L1259完整，正文提交bf7eac7、覆盖记录提交e26c826，下一份#799 live/2024-04-11.md。倒序#1035 live/2025-06-29-INC.md原始L1-L1997完整，现路径live/2025-06-29.md，下一份#1034 live/2025-06-28.md。两端同属live目录；已完成前沿相差445天，下一候选日期相差443天；固定清单#799-#1034共236份未覆盖。无已知重叠，两个停止条件均未触发。正序未推送的实时进度仍可能领先。"
+    "uncovered_note": "2026-12-12刷新远程corpus-review HEAD 92631049c165d930bb60b29001a66a34e317b097；review/PROGRESS.md确认正序#798 live/2024-04-10.md基线L1-L1259完整，下一份#799 live/2024-04-11.md。倒序#1034 live/2025-06-28.md原始L1-L1971完整，下一份#1033 live/2025-06-27.md。两端同属live目录；已完成前沿相差444天，下一候选日期相差442天；固定清单#799-#1033共235份未覆盖。无已知重叠，两个停止条件均未触发。正序未推送的实时进度仍可能领先。"
   },
   "state_counts": {
-    "complete_modified": 42,
+    "complete_modified": 43,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1034,
+    "unreviewed": 1033,
     "unread_or_uncertain": 0
   },
   "stop": {
@@ -19364,17 +19828,17 @@
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 42,
-    "pre_edit_bytes": 6846325,
-    "pre_edit_physical_lines": 74586
+    "files": 43,
+    "pre_edit_bytes": 7001407,
+    "pre_edit_physical_lines": 76557
   },
   "reverse_actual_coverage": {
-    "complete_files": 42,
-    "complete_physical_lines": 74586,
+    "complete_files": 43,
+    "complete_physical_lines": 76557,
     "partial_files": 0,
     "partial_physical_lines": 0,
-    "total_physical_lines": 74586,
-    "note": "截至#1035完整覆盖42份、原始物理行74,586行；#1035 live/2025-06-29-INC.md基线L1-L1997连续完整，现路径live/2025-06-29.md，下一份#1034 live/2025-06-28.md L1 C1。"
+    "total_physical_lines": 76557,
+    "note": "截至#1034完整覆盖43份、原始物理行76,557行；#1034 live/2025-06-28.md基线L1-L1971连续完整，下一份#1033 live/2025-06-27.md L1 C1。"
   },
-  "next_position": "#1034 L1 C1"
+  "next_position": "#1033 L1 C1"
 }
