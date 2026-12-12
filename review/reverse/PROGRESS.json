@@ -71,7 +71,7 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 506,
+        "last_line": 938,
         "read_windows": [
           "L1-L42",
           "L43-L55",
@@ -84,7 +84,17 @@
           "L313-L373",
           "L374-L425",
           "L426-L466",
-          "L467-L506"
+          "L467-L506",
+          "L507-L546",
+          "L547-L591",
+          "L592-L644",
+          "L645-L686",
+          "L687-L734",
+          "L735-L779",
+          "L780-L823",
+          "L824-L858",
+          "L859-L904",
+          "L905-L938"
         ],
         "long_line_windows": [
           {
@@ -168,16 +178,91 @@
               "C181-C360",
               "C361-C386"
             ]
+          },
+          {
+            "line": 513,
+            "length_codepoints": 206,
+            "ranges": [
+              "C1-C180",
+              "C181-C206"
+            ]
+          },
+          {
+            "line": 525,
+            "length_codepoints": 213,
+            "ranges": [
+              "C1-C180",
+              "C181-C213"
+            ]
+          },
+          {
+            "line": 563,
+            "length_codepoints": 199,
+            "ranges": [
+              "C1-C180",
+              "C181-C199"
+            ]
+          },
+          {
+            "line": 659,
+            "length_codepoints": 386,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C386"
+            ]
+          },
+          {
+            "line": 751,
+            "length_codepoints": 251,
+            "ranges": [
+              "C1-C180",
+              "C181-C251"
+            ]
+          },
+          {
+            "line": 791,
+            "length_codepoints": 223,
+            "ranges": [
+              "C1-C180",
+              "C181-C223"
+            ]
+          },
+          {
+            "line": 795,
+            "length_codepoints": 187,
+            "ranges": [
+              "C1-C180",
+              "C181-C187"
+            ]
+          },
+          {
+            "line": 839,
+            "length_codepoints": 573,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C540",
+              "C541-C573"
+            ]
+          },
+          {
+            "line": 923,
+            "length_codepoints": 203,
+            "ranges": [
+              "C1-C180",
+              "C181-C203"
+            ]
           }
         ],
         "unread_ranges": [
-          "L507-L2151"
+          "L939-L2151"
         ],
         "unreadable_ranges": []
       },
       "record": "review/reverse/1013-live-2025-05-31.md",
-      "next_position": "#1013 L507 C1",
-      "note": "L1–L506连续逐字覆盖，正文尚未修改；尚未完整审校本文件。下一次从L507/C1继续。"
+      "next_position": "#1013 L939 C1",
+      "note": "L1–L938连续逐字覆盖，正文尚未修改；尚未完整审校本文件。下一次从L939/C1继续。"
     },
     "reviewed_files": [
       {
@@ -28218,7 +28303,7 @@
         "issues": []
       }
     ],
-    "next_position": "#1013 L507 C1",
+    "next_position": "#1013 L939 C1",
     "complete_source_bytes_cumulative": 9509850,
     "complete_source_physical_lines_cumulative": 108435
   },
@@ -28279,10 +28364,10 @@
       "original_path": "live/2025-05-31.md",
       "current_path": "live/2025-05-31.md",
       "status": "partial",
-      "coverage": "L1-L506",
-      "remaining_coverage": "L507-L2151",
+      "coverage": "L1-L938",
+      "remaining_coverage": "L939-L2151",
       "record": "review/reverse/1013-live-2025-05-31.md",
-      "next_position": "#1013 L507 C1"
+      "next_position": "#1013 L939 C1"
     },
     "uncovered_count": 188,
     "uncovered_full_files_count": 187,
@@ -28297,7 +28382,7 @@
       "reverse_next": "2025-05-31",
       "gap_days": 353
     },
-    "uncovered_note": "origin/corpus-review HEAD bc6404e7af9378ce6400f721b86710b6251287aa确认正序#825 live/2024-06-09.md L1–L789完整，下一份#826 live/2024-06-12.md且尚无覆盖记录。倒序#1014 live/2025-06-01.md完整，#1013 live/2025-05-31.md已部分覆盖L1–L506，L507–L2151未读。固定清单#826–#1013共188个序号，其中187份完整未覆盖、#1013一份部分覆盖。完整前沿日期差356天；下一前沿日期差353天。"
+    "uncovered_note": "origin/corpus-review HEAD bc6404e7af9378ce6400f721b86710b6251287aa确认正序#825 live/2024-06-09.md L1–L789完整，下一份#826 live/2024-06-12.md且尚无覆盖记录。倒序#1014 live/2025-06-01.md完整，#1013 live/2025-05-31.md已部分覆盖L1–L938，L939–L2151未读。固定清单#826–#1013共188个序号，其中187份完整未覆盖、#1013一份部分覆盖。完整前沿日期差356天；下一前沿日期差353天。"
   },
   "state_counts": {
     "complete_modified": 63,
@@ -28312,7 +28397,7 @@
     "checked_forward_commit": "bc6404e7af9378ce6400f721b86710b6251287aa",
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "basis": "正序#825逐文件记录确认L1–L789完整；倒序#1014 L1–L909完整，#1013当前仅覆盖L1–L506。正序下一份#826未有覆盖记录。完成前沿日期差356天，#826–#1013共188个序号。"
+    "basis": "正序#825逐文件记录确认L1–L789完整；倒序#1014 L1–L909完整，#1013当前覆盖L1–L938。正序下一份#826未有覆盖记录。完成前沿日期差356天，#826–#1013共188个序号。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
@@ -28324,8 +28409,8 @@
     "complete_files": 63,
     "complete_physical_lines": 108435,
     "partial_files": 1,
-    "partial_physical_lines": 506,
-    "total_physical_lines": 108941,
+    "partial_physical_lines": 938,
+    "total_physical_lines": 109373,
     "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；完整文件与部分覆盖行分别列出，不含自动扫描或预计范围。"
   },
   "next_position": "#1013 L507 C1"
