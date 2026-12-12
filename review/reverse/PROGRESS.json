@@ -76,7 +76,108 @@
     "last_complete_original_path": "live/2025-07-14.md",
     "next_original_ordinal": 1041,
     "next_original_path": "live/2025-07-11.md",
-    "partial": null,
+    "partial": {
+      "ordinal": 1041,
+      "original_path": "live/2025-07-11.md",
+      "current_path": "live/2025-07-11.md",
+      "baseline_blob": "9ec776991636be12f4cbcf941f8f5a0d0867ea6d",
+      "pre_edit_bytes": 159830,
+      "pre_edit_physical_lines": 2071,
+      "post_edit_bytes": 159832,
+      "post_edit_physical_lines": 2071,
+      "post_edit_blob": "683bf94110d33fcc3eaad08f95ee0c9bca31fcee",
+      "status": "partial",
+      "coverage": {
+        "first_line": 1,
+        "last_line": 200,
+        "covered_physical_lines": 200,
+        "blank_lines_in_file": 1035,
+        "read_windows": [
+          "L1-L20",
+          "L21-L40",
+          "L41-L60",
+          "L61-L80",
+          "L81-L100",
+          "L101-L120",
+          "L121-L140",
+          "L141-L160",
+          "L161-L180",
+          "L181-L200"
+        ],
+        "long_line_windows": [
+          {
+            "line": 3,
+            "length_codepoints": 209,
+            "ranges": [
+              "C1-C120",
+              "C121-C209"
+            ]
+          },
+          {
+            "line": 13,
+            "length_codepoints": 186,
+            "ranges": [
+              "C1-C120",
+              "C121-C186"
+            ]
+          },
+          {
+            "line": 71,
+            "length_codepoints": 301,
+            "ranges": [
+              "C1-C120",
+              "C121-C240",
+              "C241-C301"
+            ]
+          },
+          {
+            "line": 91,
+            "length_codepoints": 728,
+            "ranges": [
+              "C1-C120",
+              "C121-C240",
+              "C241-C360",
+              "C361-C480",
+              "C481-C600",
+              "C601-C720",
+              "C721-C728"
+            ]
+          },
+          {
+            "line": 147,
+            "length_codepoints": 334,
+            "ranges": [
+              "C1-C120",
+              "C121-C240",
+              "C241-C334"
+            ]
+          },
+          {
+            "line": 179,
+            "length_codepoints": 207,
+            "ranges": [
+              "C1-C120",
+              "C121-C207"
+            ]
+          }
+        ],
+        "unread_ranges": [
+          "L201-L2071"
+        ],
+        "next_position": "#1041 L201 C1",
+        "covered_blank_lines": 100
+      },
+      "replacement_occurrences": 3,
+      "modified_original_line_count": 3,
+      "speaker_label_changes": 0,
+      "renamed": false,
+      "deleted_rounds": false,
+      "record": "review/reverse/1041-live-2025-07-11.md",
+      "note": "部分覆盖；原始L1-L200连续逐字读全，空行计入；下一位置L201 C1。高置信度替换3处，分布于L13、L57、L179；L13/L57的Cloud改为Claude，AI模型语境明确；L179“我跟你想啊”按同一主持人L183直接复用“我跟你讲”更正为“我跟你讲啊”。无标签修改、改名或问答删除。当前已读范围没有确认的大段机械重复。",
+      "inserted_phrase_occurrences": 0,
+      "deleted_mechanical_repeat_chars": 0,
+      "repeat_cleanup": null
+    },
     "reviewed_files": [
       {
         "ordinal": 1076,
@@ -15226,13 +15327,13 @@
         "note": "原始L1-L1941连续逐字覆盖，空行计入；新增14处高置信度替换，累计63处替换并恢复1个可由同段复述确认的漏词，涉及44个原始行位置。L795保留首个“对”并删除额外190个机械重复字。无标签修改、问答删除、改名或-inc标记变化。重复检查仅发现L1765“年龄”连续六次，无法确认属机械输出，保留待核。"
       }
     ],
-    "next_position": "#1041 L1 C1",
+    "next_position": "#1041 L201 C1",
     "complete_source_bytes_cumulative": 5632187,
     "complete_source_physical_lines_cumulative": 60673
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 472,
+    "date_gap_days": 469,
     "forward_front": {
       "ordinal": 788,
       "original_path": "live/2024-03-29.md",
@@ -15246,17 +15347,17 @@
       "coverage_record_blob_sha": "0ee2b48f59fedae13b37468969a5ecae3edf206f"
     },
     "reverse_front": {
-      "ordinal": 1042,
-      "original_path": "live/2025-07-14.md",
-      "status": "complete",
-      "coverage": "L1-L1941",
-      "remaining_coverage": "none",
+      "ordinal": 1041,
+      "original_path": "live/2025-07-11.md",
+      "status": "partial",
+      "coverage": "L1-L200",
+      "remaining_coverage": "L201-L2071",
       "last_complete_ordinal": 1042,
       "last_complete_original_path": "live/2025-07-14.md",
-      "next_position": "#1041 L1 C1"
+      "next_position": "#1041 L201 C1"
     },
     "uncovered_count": 253,
-    "uncovered_full_files_count": 253,
+    "uncovered_full_files_count": 252,
     "uncovered_original_ordinal_range": [
       789,
       1041
@@ -15267,13 +15368,13 @@
       "reverse_next": "2025-07-11",
       "gap_days": 468
     },
-    "uncovered_note": "2026-12-12正序只读HEAD 3cea66e2764def0f2329aea043cad369c5d32e85 的review/PROGRESS.md确认#788 live/2024-03-29.md完整L1-L2809，下一份#789 live/2024-03-30.md；覆盖记录提交3b3efbc285aec38da7a68d02f382a26b2f0316ad，正文提交67066975dfe4afe59c9bdd75e8df64bbd650a9fb。倒序#1042 live/2025-07-14.md已完整L1-L1941，下一份#1041 live/2025-07-11.md。两个已完成前沿同属live，日期差472天；下一候选文件日期差468天。固定清单中#789–#1041共253份连续未覆盖文件，未确认重叠。"
+    "uncovered_note": "2026-12-12只读刷新正序HEAD 3cea66e2764def0f2329aea043cad369c5d32e85，review/PROGRESS.md确认#788 live/2024-03-29.md完整L1-L2809，下一份#789 live/2024-03-30.md。倒序#1042 live/2025-07-14.md完整，#1041 live/2025-07-11.md已部分覆盖L1-L200，下一位置L201 C1。两个当前文件前沿日期差469天；下一候选文件日期差468天。固定清单#789–#1041共253个文件位置仍在前沿之间，其中252份为整份未审校，#1041剩余L201-L2071；未发现重叠。"
   },
   "state_counts": {
     "complete_modified": 35,
     "complete_no_change": 0,
-    "partial": 0,
-    "unreviewed": 1041,
+    "partial": 1,
+    "unreviewed": 1040,
     "unread_or_uncertain": 0
   },
   "stop": {
@@ -15292,9 +15393,9 @@
   "reverse_actual_coverage": {
     "complete_files": 35,
     "complete_physical_lines": 60673,
-    "partial_files": 0,
-    "partial_physical_lines": 0,
-    "total_physical_lines": 60673,
-    "note": "截至当前完整覆盖35份；#1042 live/2025-07-14.md L1-L1941已完整覆盖。下一位置#1041 live/2025-07-11.md L1 C1。"
+    "partial_files": 1,
+    "partial_physical_lines": 200,
+    "total_physical_lines": 60873,
+    "note": "截至当前完整覆盖35份，另对#1041 live/2025-07-11.md部分覆盖L1-L200；下一位置#1041 L201 C1。"
   }
 }
