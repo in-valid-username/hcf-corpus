@@ -9,7 +9,7 @@
 
 - `live/2024-05-10.md` 原路径与现路径相同；基线原blob `235268f66e44d42a5d1e8ed1661912e37e68c1af`，原文105,820 UTF-8字节、1,359个物理行（679空行），无末尾换行。L1–L1359连续覆盖，无字符偏移缺口；40行长行均读全。
 - 修订正文105,844字节、1,359行；77处高置信度文字替换，分31组，涉及50个原始行位置；另将L673说话人标签从“某网友”修正为“户晨风”。14项中低置信度候选均留在记录中。未发现需删除的机械重复；无删除、改名或INC标记变化。
-- 正文提交：[49782dac4f8dcf0716e7670a169219914b538cee](https://github.com/in-valid-username/hcf-corpus/commit/49782dac4f8dcf0716e7670a169219914b538cee)；逐文件审校记录提交：[fce235af1a30c603dc1935d9273f4173cec30ff2](https://github.com/in-valid-username/hcf-corpus/commit/fce235af1a30c603dc1935d9273f4173cec30ff2)。详见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/fce235af1a30c603dc1935d9273f4173cec30ff2/review/2024-05-10.md#L1)。
+- 正文提交：[49782dac4f8dcf0716e7670a169219914b538cee](https://github.com/in-valid-username/hcf-corpus/commit/49782dac4f8dcf0716e7670a169219914b538cee)；逐文件审校记录提交：[4f7e48df0d792a5f3558100dd31fc609c403ca87](https://github.com/in-valid-username/hcf-corpus/commit/4f7e48df0d792a5f3558100dd31fc609c403ca87)。详见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/4f7e48df0d792a5f3558100dd31fc609c403ca87/review/2024-05-10.md#L1)。
 - 累计完整覆盖806/1,076份：基线原文25,941,262字节、311,782个物理行；尚余270份。下一份第807份从 `live/2024-05-11.md` 基线L1/C1开始，原blob `189440b45892fc1c51bf696e4dd66ed35f046543`，原文147,938字节、1,831行。
 
 ## 第805份（2026-12-12，已完成逐字覆盖）
