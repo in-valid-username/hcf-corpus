@@ -27,7 +27,7 @@
     "coverage_record_path": "review/2024-03-29.md",
     "coverage_record_blob_sha": "0ee2b48f59fedae13b37468969a5ecae3edf206f",
     "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/3b3efbc285aec38da7a68d02f382a26b2f0316ad/review/2024-03-29.md",
-    "note": "2026-12-12多次只读刷新origin/corpus-review（开始#1041前及L200、L400、L600、L840检查点），HEAD均为3cea66e2764def0f2329aea043cad369c5d32e85。review/PROGRESS.md确认#788 live/2024-03-29.md已完整覆盖L1-L2809，下一份#789 live/2024-03-30.md从L1 C1开始；覆盖记录review/2024-03-29.md blob 0ee2b48f59fedae13b37468969a5ecae3edf206f，记录提交3b3efbc285aec38da7a68d02f382a26b2f0316ad，正文提交67066975dfe4afe59c9bdd75e8df64bbd650a9fb。",
+    "note": "2026-12-12只读刷新origin/corpus-review（开始#1041前及L200、L400、L600、L840、L1040、L1240检查点），HEAD均为3cea66e2764def0f2329aea043cad369c5d32e85。review/PROGRESS.md确认#788 live/2024-03-29.md已完整覆盖L1-L2809，下一份#789 live/2024-03-30.md从L1 C1开始；覆盖记录review/2024-03-29.md blob 0ee2b48f59fedae13b37468969a5ecae3edf206f，记录提交3b3efbc285aec38da7a68d02f382a26b2f0316ad，正文提交67066975dfe4afe59c9bdd75e8df64bbd650a9fb。",
     "remote_head": "3cea66e2764def0f2329aea043cad369c5d32e85",
     "front_ordinal": 788,
     "front_path": "live/2024-03-29.md",
@@ -83,14 +83,14 @@
       "baseline_blob": "9ec776991636be12f4cbcf941f8f5a0d0867ea6d",
       "pre_edit_bytes": 159830,
       "pre_edit_physical_lines": 2071,
-      "post_edit_bytes": 159829,
-      "post_edit_physical_lines": 2071,
-      "post_edit_blob": "55ce8c15fca2f264d16010abc800d67651f4d828",
+      "post_edit_bytes": 159849,
+      "post_edit_physical_lines": 2073,
+      "post_edit_blob": "20467d38914431953d09566aa67b26e972cda98b",
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 840,
-        "covered_physical_lines": 840,
+        "last_line": 1240,
+        "covered_physical_lines": 1240,
         "blank_lines_in_file": 1035,
         "read_windows": [
           "L1-L20",
@@ -134,7 +134,27 @@
           "L761-L780",
           "L781-L800",
           "L801-L820",
-          "L821-L840"
+          "L821-L840",
+          "L841-L860",
+          "L861-L880",
+          "L881-L900",
+          "L901-L920",
+          "L921-L940",
+          "L941-L960",
+          "L961-L980",
+          "L981-L1000",
+          "L1001-L1020",
+          "L1021-L1040",
+          "L1041-L1060",
+          "L1061-L1080",
+          "L1081-L1100",
+          "L1101-L1120",
+          "L1121-L1140",
+          "L1141-L1160",
+          "L1161-L1180",
+          "L1181-L1200",
+          "L1201-L1220",
+          "L1221-L1240"
         ],
         "long_line_windows": [
           {
@@ -311,21 +331,66 @@
               "C1-C120",
               "C121-C186"
             ]
+          },
+          {
+            "line": 951,
+            "length_codepoints": 219,
+            "ranges": [
+              "C1-C120",
+              "C121-C219"
+            ]
+          },
+          {
+            "line": 963,
+            "length_codepoints": 371,
+            "ranges": [
+              "C1-C120",
+              "C121-C240",
+              "C241-C360",
+              "C361-C371"
+            ]
+          },
+          {
+            "line": 1063,
+            "length_codepoints": 552,
+            "ranges": [
+              "C1-C120",
+              "C121-C240",
+              "C241-C360",
+              "C361-C480",
+              "C481-C552"
+            ]
+          },
+          {
+            "line": 1211,
+            "length_codepoints": 209,
+            "ranges": [
+              "C1-C120",
+              "C121-C209"
+            ]
+          },
+          {
+            "line": 1215,
+            "length_codepoints": 230,
+            "ranges": [
+              "C1-C120",
+              "C121-C230"
+            ]
           }
         ],
         "unread_ranges": [
-          "L841-L2071"
+          "L1241-L2071"
         ],
-        "next_position": "#1041 L841 C1",
-        "covered_blank_lines": 420
+        "next_position": "#1041 L1241 C1",
+        "covered_blank_lines": 620
       },
-      "replacement_occurrences": 36,
-      "modified_original_line_count": 28,
-      "speaker_label_changes": 0,
+      "replacement_occurrences": 41,
+      "modified_original_line_count": 33,
+      "speaker_label_changes": 1,
       "renamed": false,
       "deleted_rounds": false,
       "record": "review/reverse/1041-live-2025-07-11.md",
-      "note": "部分覆盖；原始L1-L840连续逐字读全，空行计入；下一位置L841 C1。高置信度修正36处，涉及28个原始话语行位置，含Claude、河南人、离异家庭、年夜饭、麦上、上麦、押金、刮到、信阳、资本化、抗风险能力、一嗨租车等有上下文支持的更正。无标签修改、改名、整轮删除或机械重复删除。",
+      "note": "部分覆盖；原始L1-L1240连续逐字读全，空行计入；下一位置L1241 C1。高置信度文字修正41处、涉及32个原始话语行位置，另将L1211中明确的来电者答话拆分并改正标签。无改名、整轮删除或机械重复删除。",
       "inserted_phrase_occurrences": 0,
       "deleted_mechanical_repeat_chars": 0,
       "repeat_cleanup": null
@@ -15479,7 +15544,7 @@
         "note": "原始L1-L1941连续逐字覆盖，空行计入；新增14处高置信度替换，累计63处替换并恢复1个可由同段复述确认的漏词，涉及44个原始行位置。L795保留首个“对”并删除额外190个机械重复字。无标签修改、问答删除、改名或-inc标记变化。重复检查仅发现L1765“年龄”连续六次，无法确认属机械输出，保留待核。"
       }
     ],
-    "next_position": "#1041 L841 C1",
+    "next_position": "#1041 L1241 C1",
     "complete_source_bytes_cumulative": 5632187,
     "complete_source_physical_lines_cumulative": 60673
   },
@@ -15502,11 +15567,11 @@
       "ordinal": 1041,
       "original_path": "live/2025-07-11.md",
       "status": "partial",
-      "coverage": "L1-L840",
-      "remaining_coverage": "L841-L2071",
+      "coverage": "L1-L1240",
+      "remaining_coverage": "L1241-L2071",
       "last_complete_ordinal": 1042,
       "last_complete_original_path": "live/2025-07-14.md",
-      "next_position": "#1041 L841 C1"
+      "next_position": "#1041 L1241 C1"
     },
     "uncovered_count": 253,
     "uncovered_full_files_count": 252,
@@ -15520,7 +15585,7 @@
       "reverse_next": "2025-07-11",
       "gap_days": 468
     },
-    "uncovered_note": "2026-12-12只读刷新正序HEAD 3cea66e2764def0f2329aea043cad369c5d32e85，review/PROGRESS.md确认#788 live/2024-03-29.md完整L1-L2809，下一份#789 live/2024-03-30.md。倒序#1042 live/2025-07-14.md完整；当前#1041 live/2025-07-11.md部分覆盖L1-L840，下一位置L841 C1。当前文件前沿日期差469天；下一候选文件差468天。固定清单#789–#1041共253个位置尚未连续覆盖，其中252份为整份未审校，#1041剩余L841–L2071；未发现重叠。"
+    "uncovered_note": "2026-12-12只读刷新正序HEAD 3cea66e2764def0f2329aea043cad369c5d32e85，review/PROGRESS.md确认#788 live/2024-03-29.md完整L1-L2809，下一份#789 live/2024-03-30.md。倒序#1042 live/2025-07-14.md完整；当前前沿#1041 live/2025-07-11.md部分覆盖L1-L1240，下一位置L1241 C1。当前文件前沿日期差469天；下一候选#789（2024-03-30）与#1041（2025-07-11）相差468天。固定清单#789–#1041共253个位置尚未连续覆盖，其中252份整份未审校，#1041剩余L1241–L2071；未发现重叠。自动停止条件未触发。"
   },
   "state_counts": {
     "complete_modified": 35,
@@ -15546,8 +15611,8 @@
     "complete_files": 35,
     "complete_physical_lines": 60673,
     "partial_files": 1,
-    "partial_physical_lines": 840,
-    "total_physical_lines": 61513,
-    "note": "截至当前完整覆盖35份，另对#1041 live/2025-07-11.md部分覆盖L1-L840；下一位置#1041 L841 C1。"
+    "partial_physical_lines": 1240,
+    "total_physical_lines": 61913,
+    "note": "截至当前完整覆盖35份，另对#1041 live/2025-07-11.md部分覆盖L1-L1240；下一位置#1041 L1241 C1。"
   }
 }
