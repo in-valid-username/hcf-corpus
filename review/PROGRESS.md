@@ -2,10 +2,18 @@
 
 - 分支：`corpus-review`；导入基线 `645ab97e60547474e4fad1a4e1f0067f96e28022`。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖833/1,076份；累计覆盖基线原文29,660,379字节、352,571个物理行；全量审校仍未完成，尚余243份。
+- 已连续完整逐字覆盖834/1,076份；累计覆盖基线原文29,811,883字节、354,762个物理行；全量审校仍未完成，尚余242份。
 - 第816份 `live/2024-05-21.md` 原路径已依规则改为 `live/2024-05-21-INC.md`，保留标记；详情见下方历史记录。
 - 第757份 `live/2024-01-21.md` 的审校记录仍缺43条候选引文，需后续补齐。
-- 第832份原路径 `live/2024-06-19.md` 已按规则改为 `live/2024-06-19-INC.md`；第833份 `live/2024-06-20.md` 已完成。下一份第834份：`live/2024-06-21.md`，基线blob `38ff2ee3dd8259ce83fed84910f5696523c5c787`；从原始L1/C1开始。
+- 第832份原路径 `live/2024-06-19.md` 已按规则改为 `live/2024-06-19-INC.md`；第833份 `live/2024-06-20.md` 和第834份 `live/2024-06-21.md` 已完成。下一份第835份：`live/2024-06-22.md`，基线blob `25d37fdba2d7016202884d3920e34395e6676284`；从原始L1/C1开始。
+
+## 第834份续接（2026-12-12，已完成逐字覆盖）
+
+- 原路径 `live/2024-06-21.md`，现路径 `live/2024-06-21-INC.md`；基线 blob `38ff2ee3dd8259ce83fed84910f5696523c5c787`。原文151,504字节、2,191个物理行（1,095空行），无末尾换行；L1–L2191连续读全，无缺口。
+- 8条超过350字符的长行均分段读至末字符，原始C偏移见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2024-06-21-INC.md#L1)。共75处高置信度字词替换、3行混合说话话轮拆分；修订正文151,576字节、2,201行（1,100空行），无末尾换行。
+- L27、L29、L31、L33、L35合计165个连续重复“ 一 ”位于对话中段。因前后句不完整且无法确定安全删除边界，原文保留并按规则3添加 `-INC`；无问答或其他段落删除。低/中置信度候选逐项见逐文件记录。
+- 正文创建提交：[d27e5a0f5c3a686e506d5995af820b1df08b61d2](https://github.com/in-valid-username/hcf-corpus/commit/d27e5a0f5c3a686e506d5995af820b1df08b61d2)；旧路径删除提交：[f409010b1e44f527b861ac7aac32bb1bd956c12f](https://github.com/in-valid-username/hcf-corpus/commit/f409010b1e44f527b861ac7aac32bb1bd956c12f)；逐文件记录提交：[9ea01795bf946a5ebd91e66366e7d4c7bfb7a697](https://github.com/in-valid-username/hcf-corpus/commit/9ea01795bf946a5ebd91e66366e7d4c7bfb7a697)。现正文：[live/2024-06-21-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/live/2024-06-21-INC.md#L1)，记录：[review/2024-06-21-INC.md](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2024-06-21-INC.md#L1)。
+- 累计完成834/1,076份：基线原文29,811,883字节、354,762物理行；尚余242份。下一份第835份从 `live/2024-06-22.md` 基线原始L1、字符偏移C1开始，原 blob `25d37fdba2d7016202884d3920e34395e6676284`。
 
 ## 第833份续接（2026-12-12，已完成逐字覆盖）
 
