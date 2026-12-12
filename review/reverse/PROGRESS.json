@@ -52,7 +52,7 @@
     "previous_check_commit": "c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4",
     "previous_confirmed_complete_count": 811,
     "previous_front_path": "live/2024-05-15.md",
-    "history_note": "2026-12-12刷新远端corpus-review至HEAD c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4。review/PROGRESS.md确认#811 live/2024-05-15.md L1–L1323完整；逐文件记录提交ce6b9e02707149b6e4fe9ad6c8f5c85d31226829，正文提交bfc866bb97d1db04f6904279c14daf157b7fa6c4。#812 live/2024-05-16-INC.md无覆盖记录，可能有未推送或未记录进度。倒序#1025 live/2025-06-15.md完整，#1024 live/2025-06-14.md现部分覆盖L1–L400。按当前部分前沿日期差395天；#812–#1023共212份完整文件未审，另有#1024的L401–L1579待读。停止条件未触发。 L800后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1000后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1200后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。",
+    "history_note": "2026-12-12刷新远端corpus-review至HEAD c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4。review/PROGRESS.md确认#811 live/2024-05-15.md L1–L1323完整；逐文件记录提交ce6b9e02707149b6e4fe9ad6c8f5c85d31226829，正文提交bfc866bb97d1db04f6904279c14daf157b7fa6c4。#812 live/2024-05-16-INC.md无覆盖记录，可能有未推送或未记录进度。倒序#1025 live/2025-06-15.md完整，#1024 live/2025-06-14.md现部分覆盖L1–L400。按当前部分前沿日期差395天；#812–#1023共212份完整文件未审，另有#1024的L401–L1579待读。停止条件未触发。 L800后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1000后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1200后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1400后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。",
     "related_commits_since_progress": [
       "fae9f42364bb1e412250749ee044eb3522823724",
       "517a9e517e782da74402d7ced95011a583cff3a5",
@@ -82,7 +82,7 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 1200,
+        "last_line": 1400,
         "read_windows": [
           "L1-L25",
           "L26-L50",
@@ -131,7 +131,15 @@
           "L1101-L1125",
           "L1126-L1150",
           "L1151-L1175",
-          "L1176-L1200"
+          "L1176-L1200",
+          "L1201-L1225",
+          "L1226-L1250",
+          "L1251-L1275",
+          "L1276-L1300",
+          "L1301-L1325",
+          "L1326-L1350",
+          "L1351-L1375",
+          "L1376-L1400"
         ],
         "long_line_windows": [
           {
@@ -398,14 +406,37 @@
               "C661-C880",
               "C881-C1075"
             ]
+          },
+          {
+            "line": 1239,
+            "length_codepoints": 186,
+            "ranges": [
+              "C1-C186"
+            ]
+          },
+          {
+            "line": 1241,
+            "length_codepoints": 414,
+            "ranges": [
+              "C1-C220",
+              "C221-C414"
+            ]
+          },
+          {
+            "line": 1389,
+            "length_codepoints": 246,
+            "ranges": [
+              "C1-C220",
+              "C221-C246"
+            ]
           }
         ],
         "unread_ranges": [
-          "L1201-L1579"
+          "L1401-L1579"
         ]
       },
-      "next_position": "L1201 C1",
-      "observed_candidate_count": 55,
+      "next_position": "L1401 C1",
+      "observed_candidate_count": 71,
       "candidate_notes": "review/reverse/1024-live-2025-06-14.md",
       "pending_repeat_scan_finding": {
         "line": 905,
@@ -24047,7 +24078,7 @@
         "post_edit_blob": "01006f94899db4401165fcc7bb0d3c9ea2cbecbd"
       }
     ],
-    "next_position": "#1024 L1201 C1",
+    "next_position": "#1024 L1401 C1",
     "complete_source_bytes_cumulative": 8232024,
     "complete_source_physical_lines_cumulative": 92268
   },
@@ -24090,9 +24121,9 @@
       "ordinal": 1024,
       "original_path": "live/2025-06-14.md",
       "status": "partial",
-      "coverage": "L1-L1200",
-      "remaining_coverage": "L1201-L1579",
-      "next_position": "#1024 L1201 C1"
+      "coverage": "L1-L1400",
+      "remaining_coverage": "L1401-L1579",
+      "next_position": "#1024 L1401 C1"
     },
     "uncovered_count": 213,
     "uncovered_full_files_count": 212,
@@ -24107,7 +24138,7 @@
       "reverse_next": "2025-06-14",
       "gap_days": 394
     },
-    "uncovered_note": "远端HEAD c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4确认正序#811 live/2024-05-15.md L1–L1323完整；#812 live/2024-05-16-INC.md覆盖未知。倒序#1025 live/2025-06-15.md完整，#1024 live/2025-06-14.md L1–L1200部分覆盖，L1201–L1579未读。当前文件名前沿#811/#1024日期差395天；中间#812–#1023有212份完整未审文件，另有#1024未读尾段。最近可确认完整前沿#811/#1025日期差396天，候选缺口#812–#1024共213份。无已确认重叠；正序#812远程无记录不能解释为未审校。停止条件均未触发。"
+    "uncovered_note": "远端HEAD c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4确认正序#811 live/2024-05-15.md L1–L1323完整；#812 live/2024-05-16-INC.md覆盖未知。倒序#1025 live/2025-06-15.md完整，#1024 live/2025-06-14.md L1–L1400部分覆盖，L1401–L1579未读。当前文件名前沿#811/#1024日期差395天；中间#812–#1023有212份完整未审文件，另有#1024未读尾段。最近可确认完整前沿#811/#1025日期差396天，候选缺口#812–#1024共213份。无已确认重叠；正序#812远程无记录不能解释为未审校。停止条件均未触发。"
   },
   "state_counts": {
     "complete_modified": 52,
@@ -24122,7 +24153,7 @@
     "checked_forward_commit": "c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4",
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "basis": "同目录当前文件前沿#811 live/2024-05-15.md与#1024 live/2025-06-14.md日期差395天；其间有212份完整未审文件，且#1024尚有L1201–L1579未读。"
+    "basis": "同目录当前文件前沿#811 live/2024-05-15.md与#1024 live/2025-06-14.md日期差395天；其间有212份完整未审文件，且#1024尚有L1401–L1579未读。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
@@ -24134,9 +24165,9 @@
     "complete_files": 52,
     "complete_physical_lines": 92268,
     "partial_files": 1,
-    "partial_physical_lines": 1200,
-    "total_physical_lines": 93468,
-    "note": "截至#1024部分审校前，倒序完整覆盖52份、基线92,268行；另部分覆盖#1024 live/2025-06-14.md原始L1–L1200，L1201–L1579未读。"
+    "partial_physical_lines": 1400,
+    "total_physical_lines": 93668,
+    "note": "截至#1024部分审校前，倒序完整覆盖52份、基线92,268行；另部分覆盖#1024 live/2025-06-14.md原始L1–L1400，L1401–L1579未读。"
   },
-  "next_position": "#1024 L1201 C1"
+  "next_position": "#1024 L1401 C1"
 }
