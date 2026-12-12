@@ -13,63 +13,67 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "3cd0036bd0e562fe1411b044b0138c42273be182",
-    "remote_head": "3cd0036bd0e562fe1411b044b0138c42273be182",
+    "remote_commit": "5221a0e3ca7c35c7b86c52f7021a806e9b6b93de",
+    "remote_head": "5221a0e3ca7c35c7b86c52f7021a806e9b6b93de",
     "progress_file": "review/PROGRESS.md",
     "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/3cd0036bd0e562fe1411b044b0138c42273be182/review/PROGRESS.md",
-    "progress_file_blob_sha": "ed5d0b946b5912eee668d08efaab444e1304439c",
-    "confirmed_complete_count": 815,
-    "last_complete_ordinal": 815,
-    "last_complete_original_path": "live/2024-05-20.md",
-    "next_original_ordinal": 816,
-    "next_original_path": "live/2024-05-21.md",
+    "progress_file_blob_sha": "09fca84d757e086acd782e73247df9a38bf7c962",
+    "confirmed_complete_count": 816,
+    "last_complete_ordinal": 816,
+    "last_complete_original_path": "live/2024-05-21.md",
+    "next_original_ordinal": 817,
+    "next_original_path": "live/2024-05-23.md",
     "current_partial": {
-      "ordinal": 816,
-      "original_path": "live/2024-05-21.md",
+      "ordinal": 817,
+      "original_path": "live/2024-05-23.md",
       "coverage_status": "unknown",
       "confirmed_covered_ranges": null,
       "coverage_record": null,
       "related_body_commits": [],
-      "note": "最新远端review/PROGRESS.md列#816为下一份，未见其逐文件覆盖记录；覆盖未知，不能将缺少记录解读为尚未审校。"
+      "note": "最新远端review/PROGRESS.md列#817为下一份，未见其逐文件覆盖记录；覆盖未知，不能将缺少记录解读为尚未审校。"
     },
-    "coverage_record_commit": "377415b3ed025c1d907d1e35c858bead3734d2d9",
-    "coverage_record_path": "review/2024-05-20.md",
-    "coverage_record_blob_sha": "9c0270512f606e407a5c0e7bd966e308c85dd3de",
-    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/377415b3ed025c1d907d1e35c858bead3734d2d9/review/2024-05-20.md",
-    "front_coverage": "L1-L2111 complete",
-    "next_position": "#816 L1 C1",
-    "front_ordinal": 815,
-    "front_path": "live/2024-05-20.md",
-    "front_date": "2024-05-20",
-    "pre_edit_bytes": 171762,
-    "pre_edit_physical_lines": 2111,
-    "body_blob": "5f3936044dbdd93e43b2715e0ce444f116963b6a",
-    "body_commit": "353d564233ed054f55aeceea08e80d5eea15c59e",
-    "completion_record_commit": "377415b3ed025c1d907d1e35c858bead3734d2d9",
-    "progress_commit": "3cd0036bd0e562fe1411b044b0138c42273be182",
-    "progress_file_content_through_ordinal": 815,
+    "coverage_record_commit": "8e75e2facea2fb4709c472eefe55988e1961f5fa",
+    "coverage_record_path": "review/2024-05-21.md",
+    "coverage_record_blob_sha": "499fa3b61d892346816edbe41c12144644fe3ac5",
+    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8e75e2facea2fb4709c472eefe55988e1961f5fa/review/2024-05-21.md",
+    "front_coverage": "L1-L2339 complete",
+    "next_position": "#817 L1 C1",
+    "front_ordinal": 816,
+    "front_path": "live/2024-05-21.md",
+    "front_date": "2024-05-21",
+    "pre_edit_bytes": 201992,
+    "pre_edit_physical_lines": 2339,
+    "body_blob": "aa93c13cef8f053438668b142d7a0eec3de3a5ef",
+    "body_commit": "39258448a215a9e2c91b44f393a7fbb34777d5f0",
+    "completion_record_commit": "8e75e2facea2fb4709c472eefe55988e1961f5fa",
+    "progress_commit": "5221a0e3ca7c35c7b86c52f7021a806e9b6b93de",
+    "progress_file_content_through_ordinal": 816,
     "checked_at": "2026-12-12",
     "previous_check_commit": "3cd0036bd0e562fe1411b044b0138c42273be182",
     "previous_confirmed_complete_count": 815,
     "previous_front_path": "live/2024-05-20.md",
-    "history_note": "2026-12-12刷新远端corpus-review至HEAD c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4。review/PROGRESS.md确认#811 live/2024-05-15.md L1–L1323完整；逐文件记录提交ce6b9e02707149b6e4fe9ad6c8f5c85d31226829，正文提交bfc866bb97d1db04f6904279c14daf157b7fa6c4。#812 live/2024-05-16-INC.md无覆盖记录，可能有未推送或未记录进度。倒序#1025 live/2025-06-15.md完整，#1024 live/2025-06-14.md现部分覆盖L1–L400。按当前部分前沿日期差395天；#812–#1023共212份完整文件未审，另有#1024的L401–L1579待读。停止条件未触发。 L800后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1000后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1200后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1400后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1511后再次刷新远端corpus-review，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4；#811 live/2024-05-15.md L1–L1323仍是最近一次可确认完整覆盖，#812 live/2024-05-16-INC.md覆盖仍未知。 上次检查时远端为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4；本次显式更新origin/corpus-review跟踪引用至ed06ed0f71bae6452b0e310ae5ec283e456b1033，发现#812 live/2024-05-16-INC.md、#813 live/2024-05-17.md、#814 live/2024-05-19.md均有L1至末行的完整覆盖记录。#812删除原L1811–L1825末尾问答，记录称其中L1825有4,093个重复“嗯”，并保留-INC。最近的正序逐文件记录为86bbb7bc201f7e22b28c56dcd67d1c1f79c58518；#815 live/2024-05-20.md无覆盖记录，范围未知。倒序#1023完整；同目录已完成前沿日期差390天，#815–#1022有208份路径，自动停止条件未触发。 L2067后再次刷新origin/corpus-review，HEAD仍为ed06ed0f71bae6452b0e310ae5ec283e456b1033；review/PROGRESS.md仍确认正序#814 live/2024-05-19.md L1–L1453完整，#815 live/2024-05-20.md覆盖范围未知。倒序#1022 live/2025-06-12.md已完整覆盖L1–L2067；两完成前沿同目录日期差389天，#815–#1021有207条路径未获双方连续覆盖确认。停止条件未触发。 随后显式抓取refs/heads/corpus-review更新origin/corpus-review至3cd0036bd0e562fe1411b044b0138c42273be182；review/PROGRESS.md确认正序#815 live/2024-05-20.md L1–L2111完整，下一份#816 live/2024-05-21.md覆盖未知。逐文件覆盖记录提交377415b3ed025c1d907d1e35c858bead3734d2d9，正文提交353d564233ed054f55aeceea08e80d5eea15c59e。倒序#1022 live/2025-06-12.md L1–L2067完整；同目录完成前沿日期差388天，#816–#1021有206条路径未获双方连续覆盖确认，停止条件未触发。",
+    "history_note": "2026-12-12刷新远端corpus-review至HEAD c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4。review/PROGRESS.md确认#811 live/2024-05-15.md L1–L1323完整；逐文件记录提交ce6b9e02707149b6e4fe9ad6c8f5c85d31226829，正文提交bfc866bb97d1db04f6904279c14daf157b7fa6c4。#812 live/2024-05-16-INC.md无覆盖记录，可能有未推送或未记录进度。倒序#1025 live/2025-06-15.md完整，#1024 live/2025-06-14.md现部分覆盖L1–L400。按当前部分前沿日期差395天；#812–#1023共212份完整文件未审，另有#1024的L401–L1579待读。停止条件未触发。 L800后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1000后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1200后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1400后再次刷新，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4，未见新提交。 L1511后再次刷新远端corpus-review，HEAD仍为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4；#811 live/2024-05-15.md L1–L1323仍是最近一次可确认完整覆盖，#812 live/2024-05-16-INC.md覆盖仍未知。 上次检查时远端为c6bfc1bf532c4475923b3b47e39ffdf526a5e9e4；本次显式更新origin/corpus-review跟踪引用至ed06ed0f71bae6452b0e310ae5ec283e456b1033，发现#812 live/2024-05-16-INC.md、#813 live/2024-05-17.md、#814 live/2024-05-19.md均有L1至末行的完整覆盖记录。#812删除原L1811–L1825末尾问答，记录称其中L1825有4,093个重复“嗯”，并保留-INC。最近的正序逐文件记录为86bbb7bc201f7e22b28c56dcd67d1c1f79c58518；#815 live/2024-05-20.md无覆盖记录，范围未知。倒序#1023完整；同目录已完成前沿日期差390天，#815–#1022有208份路径，自动停止条件未触发。 L2067后再次刷新origin/corpus-review，HEAD仍为ed06ed0f71bae6452b0e310ae5ec283e456b1033；review/PROGRESS.md仍确认正序#814 live/2024-05-19.md L1–L1453完整，#815 live/2024-05-20.md覆盖范围未知。倒序#1022 live/2025-06-12.md已完整覆盖L1–L2067；两完成前沿同目录日期差389天，#815–#1021有207条路径未获双方连续覆盖确认。停止条件未触发。 随后显式抓取refs/heads/corpus-review更新origin/corpus-review至3cd0036bd0e562fe1411b044b0138c42273be182；review/PROGRESS.md确认正序#815 live/2024-05-20.md L1–L2111完整，下一份#816 live/2024-05-21.md覆盖未知。逐文件覆盖记录提交377415b3ed025c1d907d1e35c858bead3734d2d9，正文提交353d564233ed054f55aeceea08e80d5eea15c59e。倒序#1022 live/2025-06-12.md L1–L2067完整；同目录完成前沿日期差388天，#816–#1021有206条路径未获双方连续覆盖确认，停止条件未触发。 本次再次显式fetch origin/corpus-review，HEAD更新为5221a0e3ca7c35c7b86c52f7021a806e9b6b93de。review/PROGRESS.md确认#816原始路径live/2024-05-21.md L1–L2339完整，现路径live/2024-05-21-INC.md；逐文件记录提交8e75e2facea2fb4709c472eefe55988e1961f5fa，正文提交39258448a215a9e2c91b44f393a7fbb34777d5f0，改名提交befd812ed060ef727cd0d92a35947472044d3810。#816原L811 C115–C154有40个连续“真”，边界不明，保留并加-INC；#817 live/2024-05-23.md无覆盖记录，范围未知。倒序#1021 live/2025-06-11.md L1–L2501完整。两完成前沿同属live，日期差386天；#817–#1020共204条路径尚未获双方连续覆盖证明；停止条件未触发。",
     "related_commits_since_progress": [
-      "3cd0036bd0e562fe1411b044b0138c42273be182",
-      "377415b3ed025c1d907d1e35c858bead3734d2d9",
-      "353d564233ed054f55aeceea08e80d5eea15c59e"
+      "5221a0e3ca7c35c7b86c52f7021a806e9b6b93de",
+      "8e75e2facea2fb4709c472eefe55988e1961f5fa",
+      "befd812ed060ef727cd0d92a35947472044d3810",
+      "39258448a215a9e2c91b44f393a7fbb34777d5f0"
     ],
     "related_commits_since_previous_check": [
-      "3cd0036bd0e562fe1411b044b0138c42273be182",
-      "377415b3ed025c1d907d1e35c858bead3734d2d9",
-      "353d564233ed054f55aeceea08e80d5eea15c59e"
-    ]
+      "5221a0e3ca7c35c7b86c52f7021a806e9b6b93de",
+      "8e75e2facea2fb4709c472eefe55988e1961f5fa",
+      "befd812ed060ef727cd0d92a35947472044d3810",
+      "39258448a215a9e2c91b44f393a7fbb34777d5f0"
+    ],
+    "front_current_path": "live/2024-05-21-INC.md",
+    "rename_commit": "befd812ed060ef727cd0d92a35947472044d3810"
   },
   "reverse": {
-    "complete_count": 55,
-    "last_complete_original_ordinal": 1022,
-    "last_complete_original_path": "live/2025-06-12.md",
-    "next_original_ordinal": 1021,
-    "next_original_path": "live/2025-06-11.md",
+    "complete_count": 56,
+    "last_complete_original_ordinal": 1021,
+    "last_complete_original_path": "live/2025-06-11.md",
+    "next_original_ordinal": 1020,
+    "next_original_path": "live/2025-06-10.md",
     "partial": null,
     "reviewed_files": [
       {
@@ -24892,96 +24896,570 @@
         "post_edit_blank_lines": 1043,
         "post_edit_blob": "ece1f89e00c0e5d9e232c74251b2b52057297149",
         "record_blob": "36e42df530f30cbe590d6f50ab2ea1c81ee35286"
+      },
+      {
+        "ordinal": 1021,
+        "original_path": "live/2025-06-11.md",
+        "current_path": "live/2025-06-11.md",
+        "baseline_blob": "ace76e77e69452aacffcbc3be9d6d50a17f208b4",
+        "pre_edit_bytes": 174188,
+        "pre_edit_physical_lines": 2501,
+        "blank_lines_in_file": 1250,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 2501,
+          "read_windows": [
+            "L1-L2501 continuous original-order coverage; blank lines counted; every >180-codepoint baseline line was fully read, with long-line offsets listed below."
+          ],
+          "long_line_windows": [
+            {
+              "line": 117,
+              "length_codepoints": 231,
+              "ranges": [
+                "C1-C180",
+                "C181-C231"
+              ]
+            },
+            {
+              "line": 159,
+              "length_codepoints": 566,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C566"
+              ]
+            },
+            {
+              "line": 235,
+              "length_codepoints": 237,
+              "ranges": [
+                "C1-C180",
+                "C181-C237"
+              ]
+            },
+            {
+              "line": 353,
+              "length_codepoints": 182,
+              "ranges": [
+                "C1-C180",
+                "C181-C182"
+              ]
+            },
+            {
+              "line": 385,
+              "length_codepoints": 251,
+              "ranges": [
+                "C1-C180",
+                "C181-C251"
+              ]
+            },
+            {
+              "line": 401,
+              "length_codepoints": 217,
+              "ranges": [
+                "C1-C180",
+                "C181-C217"
+              ]
+            },
+            {
+              "line": 411,
+              "length_codepoints": 196,
+              "ranges": [
+                "C1-C180",
+                "C181-C196"
+              ]
+            },
+            {
+              "line": 413,
+              "length_codepoints": 226,
+              "ranges": [
+                "C1-C180",
+                "C181-C226"
+              ]
+            },
+            {
+              "line": 473,
+              "length_codepoints": 261,
+              "ranges": [
+                "C1-C180",
+                "C181-C261"
+              ]
+            },
+            {
+              "line": 501,
+              "length_codepoints": 268,
+              "ranges": [
+                "C1-C180",
+                "C181-C268"
+              ]
+            },
+            {
+              "line": 525,
+              "length_codepoints": 204,
+              "ranges": [
+                "C1-C180",
+                "C181-C204"
+              ]
+            },
+            {
+              "line": 539,
+              "length_codepoints": 205,
+              "ranges": [
+                "C1-C180",
+                "C181-C205"
+              ]
+            },
+            {
+              "line": 607,
+              "length_codepoints": 188,
+              "ranges": [
+                "C1-C180",
+                "C181-C188"
+              ]
+            },
+            {
+              "line": 803,
+              "length_codepoints": 202,
+              "ranges": [
+                "C1-C180",
+                "C181-C202"
+              ]
+            },
+            {
+              "line": 871,
+              "length_codepoints": 204,
+              "ranges": [
+                "C1-C180",
+                "C181-C204"
+              ]
+            },
+            {
+              "line": 1081,
+              "length_codepoints": 288,
+              "ranges": [
+                "C1-C180",
+                "C181-C288"
+              ]
+            },
+            {
+              "line": 1109,
+              "length_codepoints": 248,
+              "ranges": [
+                "C1-C180",
+                "C181-C248"
+              ]
+            },
+            {
+              "line": 1115,
+              "length_codepoints": 276,
+              "ranges": [
+                "C1-C180",
+                "C181-C276"
+              ]
+            },
+            {
+              "line": 1149,
+              "length_codepoints": 290,
+              "ranges": [
+                "C1-C180",
+                "C181-C290"
+              ]
+            },
+            {
+              "line": 1181,
+              "length_codepoints": 944,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C720",
+                "C721-C900",
+                "C901-C944"
+              ]
+            },
+            {
+              "line": 1203,
+              "length_codepoints": 193,
+              "ranges": [
+                "C1-C180",
+                "C181-C193"
+              ]
+            },
+            {
+              "line": 1257,
+              "length_codepoints": 302,
+              "ranges": [
+                "C1-C180",
+                "C181-C302"
+              ]
+            },
+            {
+              "line": 1303,
+              "length_codepoints": 192,
+              "ranges": [
+                "C1-C180",
+                "C181-C192"
+              ]
+            },
+            {
+              "line": 1305,
+              "length_codepoints": 191,
+              "ranges": [
+                "C1-C180",
+                "C181-C191"
+              ]
+            },
+            {
+              "line": 1307,
+              "length_codepoints": 195,
+              "ranges": [
+                "C1-C180",
+                "C181-C195"
+              ]
+            },
+            {
+              "line": 1693,
+              "length_codepoints": 185,
+              "ranges": [
+                "C1-C180",
+                "C181-C185"
+              ]
+            },
+            {
+              "line": 1695,
+              "length_codepoints": 302,
+              "ranges": [
+                "C1-C180",
+                "C181-C302"
+              ]
+            },
+            {
+              "line": 1713,
+              "length_codepoints": 1070,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C720",
+                "C721-C900",
+                "C901-C1070"
+              ]
+            },
+            {
+              "line": 1725,
+              "length_codepoints": 315,
+              "ranges": [
+                "C1-C180",
+                "C181-C315"
+              ]
+            },
+            {
+              "line": 1805,
+              "length_codepoints": 397,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C397"
+              ]
+            },
+            {
+              "line": 1813,
+              "length_codepoints": 185,
+              "ranges": [
+                "C1-C180",
+                "C181-C185"
+              ]
+            },
+            {
+              "line": 1817,
+              "length_codepoints": 213,
+              "ranges": [
+                "C1-C180",
+                "C181-C213"
+              ]
+            },
+            {
+              "line": 1845,
+              "length_codepoints": 194,
+              "ranges": [
+                "C1-C180",
+                "C181-C194"
+              ]
+            },
+            {
+              "line": 1849,
+              "length_codepoints": 209,
+              "ranges": [
+                "C1-C180",
+                "C181-C209"
+              ]
+            },
+            {
+              "line": 1861,
+              "length_codepoints": 206,
+              "ranges": [
+                "C1-C180",
+                "C181-C206"
+              ]
+            },
+            {
+              "line": 1893,
+              "length_codepoints": 385,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C385"
+              ]
+            },
+            {
+              "line": 1949,
+              "length_codepoints": 187,
+              "ranges": [
+                "C1-C180",
+                "C181-C187"
+              ]
+            },
+            {
+              "line": 1961,
+              "length_codepoints": 593,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C593"
+              ]
+            },
+            {
+              "line": 1985,
+              "length_codepoints": 254,
+              "ranges": [
+                "C1-C180",
+                "C181-C254"
+              ]
+            },
+            {
+              "line": 2029,
+              "length_codepoints": 1337,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C720",
+                "C721-C900",
+                "C901-C1080",
+                "C1081-C1260",
+                "C1261-C1337"
+              ]
+            },
+            {
+              "line": 2047,
+              "length_codepoints": 198,
+              "ranges": [
+                "C1-C180",
+                "C181-C198"
+              ]
+            },
+            {
+              "line": 2241,
+              "length_codepoints": 186,
+              "ranges": [
+                "C1-C180",
+                "C181-C186"
+              ]
+            },
+            {
+              "line": 2265,
+              "length_codepoints": 705,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C705"
+              ]
+            },
+            {
+              "line": 2321,
+              "length_codepoints": 617,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C617"
+              ]
+            },
+            {
+              "line": 2445,
+              "length_codepoints": 186,
+              "ranges": [
+                "C1-C180",
+                "C181-C186"
+              ]
+            },
+            {
+              "line": 2477,
+              "length_codepoints": 269,
+              "ranges": [
+                "C1-C180",
+                "C181-C269"
+              ]
+            },
+            {
+              "line": 2501,
+              "length_codepoints": 583,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C583"
+              ]
+            }
+          ],
+          "unread_ranges": [],
+          "unreadable_ranges": []
+        },
+        "text_corrections": {
+          "groups": 79,
+          "occurrences": 148,
+          "confidence": "high",
+          "record": "review/reverse/1021-live-2025-06-11.md"
+        },
+        "unresolved_candidate_count": 39,
+        "speaker_label_changes": {
+          "groups": 0,
+          "whole_line": 0,
+          "mixed_lines_split": 0,
+          "new_turn_labels": 0,
+          "initial_label_changes_in_split_lines": 0,
+          "cross_line_boundary_adjustments": 0,
+          "record": "review/reverse/1021-live-2025-06-11.md"
+        },
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 20,
+          "same_character_findings": 0,
+          "short_pattern_min_codepoints": 2,
+          "short_pattern_max_codepoints": 6,
+          "short_pattern_min_repetitions": 10,
+          "short_pattern_findings_unique_regions": 1,
+          "findings": 1,
+          "retained_findings": 1,
+          "covered_through_line": 2501,
+          "manual_unresolved_repeat_candidates": [],
+          "resolved_findings": [],
+          "retained_regions": [
+            {
+              "line": 2501,
+              "start_character": 482,
+              "pattern": "xxxx总、",
+              "repetitions": 13,
+              "reason": "逐一感谢脱敏用户名，属于13条独立答谢，不是机械重复；保留。"
+            }
+          ]
+        },
+        "filename_change": null,
+        "next_position": "#1020 L1 C1",
+        "record": "review/reverse/1021-live-2025-06-11.md",
+        "body_commit": "5940e832e48319b330321d0956ecd9d908efea8b",
+        "completion_record_commit": "5940e832e48319b330321d0956ecd9d908efea8b",
+        "post_edit_bytes": 174183,
+        "post_edit_physical_lines": 2501,
+        "post_edit_blank_lines": 1250,
+        "post_edit_blob": "d06d156a859b3c05b6830808349277398c56a9a1",
+        "record_blob": "6ea79d906eb5458af00e09b79e9e5f821eef4aae"
       }
     ],
-    "next_position": "#1021 L1 C1",
-    "complete_source_bytes_cumulative": 8612326,
-    "complete_source_physical_lines_cumulative": 97465
+    "next_position": "#1020 L1 C1",
+    "complete_source_bytes_cumulative": 8786514,
+    "complete_source_physical_lines_cumulative": 99966
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 388,
+    "date_gap_days": 386,
     "forward_front": {
-      "ordinal": 815,
-      "last_complete_ordinal": 815,
-      "original_path": "live/2024-05-20.md",
-      "current_path": "live/2024-05-20.md",
-      "status": "complete",
-      "coverage": "L1-L2111",
+      "ordinal": 816,
+      "last_complete_ordinal": 816,
+      "original_path": "live/2024-05-21.md",
+      "current_path": "live/2024-05-21-INC.md",
+      "status": "complete_modified_inc_unresolved_repeat",
+      "coverage": "L1-L2339",
       "remaining_coverage": "none",
-      "pre_edit_bytes": 171762,
-      "pre_edit_physical_lines": 2111,
-      "body_commit": "353d564233ed054f55aeceea08e80d5eea15c59e",
-      "coverage_record_commit": "377415b3ed025c1d907d1e35c858bead3734d2d9",
-      "remote_head_when_confirmed": "3cd0036bd0e562fe1411b044b0138c42273be182",
-      "next_position": "#816 L1 C1"
+      "pre_edit_bytes": 201992,
+      "pre_edit_physical_lines": 2339,
+      "body_commit": "39258448a215a9e2c91b44f393a7fbb34777d5f0",
+      "coverage_record_commit": "8e75e2facea2fb4709c472eefe55988e1961f5fa",
+      "rename_commit": "befd812ed060ef727cd0d92a35947472044d3810",
+      "remote_head_when_confirmed": "5221a0e3ca7c35c7b86c52f7021a806e9b6b93de",
+      "next_position": "#817 L1 C1",
+      "unresolved_repeat": "original L811 C115-C154, 40 consecutive 真, boundary unclear; preserved and marked -INC"
     },
     "current_forward_ref": {
-      "remote_head": "3cd0036bd0e562fe1411b044b0138c42273be182",
-      "reported_complete_count": 815,
-      "reported_last_complete": "live/2024-05-20.md",
-      "reported_next": "live/2024-05-21.md",
-      "note": "远端review/PROGRESS.md及review/2024-05-20.md确认正序#815 L1–L2111完整；#816 live/2024-05-21.md无覆盖记录、范围未知。"
+      "remote_head": "5221a0e3ca7c35c7b86c52f7021a806e9b6b93de",
+      "reported_complete_count": 816,
+      "reported_last_complete": "live/2024-05-21.md",
+      "reported_last_current_path": "live/2024-05-21-INC.md",
+      "reported_next": "live/2024-05-23.md",
+      "note": "远端review/PROGRESS.md及review/2024-05-21.md确认正序#816原始L1–L2339完整；L811 C115–C154的40个连续“真”未删除且已加-INC；#817覆盖未知。"
     },
     "reverse_front": {
-      "ordinal": 1022,
-      "last_complete_ordinal": 1022,
-      "original_path": "live/2025-06-12.md",
-      "current_path": "live/2025-06-12.md",
+      "ordinal": 1021,
+      "last_complete_ordinal": 1021,
+      "original_path": "live/2025-06-11.md",
+      "current_path": "live/2025-06-11.md",
       "status": "complete_modified",
-      "coverage": "L1-L2067",
+      "coverage": "L1-L2501",
       "remaining_coverage": "none",
-      "pre_edit_bytes": 143171,
-      "pre_edit_physical_lines": 2067,
-      "body_commit": "8d54e74c748e9e85f6d46498d21dde4e361881da",
-      "coverage_record_commit": "8d54e74c748e9e85f6d46498d21dde4e361881da",
-      "coverage_record_path": "review/reverse/1022-live-2025-06-12.md",
-      "next_position": "#1021 L1 C1"
+      "pre_edit_bytes": 174188,
+      "pre_edit_physical_lines": 2501,
+      "body_commit": "5940e832e48319b330321d0956ecd9d908efea8b",
+      "coverage_record_commit": "5940e832e48319b330321d0956ecd9d908efea8b",
+      "coverage_record_path": "review/reverse/1021-live-2025-06-11.md",
+      "next_position": "#1020 L1 C1"
     },
     "current_reverse_partial": null,
-    "uncovered_count": 206,
-    "uncovered_full_files_count": 206,
+    "uncovered_count": 204,
+    "uncovered_full_files_count": 204,
     "uncovered_partial_files_count": 0,
     "uncovered_original_ordinal_range": [
-      816,
-      1021
+      817,
+      1020
     ],
-    "completed_front_date_gap_days": 388,
+    "completed_front_date_gap_days": 386,
     "next_frontier_dates": {
-      "forward_next": "2024-05-21",
-      "reverse_next": "2025-06-11",
-      "gap_days": 386
+      "forward_next": "2024-05-23",
+      "reverse_next": "2025-06-10",
+      "gap_days": 383
     },
-    "uncovered_note": "origin/corpus-review HEAD 3cd0036bd0e562fe1411b044b0138c42273be182 的review/PROGRESS.md确认正序#815 live/2024-05-20.md L1–L2111完整；#816 live/2024-05-21.md无覆盖记录、范围未知。倒序#1022 live/2025-06-12.md L1–L2067完整。两个已完成前沿同属live目录，日期差388天；#816–#1021之间有206条尚无双方连续覆盖证明的路径。下一倒序文件#1021日期2025-06-11与正序下一份#816日期2024-05-21相差386天。无已确认重叠；自动停止条件均未触发。"
+    "uncovered_note": "origin/corpus-review HEAD 5221a0e3ca7c35c7b86c52f7021a806e9b6b93de 的review/PROGRESS.md确认正序#816原始live/2024-05-21.md L1–L2339完整，现路径live/2024-05-21-INC.md；#817 live/2024-05-23.md覆盖未知。倒序#1021 live/2025-06-11.md L1–L2501完整。两个已完成前沿同属live目录，日期差386天；#817–#1020有204条路径尚无双方连续覆盖证明。下一倒序#1020日期2025-06-10与正序下一份#817日期2024-05-23相差383天。正序#816有原L811 C115–C154的40个连续“真”边界待核，但覆盖完整且已标记-INC。停止条件未触发。"
   },
   "state_counts": {
-    "complete_modified": 55,
+    "complete_modified": 56,
     "complete_no_change": 0,
     "partial": 0,
-    "unreviewed": 1021,
+    "unreviewed": 1020,
     "unread_or_uncertain": 0
   },
   "stop": {
     "triggered": false,
-    "reason": "正序#815与倒序#1022的同目录已完成前沿日期差388天，前沿之间有206条路径尚无双方连续覆盖证明；停止条件未触发。",
-    "checked_forward_commit": "3cd0036bd0e562fe1411b044b0138c42273be182",
+    "reason": "正序#816与倒序#1021的同目录已完成前沿日期差386天，前沿之间有204条路径尚无双方连续覆盖证明；停止条件未触发。",
+    "checked_forward_commit": "5221a0e3ca7c35c7b86c52f7021a806e9b6b93de",
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "basis": "实际覆盖记录确认正序#815 L1–L2111、倒序#1022 L1–L2067完整；正序#816覆盖未知。两个任务没有已确认重叠。"
+    "basis": "实际覆盖记录确认正序#816原始路径L1–L2339、倒序#1021 L1–L2501完整；正序#817覆盖未知。正序#816未决的L811重复已标记-INC；两任务前沿之间没有已确认重叠。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 55,
-    "pre_edit_bytes": 8612326,
-    "pre_edit_physical_lines": 97465
+    "files": 56,
+    "pre_edit_bytes": 8786514,
+    "pre_edit_physical_lines": 99966
   },
   "reverse_actual_coverage": {
-    "complete_files": 55,
-    "complete_physical_lines": 97465,
+    "complete_files": 56,
+    "complete_physical_lines": 99966,
     "partial_files": 0,
     "partial_physical_lines": 0,
-    "total_physical_lines": 97465,
-    "note": "倒序任务截至#1022完整覆盖55份，均按基线原始行连续逐字审校；累计97,465个原始物理行，无部分审校文件。"
+    "total_physical_lines": 99966,
+    "note": "倒序任务截至#1021完整覆盖56份，均按基线原始行连续逐字审校；累计99,966个原始物理行，无部分审校文件。"
   },
-  "next_position": "#1021 L1 C1"
+  "next_position": "#1020 L1 C1"
 }
