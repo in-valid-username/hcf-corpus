@@ -13,10 +13,10 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "b4759eac4694697fb3698ea54dda70a821984207",
-    "remote_head": "b4759eac4694697fb3698ea54dda70a821984207",
+    "remote_commit": "bfc866bb97d1db04f6904279c14daf157b7fa6c4",
+    "remote_head": "bfc866bb97d1db04f6904279c14daf157b7fa6c4",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/b4759eac4694697fb3698ea54dda70a821984207/review/PROGRESS.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/bfc866bb97d1db04f6904279c14daf157b7fa6c4/review/PROGRESS.md",
     "progress_file_blob_sha": "c262b56a7039bd6d37264026f81ff8ad7ed15c63",
     "confirmed_complete_count": 810,
     "last_complete_ordinal": 810,
@@ -29,8 +29,10 @@
       "coverage_status": "unknown",
       "confirmed_covered_ranges": null,
       "coverage_record": null,
-      "related_body_commits": [],
-      "note": "最新远程review/PROGRESS.md确认#810完整；未发现#811覆盖记录。正序可能存在尚未推送进度，不能将未确认解释为未审校。"
+      "related_body_commits": [
+        "bfc866bb97d1db04f6904279c14daf157b7fa6c4"
+      ],
+      "note": "最新远端HEAD有对#811 live/2024-05-15.md正文的5处修改提交，但没有覆盖范围记录；#811覆盖状态仍未知，不从正文改动推断审校进度。最近可确认完整位置仍为#810。"
     },
     "coverage_record_commit": "898f6d4f8ef8325bd7dcf92b916fc02990bcfb9b",
     "coverage_record_path": "review/2024-05-14.md",
@@ -49,10 +51,10 @@
     "progress_commit": "b4759eac4694697fb3698ea54dda70a821984207",
     "progress_file_content_through_ordinal": 810,
     "checked_at": "2026-12-12",
-    "previous_check_commit": "517a9e517e782da74402d7ced95011a583cff3a5",
-    "previous_confirmed_complete_count": 809,
-    "previous_front_path": "live/2024-05-13.md",
-    "history_note": "2026-12-12刷新远端corpus-review至HEAD b4759eac4694697fb3698ea54dda70a821984207。review/PROGRESS.md确认#810 live/2024-05-14.md L1–L1569完整；逐文件记录review/2024-05-14.md提交898f6d4f8ef8325bd7dcf92b916fc02990bcfb9b，正文最终blob 944c4b8c4c3a559659b4df63efd04797a1488e47，最后正文修正提交74fe0f2e8f95d6e2def6a255b7d1d8ca8130d470。#811 live/2024-05-15.md无远程覆盖记录，可能有未推送进度。倒序#1025 live/2025-06-15.md现已完整覆盖。两端同属live目录，日期差397天；确认未覆盖#811–#1024共214份。下一候选前沿#811/#1024日期差395天。停止条件未触发。",
+    "previous_check_commit": "b4759eac4694697fb3698ea54dda70a821984207",
+    "previous_confirmed_complete_count": 810,
+    "previous_front_path": "live/2024-05-14.md",
+    "history_note": "2026-12-12刷新远端corpus-review至HEAD bfc866bb97d1db04f6904279c14daf157b7fa6c4。review/PROGRESS.md仍确认#810 live/2024-05-14.md L1–L1569完整。最新提交bfc866bb97d1db04f6904279c14daf157b7fa6c4只修改#811 live/2024-05-15.md正文5处，没有覆盖记录；其实际审校范围未知，不能从正文改动推断。倒序#1025 live/2025-06-15.md已完整覆盖。按最近可确认进度，两端同属live，日期差397天；确认未覆盖的清单项#811–#1024共214份，停止条件未触发。",
     "related_commits_since_progress": [
       "fae9f42364bb1e412250749ee044eb3522823724",
       "517a9e517e782da74402d7ced95011a583cff3a5",
@@ -62,11 +64,7 @@
       "898f6d4f8ef8325bd7dcf92b916fc02990bcfb9b"
     ],
     "related_commits_since_previous_check": [
-      "a7aed1f71270e12e5b6b801e62b5be4b54948ca6",
-      "4be79739249888f9e3213e1e49a1ee4b187834f2",
-      "74fe0f2e8f95d6e2def6a255b7d1d8ca8130d470",
-      "898f6d4f8ef8325bd7dcf92b916fc02990bcfb9b",
-      "b4759eac4694697fb3698ea54dda70a821984207"
+      "bfc866bb97d1db04f6904279c14daf157b7fa6c4"
     ]
   },
   "reverse": {
@@ -23732,11 +23730,11 @@
       "next_position": "#811 L1 C1"
     },
     "current_forward_ref": {
-      "remote_head": "b4759eac4694697fb3698ea54dda70a821984207",
+      "remote_head": "bfc866bb97d1db04f6904279c14daf157b7fa6c4",
       "reported_complete_count": 810,
       "reported_last_complete": "live/2024-05-14.md",
       "reported_next": "live/2024-05-15.md",
-      "note": "最新远端review/PROGRESS.md确认#810原始L1–L1569完整覆盖；#811 live/2024-05-15.md实际覆盖未知，不能把无记录理解为未审校。"
+      "note": "最新远端review/PROGRESS.md仍确认#810原始L1–L1569完整；HEAD bfc866bb97d1db04f6904279c14daf157b7fa6c4含#811正文修改，但无覆盖记录，#811实际覆盖未知。"
     },
     "reverse_front": {
       "ordinal": 1025,
@@ -23760,7 +23758,7 @@
       "reverse_next": "2025-06-14",
       "gap_days": 395
     },
-    "uncovered_note": "远端HEAD b4759eac4694697fb3698ea54dda70a821984207确认正序#810 live/2024-05-14.md L1–L1569完整，下一项#811 live/2024-05-15.md无远程覆盖记录；倒序#1025 live/2025-06-15.md L1–L1749已完整。两端同属live目录，完整前沿日期差397天；确认未覆盖#811–#1024共214份。下一候选日期差395天。无已确认的重叠审校；正序可能有尚未推送进度。停止条件均未触发。"
+    "uncovered_note": "远端HEAD bfc866bb97d1db04f6904279c14daf157b7fa6c4的进度文件仍确认正序#810 live/2024-05-14.md L1–L1569完整；#811 live/2024-05-15.md有正文修改提交但无覆盖记录，实际范围未知。倒序#1025 live/2025-06-15.md L1–L1749已完整。按最近可确认位置，两端同属live，日期差397天；确认未覆盖#811–#1024共214份。下一候选日期差395天。无已确认重叠；正序可能仍有未推送或未记录的阅读范围。停止条件均未触发。"
   },
   "state_counts": {
     "complete_modified": 52,
@@ -23771,11 +23769,11 @@
   },
   "stop": {
     "triggered": false,
-    "reason": "完成#1025后刷新正序远程；日期差及未覆盖文件数均高于停止阈值。",
-    "checked_forward_commit": "b4759eac4694697fb3698ea54dda70a821984207",
+    "reason": "刷新正序远程后，#811虽有正文修改但覆盖未知；按最近可确认的#810位置计算，日期差及文件缺口均高于停止阈值。",
+    "checked_forward_commit": "bfc866bb97d1db04f6904279c14daf157b7fa6c4",
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "basis": "同目录完整前沿分别为#810 live/2024-05-14.md与#1025 live/2025-06-15.md，日期差397天；已确认未覆盖#811–#1024共214份。"
+    "basis": "最近可确认完整前沿为#810 live/2024-05-14.md，倒序#1025 live/2025-06-15.md；同目录日期差397天，确认未覆盖#811–#1024共214份。远程#811正文修改不作为覆盖证据。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
