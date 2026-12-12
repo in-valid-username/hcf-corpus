@@ -13,9 +13,9 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "3419f34fdeb171aa5d6d29c4fe6b087b8d7e7e44",
+    "remote_commit": "33b226fa2108036c409560334676adcd4973cbbb",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/3419f34fdeb171aa5d6d29c4fe6b087b8d7e7e44/review/PROGRESS.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/33b226fa2108036c409560334676adcd4973cbbb/review/PROGRESS.md",
     "progress_file_blob_sha": "aac7e1451c753230a0812c3879ca94a344122a6b",
     "confirmed_complete_count": 790,
     "last_complete_ordinal": 790,
@@ -27,8 +27,8 @@
     "coverage_record_path": "review/2024-03-31.md",
     "coverage_record_blob_sha": "791ca66270c6af28dc38bc0f2c8927afd325d40e",
     "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/30c61e56e1ff08f23af39f2ce0011f85ea8b0d7a/review/2024-03-31.md",
-    "note": "2026-12-12在开始#1040及L420、L560、L840附近只读刷新origin/corpus-review，最新HEAD为3419f34fdeb171aa5d6d29c4fe6b087b8d7e7e44。最新review/PROGRESS.md确认正序#790 live/2024-03-31.md已完整覆盖原始L1-L2191，下一份#791 live/2024-04-01.md从L1 C1开始；逐文件覆盖记录在30c61e56e1ff08f23af39f2ce0011f85ea8b0d7a新增的review/2024-03-31.md。相关正文提交265987c4be16e835beefefbe17d82c5610edca3a、f928280d4954dd1a84479e819cc3a09483cceb35、a3a8d8f5f65281565941d00c38a453dcccb967b5；覆盖记录提交30c61e56e1ff08f23af39f2ce0011f85ea8b0d7a；总进度更新提交3419f34fdeb171aa5d6d29c4fe6b087b8d7e7e44。",
-    "remote_head": "3419f34fdeb171aa5d6d29c4fe6b087b8d7e7e44",
+    "note": "2026-12-12在开始#1040及L420、L560、L840、L1040、L1240附近只读刷新origin/corpus-review，最新HEAD为33b226fa2108036c409560334676adcd4973cbbb。review/PROGRESS.md仍确认正序#790 live/2024-03-31.md完整覆盖原始L1-L2191，下一份#791 live/2024-04-01.md从L1 C1开始；#790逐文件覆盖记录位于30c61e56e1ff08f23af39f2ce0011f85ea8b0d7a新增的review/2024-03-31.md。最新HEAD包含两个对live/2024-04-01.md的正文修改提交ca59809ac0cd3df5a933fad908b7219b4920821c、33b226fa2108036c409560334676adcd4973cbbb，但未新增该文件的覆盖记录或更新总进度，不能据正文修改推断实际审校范围；最近可确认的正序完整位置仍为#790，#791无已确认的部分覆盖记录。",
+    "remote_head": "33b226fa2108036c409560334676adcd4973cbbb",
     "front_ordinal": 790,
     "front_path": "live/2024-03-31.md",
     "front_coverage": "L1-L2191 complete",
@@ -39,13 +39,32 @@
     "progress_commit": "3419f34fdeb171aa5d6d29c4fe6b087b8d7e7e44",
     "checked_at": "2026-12-12",
     "front_date": "2024-03-31",
-    "related_commits_since_progress": [],
+    "related_commits_since_progress": [
+      {
+        "commit": "ca59809ac0cd3df5a933fad908b7219b4920821c",
+        "subject": "Proofread 2024-04-01 transcript",
+        "changed_path": "live/2024-04-01.md",
+        "record": "Body edits only; no coverage record or progress update; do not infer coverage"
+      },
+      {
+        "commit": "33b226fa2108036c409560334676adcd4973cbbb",
+        "subject": "Clarify speaker turns in 2024-04-01 transcript",
+        "changed_path": "live/2024-04-01.md",
+        "record": "Body edits only; no coverage record or progress update; do not infer coverage"
+      }
+    ],
     "related_commits_since_previous_check": [
       {
-        "commit": "3419f34fdeb171aa5d6d29c4fe6b087b8d7e7e44",
-        "subject": "Record review progress through 2024-03-31 corpus",
-        "changed_path": "review/PROGRESS.md",
-        "record": "#790 complete L1-L2191; next #791"
+        "commit": "ca59809ac0cd3df5a933fad908b7219b4920821c",
+        "subject": "Proofread 2024-04-01 transcript",
+        "changed_path": "live/2024-04-01.md",
+        "record": "Body edits only; no coverage record or progress update; do not infer coverage"
+      },
+      {
+        "commit": "33b226fa2108036c409560334676adcd4973cbbb",
+        "subject": "Clarify speaker turns in 2024-04-01 transcript",
+        "changed_path": "live/2024-04-01.md",
+        "record": "Body edits only; no coverage record or progress update; do not infer coverage"
       }
     ],
     "body_commits": [
@@ -72,8 +91,8 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 1040,
-        "covered_physical_lines": 1040,
+        "last_line": 1240,
+        "covered_physical_lines": 1240,
         "read_windows": [
           "L1-L20",
           "L21-L40",
@@ -126,7 +145,17 @@
           "L961-L980",
           "L981-L1000",
           "L1001-L1020",
-          "L1021-L1040"
+          "L1021-L1040",
+          "L1041-L1060",
+          "L1061-L1080",
+          "L1081-L1100",
+          "L1101-L1120",
+          "L1121-L1140",
+          "L1141-L1160",
+          "L1161-L1180",
+          "L1181-L1200",
+          "L1201-L1220",
+          "L1221-L1240"
         ],
         "long_line_windows": [
           {
@@ -533,32 +562,32 @@
           }
         ],
         "unread_ranges": [
-          "L1041-L2415"
+          "L1241-L2415"
         ]
       },
       "text_corrections": {
-        "groups": 18,
-        "occurrences": 27,
+        "groups": 24,
+        "occurrences": 37,
         "confidence": "high",
         "record": "review/reverse/1040-live-2025-07-10.md"
       },
       "speaker_label_changes": {
         "whole_line": 1,
-        "mixed_lines_split": 2,
-        "new_turn_labels": 8,
-        "cross_line_boundary_adjustments": 1,
+        "mixed_lines_split": 4,
+        "new_turn_labels": 11,
+        "cross_line_boundary_adjustments": 2,
         "initial_label_changes_in_split_lines": 0,
         "record": "review/reverse/1040-live-2025-07-10.md"
       },
       "repeat_scan": {
         "threshold_consecutive_identical_characters": 20,
         "findings": 0,
-        "covered_through_line": 1040
+        "covered_through_line": 1240
       },
-      "next_position": "L1041 C1",
+      "next_position": "L1241 C1",
       "record": "review/reverse/1040-live-2025-07-10.md",
-      "post_edit_bytes": 196431,
-      "post_edit_physical_lines": 2431
+      "post_edit_bytes": 196473,
+      "post_edit_physical_lines": 2437
     },
     "reviewed_files": [
       {
@@ -16324,7 +16353,7 @@
         "note": "原始L1-L2071连续完整覆盖，空行计入。高置信度文字修正62处、涉及48个原始话语行位置；原L1211的一处来电者话轮边界已纠正。没有删除问答轮次、改名、-inc标记变化或机械重复删除；未能唯一确认的词句和标签已列为待核。"
       }
     ],
-    "next_position": "#1040 L1041 C1",
+    "next_position": "#1040 L1241 C1",
     "complete_source_bytes_cumulative": 5792017,
     "complete_source_physical_lines_cumulative": 62744
   },
@@ -16347,11 +16376,11 @@
       "ordinal": 1040,
       "original_path": "live/2025-07-10.md",
       "status": "partial",
-      "coverage": "L1-L1040",
-      "remaining_coverage": "L1041-L2415",
+      "coverage": "L1-L1240",
+      "remaining_coverage": "L1241-L2415",
       "last_complete_ordinal": 1041,
       "last_complete_original_path": "live/2025-07-11.md",
-      "next_position": "#1040 L1041 C1"
+      "next_position": "#1040 L1241 C1"
     },
     "uncovered_count": 250,
     "uncovered_full_files_count": 249,
@@ -16365,7 +16394,7 @@
       "reverse_next": "2025-07-10",
       "gap_days": 465
     },
-    "uncovered_note": "2026-12-12只读刷新正序HEAD 3419f34fdeb171aa5d6d29c4fe6b087b8d7e7e44；最新review/PROGRESS.md确认#790 live/2024-03-31.md完整L1-L2191，下一份#791 live/2024-04-01.md。倒序最近完整文件#1041 live/2025-07-11.md；当前#1040 live/2025-07-10.md已部分覆盖L1-L840，下一步L841 C1。最近完整前沿同属live，日期差467天；当前下一候选#791（2024-04-01）与#1040（2025-07-10）相差465天。固定清单#791–#1040共250个未完整连续覆盖的文件位置，其中#1040部分审校、#791–#1039共249份尚未打开；未发现重叠。停止条件未触发。"
+    "uncovered_note": "2026-12-12只读刷新正序HEAD 33b226fa2108036c409560334676adcd4973cbbb；review/PROGRESS.md确认#790 live/2024-03-31.md完整L1-L2191，下一份#791 live/2024-04-01.md。最新HEAD有两个仅修改live/2024-04-01.md正文的提交ca59809ac0cd3df5a933fad908b7219b4920821c、33b226fa2108036c409560334676adcd4973cbbb，未新增覆盖记录或进度更新，因此不能据此推断#791审校覆盖；最近可确认的正序位置仍为#790，#791无已确认的部分覆盖记录。倒序最近完整文件#1041 live/2025-07-11.md；当前#1040 live/2025-07-10.md已部分覆盖L1-L1240，下一步L1241 C1。最近完整前沿同属live，日期差467天；当前下一候选#791（2024-04-01）与#1040（2025-07-10）相差465天。固定清单#791–#1040共250个未完整连续覆盖的文件位置，其中#1040部分审校、#791–#1039共249份尚未打开；未发现重叠。停止条件未触发。"
   },
   "state_counts": {
     "complete_modified": 36,
@@ -16377,7 +16406,7 @@
   "stop": {
     "triggered": false,
     "reason": null,
-    "checked_forward_commit": "3419f34fdeb171aa5d6d29c4fe6b087b8d7e7e44",
+    "checked_forward_commit": "33b226fa2108036c409560334676adcd4973cbbb",
     "date_condition_met": false,
     "file_gap_condition_met": false
   },
@@ -16391,8 +16420,8 @@
     "complete_files": 36,
     "complete_physical_lines": 62744,
     "partial_files": 1,
-    "partial_physical_lines": 1040,
-    "total_physical_lines": 63784,
-    "note": "截至当前完整覆盖36份、部分覆盖1份；#1040 live/2025-07-10.md已覆盖原始L1-L1040，下一步L1041 C1。"
+    "partial_physical_lines": 1240,
+    "total_physical_lines": 63984,
+    "note": "截至当前完整覆盖36份、部分覆盖1份；#1040 live/2025-07-10.md已覆盖原始L1-L1240，下一步L1241 C1。"
   }
 }
