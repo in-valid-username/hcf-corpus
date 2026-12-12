@@ -13,16 +13,28 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "92631049c165d930bb60b29001a66a34e317b097",
+    "remote_commit": "997bf6afb99297be426bda4cce62db4bf20f4546",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/92631049c165d930bb60b29001a66a34e317b097/review/PROGRESS.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/997bf6afb99297be426bda4cce62db4bf20f4546/review/PROGRESS.md",
     "progress_file_blob_sha": "46012e9d78223f8a3d083a185e72125213efda49",
     "confirmed_complete_count": 798,
     "last_complete_ordinal": 798,
     "last_complete_original_path": "live/2024-04-10.md",
     "next_original_ordinal": 799,
     "next_original_path": "live/2024-04-11.md",
-    "current_partial": null,
+    "current_partial": {
+      "ordinal": 799,
+      "original_path": "live/2024-04-11.md",
+      "coverage_status": "unknown",
+      "confirmed_covered_ranges": null,
+      "coverage_record": null,
+      "related_body_commits": [
+        "70fec9b2dca92f3eacdf411ca86626daeb4d8f50",
+        "afac2385e16aeb00ca8d5fb30111c42824a0fb52",
+        "997bf6afb99297be426bda4cce62db4bf20f4546"
+      ],
+      "note": "远端有3个提交修改该正文，但review/PROGRESS.md仍只确认到#798，且review目录没有live/2024-04-11.md覆盖记录。不得从正文改动推断逐字覆盖范围；最近可靠前沿仍为#798。"
+    },
     "coverage_record_commit": "e26c826048a330ad8e71050ca9ac1f25768ff05b",
     "coverage_record_path": "review/2024-04-10.md",
     "coverage_record_blob_sha": "5409397d02899c80828716f6a65137f57130218c",
@@ -37,11 +49,11 @@
     "progress_commit": "92631049c165d930bb60b29001a66a34e317b097",
     "progress_file_content_through_ordinal": 798,
     "checked_at": "2026-12-12",
-    "remote_head": "92631049c165d930bb60b29001a66a34e317b097",
-    "previous_check_commit": "c798b5fae91b8e9429f8cbbe64e85df86eb5986a",
-    "previous_confirmed_complete_count": 796,
-    "previous_front_path": "live/2024-04-08.md",
-    "history_note": "2026-12-12刷新远程corpus-review；远端HEAD 92631049c165d930bb60b29001a66a34e317b097，review/PROGRESS.md确认正序完成798份；#797 live/2024-04-09.md及#798 live/2024-04-10.md均有连续完整覆盖记录；#798记录提交e26c826048a330ad8e71050ca9ac1f25768ff05b、正文提交bf7eac7fa4f5ffa515f3571ddb16f2c6a40530d7；下一份#799 live/2024-04-11.md。#1034审读中段及读完后均复查，HEAD无变化。正序未推送的实时位置仍可能领先。",
+    "remote_head": "997bf6afb99297be426bda4cce62db4bf20f4546",
+    "previous_check_commit": "92631049c165d930bb60b29001a66a34e317b097",
+    "previous_confirmed_complete_count": 798,
+    "previous_front_path": "live/2024-04-10.md",
+    "history_note": "2026-12-12刷新远程corpus-review到HEAD 997bf6afb99297be426bda4cce62db4bf20f4546。review/PROGRESS.md blob仍为46012e9d78223f8a3d083a185e72125213efda49，内容确认#798 live/2024-04-10.md L1-L1259完整，下一份#799 live/2024-04-11.md。此后3个远程提交只修改live/2024-04-11.md正文，review目录没有该文件覆盖记录或更新的进度；因此不能据此推断当前阅读范围，最近可确认位置仍是#798。倒序#1034完成后及开启下一文件前均复查。",
     "related_commits_since_progress": [
       {
         "commit": "268f6dea40ae7f21130096dd8dbadd54ed6f6803",
@@ -90,65 +102,56 @@
         "subject": "Record completion of corpus file 798",
         "changed_path": "review/PROGRESS.md",
         "record": "最终刷新HEAD；确认正序完成798份。"
+      },
+      {
+        "commit": "70fec9b2dca92f3eacdf411ca86626daeb4d8f50",
+        "subject": "Review corpus transcript for 2024-04-11",
+        "changed_path": "live/2024-04-11.md",
+        "record": "正文相关提交；没有新增逐字覆盖记录，不能据此推断审校范围。"
+      },
+      {
+        "commit": "afac2385e16aeb00ca8d5fb30111c42824a0fb52",
+        "subject": "Correct additional 2024-04-11 transcript terms",
+        "changed_path": "live/2024-04-11.md",
+        "record": "正文修订；没有新增逐字覆盖记录，不能据此推断审校范围。"
+      },
+      {
+        "commit": "997bf6afb99297be426bda4cce62db4bf20f4546",
+        "subject": "Correct Mercedes model reference in transcript",
+        "changed_path": "live/2024-04-11.md",
+        "record": "正文修订；没有新增逐字覆盖记录，不能据此推断审校范围。"
       }
     ],
     "related_commits_since_previous_check": [
       {
-        "commit": "268f6dea40ae7f21130096dd8dbadd54ed6f6803",
-        "subject": "Review live transcript 2024-04-09",
-        "changed_path": "live/2024-04-09.md",
-        "record": "#797正文初始提交。"
+        "commit": "70fec9b2dca92f3eacdf411ca86626daeb4d8f50",
+        "subject": "Review corpus transcript for 2024-04-11",
+        "changed_path": "live/2024-04-11.md",
+        "record": "正文相关提交；没有新增逐字覆盖记录，不能据此推断审校范围。"
       },
       {
-        "commit": "3c74db6730dc7e049130761d4126a79f7f433ac7",
-        "subject": "Clarify mixed speaker turns on 2024-04-09",
-        "changed_path": "live/2024-04-09.md",
-        "record": "#797正文/标签补正。"
+        "commit": "afac2385e16aeb00ca8d5fb30111c42824a0fb52",
+        "subject": "Correct additional 2024-04-11 transcript terms",
+        "changed_path": "live/2024-04-11.md",
+        "record": "正文修订；没有新增逐字覆盖记录，不能据此推断审校范围。"
       },
       {
-        "commit": "0d2b8b47e7cebeb7c59aa4367b3800d8de88d8c0",
-        "subject": "Add review record for 2024-04-09",
-        "changed_path": "review/2024-04-09.md",
-        "record": "#797逐文件覆盖记录。"
-      },
-      {
-        "commit": "f2c409d1c4685deb537efc0093b61f40a1078c2b",
-        "subject": "Advance corpus review progress to 797",
-        "changed_path": "review/PROGRESS.md",
-        "record": "推进到#797。"
-      },
-      {
-        "commit": "fa2bed543e52b5ea5241875013513ea66507340d",
-        "subject": "Review live transcript 2024-04-10",
-        "changed_path": "live/2024-04-10.md",
-        "record": "#798正文初始提交。"
-      },
-      {
-        "commit": "bf7eac7fa4f5ffa515f3571ddb16f2c6a40530d7",
-        "subject": "Correct regional attack terminology",
-        "changed_path": "live/2024-04-10.md",
-        "record": "#798正文术语修正。"
-      },
-      {
-        "commit": "e26c826048a330ad8e71050ca9ac1f25768ff05b",
-        "subject": "Add review record for 2024-04-10",
-        "changed_path": "review/2024-04-10.md",
-        "record": "#798 L1-L1259完整覆盖记录。"
-      },
-      {
-        "commit": "92631049c165d930bb60b29001a66a34e317b097",
-        "subject": "Record completion of corpus file 798",
-        "changed_path": "review/PROGRESS.md",
-        "record": "最终刷新HEAD；确认正序完成798份。"
+        "commit": "997bf6afb99297be426bda4cce62db4bf20f4546",
+        "subject": "Correct Mercedes model reference in transcript",
+        "changed_path": "live/2024-04-11.md",
+        "record": "正文修订；没有新增逐字覆盖记录，不能据此推断审校范围。"
       }
     ],
     "body_commits": [
       "3c74db6730dc7e049130761d4126a79f7f433ac7",
-      "bf7eac7fa4f5ffa515f3571ddb16f2c6a40530d7"
+      "bf7eac7fa4f5ffa515f3571ddb16f2c6a40530d7",
+      "70fec9b2dca92f3eacdf411ca86626daeb4d8f50",
+      "afac2385e16aeb00ca8d5fb30111c42824a0fb52",
+      "997bf6afb99297be426bda4cce62db4bf20f4546"
     ],
     "last_rechecked_at": "2026-12-12",
-    "last_rechecked_head": "92631049c165d930bb60b29001a66a34e317b097",
-    "last_recheck_note": "完成#1034原始L1-L1971逐字覆盖后再次刷新origin/corpus-review；HEAD仍为92631049c165d930bb60b29001a66a34e317b097，review/PROGRESS.md仍确认正序#798 live/2024-04-10.md L1-L1259完整，下一份#799 live/2024-04-11.md。"
+    "last_rechecked_head": "997bf6afb99297be426bda4cce62db4bf20f4546",
+    "last_recheck_note": "第1034份完成并推送后、开启下一份前刷新origin/corpus-review；远端HEAD为997bf6afb99297be426bda4cce62db4bf20f4546。最新review/PROGRESS.md仍确认#798 live/2024-04-10.md L1-L1259完整，blob 46012e9d78223f8a3d083a185e72125213efda49；正序#799 live/2024-04-11.md有3个正文提交，但无该文件覆盖记录或进度范围，无法确认当前实际覆盖位置；以#798为最近可靠前沿。"
   },
   "reverse": {
     "complete_count": 43,
@@ -19810,7 +19813,7 @@
       "reverse_next": "2025-06-27",
       "gap_days": 442
     },
-    "uncovered_note": "2026-12-12刷新远程corpus-review HEAD 92631049c165d930bb60b29001a66a34e317b097；review/PROGRESS.md确认正序#798 live/2024-04-10.md基线L1-L1259完整，下一份#799 live/2024-04-11.md。倒序#1034 live/2025-06-28.md原始L1-L1971完整，下一份#1033 live/2025-06-27.md。两端同属live目录；已完成前沿相差444天，下一候选日期相差442天；固定清单#799-#1033共235份未覆盖。无已知重叠，两个停止条件均未触发。正序未推送的实时进度仍可能领先。"
+    "uncovered_note": "2026-12-12刷新远程corpus-review HEAD 997bf6afb99297be426bda4cce62db4bf20f4546；review/PROGRESS.md blob 46012e9d78223f8a3d083a185e72125213efda49仍确认正序#798 live/2024-04-10.md基线L1-L1259完整。远端之后有3个提交修改live/2024-04-11.md正文，但无逐文件覆盖记录，正序#799的实际覆盖范围未知；不据此推断。最近可靠前沿仍为正序#798，倒序#1034 live/2025-06-28.md L1-L1971完整；按可确认前沿，#799-#1033共235份未获完整覆盖确认。两端同属live目录，已完成前沿相差444天、下一候选日期相差442天，无已知重叠；两停止条件均未触发。正序云端位置可能领先。"
   },
   "state_counts": {
     "complete_modified": 43,
