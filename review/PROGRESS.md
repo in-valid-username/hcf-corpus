@@ -8,11 +8,11 @@
 
 ## 第844份完成（2026-12-13）
 
-- live/2024-07-04.md 基线115,191字节、1,563行（781空行），L1–L1563已连续读全；所有37条长行按字符偏移读至行尾，无不可读取或未覆盖范围。
-- 高置信度文字/术语修正76处，涉及50个原始行位置；另修正7处混合话轮/标签，详情与逐行证据见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/42378bfa90b9b38496971f26759d06bd9e7b9271/review/2024-07-04.md#L1)。未删除问答、未改名、未修改 -inc 标记；未发现确认的大段机械重复。
-- 修订后正文115,274字节、1,573行（786空行），无末尾换行。正文提交：[dcebcc8914a8bd379b88f913916b1a2b0b367ef7](https://github.com/in-valid-username/hcf-corpus/commit/dcebcc8914a8bd379b88f913916b1a2b0b367ef7)；逐文件记录提交：[42378bfa90b9b38496971f26759d06bd9e7b9271](https://github.com/in-valid-username/hcf-corpus/commit/42378bfa90b9b38496971f26759d06bd9e7b9271)。
-- 下一份第845份 live/2024-07-05.md：基线blob 02c14e1b492fd4375c24a28014b5cca1132a547c，234,813字节、2,629行（1,314空行），无末尾换行；从原始L1/C1开始。
+- live/2024-07-04.md 原文115,191字节、1,563行（781空行），L1–L1563已连续读全；所有37条长行按字符偏移读至行尾。修订后115,274字节、1,573行（786空行），无末尾换行；76处高置信度文字修正分布于50个原始行位置，7处话轮/标签修正。详见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/42378bfa90b9b38496971f26759d06bd9e7b9271/review/2024-07-04.md#L1)。正文提交：[dcebcc8914a8bd379b88f913916b1a2b0b367ef7](https://github.com/in-valid-username/hcf-corpus/commit/dcebcc8914a8bd379b88f913916b1a2b0b367ef7)；记录提交：[42378bfa90b9b38496971f26759d06bd9e7b9271](https://github.com/in-valid-username/hcf-corpus/commit/42378bfa90b9b38496971f26759d06bd9e7b9271)。
 
+## 第845份续接（2026-12-13，进行中）
+
+- 正在审阅 live/2024-07-05.md，基线blob 02c14e1b492fd4375c24a28014b5cca1132a547c；原文234,813字节、2,629个物理行（1,314空行），无末尾换行。已连续覆盖原始L1–L100，空行计入；下一位置L101/C1。逐文件记录：[review/2024-07-05.md](https://github.com/in-valid-username/hcf-corpus/blob/f7ef0c10e9de3b0663698620f32d4c105c1b8583/review/2024-07-05.md#L1)。
 
 ## 第841份完成（2026-12-13）
 
