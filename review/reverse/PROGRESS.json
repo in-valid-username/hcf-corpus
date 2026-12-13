@@ -53484,10 +53484,10 @@
         "status": "partial",
         "coverage": {
           "first_line": 1,
-          "last_line": 1330,
+          "last_line": 1430,
           "unread_ranges": [
             [
-              1331,
+              1431,
               2597
             ]
           ],
@@ -53611,6 +53611,10 @@
             [
               1231,
               1330
+            ],
+            [
+              1331,
+              1430
             ]
           ],
           "long_lines": [
@@ -54501,6 +54505,34 @@
                 [
                   121,
                   131
+                ]
+              ]
+            },
+            {
+              "line": 1383,
+              "codepoints": 127,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  127
+                ]
+              ]
+            },
+            {
+              "line": 1429,
+              "codepoints": 134,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  134
                 ]
               ]
             }
@@ -56187,22 +56219,119 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1315"
             ],
             "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1351
+            ],
+            "quote": "待会主播",
+            "correction": "带货主播",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "来电者此前说明自己做带货主播；此处接着讨论该行业和在杭州的收入。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1247",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1351"
+            ],
+            "final_review": "相邻职业描述明确。",
+            "original_char_ranges": [
+              {
+                "line": 1351,
+                "first_char": 13,
+                "last_char": 14
+              }
+            ]
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1355
+            ],
+            "quote": "某网友：可以待啊。对啊，你继续干啊，五六十岁了还在租房吧。",
+            "correction": "拆为某网友“可以待啊。”和户晨风“对啊，你继续干啊，五六十岁了还在租房吧。”。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "来电者先回答主持人L1353的问题；后半段以主持人的论述回应，L1357又由户晨风重复“五六十岁了”并继续追问，跨话轮证据明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1353",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1355",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1357"
+            ],
+            "final_review": "由相邻问答及L1357承接确认。",
+            "original_char_ranges": [
+              {
+                "line": 1355,
+                "first_char": 1,
+                "last_char": 9
+              },
+              {
+                "line": 1355,
+                "first_char": 10,
+                "last_char": 29
+              }
+            ]
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1371
+            ],
+            "quote": "有一个配套的，就一连成流程下",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "设施描述中的末句无法确认原词和句法，保留。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1371"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1421
+            ],
+            "quote": "搭上画的亲朋好友",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "可能是“搭上话”等说法，但上下文不足以确定。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1421"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1427
+            ],
+            "quote": "你没有，我有没有几个朋友",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "回应含义不明确，可能有漏字或重复，保留原话。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1427"
+            ],
+            "final_review": null
           }
         ],
         "rename": null,
         "body_modified": true,
-        "next_position": "#991 live/2025-05-04.md，从基线L1331/C1继续；L1-L1330连续完整覆盖。",
+        "next_position": "#991 live/2025-05-04.md，从基线L1431/C1继续；L1-L1430连续完整覆盖。",
         "record": "review/reverse/991-live-2025-05-04.md",
-        "record_commit": "7d927b12b65535357e17f2f351956e2751f0f4cc",
-        "record_blob": "cab5858dcb092c9e3f622fc050bafbb0bd18c81a",
-        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7d927b12b65535357e17f2f351956e2751f0f4cc/review/reverse/991-live-2025-05-04.md#L1",
-        "body_blob": "0093e77e22536320504abcb1f96160b36cf2b8b3",
-        "body_commit": "7d927b12b65535357e17f2f351956e2751f0f4cc",
-        "post_edit_bytes": 179928,
-        "post_edit_physical_lines": 2607,
+        "record_commit": "51356f662fd86905e601f280f02efd694de431fd",
+        "record_blob": "b93df139028f9d9f0008427fd8d57942d8d8a29d",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/51356f662fd86905e601f280f02efd694de431fd/review/reverse/991-live-2025-05-04.md#L1",
+        "body_blob": "551f8a40b9e9d690675178334f3a25593dccc8d4",
+        "body_commit": "51356f662fd86905e601f280f02efd694de431fd",
+        "post_edit_bytes": 179942,
+        "post_edit_physical_lines": 2609,
         "terminal_lf_after_edit": false,
-        "pending_candidate_group_count": 59,
-        "text_correction_count": 47,
+        "pending_candidate_group_count": 62,
+        "text_correction_count": 48,
         "text_correction_source_lines": [
           69,
           117,
@@ -56233,21 +56362,23 @@
           1043,
           1151,
           1171,
-          1257
+          1257,
+          1351
         ],
-        "post_edit_blank_lines": 1303,
+        "post_edit_blank_lines": 1304,
         "speaker_boundary_source_lines": [
           567,
           855,
-          1311
+          1311,
+          1355
         ],
-        "text_correction_groups": 22,
+        "text_correction_groups": 23,
         "repeat_scan": {
           "threshold_consecutive_identical_characters": 20,
-          "reviewed_through_line": 1330,
+          "reviewed_through_line": 1430,
           "confirmed_mechanical_repeat_findings": 0
         },
-        "speaker_boundary_change_group_count": 3,
+        "speaker_boundary_change_group_count": 4,
         "initial_label_changes": [],
         "mechanical_repeat_deletion": false,
         "removed_qa_turns": false
