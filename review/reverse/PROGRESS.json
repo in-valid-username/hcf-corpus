@@ -62,7 +62,7 @@
     "previous_confirmed_frontier_note": "上一快照#837完整、#838部分覆盖L1-L1083；最新单文件报告现已明确确认#838完整覆盖L1-L1995。",
     "rename_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
     "last_complete_baseline_blob": "537c8519706d1d7de9573c530fbc311a9e15ea55",
-    "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L360后刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；逐文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1002已连续覆盖L1-L360，当前日期差329天、未完整覆盖164份。"
+    "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L480后刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；逐文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1002已连续覆盖L1-L480，当前日期差329天、未完整覆盖164份。"
   },
   "reverse": {
     "complete_count": 74,
@@ -34084,7 +34084,7 @@
         ]
       }
     ],
-    "next_position": "#1002 L361 C1",
+    "next_position": "#1002 L481 C1",
     "complete_source_bytes_cumulative": 11247811,
     "complete_source_physical_lines_cumulative": 131488,
     "current_reverse_partial": {
@@ -34097,12 +34097,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L360"
+        "L1-L480"
       ],
-      "confirmed_next_position": "L361 C1",
+      "confirmed_next_position": "L481 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L360; file review incomplete",
-      "note": "共同基线L1-L360已逐字读全，空行计入；高置信度修正L115“有电卡”→“有点卡”、L203“高层”→“高通”、L301“发多花等号”→“画等号”、L337“软件失败”→“软件适配”。L361-L2521尚未审校。",
+      "coverage_record_status": "partial checkpoint updated through L480; file review incomplete",
+      "note": "共同基线L1-L480已逐字读全，空行计入；已确认文字修正L115、L203、L301、L337、L383、L399、L427/L429、L461。L481-L2521尚未审校。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -34209,6 +34209,59 @@
           "confidence": "high",
           "status": "corrected",
           "reason": "耳机与iOS的软件适配话题，前一轮L319直接重复该术语。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 361,
+          "quote": "你说纯土就要蛮长户子",
+          "status": "retained_for_review",
+          "reason": "对话中该词组不清，无法唯一恢复。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 383,
+          "quote": "软件适配和建造（2处）",
+          "correction": "软件适配和降噪（2处）",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "耳机技术讨论，紧接L385说通话和隔绝噪音。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 399,
+          "quote": "有点字不清了",
+          "correction": "有点记不清了",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "正在回忆耳机型号。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 423,
+          "quote": "那是能说。明什么的虚高；标语实际售价是见价更快",
+          "status": "retained_for_review",
+          "reason": "长句有多处词语/切分疑点，无法确定具体原话。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": [
+            427,
+            429
+          ],
+          "quote": "行号（2处）",
+          "correction": "型号（2处）",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "前后在核对Final耳机型号，L439也明确提到品牌与型号。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 461,
+          "quote": "真无限",
+          "correction": "真无线",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "上下文是新一代旗舰真无线蓝牙耳机，该术语在前文已多次出现。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -34218,7 +34271,9 @@
         "L121-L180",
         "L181-L240",
         "L241-L300",
-        "L301-L360"
+        "L301-L360",
+        "L361-L420",
+        "L421-L480"
       ],
       "long_line_windows": [
         {
@@ -34230,10 +34285,10 @@
           ]
         }
       ],
-      "last_body_commit": "e42af232fa4ca1f4897eeec8703ff7a02d424a9a",
-      "body_blob": "901e56ecf45faefcf79d708e11074a79e53ee235",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/fb8e84f65a920896c6d38e8e0f9298aa90976178/review/reverse/1002-live-2025-05-20.md",
-      "record_blob": "3e7ac8b26b86687e52a1457626a5d7dd574b39f1"
+      "last_body_commit": "8bac92b6dc7c02a9c44827ba893b528a7b9b8bae",
+      "body_blob": "d3e4b1ba14741a4aa79bfaa084b484ce0d99b631",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/6f2248d1c70f894994afaddcea7f20cc3099f04b/review/reverse/1002-live-2025-05-20.md",
+      "record_blob": "1ad8548dfaf06bf1486628b792bd239ce474c2a9"
     }
   },
   "between_fronts": {
@@ -34347,12 +34402,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L360"
+        "L1-L480"
       ],
-      "confirmed_next_position": "L361 C1",
+      "confirmed_next_position": "L481 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L360; file review incomplete",
-      "note": "共同基线L1-L360已逐字读全，空行计入；高置信度修正L115“有电卡”→“有点卡”、L203“高层”→“高通”、L301“发多花等号”→“画等号”、L337“软件失败”→“软件适配”。L361-L2521尚未审校。",
+      "coverage_record_status": "partial checkpoint updated through L480; file review incomplete",
+      "note": "共同基线L1-L480已逐字读全，空行计入；已确认文字修正L115、L203、L301、L337、L383、L399、L427/L429、L461。L481-L2521尚未审校。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -34459,6 +34514,59 @@
           "confidence": "high",
           "status": "corrected",
           "reason": "耳机与iOS的软件适配话题，前一轮L319直接重复该术语。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 361,
+          "quote": "你说纯土就要蛮长户子",
+          "status": "retained_for_review",
+          "reason": "对话中该词组不清，无法唯一恢复。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 383,
+          "quote": "软件适配和建造（2处）",
+          "correction": "软件适配和降噪（2处）",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "耳机技术讨论，紧接L385说通话和隔绝噪音。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 399,
+          "quote": "有点字不清了",
+          "correction": "有点记不清了",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "正在回忆耳机型号。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 423,
+          "quote": "那是能说。明什么的虚高；标语实际售价是见价更快",
+          "status": "retained_for_review",
+          "reason": "长句有多处词语/切分疑点，无法确定具体原话。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": [
+            427,
+            429
+          ],
+          "quote": "行号（2处）",
+          "correction": "型号（2处）",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "前后在核对Final耳机型号，L439也明确提到品牌与型号。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 461,
+          "quote": "真无限",
+          "correction": "真无线",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "上下文是新一代旗舰真无线蓝牙耳机，该术语在前文已多次出现。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -34468,7 +34576,9 @@
         "L121-L180",
         "L181-L240",
         "L241-L300",
-        "L301-L360"
+        "L301-L360",
+        "L361-L420",
+        "L421-L480"
       ],
       "long_line_windows": [
         {
@@ -34480,10 +34590,10 @@
           ]
         }
       ],
-      "last_body_commit": "e42af232fa4ca1f4897eeec8703ff7a02d424a9a",
-      "body_blob": "901e56ecf45faefcf79d708e11074a79e53ee235",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/fb8e84f65a920896c6d38e8e0f9298aa90976178/review/reverse/1002-live-2025-05-20.md",
-      "record_blob": "3e7ac8b26b86687e52a1457626a5d7dd574b39f1"
+      "last_body_commit": "8bac92b6dc7c02a9c44827ba893b528a7b9b8bae",
+      "body_blob": "d3e4b1ba14741a4aa79bfaa084b484ce0d99b631",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/6f2248d1c70f894994afaddcea7f20cc3099f04b/review/reverse/1002-live-2025-05-20.md",
+      "record_blob": "1ad8548dfaf06bf1486628b792bd239ce474c2a9"
     },
     "next_frontier_dates": {
       "forward_current": "2024-06-25",
@@ -34500,7 +34610,7 @@
       839,
       1002
     ],
-    "uncovered_note": "正序#838 live/2024-06-25.md完整覆盖；倒序#1003 live/2025-05-21-INC.md完整覆盖，#1002 live/2025-05-20.md已部分覆盖L1-L360、L361-L2521未审；固定清单#839–#1001共163份未开始，#1002一份部分审校，未覆盖共164份。"
+    "uncovered_note": "正序#838 live/2024-06-25.md完整覆盖；倒序#1003 live/2025-05-21-INC.md完整覆盖，#1002 live/2025-05-20.md已部分覆盖L1-L480、L481-L2521未审；固定清单#839–#1001共163份未开始，#1002一份部分审校，未覆盖共164份。"
   },
   "state_counts": {
     "complete_modified": 74,
@@ -34514,7 +34624,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
-    "basis": "正序#838 live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md原始L1-L1725完整，当前#1002 live/2025-05-20.md已覆盖L1-L360，下一位置L361/C1。当前前沿均在live目录，日期差329天；固定清单#839–#1002有164份未完整覆盖。",
+    "basis": "正序#838 live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md原始L1-L1725完整，当前#1002 live/2025-05-20.md已覆盖L1-L480，下一位置L481/C1。当前前沿均在live目录，日期差329天；固定清单#839–#1002有164份未完整覆盖。",
     "reason": "当前前沿日期差329天、两个前沿之间尚有164份文件，日期差和文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
@@ -34527,8 +34637,8 @@
     "complete_files": 74,
     "complete_physical_lines": 131488,
     "partial_files": 1,
-    "partial_physical_lines": 360,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，另有#1002一份L1-L360部分覆盖，不含自动扫描或预计范围。"
+    "partial_physical_lines": 480,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，另有#1002一份L1-L480部分覆盖，不含自动扫描或预计范围。"
   },
-  "next_position": "#1002 L361 C1"
+  "next_position": "#1002 L481 C1"
 }
