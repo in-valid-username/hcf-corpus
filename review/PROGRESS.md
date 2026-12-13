@@ -9,7 +9,7 @@
 ## 第866份完成（2026-12-13）
 
 - `live/2024-08-03.md` 原路径、现路径相同，无 `-inc/-INC` 标记；基线blob `2d9936e5598621b374c1b94c02ebe7bbc95d7c37`。修改前180,237字节、2,687个原始物理行（1,344有内容、1,343空行），无末尾换行；修改后180,344字节、2,703行（1,352有内容、1,351空行），无末尾换行。
-- 原始L1–L2687连续完整逐字覆盖；28个完整阅读窗口及105条长行的行号、字符数见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/e18e40d2bb6d3ea2c5029ff0cc8c3ff94f2e7fc4/review/2024-08-03.md#L1)。L163 C1–C700、C701–C1454拆分重读；无未读区间或不可读取文件。
+- 原始L1–L2687连续完整逐字覆盖；27个完整阅读窗口及105条长行的行号、字符数见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/e18e40d2bb6d3ea2c5029ff0cc8c3ff94f2e7fc4/review/2024-08-03.md#L1)。L163 C1–C700、C701–C1454拆分重读；无未读区间或不可读取文件。
 - 高置信度文字修正55组、共60处；3条混合话轮拆分新增16个物理行，另有1处相邻证据明确的标签修正。重复扫描未发现大段机械重复；没有删除片段/问答轮次、改名或更改INC标记。40项中低置信度候选逐项引文列在记录中。
 - 正文提交：[799e5638043b15030612e39f76e36b39c3f27a8b](https://github.com/in-valid-username/hcf-corpus/commit/799e5638043b15030612e39f76e36b39c3f27a8b)；逐文件记录提交：[e18e40d2bb6d3ea2c5029ff0cc8c3ff94f2e7fc4](https://github.com/in-valid-username/hcf-corpus/commit/e18e40d2bb6d3ea2c5029ff0cc8c3ff94f2e7fc4)。
 - 累计完整审读866/1,076份：基线原文34,743,258字节、412,862个物理行；尚余210份。全量审校仍未完成，续接第867份 `live/2024-08-04.md` L1/C1。
