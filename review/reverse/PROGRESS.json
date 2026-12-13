@@ -37952,8 +37952,10 @@
         "post_edit_physical_lines": 2901,
         "post_edit_blank_lines": 1450,
         "post_edit_blob": "56adc7add558665ebd44d03039f15a767cea16fb",
-        "body_commit": null,
-        "related_body_commits": [],
+        "body_commit": "b819b4e1ef55436016a148b763193a2f95dcae57",
+        "related_body_commits": [
+          "b819b4e1ef55436016a148b763193a2f95dcae57"
+        ],
         "text_corrections": {
           "groups": 3,
           "occurrences": 3,
@@ -38200,8 +38202,8 @@
         "filename_change": null,
         "record": "review/reverse/999-live-2025-05-17.md",
         "record_blob": "1fd7b289e0b009df5f4b59e8f94cd8e5afb9a06b",
-        "record_url": null,
-        "completion_record_commit": null,
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/b819b4e1ef55436016a148b763193a2f95dcae57/review/reverse/999-live-2025-05-17.md#L1",
+        "completion_record_commit": "b819b4e1ef55436016a148b763193a2f95dcae57",
         "next_position": "#998 L1 C1"
       }
     ],
@@ -38247,12 +38249,13 @@
       "pre_edit_physical_lines": 2899,
       "baseline_blob": "98e14b15b4fb38ca6404e8da4496ce95aba531e8",
       "body_blob": "56adc7add558665ebd44d03039f15a767cea16fb",
-      "body_commit": null,
-      "coverage_record_commit": null,
+      "body_commit": "b819b4e1ef55436016a148b763193a2f95dcae57",
+      "coverage_record_commit": "b819b4e1ef55436016a148b763193a2f95dcae57",
       "coverage_record_path": "review/reverse/999-live-2025-05-17.md",
       "coverage_record_blob": "1fd7b289e0b009df5f4b59e8f94cd8e5afb9a06b",
       "status": "complete_modified",
-      "date": "2025-05-17"
+      "date": "2025-05-17",
+      "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/b819b4e1ef55436016a148b763193a2f95dcae57/review/reverse/999-live-2025-05-17.md#L1"
     },
     "current_forward_ref": {
       "branch": "corpus-review",
