@@ -53484,10 +53484,10 @@
         "status": "partial",
         "coverage": {
           "first_line": 1,
-          "last_line": 1180,
+          "last_line": 1330,
           "unread_ranges": [
             [
-              1181,
+              1331,
               2597
             ]
           ],
@@ -53599,6 +53599,18 @@
             [
               1176,
               1180
+            ],
+            [
+              1181,
+              1200
+            ],
+            [
+              1201,
+              1230
+            ],
+            [
+              1231,
+              1330
             ]
           ],
           "long_lines": [
@@ -54389,6 +54401,106 @@
                 [
                   241,
                   358
+                ]
+              ]
+            },
+            {
+              "line": 1199,
+              "codepoints": 184,
+              "read_chunks": [
+                [
+                  1,
+                  100
+                ],
+                [
+                  101,
+                  184
+                ]
+              ]
+            },
+            {
+              "line": 1247,
+              "codepoints": 671,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  240
+                ],
+                [
+                  241,
+                  360
+                ],
+                [
+                  361,
+                  480
+                ],
+                [
+                  481,
+                  600
+                ],
+                [
+                  601,
+                  671
+                ]
+              ]
+            },
+            {
+              "line": 1249,
+              "codepoints": 157,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  157
+                ]
+              ]
+            },
+            {
+              "line": 1281,
+              "codepoints": 140,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  140
+                ]
+              ]
+            },
+            {
+              "line": 1299,
+              "codepoints": 130,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  130
+                ]
+              ]
+            },
+            {
+              "line": 1327,
+              "codepoints": 131,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  131
                 ]
               ]
             }
@@ -55899,22 +56011,198 @@
                 "last_char": 18
               }
             ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1257
+            ],
+            "quote": "你不玩犊子了",
+            "correction": "你不完犊子了",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "“完犊子”是常见口语表达；上下文讨论收入骤降和贷款后果，语义明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1257"
+            ],
+            "final_review": "结合语境确认固定口语表达。",
+            "original_char_ranges": [
+              {
+                "line": 1257,
+                "first_char": 54,
+                "last_char": 56
+              }
+            ]
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1311
+            ],
+            "quote": "某网友：对，我们现在暂时没有这么，就是这个买房子只是说如果要是决定好的话，就现在开始攒钱，先攒首付。你们现在有多少钱？现在今年开始攒的，大概有五六万吧。一年下来能够因为两个人开始缩一解释的话，一年大概是有20个左右，能够攒20个左右。",
+            "correction": "拆为某网友陈述C1-C50、户晨风提问C51-C59、某网友回答C60-C117。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "嵌入句“你们现在有多少钱？”是主持人对来电者的明确提问，后句直接回答；前接L1309主持人提到买房和生育负担，后接L1313主持人“但是”，话轮次序明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1309",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1311",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1313"
+            ],
+            "final_review": "由相邻问答确认话轮切换。",
+            "original_char_ranges": [
+              {
+                "line": 1311,
+                "first_char": 1,
+                "last_char": 50
+              },
+              {
+                "line": 1311,
+                "first_char": 51,
+                "last_char": 59
+              },
+              {
+                "line": 1311,
+                "first_char": 60,
+                "last_char": 117
+              }
+            ]
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1195
+            ],
+            "quote": "没有一个客观的一个服众",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "句子可能缺少成分或发生识别错误，无法唯一还原。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1195"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1199
+            ],
+            "quote": "我對你無用社交你聽到嗎",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "网络交谈中的短句含义和衔接不清，保留原文及繁体转写。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1199"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1237
+            ],
+            "quote": "我今天我脸外连的",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "在抱怨网络连线，但具体词序和所指无法确定。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1237"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1249
+            ],
+            "quote": "你不想听我说吃咕噜话吧",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "该短语无法从后面的“说好听的话”唯一确认。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1249"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1279
+            ],
+            "quote": "整个公司的一些对",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "话语在“对”处中断，无法确认是否漏字或被插话打断。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1279"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1295
+            ],
+            "quote": "楼上楼下更有一个厕所",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "可能是“各有/都有”等不同词，无法确定。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1295"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1311
+            ],
+            "quote": "两个人开始缩一解释的话",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "收支语境能确定在说储蓄，但具体短语无法唯一还原。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1311"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1315
+            ],
+            "quote": "有的生活条件是不会往下降",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "主语和所指关系不明，不擅自补词。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1315"
+            ],
+            "final_review": null
           }
         ],
         "rename": null,
         "body_modified": true,
-        "next_position": "#991 live/2025-05-04.md，从基线L1181/C1继续；L1-L1180连续完整覆盖。",
+        "next_position": "#991 live/2025-05-04.md，从基线L1331/C1继续；L1-L1330连续完整覆盖。",
         "record": "review/reverse/991-live-2025-05-04.md",
-        "record_commit": "da411ffb37d0c4701df0fa3890396a5447152769",
-        "record_blob": "8745374744c10274632245e55bd698509aa1dfd4",
-        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/da411ffb37d0c4701df0fa3890396a5447152769/review/reverse/991-live-2025-05-04.md#L1",
-        "body_blob": "9f924e7a62253a49d8d777eb3018d9bfee2766a3",
-        "body_commit": "da411ffb37d0c4701df0fa3890396a5447152769",
-        "post_edit_bytes": 179900,
-        "post_edit_physical_lines": 2603,
+        "record_commit": "7d927b12b65535357e17f2f351956e2751f0f4cc",
+        "record_blob": "cab5858dcb092c9e3f622fc050bafbb0bd18c81a",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7d927b12b65535357e17f2f351956e2751f0f4cc/review/reverse/991-live-2025-05-04.md#L1",
+        "body_blob": "0093e77e22536320504abcb1f96160b36cf2b8b3",
+        "body_commit": "7d927b12b65535357e17f2f351956e2751f0f4cc",
+        "post_edit_bytes": 179928,
+        "post_edit_physical_lines": 2607,
         "terminal_lf_after_edit": false,
-        "pending_candidate_group_count": 51,
-        "text_correction_count": 46,
+        "pending_candidate_group_count": 59,
+        "text_correction_count": 47,
         "text_correction_source_lines": [
           69,
           117,
@@ -55944,20 +56232,22 @@
           1001,
           1043,
           1151,
-          1171
+          1171,
+          1257
         ],
-        "post_edit_blank_lines": 1301,
+        "post_edit_blank_lines": 1303,
         "speaker_boundary_source_lines": [
           567,
-          855
+          855,
+          1311
         ],
-        "text_correction_groups": 21,
+        "text_correction_groups": 22,
         "repeat_scan": {
           "threshold_consecutive_identical_characters": 20,
-          "reviewed_through_line": 1180,
+          "reviewed_through_line": 1330,
           "confirmed_mechanical_repeat_findings": 0
         },
-        "speaker_boundary_change_group_count": 2,
+        "speaker_boundary_change_group_count": 3,
         "initial_label_changes": [],
         "mechanical_repeat_deletion": false,
         "removed_qa_turns": false
