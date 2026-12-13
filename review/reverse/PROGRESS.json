@@ -62,7 +62,7 @@
     "previous_confirmed_frontier_note": "上一快照#837完整、#838部分覆盖L1-L1083；最新单文件报告现已明确确认#838完整覆盖L1-L1995。",
     "rename_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
     "last_complete_baseline_blob": "537c8519706d1d7de9573c530fbc311a9e15ea55",
-    "latest_recheck_note": "2026-12-13刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；逐文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1003已连续覆盖L1-L1367，当前日期差330天、未完整覆盖165份。"
+    "latest_recheck_note": "2026-12-13再次刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；逐文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1003已连续覆盖L1-L1487，当前日期差330天、未完整覆盖165份。"
   },
   "reverse": {
     "complete_count": 73,
@@ -33477,7 +33477,7 @@
         ]
       }
     ],
-    "next_position": "#1003 L1368 C1",
+    "next_position": "#1003 L1488 C1",
     "complete_source_bytes_cumulative": 11093001,
     "complete_source_physical_lines_cumulative": 129763,
     "current_reverse_partial": {
@@ -33490,12 +33490,12 @@
       "blank_lines_in_file": 862,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L1367"
+        "L1-L1487"
       ],
-      "confirmed_next_position": "L1368 C1",
+      "confirmed_next_position": "L1488 C1",
       "coverage_record": "review/reverse/1003-live-2025-05-21-INC.md",
-      "coverage_record_status": "partial checkpoint updated through L1367; file review incomplete",
-      "note": "共同基线原始文件1-1367行已连续逐字覆盖，空行计入；L1245整行按原始字符位置分段读完并删除C8-C5255机械重复，保留“户晨风：也听了”。L1339与L1341的第一人称话轮可能存在说话人切分候选，未改标签。L1368-L1725尚未审阅；其他候选待全文核定。",
+      "coverage_record_status": "partial checkpoint updated through L1487; file review incomplete",
+      "note": "共同基线原始文件1-1487行已连续逐字覆盖，空行计入；L1245机械重复已按原始字符位置修正。L1339/L1341存在未确认的说话人切分候选，L1423有“教友”词语候选；均未改。L1488-L1725尚未审阅，其他候选待全文核定。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -33727,6 +33727,13 @@
           ],
           "status": "retained_for_review",
           "reason": "L1341的“但是我内心会酸一下”可能承接L1339网友的第一人称，随后的“一切的一切都源自于你没钱”像户晨风回应；句内切点及标签不唯一，未改。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1423,
+          "quote": "我们教友不会看别人有没有钱",
+          "status": "retained_for_review",
+          "reason": "大学生活语境中“教友”可能是“室友”“校友”或“同学”等，目标词不唯一，保留。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -33742,7 +33749,8 @@
         "L961-L1080",
         "L1081-L1200",
         "L1201-L1247",
-        "L1248-L1367"
+        "L1248-L1367",
+        "L1368-L1487"
       ],
       "long_line_windows": [
         {
@@ -33980,12 +33988,12 @@
       "blank_lines_in_file": 862,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L1367"
+        "L1-L1487"
       ],
-      "confirmed_next_position": "L1368 C1",
+      "confirmed_next_position": "L1488 C1",
       "coverage_record": "review/reverse/1003-live-2025-05-21-INC.md",
-      "coverage_record_status": "partial checkpoint updated through L1367; file review incomplete",
-      "note": "共同基线原始文件1-1367行已连续逐字覆盖，空行计入；L1245整行按原始字符位置分段读完并删除C8-C5255机械重复，保留“户晨风：也听了”。L1339与L1341的第一人称话轮可能存在说话人切分候选，未改标签。L1368-L1725尚未审阅；其他候选待全文核定。",
+      "coverage_record_status": "partial checkpoint updated through L1487; file review incomplete",
+      "note": "共同基线原始文件1-1487行已连续逐字覆盖，空行计入；L1245机械重复已按原始字符位置修正。L1339/L1341存在未确认的说话人切分候选，L1423有“教友”词语候选；均未改。L1488-L1725尚未审阅，其他候选待全文核定。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -34217,6 +34225,13 @@
           ],
           "status": "retained_for_review",
           "reason": "L1341的“但是我内心会酸一下”可能承接L1339网友的第一人称，随后的“一切的一切都源自于你没钱”像户晨风回应；句内切点及标签不唯一，未改。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1423,
+          "quote": "我们教友不会看别人有没有钱",
+          "status": "retained_for_review",
+          "reason": "大学生活语境中“教友”可能是“室友”“校友”或“同学”等，目标词不唯一，保留。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -34232,7 +34247,8 @@
         "L961-L1080",
         "L1081-L1200",
         "L1201-L1247",
-        "L1248-L1367"
+        "L1248-L1367",
+        "L1368-L1487"
       ],
       "long_line_windows": [
         {
@@ -34373,7 +34389,7 @@
       839,
       1003
     ],
-    "uncovered_note": "正序#838 live/2024-06-25.md原始L1-L1995完整覆盖；倒序#1003 live/2025-05-21-INC.md部分覆盖L1-L1367，L1368-L1725未审。固定清单#839–#1002共164份未审，#1003一份部分审校，未完整覆盖区间共165份。"
+    "uncovered_note": "正序#838 live/2024-06-25.md原始L1-L1995完整覆盖；倒序#1003 live/2025-05-21-INC.md部分覆盖L1-L1487，L1488-L1725未审。固定清单#839–#1002共164份未审，#1003一份部分审校，未完整覆盖区间共165份。"
   },
   "state_counts": {
     "complete_modified": 73,
@@ -34387,7 +34403,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
-    "basis": "正序#838逐文件记录确认live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md已连续覆盖L1-L1367，下一位置L1368/C1。两前沿同在live目录，当前日期差330天；固定清单#839–#1003仍有165份未完整覆盖。",
+    "basis": "正序#838逐文件记录确认live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md已连续覆盖L1-L1487，下一位置L1488/C1。两前沿同在live目录，当前日期差330天；固定清单#839–#1003仍有165份未完整覆盖。",
     "reason": "当前前沿日期差330天，固定清单未完整覆盖区间有165份；日期差和文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
@@ -34400,8 +34416,8 @@
     "complete_files": 73,
     "complete_physical_lines": 129763,
     "partial_files": 1,
-    "partial_physical_lines": 1367,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；73份完整覆盖，另有#1003一份L1-L1367部分覆盖，不含自动扫描或预计范围。"
+    "partial_physical_lines": 1487,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；73份完整覆盖，另有#1003一份L1-L1487部分覆盖，不含自动扫描或预计范围。"
   },
-  "next_position": "#1003 L1368 C1"
+  "next_position": "#1003 L1488 C1"
 }
