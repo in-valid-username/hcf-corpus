@@ -42601,13 +42601,24 @@
             "issue_id": "996-086"
           }
         ],
-        "pending_candidate_count": 50
+        "pending_candidate_count": 50,
+        "body_commit": "33e653ae16e65c7c4437d9d3835068aa435bef9a",
+        "body_blob": "326441ab841533f0e389ec17d5e5620cb1d28c2c",
+        "record_commit": "33e653ae16e65c7c4437d9d3835068aa435bef9a",
+        "record_blob": "10b424ec4fe264e56ba2b987d83ef937ac3902c3",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/33e653ae16e65c7c4437d9d3835068aa435bef9a/review/reverse/996-live-2025-05-09.md#L1"
       }
     ],
     "next_position": "#995 L1 C1",
     "complete_source_bytes_cumulative": 12418709,
     "complete_source_physical_lines_cumulative": 147269,
-    "current_reverse_partial": null
+    "current_reverse_partial": null,
+    "last_complete_record_path": "review/reverse/996-live-2025-05-09.md",
+    "last_complete_record_commit": "33e653ae16e65c7c4437d9d3835068aa435bef9a",
+    "last_complete_record_blob": "10b424ec4fe264e56ba2b987d83ef937ac3902c3",
+    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/33e653ae16e65c7c4437d9d3835068aa435bef9a/review/reverse/996-live-2025-05-09.md#L1",
+    "last_complete_body_commit": "33e653ae16e65c7c4437d9d3835068aa435bef9a",
+    "last_complete_body_blob": "326441ab841533f0e389ec17d5e5620cb1d28c2c"
   },
   "between_fronts": {
     "same_original_directory": true,
@@ -42660,7 +42671,13 @@
       "coverage_record_blob": null,
       "coverage_record_url": null,
       "status": "unreviewed_next",
-      "date": "2025-05-08"
+      "date": "2025-05-08",
+      "previous_complete_record_path": "review/reverse/996-live-2025-05-09.md",
+      "previous_complete_record_commit": "33e653ae16e65c7c4437d9d3835068aa435bef9a",
+      "previous_complete_record_blob": "10b424ec4fe264e56ba2b987d83ef937ac3902c3",
+      "previous_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/33e653ae16e65c7c4437d9d3835068aa435bef9a/review/reverse/996-live-2025-05-09.md#L1",
+      "previous_complete_body_commit": "33e653ae16e65c7c4437d9d3835068aa435bef9a",
+      "previous_complete_body_blob": "326441ab841533f0e389ec17d5e5620cb1d28c2c"
     },
     "current_forward_ref": {
       "branch": "corpus-review",
