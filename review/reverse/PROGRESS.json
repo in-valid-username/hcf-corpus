@@ -40191,7 +40191,7 @@
         "completion_record_commit": "62da33b20d058d5f3c1ca53f2727e6280918e1b8"
       }
     ],
-    "next_position": "#996 L1601 C1",
+    "next_position": "#996 L1801 C1",
     "complete_source_bytes_cumulative": 12192313,
     "complete_source_physical_lines_cumulative": 144550,
     "current_reverse_partial": {
@@ -40203,9 +40203,9 @@
       "pre_edit_physical_lines": 2719,
       "status": "partial",
       "covered_ranges": [
-        "L1-L1600"
+        "L1-L1800"
       ],
-      "next_position": "#996 L1601 C1",
+      "next_position": "#996 L1801 C1",
       "body_blob": "9002e8a5b1d6149659a3e46bb5a6d58e771e1eba",
       "body_commit": null,
       "record": "review/reverse/996-live-2025-05-09.md",
@@ -41145,12 +41145,86 @@
           "source_urls": [
             "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1583"
           ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1685
+          ],
+          "quote": "口口嗖嗖",
+          "correction": "候选：“口口嗖嗖”→“抠抠搜搜”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "同一主持人在L1709说“抠抠搜搜”，L1713说“抠搜”，支持本处纠正。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1685"
+          ],
+          "supporting_lines": [
+            1709,
+            1713
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1733
+          ],
+          "quote": "那你会谈什么？这都不会谈？",
+          "correction": "候选：两处“谈”均改为“弹”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "同一对话谈吉他；前文L1717、L1721、L1725、L1727、L1729均明确使用“弹”。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1733"
+          ],
+          "supporting_lines": [
+            1715,
+            1717,
+            1721,
+            1725,
+            1727,
+            1729
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1737
+          ],
+          "quote": "减票口",
+          "correction": "候选：“减票口”→“检票口”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "同一长行重复讨论进站检票和检票口，且稍后多次出现正确的“检票”。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1737"
+          ],
+          "supporting_lines": [
+            1737
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1737
+          ],
+          "quote": "买短成长",
+          "correction": "候选：三处“买短成长”均改为“买短乘长”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "上下文谈高铁检票和防逃票，所指铁路客票行为术语为“买短乘长”。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1737"
+          ],
+          "supporting_lines": [
+            1737
+          ]
         }
       ],
-      "pending_candidate_count": 56,
+      "pending_candidate_count": 60,
       "coverage": {
         "first_line": 1,
-        "last_line": 1600,
+        "last_line": 1800,
         "read_windows": [
           "L1-L25",
           "L26-L50",
@@ -41211,7 +41285,11 @@
           "L1401-L1450",
           "L1451-L1500",
           "L1501-L1550",
-          "L1551-L1600"
+          "L1551-L1600",
+          "L1601-L1650",
+          "L1651-L1700",
+          "L1701-L1750",
+          "L1751-L1800"
         ],
         "long_lines": [
           {
@@ -41575,10 +41653,42 @@
               "C721-C900",
               "C901-C936"
             ]
+          },
+          {
+            "line": 1733,
+            "length_codepoints": 313,
+            "ranges": [
+              "C1-C180",
+              "C181-C313"
+            ]
+          },
+          {
+            "line": 1737,
+            "length_codepoints": 1123,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C540",
+              "C541-C720",
+              "C721-C900",
+              "C901-C1080",
+              "C1081-C1123"
+            ]
+          },
+          {
+            "line": 1773,
+            "length_codepoints": 864,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C540",
+              "C541-C720",
+              "C721-C864"
+            ]
           }
         ],
         "unread_ranges": [
-          "L1601-L2719"
+          "L1801-L2719"
         ],
         "unreadable_ranges": []
       }
@@ -41618,8 +41728,8 @@
       "last_complete_ordinal": 997,
       "original_path": "live/2025-05-09.md",
       "current_path": "live/2025-05-09.md",
-      "coverage": "#996 partial L1-L1600; next L1601; #997 complete",
-      "next_position": "#996 L1601 C1",
+      "coverage": "#996 partial L1-L1800; next L1801; #997 complete",
+      "next_position": "#996 L1801 C1",
       "remaining_coverage": "#996 L1101-L2719, then #995 onward",
       "pre_edit_bytes": 226396,
       "pre_edit_physical_lines": 2719,
@@ -41716,9 +41826,9 @@
       849,
       996
     ],
-    "uncovered_note": "正序最新远程进度页确认#848 live/2024-07-08.md完整、#849 live/2024-07-09.md为从L1/C1开始的下一份；未推送实际覆盖无法确认。倒序#996 live/2025-05-09.md已覆盖L1-L1600，尚余L1601-L2719；严格位于#849与#996之间的#850–#995有146份完整文件。",
+    "uncovered_note": "正序最新远程进度页确认#848 live/2024-07-08.md完整、#849 live/2024-07-09.md为从L1/C1开始的下一份；未推送实际覆盖无法确认。倒序#996 live/2025-05-09.md已覆盖L1-L1800，尚余L1801-L2719；严格位于#849与#996之间的#850–#995有146份完整文件。",
     "coverage_uncertainty": "最新远程进度页确认#848完整并将#849 live/2024-07-09.md列为从L1/C1开始的下一份；#849无已确认逐文件覆盖记录，正序未推送的实际位置无法确定。",
-    "front_coverage": "forward last confirmed #848 live/2024-07-08.md complete L1-L1863; #849 live/2024-07-09.md next at L1/C1 per remote progress, unpushed progress unknown; reverse #996 live/2025-05-09.md partial L1-L1600",
+    "front_coverage": "forward last confirmed #848 live/2024-07-08.md complete L1-L1863; #849 live/2024-07-09.md next at L1/C1 per remote progress, unpushed progress unknown; reverse #996 live/2025-05-09.md partial L1-L1800",
     "forward_pending_finalization_files_count": 0,
     "between_current_fronts_strict_file_count": 146,
     "checked_at": "2026-12-13",
@@ -41736,7 +41846,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "5c7283ed069c2ada276dc999ea9804abeb37248e",
-    "basis": "最新正序PROGRESS.md提交5c7283e确认#848 live/2024-07-08.md完整，下一#849 live/2024-07-09.md从L1/C1开始；倒序#996 live/2025-05-09.md已覆盖L1-L1600。两端同属live/，前沿日期相差304天；严格位于#849与#996之间的#850–#995有146份文件。正序未推送进度无法确认。",
+    "basis": "最新正序PROGRESS.md提交5c7283e确认#848 live/2024-07-08.md完整，下一#849 live/2024-07-09.md从L1/C1开始；倒序#996 live/2025-05-09.md已覆盖L1-L1800。两端同属live/，前沿日期相差304天；严格位于#849与#996之间的#850–#995有146份文件。正序未推送进度无法确认。",
     "reason": "前沿日期相差304天，严格位于两前沿之间仍有146份文件；两个自动停止条件均未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
@@ -41749,9 +41859,9 @@
     "complete_files": 80,
     "complete_physical_lines": 144550,
     "partial_files": 1,
-    "partial_physical_lines": 1600,
-    "note": "按逐文件记录计，80份已完整覆盖144,550个基线物理行；另有#996部分覆盖L1-L1600，共1,600个原始物理行（空行计入）。"
+    "partial_physical_lines": 1800,
+    "note": "按逐文件记录计，80份已完整覆盖144,550个基线物理行；另有#996部分覆盖L1-L1800，共1,800个原始物理行（空行计入）。"
   },
-  "next_position": "#996 L1601 C1",
+  "next_position": "#996 L1801 C1",
   "coverage_uncertainty": "最新远程进度页确认#848完整并将#849 live/2024-07-09.md列为从L1/C1开始的下一份；#849无已确认逐文件覆盖记录，正序未推送的实际位置无法确定。"
 }
