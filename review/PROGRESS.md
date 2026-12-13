@@ -18,6 +18,11 @@
 - 正文提交：[0387ae33f3f77cafe3a5ff6f255e32ed876d14d9](https://github.com/in-valid-username/hcf-corpus/commit/0387ae33f3f77cafe3a5ff6f255e32ed876d14d9)；逐文件审校记录提交：[12f34ae6d5e1dd6142bc5e5711727ed4c1f4f888](https://github.com/in-valid-username/hcf-corpus/commit/12f34ae6d5e1dd6142bc5e5711727ed4c1f4f888)。详见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/12f34ae6d5e1dd6142bc5e5711727ed4c1f4f888/review/2024-07-05.md#L1)。
 - 累计完成845/1,076份：基线原文累计31,507,489字节、375,435个物理行；尚余231份。第846份 `live/2024-07-06.md` 从基线原始L1/C1开始，原blob `f2999caa229086f10e21a4c201653306779e4790`。
 
+## 第846份续接（2026-12-13，进行中）
+
+- 正在审阅 `live/2024-07-06.md`，原blob `f2999caa229086f10e21a4c201653306779e4790`；基线原文113,136字节、1,517个物理行，无末尾换行，开审时分支正文与基线逐字一致。
+- 已从头连续逐字覆盖原始L1–L300，含空行；L5、L13、L17、L57、L269、L273长行已分段读全并记录字符偏移。当前未改正文；下一位置原始L301/C1。逐文件记录：[review/2024-07-06.md](https://github.com/in-valid-username/hcf-corpus/blob/3fe3699a631c51b227e6d132e8ce51ca3b4608ce/review/2024-07-06.md#L1)。
+
 ## 第841份完成（2026-12-13）
 
 - live/2024-06-30.md 原路径、现路径相同；基线blob f56438110c21704c948c80c5a62bc3d9b19a1706。原文170,602字节、2,187个物理行（1,093空行），无末尾换行；已连续覆盖原始L1–L2187，空行计入，无未读或不可读取范围。
