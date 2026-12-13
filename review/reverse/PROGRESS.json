@@ -53484,10 +53484,10 @@
         "status": "partial",
         "coverage": {
           "first_line": 1,
-          "last_line": 2330,
+          "last_line": 2430,
           "unread_ranges": [
             [
-              2331,
+              2431,
               2597
             ]
           ],
@@ -53735,6 +53735,14 @@
             [
               2281,
               2330
+            ],
+            [
+              2331,
+              2380
+            ],
+            [
+              2381,
+              2430
             ]
           ],
           "long_lines": [
@@ -58055,11 +58063,123 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2307"
             ],
             "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              2343,
+              2347
+            ],
+            "quote": "L2343“没听到中地？”；L2347“他中地？”",
+            "correction": "两处“中地”改为“工地”",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "相邻主持人直接说“工地”，随后来电者明确说明爷爷在工地上班；两处均指工地。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2341",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2343",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2347",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2351"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              2351
+            ],
+            "quote": "“他年轻的时候是做包装头的”",
+            "correction": "“他年轻的时候是做包工头的”",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "建筑工作经历中明确的职业称谓是“包工头”，后文接工地刷漆。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2351",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2353"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              2395
+            ],
+            "quote": "“我往上买，然后寄到他那边”",
+            "correction": "“我网上买，然后寄到他那边”",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "上下文是购买并寄送食品，“网上买”语义明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2393",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2395",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2397"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2375
+            ],
+            "quote": "他那时候中产的老板",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "工作经历短句听写不清，可能涉及职业或雇主，无法唯一还原。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2375"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2403
+            ],
+            "quote": "我这微信号住小老住微信大号",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "可能在区分微信大号和小号，但句中词语无法确定。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2403"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2425
+            ],
+            "quote": "半个是毛毛躁躁的",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "可能是语音识别或口语残句，确切说法不明。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2425"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2429
+            ],
+            "quote": "是啊，央行这个是吧？",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "转账与失信人语境不足以确认“央行”对应的原话。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2429"
+            ],
+            "final_review": null
           }
         ],
         "rename": null,
         "body_modified": true,
-        "next_position": "#991 live/2025-05-04.md，从基线L2331/C1继续；L1-L2330连续完整覆盖。",
+        "next_position": "#991 live/2025-05-04.md，从基线L2431/C1继续；L1-L2430连续完整覆盖。",
         "record": "review/reverse/991-live-2025-05-04.md",
         "record_commit": "0f76e9053272bb5a2869ef145043e5ac30438794",
         "record_blob": "7a49a37e7e868f822fa1ecc4fae05c4113d967f8",
@@ -58069,8 +58189,8 @@
         "post_edit_bytes": 180012,
         "post_edit_physical_lines": 2619,
         "terminal_lf_after_edit": false,
-        "pending_candidate_group_count": 110,
-        "text_correction_count": 62,
+        "pending_candidate_group_count": 114,
+        "text_correction_count": 66,
         "text_correction_source_lines": [
           69,
           117,
@@ -58113,7 +58233,11 @@
           2039,
           2173,
           2175,
-          2177
+          2177,
+          2343,
+          2347,
+          2351,
+          2395
         ],
         "post_edit_blank_lines": 1309,
         "speaker_boundary_source_lines": [
@@ -58125,10 +58249,10 @@
           1907,
           2179
         ],
-        "text_correction_groups": 32,
+        "text_correction_groups": 35,
         "repeat_scan": {
           "threshold_consecutive_identical_characters": 20,
-          "reviewed_through_line": 2330,
+          "reviewed_through_line": 2430,
           "confirmed_mechanical_repeat_findings": 0
         },
         "speaker_boundary_change_group_count": 7,
@@ -58148,10 +58272,10 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 2330,
+        "last_line": 2430,
         "unread_ranges": [
           [
-            2331,
+            2431,
             2597
           ]
         ],
@@ -58399,6 +58523,14 @@
           [
             2281,
             2330
+          ],
+          [
+            2331,
+            2380
+          ],
+          [
+            2381,
+            2430
           ]
         ],
         "long_lines": [
@@ -59907,15 +60039,15 @@
           }
         ]
       },
-      "next_position": "#991 live/2025-05-04.md，从基线L2331/C1继续；L1-L2330连续完整覆盖。",
+      "next_position": "#991 live/2025-05-04.md，从基线L2431/C1继续；L1-L2430连续完整覆盖。",
       "record": "review/reverse/991-live-2025-05-04.md",
       "record_commit": "0f76e9053272bb5a2869ef145043e5ac30438794",
       "record_blob": "7a49a37e7e868f822fa1ecc4fae05c4113d967f8",
       "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/0f76e9053272bb5a2869ef145043e5ac30438794/review/reverse/991-live-2025-05-04.md#L1",
       "body_blob": "ec799904790a7c449b224715da4d329a0364b9f1",
       "body_commit": "55997b2db7f864628aa05be05eab8bceb05f500a",
-      "pending_candidate_group_count": 110,
-      "text_correction_count": 62,
+      "pending_candidate_group_count": 114,
+      "text_correction_count": 66,
       "speaker_boundary_change_group_count": 7
     },
     "last_complete_record_path": "review/reverse/992-live-2025-05-05-INC.md",
@@ -59950,8 +60082,8 @@
       "current_path": "live/2025-05-04.md",
       "date": "2025-05-04",
       "status": "partial",
-      "next_position": "#991 L2331/C1",
-      "coverage": "L1-L2330 continuous; next L2331/C1",
+      "next_position": "#991 L2431/C1",
+      "coverage": "L1-L2430 continuous; next L2431/C1",
       "last_complete_ordinal": 992,
       "last_complete_original_path": "live/2025-05-05-INC.md",
       "pre_edit_bytes": 179852,
@@ -59991,9 +60123,9 @@
       860,
       991
     ],
-    "uncovered_note": "#860 live/2024-07-27.md未开始；#861–#990尚有130份完整文件；#991 live/2025-05-04.md L2331–L2597尚未读。",
-    "coverage_uncertainty": "正序HEAD b4d3cbb确认#859完整、#860未开始；倒序#991连续覆盖L1-L2330。前沿同属live目录，日期差281天，前沿间尚有130份完整文件；停止条件未触发。",
-    "front_coverage": "正序#859 L1-L1783完整，#860未开始L1/C1；倒序#991 L1-L2330连续，剩余L2331-L2597。",
+    "uncovered_note": "#860 live/2024-07-27.md未开始；#861–#990尚有130份完整文件；#991 live/2025-05-04.md L2431–L2597尚未读。",
+    "coverage_uncertainty": "正序HEAD b4d3cbb确认#859完整、#860未开始；倒序#991连续覆盖L1-L2430。前沿同属live目录，日期差281天，前沿间尚有130份完整文件；停止条件未触发。",
+    "front_coverage": "正序#859 L1-L1783完整，#860未开始L1/C1；倒序#991 L1-L2430连续，剩余L2431-L2597。",
     "forward_pending_finalization_files_count": 0,
     "between_current_fronts_strict_file_count": 130,
     "checked_at": "2026-12-13"
@@ -60013,16 +60145,16 @@
     "basis": {
       "same_original_directory": true,
       "forward_front": "#860 live/2024-07-27.md未开始，从L1/C1开始；#859 L1-L1783完整。",
-      "reverse_front": "#991 live/2025-05-04.md已连续覆盖L1-L2330，下一位置L2331/C1。",
+      "reverse_front": "#991 live/2025-05-04.md已连续覆盖L1-L2430，下一位置L2431/C1.",
       "date_gap_days": 281,
       "strict_uncovered_full_files": 130,
       "uncovered_partial_suffixes": [
-        "#991 L2331-L2597未读。"
+        "#991 L2431-L2597未读。"
       ],
       "unstarted_reverse_front_file": null,
       "unstarted_forward_front_file": "#860 live/2024-07-27.md"
     },
-    "reason": "同一live目录待审前沿日期相差281天，超过1天；前沿间仍有130份完整文件，且#860尚未开始、#991仍有L2331-L2597未读，停止条件未触发。"
+    "reason": "同一live目录待审前沿日期相差281天，超过1天；前沿间仍有130份完整文件，且#860尚未开始、#991仍有L2431-L2597未读，停止条件未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
@@ -60034,11 +60166,11 @@
     "complete_files": 85,
     "complete_physical_lines": 155047,
     "partial_files": 1,
-    "partial_physical_lines": 2330,
-    "note": "85份完整覆盖155,047个基线物理行；另有#991 live/2025-05-04.md从L1连续读到L2330，下一位置L2331/C1。"
+    "partial_physical_lines": 2430,
+    "note": "85份完整覆盖155,047个基线物理行；另有#991 live/2025-05-04.md从L1连续读到L2430，下一位置L2431/C1。"
   },
-  "next_position": "#991 live/2025-05-04.md L2331/C1",
-  "coverage_uncertainty": "正序HEAD b4d3cbb的进度记录确认#859 live/2024-07-26.md L1-L1783完整、#860 live/2024-07-27.md未开始；倒序#991 live/2025-05-04.md已连续覆盖L1-L2330，下一位置L2331/C1。前沿同属live目录，日期差281天，前沿间仍有130份完整文件，自动停止条件未触发。",
+  "next_position": "#991 live/2025-05-04.md L2431/C1",
+  "coverage_uncertainty": "正序HEAD b4d3cbb的进度记录确认#859 live/2024-07-26.md L1-L1783完整、#860 live/2024-07-27.md未开始；倒序#991 live/2025-05-04.md已连续覆盖L1-L2430，下一位置L2431/C1。前沿同属live目录，日期差281天，前沿间仍有130份完整文件，自动停止条件未触发。",
   "coordination": {
     "forward_reachable_frontier": {
       "ordinal": 860,
@@ -60061,7 +60193,7 @@
       "ordinal": 991,
       "path": "live/2025-05-04.md",
       "date": "2025-05-04",
-      "coverage": "partial L1-L2330; next L2331/C1"
+      "coverage": "partial L1-L2430; next L2431/C1"
     },
     "same_directory": true,
     "date_gap_days_current_reachable": 281,
