@@ -62,7 +62,7 @@
     "previous_confirmed_frontier_note": "上一快照#837完整、#838部分覆盖L1-L1083；最新单文件报告现已明确确认#838完整覆盖L1-L1995。",
     "rename_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
     "last_complete_baseline_blob": "537c8519706d1d7de9573c530fbc311a9e15ea55",
-    "latest_recheck_note": "2026-12-13在倒序开始#1002后再次刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；逐文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1002已连续覆盖L1-L120，当前日期差329天、未完整覆盖164份。"
+    "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L240后刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；逐文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1002已连续覆盖L1-L240，当前日期差329天、未完整覆盖164份。"
   },
   "reverse": {
     "complete_count": 74,
@@ -34084,7 +34084,7 @@
         ]
       }
     ],
-    "next_position": "#1002 L121 C1",
+    "next_position": "#1002 L241 C1",
     "complete_source_bytes_cumulative": 11247811,
     "complete_source_physical_lines_cumulative": 131488,
     "current_reverse_partial": {
@@ -34097,22 +34097,13 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L120"
+        "L1-L240"
       ],
-      "confirmed_next_position": "L121 C1",
+      "confirmed_next_position": "L241 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint; file review incomplete",
-      "note": "共同基线L1-L120已逐字读全，空行计入；L115“有电卡”依据前文网络卡顿改为“有点卡”。L121-L2521尚未审校。",
+      "coverage_record_status": "partial checkpoint updated through L240; file review incomplete",
+      "note": "共同基线L1-L240已逐字读全，空行计入；L115“有电卡”改为“有点卡”，L203“高层的解决方案”改为“高通的解决方案”。L241-L2521尚未审校。",
       "issues": [
-        {
-          "type": "transcription_correction",
-          "original_line": 115,
-          "quote": "有电卡",
-          "correction": "有点卡",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L111和L113正在讨论网络卡顿，L115答话明确为“有点卡”。"
-        },
         {
           "type": "transcription_candidate",
           "original_line": 65,
@@ -34126,12 +34117,53 @@
           "quote": "怎么你经口预言呢？",
           "status": "retained_for_review",
           "reason": "末尾疑似误识，目标短语不确定。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 115,
+          "quote": "有电卡",
+          "correction": "有点卡",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "L111和L113正在讨论网络卡顿，L115答话明确为“有点卡”。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 149,
+          "quote": "电影重重",
+          "status": "retained_for_review",
+          "reason": "前后在猜电影名，但具体原词不明。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 163,
+          "quote": "你能户载你能举出",
+          "status": "retained_for_review",
+          "reason": "可能是口语重复或误识，无法确定具体目标词。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 177,
+          "quote": "你买很像笔记啊",
+          "status": "retained_for_review",
+          "reason": "耳机讨论中的词组不清，无法唯一还原。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 203,
+          "quote": "高层的解决方案",
+          "correction": "高通的解决方案",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "前文L195同一术语明确为“高通的解决方案”。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
       "read_windows": [
         "L1-L60",
-        "L61-L120"
+        "L61-L120",
+        "L121-L180",
+        "L181-L240"
       ],
       "long_line_windows": [
         {
@@ -34143,10 +34175,10 @@
           ]
         }
       ],
-      "last_body_commit": "69154b34ae92d810e51b2e1d370bbc0a0da31632",
-      "body_blob": "0a55ce58b1bfc1af303bc2b6a465da2b94ffe06b",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/245819ec170dfbbe0d8c3fd24ab41f7eb6681142/review/reverse/1002-live-2025-05-20.md",
-      "record_blob": "1e88e75a3d1898e2448ac15c17d4029e932f9e25"
+      "last_body_commit": "2b8c319ab4af04b978cd3f4c8ef59db63d039cbd",
+      "body_blob": "497e48acefe0cea9be99e83e613d2089bf391e8d",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/edd4f4754deae151f681f6539f1b2fad82203ca2/review/reverse/1002-live-2025-05-20.md",
+      "record_blob": "ebcf58cb8c1c5236eeeb260244f77e785d440bbf"
     }
   },
   "between_fronts": {
@@ -34260,22 +34292,13 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L120"
+        "L1-L240"
       ],
-      "confirmed_next_position": "L121 C1",
+      "confirmed_next_position": "L241 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint; file review incomplete",
-      "note": "共同基线L1-L120已逐字读全，空行计入；L115“有电卡”依据前文网络卡顿改为“有点卡”。L121-L2521尚未审校。",
+      "coverage_record_status": "partial checkpoint updated through L240; file review incomplete",
+      "note": "共同基线L1-L240已逐字读全，空行计入；L115“有电卡”改为“有点卡”，L203“高层的解决方案”改为“高通的解决方案”。L241-L2521尚未审校。",
       "issues": [
-        {
-          "type": "transcription_correction",
-          "original_line": 115,
-          "quote": "有电卡",
-          "correction": "有点卡",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L111和L113正在讨论网络卡顿，L115答话明确为“有点卡”。"
-        },
         {
           "type": "transcription_candidate",
           "original_line": 65,
@@ -34289,12 +34312,53 @@
           "quote": "怎么你经口预言呢？",
           "status": "retained_for_review",
           "reason": "末尾疑似误识，目标短语不确定。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 115,
+          "quote": "有电卡",
+          "correction": "有点卡",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "L111和L113正在讨论网络卡顿，L115答话明确为“有点卡”。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 149,
+          "quote": "电影重重",
+          "status": "retained_for_review",
+          "reason": "前后在猜电影名，但具体原词不明。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 163,
+          "quote": "你能户载你能举出",
+          "status": "retained_for_review",
+          "reason": "可能是口语重复或误识，无法确定具体目标词。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 177,
+          "quote": "你买很像笔记啊",
+          "status": "retained_for_review",
+          "reason": "耳机讨论中的词组不清，无法唯一还原。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 203,
+          "quote": "高层的解决方案",
+          "correction": "高通的解决方案",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "前文L195同一术语明确为“高通的解决方案”。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
       "read_windows": [
         "L1-L60",
-        "L61-L120"
+        "L61-L120",
+        "L121-L180",
+        "L181-L240"
       ],
       "long_line_windows": [
         {
@@ -34306,10 +34370,10 @@
           ]
         }
       ],
-      "last_body_commit": "69154b34ae92d810e51b2e1d370bbc0a0da31632",
-      "body_blob": "0a55ce58b1bfc1af303bc2b6a465da2b94ffe06b",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/245819ec170dfbbe0d8c3fd24ab41f7eb6681142/review/reverse/1002-live-2025-05-20.md",
-      "record_blob": "1e88e75a3d1898e2448ac15c17d4029e932f9e25"
+      "last_body_commit": "2b8c319ab4af04b978cd3f4c8ef59db63d039cbd",
+      "body_blob": "497e48acefe0cea9be99e83e613d2089bf391e8d",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/edd4f4754deae151f681f6539f1b2fad82203ca2/review/reverse/1002-live-2025-05-20.md",
+      "record_blob": "ebcf58cb8c1c5236eeeb260244f77e785d440bbf"
     },
     "next_frontier_dates": {
       "forward_current": "2024-06-25",
@@ -34326,7 +34390,7 @@
       839,
       1002
     ],
-    "uncovered_note": "正序#838 live/2024-06-25.md完整覆盖；倒序#1003 live/2025-05-21-INC.md完整覆盖，#1002 live/2025-05-20.md已部分覆盖L1-L120、L121-L2521未审；固定清单#839–#1001共163份未开始，#1002一份部分审校，未覆盖共164份。"
+    "uncovered_note": "正序#838 live/2024-06-25.md完整覆盖；倒序#1003 live/2025-05-21-INC.md完整覆盖，#1002 live/2025-05-20.md已部分覆盖L1-L240、L241-L2521未审；固定清单#839–#1001共163份未开始，#1002一份部分审校，未覆盖共164份。"
   },
   "state_counts": {
     "complete_modified": 74,
@@ -34340,7 +34404,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
-    "basis": "正序#838 live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md原始L1-L1725完整，当前#1002 live/2025-05-20.md已覆盖L1-L120，下一位置L121/C1。当前前沿均在live目录，日期差329天；固定清单#839–#1002有164份未完整覆盖。",
+    "basis": "正序#838 live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md原始L1-L1725完整，当前#1002 live/2025-05-20.md已覆盖L1-L240，下一位置L241/C1。当前前沿均在live目录，日期差329天；固定清单#839–#1002有164份未完整覆盖。",
     "reason": "当前前沿日期差329天、两个前沿之间尚有164份文件，日期差和文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
@@ -34353,8 +34417,8 @@
     "complete_files": 74,
     "complete_physical_lines": 131488,
     "partial_files": 1,
-    "partial_physical_lines": 120,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，另有#1002一份L1-L120部分覆盖，不含自动扫描或预计范围。"
+    "partial_physical_lines": 240,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，另有#1002一份L1-L240部分覆盖，不含自动扫描或预计范围。"
   },
-  "next_position": "#1002 L121 C1"
+  "next_position": "#1002 L241 C1"
 }
