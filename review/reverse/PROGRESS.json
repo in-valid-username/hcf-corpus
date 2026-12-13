@@ -34104,7 +34104,7 @@
         ]
       }
     ],
-    "next_position": "#1002 L1901 C1",
+    "next_position": "#1002 L1961 C1",
     "complete_source_bytes_cumulative": 11247811,
     "complete_source_physical_lines_cumulative": 131488,
     "current_reverse_partial": {
@@ -34117,12 +34117,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L1900"
+        "L1-L1960"
       ],
-      "confirmed_next_position": "L1901 C1",
+      "confirmed_next_position": "L1961 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L1900; file review incomplete",
-      "note": "共同基线L1-L1900已逐字读全，空行计入；累计40组、59处高置信度文字修正。L1901-L2521尚未审校；已记录88条中低置信度候选。",
+      "coverage_record_status": "partial checkpoint updated through L1960; file review incomplete",
+      "note": "共同基线L1-L1960已逐字读全，空行计入；累计41组、60处高置信度文字修正。L1961-L2521尚未审校；已记录94条中低置信度候选。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -35240,6 +35240,62 @@
           "quote": "跟他批，跟他批",
           "status": "retained_for_review",
           "reason": "可能是“跟他PK”或“跟他比”，无法唯一确定。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 1909,
+          "original_char_range": "C47-C48",
+          "quote": "张嘴逼的全是钱",
+          "correction": "张嘴闭嘴全是钱",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "固定表达与批评对方总谈钱的上下文相符。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1903,
+          "quote": "有你中间，你中间连了多少人",
+          "status": "retained_for_review",
+          "reason": "连麦话题中有重复片段，具体句界不明。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1905,
+          "quote": "没上等我结果",
+          "status": "retained_for_review",
+          "reason": "上下文可能包含停顿或自我修正，目标表达不唯一。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1917,
+          "quote": "收入来",
+          "status": "retained_for_review",
+          "reason": "正在指导展示个税界面，可能指收入栏或其他项目，不猜改。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1921,
+            1923,
+            1925
+          ],
+          "quote": "20块钱其中/的20/块钱不要",
+          "status": "retained_for_review",
+          "reason": "跨话轮拆开，可能是叠话，保留原标签。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1949,
+          "quote": "不问好，不着急",
+          "status": "retained_for_review",
+          "reason": "前半句意思不明，不能唯一还原。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1951,
+          "quote": "我玩得起来这个图片",
+          "status": "retained_for_review",
+          "reason": "可能有误识或口误，修正目标不清。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -35274,7 +35330,8 @@
         "L1621-L1680",
         "L1681-L1740",
         "L1741-L1820",
-        "L1821-L1900"
+        "L1821-L1900",
+        "L1901-L1960"
       ],
       "long_line_windows": [
         {
@@ -35381,14 +35438,14 @@
           ]
         }
       ],
-      "last_body_commit": "4e4e9b65d4293321f35753294c067ed2b985260b",
-      "body_blob": "b791b05775684b65143e66ac4742267785dfbde0",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/530c8512cc5b349db92dc832954cd721264d244e/review/reverse/1002-live-2025-05-20.md#L1",
-      "record_blob": "b37d6e9ac5ac34b0b06aba8b976ac8373efe9cc7",
-      "confirmed_correction_groups": 40,
-      "confirmed_correction_occurrences": 59,
-      "retained_candidate_count": 88,
-      "last_record_commit": "530c8512cc5b349db92dc832954cd721264d244e",
+      "last_body_commit": "e10f2edc1fdf92159ebca36d5565b55403becbc4",
+      "body_blob": "2dac7f5c12fbbd1147f76e69c4564adedde65436",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/4e6c67de1a795b1a80c2f654f3598044f9e1d607/review/reverse/1002-live-2025-05-20.md#L1",
+      "record_blob": "317dca472b91e168f38e686b6cfe19ca826543d1",
+      "confirmed_correction_groups": 41,
+      "confirmed_correction_occurrences": 60,
+      "retained_candidate_count": 94,
+      "last_record_commit": "4e6c67de1a795b1a80c2f654f3598044f9e1d607",
       "confirmed_speaker_label_corrections": 0
     }
   },
@@ -35488,12 +35545,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L1900"
+        "L1-L1960"
       ],
-      "confirmed_next_position": "L1901 C1",
+      "confirmed_next_position": "L1961 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
       "coverage_record_status": "partial checkpoint updated through L1560; file review incomplete",
-      "note": "倒序#1002 live/2025-05-20.md原始L1-L1900已连续覆盖；下一位置L1901/C1。",
+      "note": "倒序#1002 live/2025-05-20.md原始L1-L1960已连续覆盖；下一位置L1961/C1。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -36400,10 +36457,10 @@
           ]
         }
       ],
-      "last_body_commit": "4e4e9b65d4293321f35753294c067ed2b985260b",
-      "body_blob": "b791b05775684b65143e66ac4742267785dfbde0",
+      "last_body_commit": "e10f2edc1fdf92159ebca36d5565b55403becbc4",
+      "body_blob": "2dac7f5c12fbbd1147f76e69c4564adedde65436",
       "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/06d5fe48b60d992918c6d5f678036ec65fd040c3/review/reverse/1002-live-2025-05-20.md#L1",
-      "record_blob": "b37d6e9ac5ac34b0b06aba8b976ac8373efe9cc7"
+      "record_blob": "317dca472b91e168f38e686b6cfe19ca826543d1"
     },
     "next_frontier_dates": {
       "forward_current": "2024-07-03",
@@ -36436,7 +36493,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "d001bf16c63517bc0d27e8a70608faed5e3ef0f9",
-    "basis": "正序#842 live/2024-07-02.md原始L1-L1777完整，#843 live/2024-07-03.md连续覆盖L1-L200、下一L201/C1；倒序#1002 live/2025-05-20.md原始L1-L1900覆盖，下一L1901。前沿同在live目录，当前文件名日期差321天；固定清单#843–#1002共160份尚未完整覆盖。",
+    "basis": "正序#842 live/2024-07-02.md原始L1-L1777完整，#843 live/2024-07-03.md连续覆盖L1-L200、下一L201/C1；倒序#1002 live/2025-05-20.md原始L1-L1960覆盖，下一L1961。前沿同在live目录，当前待审文件名日期差321天；固定清单#843–#1002共160份尚未完整覆盖。",
     "reason": "当前前沿日期差321天，仍有160份文件未完整覆盖；日期差和剩余文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
@@ -36449,9 +36506,9 @@
     "complete_files": 74,
     "complete_physical_lines": 131488,
     "partial_files": 1,
-    "partial_physical_lines": 1900,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖共131,488行，另有#1002一份L1-L1900部分覆盖；总覆盖133,388行，不含自动扫描或预计范围。"
+    "partial_physical_lines": 1960,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖共131,488行，另有#1002一份L1-L1960部分覆盖；总覆盖133,448行，不含自动扫描或预计范围。"
   },
-  "next_position": "#1002 L1901 C1",
+  "next_position": "#1002 L1961 C1",
   "coverage_uncertainty": null
 }
