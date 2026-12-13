@@ -25,6 +25,13 @@
 - 正文提交：[969d11fd85f6f495c2cd1e926a8229911766e2c0](https://github.com/in-valid-username/hcf-corpus/commit/969d11fd85f6f495c2cd1e926a8229911766e2c0)；逐文件审校记录提交：[c9583b8bebcfe3497eae06b9e7fc2c003b6b1290](https://github.com/in-valid-username/hcf-corpus/commit/c9583b8bebcfe3497eae06b9e7fc2c003b6b1290)。详见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/c9583b8bebcfe3497eae06b9e7fc2c003b6b1290/review/2024-07-06.md#L1)。
 - 累计完成846/1,076份：基线原文累计31,620,625字节、376,952个物理行；尚余230份。第847份从 live/2024-07-07.md 基线原始L1/C1开始，原blob 49a23c9bc498ddeea1388327322843efebea56e7。
 
+## 第847份续接（2026-12-13，进行中）
+
+- 正在审阅 live/2024-07-07.md，基线原blob 49a23c9bc498ddeea1388327322843efebea56e7；原文115,231字节、1,263个物理行，无末尾换行。已连续逐字覆盖原始L1–L620，含空行；正文尚未修改。
+- 本段长行按字符偏移读全：L1、L11、L13、L27、L81、L101、L121、L165、L271、L285、L293、L301、L305、L313、L341、L373、L389、L397、L409、L457、L467、L469、L511。各窗口边界末尾的13个空行已单独复核。
+- 下一位置：基线原始L621/C1。逐文件记录已推送：[review/2024-07-07.md](https://github.com/in-valid-username/hcf-corpus/blob/3fb27fd53312649c2870615a012109ee4adae9c5/review/2024-07-07.md#L1)。
+- 全局计数仍为完成846/1,076份；累计完成文件的基线原文31,620,625字节、376,952个物理行；尚余230份，另有第847份进行中。
+
 ## 第841份完成（2026-12-13）
 
 - live/2024-06-30.md 原路径、现路径相同；基线blob f56438110c21704c948c80c5a62bc3d9b19a1706。原文170,602字节、2,187个物理行（1,093空行），无末尾换行；已连续覆盖原始L1–L2187，空行计入，无未读或不可读取范围。
