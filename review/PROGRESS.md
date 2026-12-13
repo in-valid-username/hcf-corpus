@@ -12,7 +12,7 @@
 
 ## 第845份续接（2026-12-13，进行中）
 
-- 正在审阅 live/2024-07-05.md，基线blob 02c14e1b492fd4375c24a28014b5cca1132a547c；原文234,813字节、2,629个物理行（1,314空行），无末尾换行。已连续覆盖原始L1–L1300，空行计入；下一位置L1301/C1。逐文件记录：[review/2024-07-05.md](https://github.com/in-valid-username/hcf-corpus/blob/f524ffcda6e9dccced0f9a357eab240edc4fc9ce/review/2024-07-05.md#L1)。
+- 正在审阅 live/2024-07-05.md，基线blob 02c14e1b492fd4375c24a28014b5cca1132a547c；原文234,813字节、2,629个物理行（1,314空行），无末尾换行。已连续覆盖原始L1–L1400，空行计入；下一位置L1401/C1。逐文件记录：[review/2024-07-05.md](https://github.com/in-valid-username/hcf-corpus/blob/1bf91cfb16462063d3daf00ca2ac8b1d94fcf369/review/2024-07-05.md#L1)。
 
 ## 第841份完成（2026-12-13）
 
