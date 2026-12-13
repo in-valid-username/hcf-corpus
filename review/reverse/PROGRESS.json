@@ -13,113 +13,55 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_head": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
-    "remote_commit": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
+    "remote_head": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
+    "remote_commit": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
     "checked_at": "2026-12-13",
-    "progress_commit": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
+    "progress_commit": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
     "progress_file": "review/PROGRESS.md",
-    "progress_file_blob_sha": "93fa745536cdaccd25727d200ac8f9fe66b3b88a",
-    "progress_blob": "93fa745536cdaccd25727d200ac8f9fe66b3b88a",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/f405eaf8323cd31d8c465e0cd5dfb811f26d0572/review/PROGRESS.md",
-    "coverage_checkpoint_commit": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
-    "progress_file_content_through_ordinal": 851,
-    "confirmed_complete_count": 851,
-    "actual_record_confirmed_complete_count": 851,
-    "last_complete_ordinal": 851,
-    "actual_record_confirmed_last_complete": "live/2024-07-12.md",
-    "last_complete_original_path": "live/2024-07-12.md",
-    "last_complete_baseline_blob": "ea7a05606ce7ab2659ae76208e2293ad7ce34fab",
-    "actual_record_commit": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
-    "completion_record_commit": "ddd4963d0a13482ab9ed4281b79889d99423c15a",
-    "coverage_record_commit": "ddd4963d0a13482ab9ed4281b79889d99423c15a",
-    "actual_record_blob": "9469089e03ce6ecae1a6d82ae7f7fb46dc04e6b0",
-    "coverage_record_blob_sha": "d74c77410e7598e4ea1e1968abe70e746c55c373",
+    "progress_file_blob_sha": "f1b7e2de9d46261074961d314e965a9c1377902d",
+    "progress_blob": "f1b7e2de9d46261074961d314e965a9c1377902d",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/b15eb7f889dac513f810a625cb0ee4c607e9e081/review/PROGRESS.md",
+    "coverage_checkpoint_commit": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
+    "progress_file_content_through_ordinal": 852,
+    "confirmed_complete_count": 852,
+    "actual_record_confirmed_complete_count": 852,
+    "last_complete_ordinal": 852,
+    "actual_record_confirmed_last_complete": "live/2024-07-14.md",
+    "last_complete_original_path": "live/2024-07-14.md",
+    "last_complete_baseline_blob": "faa4735f086503b3d638c210ee71260751bd4c12",
+    "actual_record_commit": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
+    "completion_record_commit": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
+    "actual_record_blob": "30e7e3c06d1a57a56a8b5b553156208d3bf53592",
     "actual_record_path": "review/2024-07-14.md",
-    "coverage_record_path": "review/2024-07-12.md",
-    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/ddd4963d0a13482ab9ed4281b79889d99423c15a/review/2024-07-12.md#L1",
-    "actual_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/f405eaf8323cd31d8c465e0cd5dfb811f26d0572/review/2024-07-14.md#L1",
-    "actual_record_coverage": "#852 live/2024-07-14.md连续覆盖基线L1-L1000；下一位置L1001/C1。",
-    "front_coverage": "#851 live/2024-07-12.md complete L1-L2629; #852 live/2024-07-14.md partial L1-L1000, next L1001/C1.",
-    "actual_record_next": "#852 live/2024-07-14.md继续从基线L1001/C1。",
-    "next_original_ordinal": 852,
-    "next_original_path": "live/2024-07-14.md",
+    "actual_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/b15eb7f889dac513f810a625cb0ee4c607e9e081/review/2024-07-14.md#L1",
+    "actual_record_coverage": "#852 live/2024-07-14.md complete baseline L1-L1993; no unread lines.",
+    "next_original_ordinal": 853,
+    "next_original_path": "live/2024-07-19.md",
     "front_ordinal": 852,
     "front_path": "live/2024-07-14.md",
     "front_current_path": "live/2024-07-14.md",
     "front_date": "2024-07-14",
     "current_front_date": "2024-07-14",
     "current_path": "live/2024-07-14.md",
-    "next_position": "#852 L1001 C1",
-    "actual_record_next_coverage": "#852 partial L1-L1000 of baseline 1,993 lines; continue at L1001/C1.",
+    "next_position": "#853 live/2024-07-19.md L1/C1",
     "pre_edit_bytes": 158934,
     "pre_edit_physical_lines": 1993,
-    "body_blob": "faa4735f086503b3d638c210ee71260751bd4c12",
-    "observed_front_body_blob": "faa4735f086503b3d638c210ee71260751bd4c12",
-    "body_commit": null,
-    "observed_front_body_commit": null,
-    "observed_front_body_note": "未见覆盖记录所关联的 #852 正文修订；覆盖仅以 #852 部分审校报告为准。",
-    "last_complete_record_ordinal": 851,
-    "last_complete_record_original_path": "live/2024-07-12.md",
-    "last_complete_record_commit": "ddd4963d0a13482ab9ed4281b79889d99423c15a",
-    "last_complete_record_blob": "d74c77410e7598e4ea1e1968abe70e746c55c373",
-    "last_complete_record_path": "review/2024-07-12.md",
-    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/ddd4963d0a13482ab9ed4281b79889d99423c15a/review/2024-07-12.md#L1",
-    "previous_front_path": "live/2024-07-11.md",
-    "previous_confirmed_complete_count": 850,
-    "previous_check_commit": "e51aa217b20616c3bff4188014995f576c35fcfe",
-    "previous_confirmed_frontier_note": "此前确认至#850；本快照新确认#851完整、#852部分覆盖至L800。",
-    "progress_page_snapshot": {
-      "blob": "93fa745536cdaccd25727d200ac8f9fe66b3b88a",
-      "commit": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
-      "confirmed_complete_count": 851,
-      "conflicts_with_latest_file_record": false,
-      "last_complete_coverage": "L1-L2629",
-      "last_complete_ordinal": 851,
-      "last_complete_path": "live/2024-07-12.md",
-      "next_ordinal": 852,
-      "next_path": "live/2024-07-14.md",
-      "next_position": "L1001/C1 per partial review record",
-      "unpushed_progress_unknown": true
-    },
-    "coverage_uncertainty": "远端记录确认#851完整且#852覆盖L1-L1000；未推送的正序实时进度无法确认，不推测其后续覆盖。",
-    "history_note": "2026-12-13在完成倒序#994后再次刷新origin/corpus-review至f405eaf8323cd31d8c465e0cd5dfb811f26d0572。进度页blob 93fa745536cdaccd25727d200ac8f9fe66b3b88a确认#851完整；部分记录blob 9469089e03ce6ecae1a6d82ae7f7fb46dc04e6b0确认#852 live/2024-07-14.md从L1连续覆盖至L1000，下一L1001/C1。未推送进度无法确认。",
-    "related_body_commits": [
-      "3e94ec5306143354c28cd23ae50d502cf80b3275"
-    ],
-    "rename_commit": null,
-    "current_partial": {
-      "ordinal": 852,
-      "original_path": "live/2024-07-14.md",
-      "current_path": "live/2024-07-14.md",
-      "baseline_blob": "faa4735f086503b3d638c210ee71260751bd4c12",
-      "pre_edit_bytes": 158934,
-      "pre_edit_physical_lines": 1993,
-      "coverage": {
-        "first_line": 1,
-        "last_line": 1000,
-        "unread_ranges": [
-          [
-            1001,
-            1993
-          ]
-        ]
-      },
-      "next_position": "L1001/C1",
-      "record_path": "review/2024-07-14.md",
-      "record_commit": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
-      "record_blob": "9469089e03ce6ecae1a6d82ae7f7fb46dc04e6b0"
-    },
-    "pending_finalization": null,
-    "observed_newer_body_commit": null,
-    "observed_newer_body_path": null,
-    "observed_newer_body_commit_is_coverage_evidence": false
+    "body_blob": "f14665ef19ad4a6df50b20d1a4f2bce7b88986db",
+    "last_complete_record_path": "review/2024-07-14.md",
+    "last_complete_record_commit": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
+    "last_complete_record_blob": "30e7e3c06d1a57a56a8b5b553156208d3bf53592",
+    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/b15eb7f889dac513f810a625cb0ee4c607e9e081/review/2024-07-14.md#L1",
+    "next_file_baseline_blob": "736e81412697bcd996f0191b708dcc2e1a7c55a6",
+    "next_file_bytes": 194495,
+    "next_file_physical_lines": 2499,
+    "coverage_uncertainty": "最新远端记录确认#852完整；尚未推送的正序实时进度无法由远端确认。"
   },
   "reverse": {
-    "complete_count": 83,
-    "last_complete_original_ordinal": 994,
-    "last_complete_original_path": "live/2025-05-07.md",
-    "next_original_ordinal": 993,
-    "next_original_path": "live/2025-05-06.md",
+    "complete_count": 84,
+    "last_complete_original_ordinal": 993,
+    "last_complete_original_path": "live/2025-05-06.md",
+    "next_original_ordinal": 992,
+    "next_original_path": "live/2025-05-05-INC.md",
     "reviewed_files": [
       {
         "ordinal": 1076,
@@ -48371,16 +48313,11 @@
         "pre_edit_physical_lines": 1687,
         "blank_lines_in_file": 843,
         "terminal_lf_before_edit": false,
-        "status": "partial",
+        "status": "complete_modified",
         "coverage": {
           "first_line": 1,
-          "last_line": 975,
-          "unread_ranges": [
-            [
-              976,
-              1687
-            ]
-          ],
+          "last_line": 1687,
+          "unread_ranges": [],
           "read_windows": [
             [
               1,
@@ -48537,6 +48474,110 @@
             [
               951,
               975
+            ],
+            [
+              976,
+              1025
+            ],
+            [
+              1026,
+              1075
+            ],
+            [
+              1076,
+              1125
+            ],
+            [
+              1126,
+              1150
+            ],
+            [
+              1151,
+              1175
+            ],
+            [
+              1176,
+              1200
+            ],
+            [
+              1201,
+              1225
+            ],
+            [
+              1226,
+              1250
+            ],
+            [
+              1251,
+              1275
+            ],
+            [
+              1276,
+              1300
+            ],
+            [
+              1301,
+              1325
+            ],
+            [
+              1326,
+              1350
+            ],
+            [
+              1351,
+              1375
+            ],
+            [
+              1376,
+              1400
+            ],
+            [
+              1401,
+              1425
+            ],
+            [
+              1426,
+              1450
+            ],
+            [
+              1451,
+              1475
+            ],
+            [
+              1476,
+              1500
+            ],
+            [
+              1501,
+              1525
+            ],
+            [
+              1526,
+              1550
+            ],
+            [
+              1551,
+              1575
+            ],
+            [
+              1576,
+              1600
+            ],
+            [
+              1601,
+              1625
+            ],
+            [
+              1626,
+              1650
+            ],
+            [
+              1651,
+              1675
+            ],
+            [
+              1676,
+              1687
             ]
           ],
           "long_lines": [
@@ -48715,363 +48756,1204 @@
                   251
                 ]
               ]
+            },
+            {
+              "line": 1067,
+              "codepoints": 249,
+              "read_chunks": [
+                [
+                  1,
+                  180
+                ],
+                [
+                  181,
+                  249
+                ]
+              ]
+            },
+            {
+              "line": 1075,
+              "codepoints": 267,
+              "read_chunks": [
+                [
+                  1,
+                  180
+                ],
+                [
+                  181,
+                  267
+                ]
+              ]
+            },
+            {
+              "line": 1081,
+              "codepoints": 212,
+              "read_chunks": [
+                [
+                  1,
+                  180
+                ],
+                [
+                  181,
+                  212
+                ]
+              ]
+            },
+            {
+              "line": 1083,
+              "codepoints": 856,
+              "read_chunks": [
+                [
+                  1,
+                  180
+                ],
+                [
+                  181,
+                  360
+                ],
+                [
+                  361,
+                  540
+                ],
+                [
+                  541,
+                  720
+                ],
+                [
+                  721,
+                  856
+                ]
+              ]
+            },
+            {
+              "line": 1163,
+              "codepoints": 341,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  280
+                ],
+                [
+                  281,
+                  341
+                ]
+              ]
+            },
+            {
+              "line": 1307,
+              "codepoints": 691,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  280
+                ],
+                [
+                  281,
+                  420
+                ],
+                [
+                  421,
+                  560
+                ],
+                [
+                  561,
+                  691
+                ]
+              ]
+            },
+            {
+              "line": 1311,
+              "codepoints": 260,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  260
+                ]
+              ]
+            },
+            {
+              "line": 1329,
+              "codepoints": 191,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  191
+                ]
+              ]
+            },
+            {
+              "line": 1427,
+              "codepoints": 651,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  280
+                ],
+                [
+                  281,
+                  420
+                ],
+                [
+                  421,
+                  560
+                ],
+                [
+                  561,
+                  651
+                ]
+              ]
+            },
+            {
+              "line": 1439,
+              "codepoints": 1523,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  280
+                ],
+                [
+                  281,
+                  420
+                ],
+                [
+                  421,
+                  560
+                ],
+                [
+                  561,
+                  700
+                ],
+                [
+                  701,
+                  840
+                ],
+                [
+                  841,
+                  980
+                ],
+                [
+                  981,
+                  1120
+                ],
+                [
+                  1121,
+                  1260
+                ],
+                [
+                  1261,
+                  1400
+                ],
+                [
+                  1401,
+                  1523
+                ]
+              ]
+            },
+            {
+              "line": 1461,
+              "codepoints": 251,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  251
+                ]
+              ]
+            },
+            {
+              "line": 1485,
+              "codepoints": 188,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  188
+                ]
+              ]
+            },
+            {
+              "line": 1523,
+              "codepoints": 542,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  280
+                ],
+                [
+                  281,
+                  420
+                ],
+                [
+                  421,
+                  542
+                ]
+              ]
+            },
+            {
+              "line": 1627,
+              "codepoints": 341,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  280
+                ],
+                [
+                  281,
+                  341
+                ]
+              ]
             }
           ]
         },
         "issues": [
           {
-            "type": "preliminary_candidate",
+            "type": "transcription_correction",
             "original_lines": [
-              67
+              683
             ],
-            "quote": "核定本；全投洞仓",
-            "correction": null,
-            "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "专名/转写残片可能性，当前全文上下文未读完。",
+            "quote": "你手割个口去三甲医院；舌头卤直了",
+            "correction": "你手割个口子去三甲医院；舌头捋直了",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同行随后反复说“手割了个口子”；“舌头捋直了”是这里明确的惯用说法。",
             "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L67"
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L683"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "同行随后反复说“手割了个口子”；“舌头捋直了”是这里明确的惯用说法。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              751
+            ],
+            "quote": "技巧是接受高等教育",
+            "correction": "技校是接受高等教育",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "下一行来电者明确说“我们的技校课本就是高等了”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L751"
+            ],
+            "final_review": "下一行来电者明确说“我们的技校课本就是高等了”。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              815
+            ],
+            "quote": "上外上了50分钟；大儿犯的",
+            "correction": "上麦上了50分钟；大而泛的",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "正在复盘连麦时长；同一句前面已经说“所有的都是大而泛的”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L815"
+            ],
+            "final_review": "正在复盘连麦时长；同一句前面已经说“所有的都是大而泛的”。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              911
+            ],
+            "quote": "巧合矛盾了",
+            "correction": "前后矛盾了",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同一句此前、此后连续两次都是“前后矛盾了”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L911"
+            ],
+            "final_review": "同一句此前、此后连续两次都是“前后矛盾了”。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1059
+            ],
+            "quote": "想上卖的这个时间机会",
+            "correction": "想上麦的这个时间机会",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "主持人说不再占用其他人想上麦的时段。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1059"
+            ],
+            "final_review": "主持人说不再占用其他人想上麦的时段。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1343
+            ],
+            "quote": "把这些口病去掉",
+            "correction": "把这些口癖去掉",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同段在批评来电者反复说“那个”；后文L1363明确说“不要有口癖”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1343"
+            ],
+            "final_review": "同段在批评来电者反复说“那个”；后文L1363明确说“不要有口癖”。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1613
+            ],
+            "quote": "来卖樱花不同步；不用管樱花",
+            "correction": "连麦画面不同步；不用管画面",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "来电者问连麦画面是否不同步，主持人随即答“听声音就行了”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1613"
+            ],
+            "final_review": "来电者问连麦画面是否不同步，主持人随即答“听声音就行了”。"
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1237
+            ],
+            "quote": "稍安勿躁……请讲；主播，你怎么就一直",
+            "correction": "开头的邀请语归户晨风；“主播”起归来电者",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L1235主持人说“我看下一个连谁”；“主播”是来电者对主持人的称呼。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1237"
+            ],
+            "final_review": "L1235主持人说“我看下一个连谁”；“主播”是来电者对主持人的称呼。"
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1261
+            ],
+            "quote": "你多高？我不高，我1米7，多重？132斤，呃，那就是61，呃，66公斤。",
+            "correction": "依次拆为来电者提问、主持人回答并反问、来电者答体重、主持人换算",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "问答顺序和“我不高，我1米7”的自指明确；L1263继续由主持人追问来电者工作。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1261"
+            ],
+            "final_review": "问答顺序和“我不高，我1米7”的自指明确；L1263继续由主持人追问来电者工作。"
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1263
+            ],
+            "quote": "你干什么工作的？呃，我在家里待着。哪个城市？呃，我现在在国外，意大利。哪个城市？",
+            "correction": "依次拆分主持人的提问、来电者回答、主持人追问；L1265来电者答“罗马”。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "相邻提问与答语明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1263"
+            ],
+            "final_review": "相邻提问与答语明确。"
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1273
+            ],
+            "quote": "有房吗？有。买的租的？买的。多大平米？200左右。",
+            "correction": "按房屋问答交替拆分主持人提问和来电者回答；末尾“我50多岁”由L1275主持人重复年龄承接。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "连续直接问答和后一行重复年龄可确认边界。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1273"
+            ],
+            "final_review": "连续直接问答和后一行重复年龄可确认边界。"
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1297
+            ],
+            "quote": "哪个换号呢？你厂在哪里？厂开哪里的？我厂基本上关了已经，生意不好。",
+            "correction": "来电者答“哪个换号呢”；主持人问工厂位置；来电者答工厂近况。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L1295主持人刚问“你是上一个人换号过来的？”；其后工厂问答角色清楚。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1297"
+            ],
+            "final_review": "L1295主持人刚问“你是上一个人换号过来的？”；其后工厂问答角色清楚。"
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1307
+            ],
+            "quote": "速度去吧。好，我试一下。你挣5000万",
+            "correction": "“好，我试一下”归来电者，前后连麦操作说明及后续回应归主持人。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "主持人先连续教操作并让对方去试，来电者答“好，我试一下”，主持人接着说“你挣5000万”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1307"
+            ],
+            "final_review": "主持人先连续教操作并让对方去试，来电者答“好，我试一下”，主持人接着说“你挣5000万”。"
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1325
+            ],
+            "quote": "不着急，这个吧，请讲；主播你，我想",
+            "correction": "开头主持人邀请下一位；“主播你”起归来电者。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L1323主持人说“我看下一个连谁”，后面来电者称呼“主播”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1325"
+            ],
+            "final_review": "L1323主持人说“我看下一个连谁”，后面来电者称呼“主播”。"
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1525
+            ],
+            "quote": "我先把这个连麦这个PK打开……请讲。喂，你好，说。就是我有一个疑问",
+            "correction": "主持人打开连麦并邀请；来电者问候；主持人说“说”；来电者提问。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "主持人正在连麦流程；来电者问候后，主持人给出发言提示。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1525"
+            ],
+            "final_review": "主持人正在连麦流程；来电者问候后，主持人给出发言提示。"
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1609
+            ],
+            "quote": "有获得感。你得花钱去消费……买手机都可以。",
+            "correction": "“有获得感”归来电者；从“你得花钱去消费”起归主持人建议，续至L1611“机都可以”。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L1605来电者说工作让他做事没动力；L1607主持人插入“没”，共同构成“没有获得感”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1609"
+            ],
+            "final_review": "L1605来电者说工作让他做事没动力；L1607主持人插入“没”，共同构成“没有获得感”。"
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1613
+            ],
+            "quote": "啊，你得干点事情……哎，为什么我现在跟你连麦画面不同步？不用管画面，听声音就行了。反正就是……",
+            "correction": "主持人建议—来电者询问连麦画面—主持人回应—来电者续谈工作状态。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "“不用管画面，听声音就行了”是对连麦画面问题的回应；前后话题均可对应到具体说话人。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1613"
+            ],
+            "final_review": "“不用管画面，听声音就行了”是对连麦画面问题的回应；前后话题均可对应到具体说话人。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              77
+              67
             ],
-            "quote": "适应撤国路化",
+            "quote": "“核定本”“全投洞仓”",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "行内表达被重复，目标词不唯一。",
+            "status": "pending_user_review",
+            "reason": "专名或转写残片可能，目标不唯一。",
             "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L77"
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L67"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "专名或转写残片可能，目标不唯一。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              77,
+              79
+            ],
+            "quote": "“适应撤国路化”",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "重复表达，但无法确定原词。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L77",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L79"
+            ],
+            "final_review": "重复表达，但无法确定原词。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              97,
+              101
+            ],
+            "quote": "“你知道中国的”“不要说国家名称，学历”“唯一获得诺贝尔医学奖学历”",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "多个短句被插话打断，无法唯一重分说话人。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L97",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L101"
+            ],
+            "final_review": "多个短句被插话打断，无法唯一重分说话人。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
               113
             ],
-            "quote": "我技校学历；年收入两百万",
+            "quote": "年龄、技校学历、收入和老板身份短问答",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "多方短问答并在一行，边界待全文复核。",
+            "status": "pending_user_review",
+            "reason": "多方问答挤在一行，部分边界不唯一。",
             "source_urls": [
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L113"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "多方问答挤在一行，部分边界不唯一。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              129
+              129,
+              131
             ],
-            "quote": "打你的甲",
+            "quote": "“打你的甲”；“那你你是欢迎你来知道什么的”",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "短语和句意不唯一。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L129",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L131"
+            ],
+            "final_review": "短语和句意不唯一。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              161,
+              183,
+              193,
+              213
+            ],
+            "quote": "“你知道中不是我们国家”及孤立“吗/吧/心”",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "短语不明。",
+            "status": "pending_user_review",
+            "reason": "疑有缺字或话轮边界错位，目标不唯一。",
             "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L129"
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L161",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L183",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L193",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L213"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "疑有缺字或话轮边界错位，目标不唯一。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              161
+              275,
+              381
             ],
-            "quote": "你知道中不是我们国家",
+            "quote": "“简贵”；“我知道的还你告诉我”",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "上下文不足以确定修正。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L275",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L381"
+            ],
+            "final_review": "上下文不足以确定修正。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              441,
+              461,
+              469
+            ],
+            "quote": "“又该我问你了吧？不，我赞同你”",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "可能缺字或句界错位。",
+            "status": "pending_user_review",
+            "reason": "争论中相互打断，长行内声部边界不清。",
             "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L161"
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L441",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L461",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L469"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "争论中相互打断，长行内声部边界不清。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              441
-            ],
-            "quote": "又该我问你了吧？不，我赞同你",
-            "correction": null,
-            "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "长行内插话边界不清。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L441"
-            ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
-          },
-          {
-            "type": "preliminary_candidate",
-            "original_lines": [
-              489
-            ],
-            "quote": "大而犯的",
-            "correction": null,
-            "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "可能涉及固定表达，但转写不唯一。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L489"
-            ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
-          },
-          {
-            "type": "preliminary_candidate",
-            "original_lines": [
+              489,
+              495,
               515
             ],
-            "quote": "我基本现代医学诞生的依据是什么",
+            "quote": "“大而犯的”“发现毛血不去”“我基本现代医学诞生的依据是什么”",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "句子残缺，可能有漏词。",
+            "status": "pending_user_review",
+            "reason": "均有多个可能恢复方式。",
             "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L489",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L495",
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L515"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "均有多个可能恢复方式。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              547
+              531,
+              533
             ],
-            "quote": "大而幻的角度",
+            "quote": "“农业时代和来到精确的认知”；举例子问答",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "可能是“大而泛”等表达，待上下文确认。",
+            "status": "pending_user_review",
+            "reason": "断句和话轮边界不唯一。",
             "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L547"
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L531",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L533"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "断句和话轮边界不唯一。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
+              547,
+              563,
               619
             ],
-            "quote": "无法听论",
+            "quote": "“大而幻”“古代医书”问句、“无法听论”",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "疑为识别错误但候选不唯一。",
+            "status": "pending_user_review",
+            "reason": "目标词或问题完整性不明。",
             "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L547",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L563",
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L619"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "目标词或问题完整性不明。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              629
+              629,
+              637
             ],
-            "quote": "你永远一个例子都举不出来",
+            "quote": "“你永远一个例子都举不出来”；“很在北方”",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "可能存在同音错字，全文读完再确认。",
+            "status": "pending_user_review",
+            "reason": "“永远”可能是原话；另一处目标词不清，均保留。",
             "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L629"
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L629",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L637"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "“永远”可能是原话；另一处目标词不清，均保留。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              683
+              645,
+              669,
+              673
             ],
-            "quote": "你手割个口去；舌头卤直了",
+            "quote": "草名“甜漆/赤脚芽”；“国家定义为的保密级”；“云别结巴”",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "疑似漏字和错字，语境待进一步复核。",
+            "status": "pending_user_review",
+            "reason": "可能涉及地方叫法或严重残句，不能按常识补写。",
             "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L683"
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L645",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L669",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L673"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "可能涉及地方叫法或严重残句，不能按常识补写。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              815
+              697,
+              719,
+              725
             ],
-            "quote": "上外上了50分钟；大儿犯的",
+            "quote": "“为自己不能判断的人有几个”；跨行断词/“这么硬”",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "可能分别是直播话语和论辩用词的误识。",
+            "status": "pending_user_review",
+            "reason": "句义和断词目标不唯一。",
             "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L815"
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L697",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L719",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L725"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "句义和断词目标不唯一。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              899
+              731,
+              767
             ],
-            "quote": "这个问题没有完；这个问题没有未完",
+            "quote": "跨标签“高等教育”等短词",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "重复/口误可能，未达到确认删除机械重复的标准。",
+            "status": "pending_user_review",
+            "reason": "L751已修“技巧/技校”；其他交错话轮不据短片段重排。",
             "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L899"
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L731",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L767"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "L751已修“技巧/技校”；其他交错话轮不据短片段重排。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              911
+              779,
+              825
             ],
-            "quote": "巧合矛盾",
+            "quote": "相邻标签行中被拆开的短词",
             "correction": null,
             "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "重复的“前后矛盾”语境提示可能错字，留待整行复核。",
+            "status": "pending_user_review",
+            "reason": "L815已修两处；其他候选边界仍不清。",
             "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L911"
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L779",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L825"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "L815已修两处；其他候选边界仍不清。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              841,
+              921
+            ],
+            "quote": "辩论段疾病术语、引文及短话轮",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "L911已修“巧合矛盾”；其他边界和事实主张不据观点改写。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L841",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L921"
+            ],
+            "final_review": "L911已修“巧合矛盾”；其他边界和事实主张不据观点改写。"
           },
           {
             "type": "preliminary_candidate",
             "original_lines": [
               931
             ],
-            "quote": "传统西医很多治疗方式已被现代医学淘汰",
+            "quote": "传统西医治疗方式已被淘汰",
             "correction": null,
-            "confidence": "medium",
-            "status": "pending_full_context",
-            "reason": "争论段含事实主张和口语，按原文保留。",
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "属于争论中的事实主张，按原话保留，不做事实核查。",
             "source_urls": [
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L931"
             ],
-            "final_review": "部分覆盖阶段的临时观察；全文读完后复核，不据此修改。"
+            "final_review": "属于争论中的事实主张，按原话保留，不做事实核查。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1061,
+              1097
+            ],
+            "quote": "“我跟你读一下SC”；读SC与提问的插话顺序",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "L1061可能是主持人也可能是来电者；仅凭“SC”角色词不足以确定。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1061",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1097"
+            ],
+            "final_review": "L1061可能是主持人也可能是来电者；仅凭“SC”角色词不足以确定。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1143,
+              1145
+            ],
+            "quote": "“弹劾中医的人格独立”；“完你一直在讲”",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "短语无法唯一还原；后文继续讨论检查手段但不确定具体原词。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1143",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1145"
+            ],
+            "final_review": "短语无法唯一还原；后文继续讨论检查手段但不确定具体原词。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1161
+            ],
+            "quote": "“昨天都告诉你会是你黑色的直播”",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "相邻L1159、L1163的“黑色”不足以确定该句。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1161"
+            ],
+            "final_review": "相邻L1159、L1163的“黑色”不足以确定该句。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1205
+            ],
+            "quote": "“给你编三小时”",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "可能是其他动词的同音识别，但语境不能唯一确定。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1205"
+            ],
+            "final_review": "可能是其他动词的同音识别，但语境不能唯一确定。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1307,
+              1311
+            ],
+            "quote": "“蒂勒尼安海前人”；新账号实名/开播/信号短句",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "前者无法仅凭看罗马房屋语境恢复；后者多个短句混杂。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1307",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1311"
+            ],
+            "final_review": "前者无法仅凭看罗马房屋语境恢复；后者多个短句混杂。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1329
+            ],
+            "quote": "“你没有过头能力”",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "后文关于讲话逻辑的批评不足以确定原词。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1329"
+            ],
+            "final_review": "后文关于讲话逻辑的批评不足以确定原词。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1429,
+              1433
+            ],
+            "quote": "“我在怎么有bug了”；“别着急刷木造啊”",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "连线异常场景下的即时语句仍有多种可能。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1429",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1433"
+            ],
+            "final_review": "连线异常场景下的即时语句仍有多种可能。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1461
+            ],
+            "quote": "讨论正负能量弹幕的长行",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "疑有交叉话轮，但主持人与来电者的切换点不唯一。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1461"
+            ],
+            "final_review": "疑有交叉话轮，但主持人与来电者的切换点不唯一。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1491
+            ],
+            "quote": "“你要来查我户？”",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "可能在“户口”处截断，也可能是原话；相邻“回答问题”不足以恢复。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1491"
+            ],
+            "final_review": "可能在“户口”处截断，也可能是原话；相邻“回答问题”不足以恢复。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1575,
+              1577
+            ],
+            "quote": "“说速/度。我想问……”",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "说话人边界疑在词中；不移动单字，避免错误合并。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1575",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1577"
+            ],
+            "final_review": "说话人边界疑在词中；不移动单字，避免错误合并。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1629,
+              1633
+            ],
+            "quote": "连麦故障、麦克风抱怨和礼物提示交错",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "混合话轮的精确边界不清，保留标签。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1629",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1633"
+            ],
+            "final_review": "混合话轮的精确边界不清，保留标签。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1675,
+              1677
+            ],
+            "quote": "“讲说速/度啊，能听到吗”",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "说话人边界疑在词中，保留原标签。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1675",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1677"
+            ],
+            "final_review": "说话人边界疑在词中，保留原标签。"
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1681,
+              1687
+            ],
+            "quote": "“私有化”尾字跨行分属不同标签",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "可能是重叠接话或分段错位，不强行重分。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1681",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-06.md#L1687"
+            ],
+            "final_review": "可能是重叠接话或分段错位，不强行重分。"
           }
         ],
         "rename": null,
-        "body_modified": false,
-        "next_position": "#993 live/2025-05-06.md L976 C1",
+        "body_modified": true,
+        "next_position": "#992 live/2025-05-05-INC.md L1 C1",
         "record": "review/reverse/993-live-2025-05-06.md",
-        "record_commit": "3a1f6e619dfd34d08dc950b2ba8d2116db1fba97",
-        "record_blob": "cbbc2f52d21a1d02e4ae4404e211140b1065890e",
-        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/3a1f6e619dfd34d08dc950b2ba8d2116db1fba97/review/reverse/993-live-2025-05-06.md#L1",
-        "body_blob": "6043780a3533081ada1bd8a91941d39f3924b7db",
-        "post_edit_bytes": 107977,
-        "post_edit_physical_lines": 1687,
-        "terminal_lf_after_edit": false
+        "record_commit": "a32f467a8c752266ba93fb976da9663eb4cef951",
+        "record_blob": "7a3ea6b1606a76a4429c86cb6d56bfb66f59bf44",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/a32f467a8c752266ba93fb976da9663eb4cef951/review/reverse/993-live-2025-05-06.md#L1",
+        "body_blob": "7d25966b6a3d2f07e6ea9aa422837b44600a7679",
+        "post_edit_bytes": 108428,
+        "post_edit_physical_lines": 1751,
+        "terminal_lf_after_edit": false,
+        "text_correction_count": 10,
+        "text_correction_source_lines": [
+          683,
+          751,
+          815,
+          911,
+          1059,
+          1343,
+          1613
+        ],
+        "speaker_boundary_source_lines": [
+          1237,
+          1261,
+          1263,
+          1273,
+          1297,
+          1307,
+          1325,
+          1525,
+          1609,
+          1613
+        ],
+        "mechanical_repeat_deletion": false,
+        "removed_qa_turns": false,
+        "body_commit": "a32f467a8c752266ba93fb976da9663eb4cef951",
+        "pending_candidate_group_count": 31
       }
     ],
-    "next_position": "#993 live/2025-05-06.md L976 C1",
-    "complete_source_bytes_cumulative": 12709731,
-    "complete_source_physical_lines_cumulative": 151367,
-    "current_reverse_partial": {
-      "ordinal": 993,
-      "original_path": "live/2025-05-06.md",
-      "current_path": "live/2025-05-06.md",
-      "coverage": "L1-L975",
-      "next_position": "L976/C1",
-      "record": "review/reverse/993-live-2025-05-06.md",
-      "record_commit": "3a1f6e619dfd34d08dc950b2ba8d2116db1fba97",
-      "record_blob": "cbbc2f52d21a1d02e4ae4404e211140b1065890e"
-    },
-    "last_complete_record_path": "review/reverse/994-live-2025-05-07.md",
-    "last_complete_record_commit": "2ecbf2898b00f9b1d868dd91489c0366da4bf148",
-    "last_complete_record_blob": "0035edfcee33dd0c6c20e5d3437e5d8924013242",
-    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/2ecbf2898b00f9b1d868dd91489c0366da4bf148/review/reverse/994-live-2025-05-07.md#L1",
-    "last_complete_body_commit": "2ecbf2898b00f9b1d868dd91489c0366da4bf148",
-    "last_complete_body_blob": "8c78ec6b42bf7169da48c4420fcfc572f3470b02"
+    "next_position": "#992 live/2025-05-05-INC.md L1 C1",
+    "complete_source_bytes_cumulative": 12817708,
+    "complete_source_physical_lines_cumulative": 153054,
+    "current_reverse_partial": null,
+    "last_complete_record_path": "review/reverse/993-live-2025-05-06.md",
+    "last_complete_record_commit": "a32f467a8c752266ba93fb976da9663eb4cef951",
+    "last_complete_record_blob": "7a3ea6b1606a76a4429c86cb6d56bfb66f59bf44",
+    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/a32f467a8c752266ba93fb976da9663eb4cef951/review/reverse/993-live-2025-05-06.md#L1",
+    "last_complete_body_commit": "a32f467a8c752266ba93fb976da9663eb4cef951",
+    "last_complete_body_blob": "7d25966b6a3d2f07e6ea9aa422837b44600a7679"
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 296,
-    "completed_front_date_gap_days": 299,
-    "current_front_date_gap_days": 296,
+    "date_gap_days": 290,
+    "completed_front_date_gap_days": 296,
+    "current_front_date_gap_days": 290,
     "forward_front": {
       "ordinal": 852,
       "original_path": "live/2024-07-14.md",
       "current_path": "live/2024-07-14.md",
       "date": "2024-07-14",
-      "status": "partial",
-      "next_position": "#852 L1001/C1",
-      "last_complete_ordinal": 851,
-      "last_complete_original_path": "live/2024-07-12.md",
+      "status": "complete",
+      "next_position": "#853 L1/C1",
+      "last_complete_ordinal": 852,
+      "last_complete_original_path": "live/2024-07-14.md",
       "pre_edit_bytes": 158934,
       "pre_edit_physical_lines": 1993,
       "baseline_blob": "faa4735f086503b3d638c210ee71260751bd4c12",
-      "coverage": "#852 L1-L1000 complete coverage; unread L1001-L1993."
+      "coverage": "#852 L1-L1993 complete."
     },
     "reverse_front": {
       "ordinal": 993,
       "original_path": "live/2025-05-06.md",
       "current_path": "live/2025-05-06.md",
       "date": "2025-05-06",
-      "status": "partial",
-      "next_position": "#993 L976/C1",
-      "last_complete_ordinal": 994,
-      "last_complete_original_path": "live/2025-05-07.md",
+      "status": "complete_modified",
+      "next_position": "#992 L1/C1",
+      "last_complete_ordinal": 993,
+      "last_complete_original_path": "live/2025-05-06.md",
       "pre_edit_bytes": 107977,
       "pre_edit_physical_lines": 1687,
       "baseline_blob": "6043780a3533081ada1bd8a91941d39f3924b7db",
-      "coverage": "#993 L1-L975 complete coverage; unread L976-L1687.",
+      "coverage": "#993 L1-L1687 complete.",
       "record_path": "review/reverse/993-live-2025-05-06.md",
-      "record_commit": "3a1f6e619dfd34d08dc950b2ba8d2116db1fba97",
-      "record_blob": "cbbc2f52d21a1d02e4ae4404e211140b1065890e"
+      "record_commit": "a32f467a8c752266ba93fb976da9663eb4cef951",
+      "record_blob": "7a3ea6b1606a76a4429c86cb6d56bfb66f59bf44"
     },
     "current_forward_ref": {
       "branch": "corpus-review",
-      "remote_head": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
-      "progress_commit": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
-      "progress_blob": "93fa745536cdaccd25727d200ac8f9fe66b3b88a",
-      "last_complete_ordinal": 851,
-      "last_complete_original_path": "live/2024-07-12.md",
-      "last_complete_coverage": "L1-L2629",
-      "next_ordinal": 852,
-      "next_original_path": "live/2024-07-14.md",
-      "next_position": "L1001/C1",
-      "partial_coverage_record_commit": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
-      "partial_coverage_record_blob": "9469089e03ce6ecae1a6d82ae7f7fb46dc04e6b0"
+      "remote_head": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
+      "progress_commit": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
+      "progress_blob": "f1b7e2de9d46261074961d314e965a9c1377902d",
+      "last_complete_ordinal": 852,
+      "last_complete_original_path": "live/2024-07-14.md",
+      "last_complete_coverage": "L1-L1993",
+      "next_ordinal": 853,
+      "next_original_path": "live/2024-07-19.md",
+      "next_position": "L1/C1",
+      "actual_record_commit": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
+      "actual_record_blob": "30e7e3c06d1a57a56a8b5b553156208d3bf53592"
     },
     "next_frontier_dates": {
       "current_gap_days": 296,
       "forward_current": "2024-07-14",
-      "forward_last_complete": "2024-07-12",
-      "forward_next_file": "2024-07-14",
-      "next_file_gap_days": 296,
+      "forward_last_complete": "2024-07-14",
+      "forward_next_file": "2024-07-19",
+      "next_file_gap_days": 290,
       "reverse_current": "2025-05-06",
-      "reverse_last_complete": "2025-05-07",
-      "reverse_next_file": "2025-05-06"
+      "reverse_last_complete": "2025-05-06",
+      "reverse_next_file": "2025-05-05"
     },
-    "uncovered_count": 142,
+    "uncovered_count": 140,
     "uncovered_full_files_count": 140,
-    "uncovered_partial_files_count": 2,
+    "uncovered_partial_files_count": 0,
     "uncovered_original_ordinal_range": [
-      852,
-      993
+      853,
+      992
     ],
-    "uncovered_note": "#852 live/2024-07-14.md尚余L1001-L1993（993行）；#853–#992有140份完整文件尚未覆盖；#993 live/2025-05-06.md尚余L976-L1687（712行）。",
-    "coverage_uncertainty": "最新已推送记录确认正序至#852 L1-L1000；未推送正序进度无法确认，不以正文修改推断。",
-    "front_coverage": "forward #852 partial L1-L1000, next L1001/C1; reverse #993 partial L1-L975, next L976/C1; #853-#992 are 140 full files.",
+    "uncovered_note": "#853–#992共140份完整文件尚未覆盖；两端当前文件均已完整审校。",
+    "coverage_uncertainty": "正序最新可靠远端记录截至b15eb7f，确认#852完整；未推送正序实时进度无法确认，不推测其后续覆盖。",
+    "front_coverage": "forward #852 complete L1-L1993; reverse #993 complete L1-L1687; #853–#992 are 140 full files.",
     "forward_pending_finalization_files_count": 0,
     "between_current_fronts_strict_file_count": 140,
     "checked_at": "2026-12-13",
-    "uncovered_unreviewed_front_files_count": 2
+    "uncovered_unreviewed_front_files_count": 0
   },
   "state_counts": {
-    "complete_modified": 83,
+    "complete_modified": 84,
     "complete_no_change": 0,
-    "partial": 1,
+    "partial": 0,
     "unread_or_uncertain": 0,
     "unreviewed": 992
   },
@@ -49079,33 +49961,30 @@
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "f405eaf8323cd31d8c465e0cd5dfb811f26d0572",
+    "checked_forward_commit": "b15eb7f889dac513f810a625cb0ee4c607e9e081",
     "basis": {
       "same_original_directory": true,
-      "forward_front": "#852 live/2024-07-14.md, partial through L1000; next L1001/C1",
-      "reverse_front": "#993 live/2025-05-06.md, partial through L975; next L976/C1",
-      "date_gap_days": 296,
+      "forward_front": "#853 live/2024-07-19.md, next L1/C1; latest confirmed complete #852 L1-L1993",
+      "reverse_front": "#992 live/2025-05-05-INC.md, next L1/C1; latest complete #993 L1-L1687",
+      "date_gap_days": 290,
       "strict_uncovered_full_files": 140,
-      "uncovered_partial_suffixes": [
-        "#852 L1001-L1993",
-        "#993 L976-L1687"
-      ]
+      "uncovered_partial_suffixes": []
     },
-    "reason": "同一live目录内两部分前沿日期相差296天，超过1天阈值；前沿间仍有140份完整文件，另两端均有未读行，超过1份阈值。停止条件未触发。"
+    "reason": "同一live目录内两条待审前沿日期相差290天，超过1天阈值；前沿之间仍有140份完整文件，超过1份阈值。停止条件未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
-    "files": 83,
-    "pre_edit_bytes": 12709731,
-    "pre_edit_physical_lines": 151367
+    "files": 84,
+    "pre_edit_bytes": 12817708,
+    "pre_edit_physical_lines": 153054
   },
   "reverse_actual_coverage": {
-    "complete_files": 83,
-    "complete_physical_lines": 151367,
-    "partial_files": 1,
-    "partial_physical_lines": 975,
-    "note": "83份完整覆盖151,367个基线物理行；另有1份部分覆盖975行，当前从#993 L976/C1续接。"
+    "complete_files": 84,
+    "complete_physical_lines": 153054,
+    "partial_files": 0,
+    "partial_physical_lines": 0,
+    "note": "84份完整覆盖153,054个基线物理行；没有部分覆盖文件，下一份从#992 L1/C1开始。"
   },
-  "next_position": "#993 live/2025-05-06.md L976 C1",
-  "coverage_uncertainty": "正序最新可靠远端记录为#851完整L1-L2629、#852部分覆盖L1-L1000；倒序#994完整，#993部分覆盖L1-L975、下一L976/C1。正序未推送实时位置无法确认。"
+  "next_position": "#992 live/2025-05-05-INC.md L1 C1",
+  "coverage_uncertainty": "正序最新可靠远端记录为#852完整L1-L1993，提交b15eb7f889dac513f810a625cb0ee4c607e9e081；倒序#993完整L1-L1687，下一#992从L1/C1开始。正序未推送实时位置无法确认。"
 }
