@@ -62,7 +62,7 @@
     "previous_confirmed_frontier_note": "上一快照#837完整、#838部分覆盖L1-L1083；最新单文件报告现已明确确认#838完整覆盖L1-L1995。",
     "rename_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
     "last_complete_baseline_blob": "537c8519706d1d7de9573c530fbc311a9e15ea55",
-    "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L600后刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；逐文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1002已连续覆盖L1-L600，当前日期差329天、未完整覆盖164份。"
+    "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L720后刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；逐文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1002已连续覆盖L1-L720，当前日期差329天、未完整覆盖164份。"
   },
   "reverse": {
     "complete_count": 74,
@@ -34084,7 +34084,7 @@
         ]
       }
     ],
-    "next_position": "#1002 L601 C1",
+    "next_position": "#1002 L721 C1",
     "complete_source_bytes_cumulative": 11247811,
     "complete_source_physical_lines_cumulative": 131488,
     "current_reverse_partial": {
@@ -34097,12 +34097,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L600"
+        "L1-L720"
       ],
-      "confirmed_next_position": "L601 C1",
+      "confirmed_next_position": "L721 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L600; file review incomplete",
-      "note": "共同基线L1-L600已逐字读全，空行计入；累计12组、24处高置信度修正。L481-L600新增降噪/音质、霸麦、力度感应器等修正；L601-L2521尚未审校。",
+      "coverage_record_status": "partial checkpoint updated through L720; file review incomplete",
+      "note": "共同基线L1-L720已逐字读全，空行计入；累计13组、25处高置信度修正。L693依据L443/L447修正耳机型号。L721-L2521尚未审校。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -34346,6 +34346,29 @@
           "quote": "友算是因为我的专业方向也是音乐相关的",
           "status": "retained_for_review",
           "reason": "短语开头疑似误识，句子切分不清。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 663,
+          "quote": "袁山代",
+          "status": "retained_for_review",
+          "reason": "可能是用户或网名，不能据字面猜改。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 693,
+          "quote": "ZE8000MK22",
+          "correction": "ZE8000 MK2",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "前文L443和L447分别确认ZE8000型号与MK2后缀。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 709,
+          "quote": "十副价格1958",
+          "status": "retained_for_review",
+          "reason": "价格短语疑似误识，但可能的目标表达不唯一。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -34359,7 +34382,9 @@
         "L361-L420",
         "L421-L480",
         "L481-L540",
-        "L541-L600"
+        "L541-L600",
+        "L601-L660",
+        "L661-L720"
       ],
       "long_line_windows": [
         {
@@ -34371,10 +34396,10 @@
           ]
         }
       ],
-      "last_body_commit": "60d8b0238b249fb75943ee25e904c84f41290306",
-      "body_blob": "6b4ce3a86a168f781e53a310fc5a8861b0c44601",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8a146d38e1d8ae016e7419e143f4099fda50f1ee/review/reverse/1002-live-2025-05-20.md",
-      "record_blob": "ba7457528791d2d7cdb67b4c8ed31552eaaf8168"
+      "last_body_commit": "be79e0f9604e76c6e41b217ade641229287fc9fe",
+      "body_blob": "0a7ec19ba458289a0f878831daf9c641bc8b588c",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/86cd5742fd08015069b6f8e53cf69b564e03d22a/review/reverse/1002-live-2025-05-20.md",
+      "record_blob": "b681a696778237e3eaf36b619ec1ed3b8b231297"
     }
   },
   "between_fronts": {
@@ -34488,12 +34513,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L600"
+        "L1-L720"
       ],
-      "confirmed_next_position": "L601 C1",
+      "confirmed_next_position": "L721 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L600; file review incomplete",
-      "note": "共同基线L1-L600已逐字读全，空行计入；累计12组、24处高置信度修正。L481-L600新增降噪/音质、霸麦、力度感应器等修正；L601-L2521尚未审校。",
+      "coverage_record_status": "partial checkpoint updated through L720; file review incomplete",
+      "note": "共同基线L1-L720已逐字读全，空行计入；累计13组、25处高置信度修正。L693依据L443/L447修正耳机型号。L721-L2521尚未审校。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -34737,6 +34762,29 @@
           "quote": "友算是因为我的专业方向也是音乐相关的",
           "status": "retained_for_review",
           "reason": "短语开头疑似误识，句子切分不清。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 663,
+          "quote": "袁山代",
+          "status": "retained_for_review",
+          "reason": "可能是用户或网名，不能据字面猜改。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 693,
+          "quote": "ZE8000MK22",
+          "correction": "ZE8000 MK2",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "前文L443和L447分别确认ZE8000型号与MK2后缀。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 709,
+          "quote": "十副价格1958",
+          "status": "retained_for_review",
+          "reason": "价格短语疑似误识，但可能的目标表达不唯一。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -34750,7 +34798,9 @@
         "L361-L420",
         "L421-L480",
         "L481-L540",
-        "L541-L600"
+        "L541-L600",
+        "L601-L660",
+        "L661-L720"
       ],
       "long_line_windows": [
         {
@@ -34762,10 +34812,10 @@
           ]
         }
       ],
-      "last_body_commit": "60d8b0238b249fb75943ee25e904c84f41290306",
-      "body_blob": "6b4ce3a86a168f781e53a310fc5a8861b0c44601",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8a146d38e1d8ae016e7419e143f4099fda50f1ee/review/reverse/1002-live-2025-05-20.md",
-      "record_blob": "ba7457528791d2d7cdb67b4c8ed31552eaaf8168"
+      "last_body_commit": "be79e0f9604e76c6e41b217ade641229287fc9fe",
+      "body_blob": "0a7ec19ba458289a0f878831daf9c641bc8b588c",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/86cd5742fd08015069b6f8e53cf69b564e03d22a/review/reverse/1002-live-2025-05-20.md",
+      "record_blob": "b681a696778237e3eaf36b619ec1ed3b8b231297"
     },
     "next_frontier_dates": {
       "forward_current": "2024-06-25",
@@ -34782,7 +34832,7 @@
       839,
       1002
     ],
-    "uncovered_note": "正序#838 live/2024-06-25.md完整覆盖；倒序#1003 live/2025-05-21-INC.md完整覆盖，#1002 live/2025-05-20.md已部分覆盖L1-L600、L601-L2521未审；固定清单#839–#1001共163份未开始，#1002一份部分审校，未覆盖共164份。"
+    "uncovered_note": "正序#838 live/2024-06-25.md完整覆盖；倒序#1003 live/2025-05-21-INC.md完整覆盖，#1002 live/2025-05-20.md已部分覆盖L1-L720、L721-L2521未审；固定清单#839–#1001共163份未开始，#1002一份部分审校，未覆盖共164份。"
   },
   "state_counts": {
     "complete_modified": 74,
@@ -34796,7 +34846,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
-    "basis": "正序#838 live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md原始L1-L1725完整，当前#1002 live/2025-05-20.md已覆盖L1-L600，下一位置L601/C1。当前前沿均在live目录，日期差329天；固定清单#839–#1002有164份未完整覆盖。",
+    "basis": "正序#838 live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md原始L1-L1725完整，当前#1002 live/2025-05-20.md已覆盖L1-L720，下一位置L721/C1。当前前沿均在live目录，日期差329天；固定清单#839–#1002有164份未完整覆盖。",
     "reason": "当前前沿日期差329天、两个前沿之间尚有164份文件，日期差和文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
@@ -34809,8 +34859,8 @@
     "complete_files": 74,
     "complete_physical_lines": 131488,
     "partial_files": 1,
-    "partial_physical_lines": 600,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，另有#1002一份L1-L600部分覆盖，不含自动扫描或预计范围。"
+    "partial_physical_lines": 720,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，另有#1002一份L1-L720部分覆盖，不含自动扫描或预计范围。"
   },
-  "next_position": "#1002 L601 C1"
+  "next_position": "#1002 L721 C1"
 }
