@@ -62,14 +62,14 @@
     "previous_confirmed_frontier_note": "上一快照#837完整、#838部分覆盖L1-L1083；最新单文件报告现已明确确认#838完整覆盖L1-L1995。",
     "rename_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
     "last_complete_baseline_blob": "537c8519706d1d7de9573c530fbc311a9e15ea55",
-    "latest_recheck_note": "2026-12-13再次刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；逐文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1003已连续覆盖L1-L1487，当前日期差330天、未完整覆盖165份。"
+    "latest_recheck_note": "2026-12-13在完成倒序#1003后刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；逐文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1003现已完整覆盖L1-L1725，下一份#1002；当前日期差330天、未覆盖164份。"
   },
   "reverse": {
-    "complete_count": 73,
-    "last_complete_original_ordinal": 1004,
-    "last_complete_original_path": "live/2025-05-22-INC.md",
-    "next_original_ordinal": 1003,
-    "next_original_path": "live/2025-05-21-INC.md",
+    "complete_count": 74,
+    "last_complete_original_ordinal": 1003,
+    "last_complete_original_path": "live/2025-05-21-INC.md",
+    "next_original_ordinal": 1002,
+    "next_original_path": "live/2025-05-20.md",
     "reviewed_files": [
       {
         "ordinal": 1032,
@@ -33475,407 +33475,619 @@
             "reason": "快语速及 SC/车型内容有多种可能，保留原文。"
           }
         ]
+      },
+      {
+        "ordinal": 1003,
+        "original_path": "live/2025-05-21-INC.md",
+        "current_path": "live/2025-05-21.md",
+        "baseline_blob": "abb936ee8b95aeb64ef96940cff4578b96ce8b20",
+        "pre_edit_bytes": 154810,
+        "pre_edit_physical_lines": 1725,
+        "blank_lines_in_file": 862,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1725,
+          "read_windows": [
+            "L1-L120",
+            "L121-L240",
+            "L241-L360",
+            "L361-L480",
+            "L481-L600",
+            "L601-L720",
+            "L721-L840",
+            "L841-L960",
+            "L961-L1080",
+            "L1081-L1200",
+            "L1201-L1247",
+            "L1248-L1367",
+            "L1368-L1487",
+            "L1488-L1607",
+            "L1608-L1725"
+          ],
+          "long_line_windows": [
+            {
+              "line": 7,
+              "length_codepoints": 588,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C588"
+              ]
+            },
+            {
+              "line": 71,
+              "length_codepoints": 453,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C453"
+              ]
+            },
+            {
+              "line": 113,
+              "length_codepoints": 446,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C446"
+              ]
+            },
+            {
+              "line": 157,
+              "length_codepoints": 2725,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C600",
+                "C601-C800",
+                "C801-C1000",
+                "C1001-C1200",
+                "C1201-C1400",
+                "C1401-C1600",
+                "C1601-C1800",
+                "C1801-C2000",
+                "C2001-C2200",
+                "C2201-C2400",
+                "C2401-C2600",
+                "C2601-C2725"
+              ]
+            },
+            {
+              "line": 161,
+              "length_codepoints": 712,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C600",
+                "C601-C712"
+              ]
+            },
+            {
+              "line": 981,
+              "length_codepoints": 1276,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C600",
+                "C601-C800",
+                "C801-C1000",
+                "C1001-C1200",
+                "C1201-C1276"
+              ]
+            },
+            {
+              "line": 1173,
+              "length_codepoints": 477,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C477"
+              ]
+            },
+            {
+              "line": 1197,
+              "length_codepoints": 1365,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C600",
+                "C601-C800",
+                "C801-C1000",
+                "C1001-C1200",
+                "C1201-C1365"
+              ]
+            },
+            {
+              "line": 1245,
+              "length_codepoints": 5255,
+              "ranges": [
+                "C1-C1000",
+                "C1001-C1200",
+                "C1201-C1400",
+                "C1401-C1600",
+                "C1601-C1800",
+                "C1801-C2000",
+                "C2001-C2200",
+                "C2201-C2400",
+                "C2401-C2600",
+                "C2601-C2800",
+                "C2801-C3000",
+                "C3001-C3200",
+                "C3201-C3400",
+                "C3401-C3600",
+                "C3601-C3800",
+                "C3801-C4000",
+                "C4001-C4200",
+                "C4201-C4400",
+                "C4401-C4600",
+                "C4601-C4800",
+                "C4801-C5000",
+                "C5001-C5200",
+                "C5201-C5255"
+              ]
+            },
+            {
+              "line": 1541,
+              "length_codepoints": 434,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C434"
+              ]
+            },
+            {
+              "line": 1657,
+              "length_codepoints": 443,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C443"
+              ]
+            },
+            {
+              "line": 1709,
+              "length_codepoints": 377,
+              "ranges": [
+                "C1-C200",
+                "C201-C377"
+              ]
+            }
+          ]
+        },
+        "text_corrections": {
+          "groups": 13,
+          "occurrences": 22,
+          "confidence": "high",
+          "record": "review/reverse/1003-live-2025-05-21-INC.md"
+        },
+        "unresolved_candidate_count": 23,
+        "speaker_label_changes": 0,
+        "repeat_scan": {
+          "threshold_consecutive_identical_characters": 12,
+          "same_character_findings": 1,
+          "short_pattern_min_codepoints": 2,
+          "short_pattern_max_codepoints": 6,
+          "short_pattern_min_repetitions": 10,
+          "short_pattern_findings": 1,
+          "short_pattern_findings_unique_regions": 1,
+          "findings": 2,
+          "retained_findings": 1,
+          "covered_through_line": 1725,
+          "details": [
+            {
+              "line": 1173,
+              "chars": "C341-C354",
+              "pattern": "呃",
+              "count": 14,
+              "retained_count": 14,
+              "deleted_count": 0,
+              "retained": true,
+              "resolved": false
+            },
+            {
+              "line": 1245,
+              "chars": "C5-C5254",
+              "pattern": "也听了",
+              "count": 1750,
+              "retained_count": 1,
+              "deleted_count": 1749,
+              "deleted_char_range": "C8-C5255",
+              "deleted_char_count": 5248,
+              "retained": true,
+              "resolved": true
+            }
+          ],
+          "manual_unresolved_repeat_candidates": [
+            {
+              "line": 1173,
+              "chars": "C341-C354",
+              "pattern": "呃",
+              "count": 14,
+              "status": "retained_for_review"
+            }
+          ],
+          "resolved_findings": [
+            "L1245中段重复输出已定位并删除其余重复与末尾残字，保留“户晨风：也听了”。"
+          ],
+          "retained_regions": [
+            {
+              "line": 1173,
+              "chars": "C341-C354",
+              "reason": "主播停顿并继续读SC，像自然迟疑，保留。"
+            }
+          ]
+        },
+        "filename_change": {
+          "from": "live/2025-05-21-INC.md",
+          "to": "live/2025-05-21.md",
+          "added_marker": null,
+          "reason": "L1245中段机械重复已按规则删除并保留完整答话；L1173为自然迟疑；无其他已确认残缺轮次，移除-INC。"
+        },
+        "next_position": "#1002 L1 C1",
+        "record": "review/reverse/1003-live-2025-05-21-INC.md",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/f825b3a041c0346f5263a2a1b38020a1791fcab3/review/reverse/1003-live-2025-05-21-INC.md",
+        "body_commit": "da15b07f91a5642a6ab440ee27c645510f706c21",
+        "related_body_commits": [
+          "4baa9f951263111c0f2aabfd0c38ee35e0e1a34f",
+          "da15b07f91a5642a6ab440ee27c645510f706c21"
+        ],
+        "completion_record_commit": "f825b3a041c0346f5263a2a1b38020a1791fcab3",
+        "post_edit_bytes": 139069,
+        "post_edit_physical_lines": 1725,
+        "post_edit_blank_lines": 862,
+        "post_edit_blob": "dc12b15aae362726a937d71d0cce73946772f8b7",
+        "record_blob": "28aeff51706545894d76df221cfd3eb6945c0247",
+        "issues": [
+          {
+            "type": "transcription_candidate",
+            "original_line": 35,
+            "quote": "根据那个什么爱我",
+            "status": "retained_for_review",
+            "reason": "可能指学习软件或记忆法，名称不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 69,
+            "quote": "非常辣",
+            "status": "retained_for_review",
+            "reason": "可能是口语“拉”或“烂”，仅凭上下文不能定字。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 99,
+            "quote": "周遭",
+            "status": "corrected",
+            "reason": "同一来电从L91起谈周周，名称明确。",
+            "correction": "周周（3处）",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 109,
+            "quote": "官方行业链链接",
+            "status": "corrected",
+            "reason": "L105明确说“官方旗舰店的链接”，同一牙膏购买链接。",
+            "correction": "官方旗舰店（3处）",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 127,
+            "quote": "一金妙计",
+            "status": "retained_for_review",
+            "reason": "可能含熟语误识或漏字，完整原话不唯一。"
+          },
+          {
+            "type": "speaker_boundary_candidate",
+            "original_line": [
+              143,
+              149,
+              243,
+              263
+            ],
+            "quote": [
+              "你",
+              "好说",
+              "清晰",
+              "吗？听得清，讲。",
+              "就",
+              "确",
+              "的是吧？"
+            ],
+            "status": "retained_for_review",
+            "reason": "连麦提示及碎片话轮交替，不能确认具体说话人标签或切点。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 281,
+            "quote": "德国刀具什么乘索林根",
+            "status": "corrected",
+            "reason": "L265同一段前文刚读出这个确切短语。",
+            "correction": "德国刀具之城索林根",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 345,
+            "quote": "削假如",
+            "status": "retained_for_review",
+            "reason": "上下文涉及指甲钳，但说话人切分及目标词不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 527,
+            "quote": "都是穿着的吗？",
+            "status": "retained_for_review",
+            "reason": "可能为“都是捧着/顺着”等表达，无法唯一判断。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 529,
+            "quote": "你敢转什么可以？",
+            "status": "retained_for_review",
+            "reason": "主持人读SC内容时该词组不清，未猜补。"
+          },
+          {
+            "type": "speaker_boundary_candidate",
+            "original_line": [
+              587,
+              589,
+              591
+            ],
+            "quote": [
+              "博。",
+              "三研究什么的？",
+              "博士，物理化学。"
+            ],
+            "status": "retained_for_review",
+            "reason": "学历问答有碎片拼接或提问重叠可能，标签与切点不清。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 655,
+            "quote": "范德瓦尔斯公式……犯的祸福",
+            "status": "corrected",
+            "reason": "同句先说“范德瓦尔斯公式”，随后重复同一名词。",
+            "correction": "范德瓦尔斯",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 693,
+            "quote": "户子看位好，我先就看位",
+            "status": "retained_for_review",
+            "reason": "可能是直播中“看微/看微信”的简称，待全文核实。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 777,
+            "quote": "图目的要用AutoCAD",
+            "status": "retained_for_review",
+            "reason": "可能为“做图的”等表达，目标词未唯一确认。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 785,
+            "quote": "上外聊",
+            "status": "corrected",
+            "reason": "直播间语境，指邀请专业人士上麦交流。",
+            "correction": "上麦聊",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 805,
+            "quote": "专业领域的红 / 不支持红功能",
+            "status": "corrected",
+            "reason": "Office/Excel语境，且同句已有“宏功能”。",
+            "correction": "宏（3处）",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 895,
+            "quote": "这是涂抹大泪",
+            "status": "corrected",
+            "reason": "建筑环境与能源应用工程专业分类语境。",
+            "correction": "土木大类",
+            "confidence": "high"
+          },
+          {
+            "type": "speaker_boundary_candidate",
+            "original_line": [
+              899,
+              901
+            ],
+            "quote": [
+              "上的是公立的私立的大学？",
+              "公立的。哎呀就这种人……"
+            ],
+            "status": "retained_for_review",
+            "reason": "问答轮次可能跨标签混行，但需全文及相邻语境复核。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 917,
+            "quote": "你亏对了纳税人的钱",
+            "status": "corrected",
+            "reason": "固定搭配“愧对纳税人的钱”。",
+            "correction": "愧对了",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 933,
+            "quote": "上了四年连大专业名字是什么都不记得",
+            "status": "corrected",
+            "reason": "语境明确为上大学后不记得大学专业名称，补回漏字“学”。",
+            "correction": "大学专业名字",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 955,
+            "quote": "按我本专业建化",
+            "status": "corrected",
+            "reason": "同一专业已在L895提及，后续完整名称为建筑环境与能源应用工程。",
+            "correction": "建环",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 991,
+            "quote": "让妇人先来",
+            "status": "corrected",
+            "reason": "同一句前面已说“医院让富人先来”，后面重复同一假设。",
+            "correction": "富人先来",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1027,
+            "quote": "事有话之后",
+            "status": "corrected",
+            "reason": "前后数轮均在讨论医院私有化。",
+            "correction": "私有化之后",
+            "confidence": "high"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1037,
+            "quote": "洛杉矶商户我国也感到我",
+            "status": "retained_for_review",
+            "reason": "山火讨论中的语音断续/误识较多，无法唯一恢复。"
+          },
+          {
+            "type": "mechanical_repetition_candidate",
+            "original_line": 1173,
+            "offset": "C341-C354",
+            "quote": "呃呃呃呃呃呃呃呃呃呃呃呃呃呃",
+            "status": "retained_for_review",
+            "reason": "完整行中主播正在停顿并继续读SC，可能是自然迟疑；保留，不计作机械输出修正。"
+          },
+          {
+            "type": "speaker_boundary_candidate",
+            "original_line": 1191,
+            "quote": "我告诉你没钱。今天你一月挣十万你没钱？花销太大了，出去拍摄一趟至少一万。",
+            "status": "retained_for_review",
+            "reason": "来电者问答可能与主持人插话混在同一行，切点不唯一。"
+          },
+          {
+            "type": "mechanical_repetition_correction",
+            "original_line": 1245,
+            "original_range": "C8-C5255",
+            "quote": "户晨风：也听了也听了……",
+            "status": "corrected",
+            "reason": "完整逐段读取原始L1245：C5-C5254为“也听了”1750次，C5255为单独“也”。结合前后对话保留首个短句并删除原始C8-C5255（5248字符）；文件其余内容完整，移除-INC。"
+          },
+          {
+            "type": "speaker_boundary_candidate",
+            "original_line": [
+              1339,
+              1341
+            ],
+            "quote": [
+              "我表面不会去那个。",
+              "但是我内心会酸一下。一切的一切都源自于你没钱。"
+            ],
+            "status": "retained_for_review",
+            "reason": "L1341的“但是我内心会酸一下”可能承接L1339网友的第一人称，随后的“一切的一切都源自于你没钱”像户晨风回应；句内切点及标签不唯一，未改。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1423,
+            "quote": "我们教友不会看别人有没有钱",
+            "status": "retained_for_review",
+            "reason": "大学生活语境中“教友”可能是“室友”“校友”或“同学”等，目标词不唯一，保留。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1435,
+            "quote": "我像听风格说去大马路上面找别人搭讪",
+            "status": "retained_for_review",
+            "reason": "“听风格”可能涉及人名或转折短语，无法唯一还原。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1569,
+            "quote": "他一两句话我的时候",
+            "status": "retained_for_review",
+            "reason": "失业期间由另一半养活的语境可确定，但该片段的目标词和句法无法唯一恢复。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1579,
+            "quote": "的前面太广",
+            "status": "retained_for_review",
+            "reason": "承接L1575“你的粉丝太多”，此处可能漏字或误识，具体短语不确定。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": [
+              1609,
+              1645
+            ],
+            "quote": "涉达（4处）",
+            "correction": "社达（4处）",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L1645同句明确说“达尔文主义”，两处均为社会达尔文主义简称。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1651,
+            "quote": "东北渔界的写真",
+            "status": "retained_for_review",
+            "reason": "疑似专名或网名，不能凭语境猜写。"
+          },
+          {
+            "type": "speaker_boundary_candidate",
+            "original_line": [
+              1679,
+              1681,
+              1683,
+              1687,
+              1689,
+              1691,
+              1693,
+              1695,
+              1697
+            ],
+            "quote": [
+              "你这个黑历史比8那么多",
+              "了，不要说软件名称",
+              "有对象的玩搜",
+              "呢，首先我只玩了",
+              "玩，我没有玩",
+              "我我没有玩",
+              "的，你就是上诉",
+              "吧，我听别人聊天"
+            ],
+            "status": "retained_for_review",
+            "reason": "关于交友软件的连续句子在相邻标签间呈碎片状态；行内续接和具体用词均不确定，未调整标签或行序。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1705,
+            "quote": "你怎么老头腿？",
+            "status": "retained_for_review",
+            "reason": "可能是不同口语短语的误识，无法仅据文字确定，保留。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1707,
+            "quote": "话，恭喜。",
+            "status": "retained_for_review",
+            "reason": "上下文中是短碎片，具体原话无法确认。"
+          }
+        ]
       }
     ],
-    "next_position": "#1003 L1488 C1",
-    "complete_source_bytes_cumulative": 11093001,
-    "complete_source_physical_lines_cumulative": 129763,
-    "current_reverse_partial": {
-      "ordinal": 1003,
-      "original_path": "live/2025-05-21-INC.md",
-      "current_path": "live/2025-05-21-INC.md",
-      "baseline_blob": "abb936ee8b95aeb64ef96940cff4578b96ce8b20",
-      "pre_edit_bytes": 154810,
-      "pre_edit_physical_lines": 1725,
-      "blank_lines_in_file": 862,
-      "coverage_status": "partial",
-      "confirmed_covered_ranges": [
-        "L1-L1487"
-      ],
-      "confirmed_next_position": "L1488 C1",
-      "coverage_record": "review/reverse/1003-live-2025-05-21-INC.md",
-      "coverage_record_status": "partial checkpoint updated through L1487; file review incomplete",
-      "note": "共同基线原始文件1-1487行已连续逐字覆盖，空行计入；L1245机械重复已按原始字符位置修正。L1339/L1341存在未确认的说话人切分候选，L1423有“教友”词语候选；均未改。L1488-L1725尚未审阅，其他候选待全文核定。",
-      "issues": [
-        {
-          "type": "transcription_candidate",
-          "original_line": 35,
-          "quote": "根据那个什么爱我",
-          "status": "retained_for_review",
-          "reason": "可能指学习软件或记忆法，名称不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 69,
-          "quote": "非常辣",
-          "status": "retained_for_review",
-          "reason": "可能是口语“拉”或“烂”，仅凭上下文不能定字。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 99,
-          "quote": "周遭",
-          "status": "retained_for_review",
-          "reason": "相邻L91明确提到“周周”，可能是人名转写错误；等全文核实后决定。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 109,
-          "quote": "官方行业链链接",
-          "status": "retained_for_review",
-          "reason": "相邻L105为“官方旗舰店的链接”，但具体原词不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 127,
-          "quote": "一金妙计",
-          "status": "retained_for_review",
-          "reason": "可能含熟语误识或漏字，完整原话不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 281,
-          "quote": "德国刀具什么乘索林根",
-          "status": "retained_for_review",
-          "reason": "前文L265有“德国刀具之城索林根”的相近重复转述，待全文后确认。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 345,
-          "quote": "削假如",
-          "status": "retained_for_review",
-          "reason": "上下文涉及指甲钳，但说话人切分及目标词不明。"
-        },
-        {
-          "type": "speaker_boundary_candidate",
-          "original_line": [
-            143,
-            149,
-            243,
-            263
-          ],
-          "quote": [
-            "你",
-            "好说",
-            "清晰",
-            "吗？听得清，讲。",
-            "就",
-            "确",
-            "的是吧？"
-          ],
-          "status": "retained_for_review",
-          "reason": "连麦提示及碎片话轮交替，不能确认具体说话人标签或切点。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 527,
-          "quote": "都是穿着的吗？",
-          "status": "retained_for_review",
-          "reason": "可能为“都是捧着/顺着”等表达，无法唯一判断。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 529,
-          "quote": "你敢转什么可以？",
-          "status": "retained_for_review",
-          "reason": "主持人读SC内容时该词组不清，未猜补。"
-        },
-        {
-          "type": "speaker_boundary_candidate",
-          "original_line": [
-            587,
-            589,
-            591
-          ],
-          "quote": [
-            "博。",
-            "三研究什么的？",
-            "博士，物理化学。"
-          ],
-          "status": "retained_for_review",
-          "reason": "学历问答有碎片拼接或提问重叠可能，标签与切点不清。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 655,
-          "quote": "范德瓦尔斯公式……犯的祸福",
-          "status": "retained_for_review",
-          "reason": "上下文重复同一物理名词，疑似近音转写，但本文件尚未读完。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 693,
-          "quote": "户子看位好，我先就看位",
-          "status": "retained_for_review",
-          "reason": "可能是直播中“看微/看微信”的简称，待全文核实。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 777,
-          "quote": "图目的要用AutoCAD",
-          "status": "retained_for_review",
-          "reason": "可能为“做图的”等表达，目标词未唯一确认。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 785,
-          "quote": "上外聊",
-          "status": "retained_for_review",
-          "reason": "可能是直播用语“上麦聊”，待完整语境复核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 805,
-          "quote": "专业领域的红 / 不支持红功能",
-          "status": "retained_for_review",
-          "reason": "Excel讨论中可能指“宏”功能，待核是否全部为同一术语。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 895,
-          "quote": "这是涂抹大泪",
-          "status": "retained_for_review",
-          "reason": "建筑环境专业之后的分类词疑似转写错误，待核。"
-        },
-        {
-          "type": "speaker_boundary_candidate",
-          "original_line": [
-            899,
-            901
-          ],
-          "quote": [
-            "上的是公立的私立的大学？",
-            "公立的。哎呀就这种人……"
-          ],
-          "status": "retained_for_review",
-          "reason": "问答轮次可能跨标签混行，但需全文及相邻语境复核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 917,
-          "quote": "你亏对了纳税人的钱",
-          "status": "retained_for_review",
-          "reason": "可能为近音错字，待核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 933,
-          "quote": "上了四年连大专业名字是什么都不记得",
-          "status": "retained_for_review",
-          "reason": "可能漏“学”字，但不排除口语断句。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 955,
-          "quote": "按我本专业建化",
-          "status": "retained_for_review",
-          "reason": "可能重复前文的专业简称“建环”，待核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 991,
-          "quote": "让妇人先来",
-          "status": "retained_for_review",
-          "reason": "私有化医疗讨论中可能是“富人先来”，待核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1027,
-          "quote": "事有话之后",
-          "status": "retained_for_review",
-          "reason": "前后均讨论私有化，可能为“私有化”误识，待核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1037,
-          "quote": "洛杉矶商户我国也感到我",
-          "status": "retained_for_review",
-          "reason": "山火讨论中的语音断续/误识较多，无法唯一恢复。"
-        },
-        {
-          "type": "mechanical_repetition_candidate",
-          "original_line": 1173,
-          "offset": "C341-C354",
-          "quote": "呃呃呃呃呃呃呃呃呃呃呃呃呃呃",
-          "status": "retained_for_review",
-          "reason": "完整行中主播正在停顿并继续读SC，可能是自然迟疑；保留，不计作机械输出修正。"
-        },
-        {
-          "type": "speaker_boundary_candidate",
-          "original_line": 1191,
-          "quote": "我告诉你没钱。今天你一月挣十万你没钱？花销太大了，出去拍摄一趟至少一万。",
-          "status": "retained_for_review",
-          "reason": "来电者问答可能与主持人插话混在同一行，切点不唯一。"
-        },
-        {
-          "type": "mechanical_repetition_correction",
-          "original_line": 1245,
-          "original_range": "C8-C5255",
-          "quote": "户晨风：也听了也听了……",
-          "status": "corrected",
-          "reason": "完整读取原始L1245共5255字符，确认C5-C5254为“也听了”1750次，C5255为单独“也”。结合相邻L1243与下一话轮，保留首个完整短句并删除其余重复及残字。保留-INC，因另有候选待核。"
-        },
-        {
-          "type": "speaker_boundary_candidate",
-          "original_line": [
-            1339,
-            1341
-          ],
-          "quote": [
-            "我表面不会去那个。",
-            "但是我内心会酸一下。一切的一切都源自于你没钱。"
-          ],
-          "status": "retained_for_review",
-          "reason": "L1341的“但是我内心会酸一下”可能承接L1339网友的第一人称，随后的“一切的一切都源自于你没钱”像户晨风回应；句内切点及标签不唯一，未改。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1423,
-          "quote": "我们教友不会看别人有没有钱",
-          "status": "retained_for_review",
-          "reason": "大学生活语境中“教友”可能是“室友”“校友”或“同学”等，目标词不唯一，保留。"
-        }
-      ],
-      "preliminary_scan_candidates_not_read": [],
-      "read_windows": [
-        "L1-L120",
-        "L121-L240",
-        "L241-L360",
-        "L361-L480",
-        "L481-L600",
-        "L601-L720",
-        "L721-L840",
-        "L841-L960",
-        "L961-L1080",
-        "L1081-L1200",
-        "L1201-L1247",
-        "L1248-L1367",
-        "L1368-L1487"
-      ],
-      "long_line_windows": [
-        {
-          "line": 7,
-          "length_codepoints": 588,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C588"
-          ]
-        },
-        {
-          "line": 71,
-          "length_codepoints": 453,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C453"
-          ]
-        },
-        {
-          "line": 113,
-          "length_codepoints": 446,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C446"
-          ]
-        },
-        {
-          "line": 157,
-          "length_codepoints": 2725,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C800",
-            "C801-C1000",
-            "C1001-C1200",
-            "C1201-C1400",
-            "C1401-C1600",
-            "C1601-C1800",
-            "C1801-C2000",
-            "C2001-C2200",
-            "C2201-C2400",
-            "C2401-C2600",
-            "C2601-C2725"
-          ]
-        },
-        {
-          "line": 161,
-          "length_codepoints": 712,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C712"
-          ]
-        },
-        {
-          "line": 981,
-          "length_codepoints": 1276,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C800",
-            "C801-C1000",
-            "C1001-C1200",
-            "C1201-C1276"
-          ]
-        },
-        {
-          "line": 1173,
-          "length_codepoints": 477,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C477"
-          ]
-        },
-        {
-          "line": 1197,
-          "length_codepoints": 1365,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C800",
-            "C801-C1000",
-            "C1001-C1200",
-            "C1201-C1365"
-          ]
-        },
-        {
-          "line": 1245,
-          "length_codepoints": 5255,
-          "ranges": [
-            "C1-C1000",
-            "C1001-C1200",
-            "C1201-C1400",
-            "C1401-C1600",
-            "C1601-C1800",
-            "C1801-C2000",
-            "C2001-C2200",
-            "C2201-C2400",
-            "C2401-C2600",
-            "C2601-C2800",
-            "C2801-C3000",
-            "C3001-C3200",
-            "C3201-C3400",
-            "C3401-C3600",
-            "C3601-C3800",
-            "C3801-C4000",
-            "C4001-C4200",
-            "C4201-C4400",
-            "C4401-C4600",
-            "C4601-C4800",
-            "C4801-C5000",
-            "C5001-C5200",
-            "C5201-C5255"
-          ]
-        }
-      ]
-    }
+    "next_position": "#1002 L1 C1",
+    "complete_source_bytes_cumulative": 11247811,
+    "complete_source_physical_lines_cumulative": 131488,
+    "current_reverse_partial": null
   },
   "between_fronts": {
     "same_original_directory": true,
@@ -33907,23 +34119,23 @@
       "path_note": "逐文件记录确认原始路径live/2024-06-25.md完整覆盖；正文现路径live/2024-06-25-INC.md，因两处边界不明的重复内容添加-INC。PROGRESS.md仍滞后于逐文件记录。"
     },
     "reverse_front": {
-      "ordinal": 1004,
-      "last_complete_ordinal": 1004,
-      "original_path": "live/2025-05-22-INC.md",
-      "current_path": "live/2025-05-22-INC.md",
-      "coverage": "L1-L1701 complete",
-      "next_position": "#1003 L1 C1",
+      "ordinal": 1003,
+      "last_complete_ordinal": 1003,
+      "original_path": "live/2025-05-21-INC.md",
+      "current_path": "live/2025-05-21.md",
+      "coverage": "L1-L1725 complete",
+      "next_position": "#1002 L1 C1",
       "remaining_coverage": "none",
-      "pre_edit_bytes": 151253,
-      "pre_edit_physical_lines": 1701,
-      "baseline_blob": "4dea328cdd4df650bba52905b2e5db57b788200b",
-      "body_commit": "1accb083af11490345183cdd4c202ac4e3aa2d9a",
-      "coverage_record_commit": "09ae154a01ee1d0e16c8b7edab9c1fa4c163c730",
-      "coverage_record_path": "review/reverse/1004-live-2025-05-22-INC.md",
-      "coverage_record_blob": "a6522404eaaac9f292ea0ce5646682610796a146",
-      "remote_head_when_confirmed": "09ae154a01ee1d0e16c8b7edab9c1fa4c163c730",
+      "pre_edit_bytes": 154810,
+      "pre_edit_physical_lines": 1725,
+      "baseline_blob": "abb936ee8b95aeb64ef96940cff4578b96ce8b20",
+      "body_commit": "da15b07f91a5642a6ab440ee27c645510f706c21",
+      "coverage_record_commit": "f825b3a041c0346f5263a2a1b38020a1791fcab3",
+      "coverage_record_path": "review/reverse/1003-live-2025-05-21-INC.md",
+      "coverage_record_blob": "28aeff51706545894d76df221cfd3eb6945c0247",
+      "remote_head_when_confirmed": "f825b3a041c0346f5263a2a1b38020a1791fcab3",
       "status": "complete_modified",
-      "rename_commit": null
+      "rename_commit": "4baa9f951263111c0f2aabfd0c38ee35e0e1a34f"
     },
     "current_forward_ref": {
       "branch": "corpus-review",
@@ -33978,402 +34190,7 @@
       "last_complete_baseline_blob": "537c8519706d1d7de9573c530fbc311a9e15ea55",
       "latest_recheck_note": "2026-12-13刷新origin/corpus-review，HEAD为34649322471e63b535b50bfdf8c72742039a7e6f。最新单文件记录review/2024-06-25-INC.md确认#838原始L1-L1995完整覆盖；尚未发现#839记录。PROGRESS.md仍只报#837，进度按逐文件记录核实。"
     },
-    "current_reverse_partial": {
-      "ordinal": 1003,
-      "original_path": "live/2025-05-21-INC.md",
-      "current_path": "live/2025-05-21-INC.md",
-      "baseline_blob": "abb936ee8b95aeb64ef96940cff4578b96ce8b20",
-      "pre_edit_bytes": 154810,
-      "pre_edit_physical_lines": 1725,
-      "blank_lines_in_file": 862,
-      "coverage_status": "partial",
-      "confirmed_covered_ranges": [
-        "L1-L1487"
-      ],
-      "confirmed_next_position": "L1488 C1",
-      "coverage_record": "review/reverse/1003-live-2025-05-21-INC.md",
-      "coverage_record_status": "partial checkpoint updated through L1487; file review incomplete",
-      "note": "共同基线原始文件1-1487行已连续逐字覆盖，空行计入；L1245机械重复已按原始字符位置修正。L1339/L1341存在未确认的说话人切分候选，L1423有“教友”词语候选；均未改。L1488-L1725尚未审阅，其他候选待全文核定。",
-      "issues": [
-        {
-          "type": "transcription_candidate",
-          "original_line": 35,
-          "quote": "根据那个什么爱我",
-          "status": "retained_for_review",
-          "reason": "可能指学习软件或记忆法，名称不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 69,
-          "quote": "非常辣",
-          "status": "retained_for_review",
-          "reason": "可能是口语“拉”或“烂”，仅凭上下文不能定字。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 99,
-          "quote": "周遭",
-          "status": "retained_for_review",
-          "reason": "相邻L91明确提到“周周”，可能是人名转写错误；等全文核实后决定。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 109,
-          "quote": "官方行业链链接",
-          "status": "retained_for_review",
-          "reason": "相邻L105为“官方旗舰店的链接”，但具体原词不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 127,
-          "quote": "一金妙计",
-          "status": "retained_for_review",
-          "reason": "可能含熟语误识或漏字，完整原话不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 281,
-          "quote": "德国刀具什么乘索林根",
-          "status": "retained_for_review",
-          "reason": "前文L265有“德国刀具之城索林根”的相近重复转述，待全文后确认。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 345,
-          "quote": "削假如",
-          "status": "retained_for_review",
-          "reason": "上下文涉及指甲钳，但说话人切分及目标词不明。"
-        },
-        {
-          "type": "speaker_boundary_candidate",
-          "original_line": [
-            143,
-            149,
-            243,
-            263
-          ],
-          "quote": [
-            "你",
-            "好说",
-            "清晰",
-            "吗？听得清，讲。",
-            "就",
-            "确",
-            "的是吧？"
-          ],
-          "status": "retained_for_review",
-          "reason": "连麦提示及碎片话轮交替，不能确认具体说话人标签或切点。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 527,
-          "quote": "都是穿着的吗？",
-          "status": "retained_for_review",
-          "reason": "可能为“都是捧着/顺着”等表达，无法唯一判断。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 529,
-          "quote": "你敢转什么可以？",
-          "status": "retained_for_review",
-          "reason": "主持人读SC内容时该词组不清，未猜补。"
-        },
-        {
-          "type": "speaker_boundary_candidate",
-          "original_line": [
-            587,
-            589,
-            591
-          ],
-          "quote": [
-            "博。",
-            "三研究什么的？",
-            "博士，物理化学。"
-          ],
-          "status": "retained_for_review",
-          "reason": "学历问答有碎片拼接或提问重叠可能，标签与切点不清。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 655,
-          "quote": "范德瓦尔斯公式……犯的祸福",
-          "status": "retained_for_review",
-          "reason": "上下文重复同一物理名词，疑似近音转写，但本文件尚未读完。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 693,
-          "quote": "户子看位好，我先就看位",
-          "status": "retained_for_review",
-          "reason": "可能是直播中“看微/看微信”的简称，待全文核实。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 777,
-          "quote": "图目的要用AutoCAD",
-          "status": "retained_for_review",
-          "reason": "可能为“做图的”等表达，目标词未唯一确认。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 785,
-          "quote": "上外聊",
-          "status": "retained_for_review",
-          "reason": "可能是直播用语“上麦聊”，待完整语境复核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 805,
-          "quote": "专业领域的红 / 不支持红功能",
-          "status": "retained_for_review",
-          "reason": "Excel讨论中可能指“宏”功能，待核是否全部为同一术语。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 895,
-          "quote": "这是涂抹大泪",
-          "status": "retained_for_review",
-          "reason": "建筑环境专业之后的分类词疑似转写错误，待核。"
-        },
-        {
-          "type": "speaker_boundary_candidate",
-          "original_line": [
-            899,
-            901
-          ],
-          "quote": [
-            "上的是公立的私立的大学？",
-            "公立的。哎呀就这种人……"
-          ],
-          "status": "retained_for_review",
-          "reason": "问答轮次可能跨标签混行，但需全文及相邻语境复核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 917,
-          "quote": "你亏对了纳税人的钱",
-          "status": "retained_for_review",
-          "reason": "可能为近音错字，待核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 933,
-          "quote": "上了四年连大专业名字是什么都不记得",
-          "status": "retained_for_review",
-          "reason": "可能漏“学”字，但不排除口语断句。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 955,
-          "quote": "按我本专业建化",
-          "status": "retained_for_review",
-          "reason": "可能重复前文的专业简称“建环”，待核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 991,
-          "quote": "让妇人先来",
-          "status": "retained_for_review",
-          "reason": "私有化医疗讨论中可能是“富人先来”，待核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1027,
-          "quote": "事有话之后",
-          "status": "retained_for_review",
-          "reason": "前后均讨论私有化，可能为“私有化”误识，待核。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1037,
-          "quote": "洛杉矶商户我国也感到我",
-          "status": "retained_for_review",
-          "reason": "山火讨论中的语音断续/误识较多，无法唯一恢复。"
-        },
-        {
-          "type": "mechanical_repetition_candidate",
-          "original_line": 1173,
-          "offset": "C341-C354",
-          "quote": "呃呃呃呃呃呃呃呃呃呃呃呃呃呃",
-          "status": "retained_for_review",
-          "reason": "完整行中主播正在停顿并继续读SC，可能是自然迟疑；保留，不计作机械输出修正。"
-        },
-        {
-          "type": "speaker_boundary_candidate",
-          "original_line": 1191,
-          "quote": "我告诉你没钱。今天你一月挣十万你没钱？花销太大了，出去拍摄一趟至少一万。",
-          "status": "retained_for_review",
-          "reason": "来电者问答可能与主持人插话混在同一行，切点不唯一。"
-        },
-        {
-          "type": "mechanical_repetition_correction",
-          "original_line": 1245,
-          "original_range": "C8-C5255",
-          "quote": "户晨风：也听了也听了……",
-          "status": "corrected",
-          "reason": "完整读取原始L1245共5255字符，确认C5-C5254为“也听了”1750次，C5255为单独“也”。结合相邻L1243与下一话轮，保留首个完整短句并删除其余重复及残字。保留-INC，因另有候选待核。"
-        },
-        {
-          "type": "speaker_boundary_candidate",
-          "original_line": [
-            1339,
-            1341
-          ],
-          "quote": [
-            "我表面不会去那个。",
-            "但是我内心会酸一下。一切的一切都源自于你没钱。"
-          ],
-          "status": "retained_for_review",
-          "reason": "L1341的“但是我内心会酸一下”可能承接L1339网友的第一人称，随后的“一切的一切都源自于你没钱”像户晨风回应；句内切点及标签不唯一，未改。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1423,
-          "quote": "我们教友不会看别人有没有钱",
-          "status": "retained_for_review",
-          "reason": "大学生活语境中“教友”可能是“室友”“校友”或“同学”等，目标词不唯一，保留。"
-        }
-      ],
-      "preliminary_scan_candidates_not_read": [],
-      "read_windows": [
-        "L1-L120",
-        "L121-L240",
-        "L241-L360",
-        "L361-L480",
-        "L481-L600",
-        "L601-L720",
-        "L721-L840",
-        "L841-L960",
-        "L961-L1080",
-        "L1081-L1200",
-        "L1201-L1247",
-        "L1248-L1367",
-        "L1368-L1487"
-      ],
-      "long_line_windows": [
-        {
-          "line": 7,
-          "length_codepoints": 588,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C588"
-          ]
-        },
-        {
-          "line": 71,
-          "length_codepoints": 453,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C453"
-          ]
-        },
-        {
-          "line": 113,
-          "length_codepoints": 446,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C446"
-          ]
-        },
-        {
-          "line": 157,
-          "length_codepoints": 2725,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C800",
-            "C801-C1000",
-            "C1001-C1200",
-            "C1201-C1400",
-            "C1401-C1600",
-            "C1601-C1800",
-            "C1801-C2000",
-            "C2001-C2200",
-            "C2201-C2400",
-            "C2401-C2600",
-            "C2601-C2725"
-          ]
-        },
-        {
-          "line": 161,
-          "length_codepoints": 712,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C712"
-          ]
-        },
-        {
-          "line": 981,
-          "length_codepoints": 1276,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C800",
-            "C801-C1000",
-            "C1001-C1200",
-            "C1201-C1276"
-          ]
-        },
-        {
-          "line": 1173,
-          "length_codepoints": 477,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C477"
-          ]
-        },
-        {
-          "line": 1197,
-          "length_codepoints": 1365,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C800",
-            "C801-C1000",
-            "C1001-C1200",
-            "C1201-C1365"
-          ]
-        },
-        {
-          "line": 1245,
-          "length_codepoints": 5255,
-          "ranges": [
-            "C1-C1000",
-            "C1001-C1200",
-            "C1201-C1400",
-            "C1401-C1600",
-            "C1601-C1800",
-            "C1801-C2000",
-            "C2001-C2200",
-            "C2201-C2400",
-            "C2401-C2600",
-            "C2601-C2800",
-            "C2801-C3000",
-            "C3001-C3200",
-            "C3201-C3400",
-            "C3401-C3600",
-            "C3601-C3800",
-            "C3801-C4000",
-            "C4001-C4200",
-            "C4201-C4400",
-            "C4401-C4600",
-            "C4601-C4800",
-            "C4801-C5000",
-            "C5001-C5200",
-            "C5201-C5255"
-          ]
-        }
-      ]
-    },
+    "current_reverse_partial": null,
     "next_frontier_dates": {
       "forward_current": "2024-06-25",
       "reverse_current": "2025-05-21",
@@ -34382,19 +34199,19 @@
       "reverse_next_file": "2025-05-20",
       "next_file_gap_days": 328
     },
-    "uncovered_count": 165,
+    "uncovered_count": 164,
     "uncovered_full_files_count": 164,
-    "uncovered_partial_files_count": 1,
+    "uncovered_partial_files_count": 0,
     "uncovered_original_ordinal_range": [
       839,
-      1003
+      1002
     ],
-    "uncovered_note": "正序#838 live/2024-06-25.md原始L1-L1995完整覆盖；倒序#1003 live/2025-05-21-INC.md部分覆盖L1-L1487，L1488-L1725未审。固定清单#839–#1002共164份未审，#1003一份部分审校，未完整覆盖区间共165份。"
+    "uncovered_note": "正序#838 live/2024-06-25.md原始L1-L1995完整覆盖；倒序#1003 live/2025-05-21-INC.md原始L1-L1725完整覆盖，下一份#1002 live/2025-05-20.md尚未开始。固定清单#839–#1002共164份尚未覆盖。"
   },
   "state_counts": {
-    "complete_modified": 73,
+    "complete_modified": 74,
     "complete_no_change": 0,
-    "partial": 1,
+    "partial": 0,
     "unread_or_uncertain": 0,
     "unreviewed": 1002
   },
@@ -34403,21 +34220,21 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
-    "basis": "正序#838逐文件记录确认live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md已连续覆盖L1-L1487，下一位置L1488/C1。两前沿同在live目录，当前日期差330天；固定清单#839–#1003仍有165份未完整覆盖。",
-    "reason": "当前前沿日期差330天，固定清单未完整覆盖区间有165份；日期差和文件数两项自动停止条件均未满足。"
+    "basis": "正序#838 live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md原始L1-L1725完整，下一份#1002 live/2025-05-20.md。当前前沿均在live目录，日期差330天；固定清单#839–#1002有164份未覆盖。",
+    "reason": "当前前沿日期差330天、两个前沿之间尚有164份文件，日期差和文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 73,
-    "pre_edit_bytes": 11093001,
-    "pre_edit_physical_lines": 129763
+    "files": 74,
+    "pre_edit_bytes": 11247811,
+    "pre_edit_physical_lines": 131488
   },
   "reverse_actual_coverage": {
-    "complete_files": 73,
-    "complete_physical_lines": 129763,
-    "partial_files": 1,
-    "partial_physical_lines": 1487,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；73份完整覆盖，另有#1003一份L1-L1487部分覆盖，不含自动扫描或预计范围。"
+    "complete_files": 74,
+    "complete_physical_lines": 131488,
+    "partial_files": 0,
+    "partial_physical_lines": 0,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，当前无部分审校文件，不含自动扫描或预计范围。"
   },
-  "next_position": "#1003 L1488 C1"
+  "next_position": "#1002 L1 C1"
 }
