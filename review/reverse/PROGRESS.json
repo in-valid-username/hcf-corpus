@@ -69,11 +69,11 @@
     "actual_record_next": "live/2024-07-08.md",
     "actual_record_next_coverage": "下一位置为基线原始L1321/C1。",
     "actual_record_blob": "fcd8556ade71f8656db53a0612fbca38d3d32011",
-    "history_note": "2026-12-13复查origin/corpus-review至cd9db3e91813965fe44e5e186f6b051527456e14；正序#848逐文件覆盖仍为L1-L1320，下一L1321/C1。远程PROGRESS.md及逐文件记录blob未变，未推送实时位置无法确认。",
-    "latest_recheck_note": "#996覆盖至L500后刷新正序至cd9db3e91813965fe44e5e186f6b051527456e14；#848仍为L1-L1320 partial，下一L1321/C1。",
+    "history_note": "2026-12-13复查origin/corpus-review至cd9db3e91813965fe44e5e186f6b051527456e14；正序#848逐文件覆盖仍为L1-L1320，下一L1321/C1。PROGRESS.md与逐文件记录blob未变，未推送实时位置无法确认。",
+    "latest_recheck_note": "#996覆盖至L900后刷新正序至cd9db3e91813965fe44e5e186f6b051527456e14；#848仍为L1-L1320 partial，下一L1321/C1。",
     "coverage_uncertainty": "远端逐文件记录及PROGRESS.md确认#848 L1-L1320；未推送的正序实时位置无法确认。",
     "previous_confirmed_frontier_note": "上次可靠远端检查点#847 live/2024-07-07.md L1-L1263完整；最新#848已推送L1-L1320。",
-    "previous_check_commit": "c42ed1bd6232a5d3553d693f1e7f57a82fdaccee",
+    "previous_check_commit": "cd9db3e91813965fe44e5e186f6b051527456e14",
     "previous_confirmed_complete_count": 847,
     "previous_front_path": "live/2024-07-07.md",
     "last_complete_baseline_blob": "49a23c9bc498ddeea1388327322843efebea56e7",
@@ -40214,15 +40214,15 @@
       "pre_edit_physical_lines": 2719,
       "status": "partial",
       "covered_ranges": [
-        "L1-L500"
+        "L1-L900"
       ],
-      "next_position": "#996 L501 C1",
+      "next_position": "#996 L901 C1",
       "body_blob": "9002e8a5b1d6149659a3e46bb5a6d58e771e1eba",
       "body_commit": null,
       "record": "review/reverse/996-live-2025-05-09.md",
-      "record_commit": "fa67f4170ce9f1f2d8a7a6c130f1a9374b75ddca",
-      "record_blob": "4a0ea8dacc3653473dfed8c3776e75eea9b31415",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/fa67f4170ce9f1f2d8a7a6c130f1a9374b75ddca/review/reverse/996-live-2025-05-09.md#L1",
+      "record_commit": null,
+      "record_blob": "775356a26805eba7ec8b6c0a3857e129ae3a1b43",
+      "record_url": null,
       "issues": [
         {
           "type": "speaker_boundary_candidate",
@@ -40462,12 +40462,165 @@
             "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L499",
             "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L500"
           ]
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_lines": [
+            529,
+            531,
+            533
+          ],
+          "quote": "请讲，我是那个美本。／美本哪个学校？直接说俄亥俄州……／吧，好，俄亥俄的好。",
+          "correction": null,
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "连续邀请、来电者自述、主持人追问和回应可能跨行混标；边界待全文确认。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L529",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L531",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L533"
+          ],
+          "supporting_lines": [
+            527,
+            529,
+            531,
+            533,
+            535
+          ]
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_lines": [
+            643,
+            645
+          ],
+          "quote": "你信不信？／吧，我要听到声音。",
+          "correction": null,
+          "confidence": "low",
+          "status": "pending_full_file_review",
+          "reason": "L645开头“吧”可能承接来电者问句，后半明显为主持人回应；是否移动该字待确认。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L643",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L645"
+          ]
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_lines": [
+            691,
+            693,
+            695
+          ],
+          "quote": "我在别／的地方／看到。",
+          "correction": null,
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "可能连续构成来电者“我在别的地方看到”，中间L693标签标为主持人；可能有抢话，需整体判断。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L691",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L693",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L695"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            707
+          ],
+          "quote": "又插户口",
+          "correction": "候选：“插”→“查”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "常用说法“查户口”，前文主持人连续追问年龄，语境明确。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L707"
+          ]
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_lines": [
+            709,
+            711
+          ],
+          "quote": "怎么跟个小孩似的？／的你你管我多大？",
+          "correction": null,
+          "confidence": "low",
+          "status": "pending_full_file_review",
+          "reason": "L711行首“的”可能是重复承接上一行，也可能为口语起始词；暂保留。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L709",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L711"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            735
+          ],
+          "quote": "我说个中国不可以说？了来放给你听",
+          "correction": "候选：“了来”→“我来”。",
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "后接“放给你听”，可能是“我来放给你听”，但口语原词仍待复核。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L735"
+          ],
+          "supporting_lines": [
+            733,
+            737
+          ]
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_lines": [
+            829,
+            831,
+            833
+          ],
+          "quote": "愿不愿意上镜？／我说我去拍你，你愿不愿意上镜？可以可以可以。",
+          "correction": null,
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "L831可能把主持人澄清提问与来电者“可以”混在同一行；全文终审后决定切分。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L829",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L831",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L833"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            857
+          ],
+          "quote": "你从你正年起床一直拍到你送完回到家",
+          "correction": "候选：“正年”→“早上/早晨”。",
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "日常拍摄时段语境指向早晨，但精确词形不确定。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L857"
+          ]
+        },
+        {
+          "type": "ambiguous_candidate",
+          "original_lines": [
+            899
+          ],
+          "quote": "我是我是我是亲美之下那几个",
+          "correction": null,
+          "confidence": "low",
+          "status": "pending_full_file_review",
+          "reason": "原词可能为称呼或短语，无法据上下文唯一恢复。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L899"
+          ]
         }
       ],
-      "pending_candidate_count": 14,
+      "pending_candidate_count": 23,
       "coverage": {
         "first_line": 1,
-        "last_line": 500,
+        "last_line": 900,
         "read_windows": [
           "L1-L25",
           "L26-L50",
@@ -40488,7 +40641,23 @@
           "L401-L425",
           "L426-L450",
           "L451-L475",
-          "L476-L500"
+          "L476-L500",
+          "L501-L525",
+          "L526-L550",
+          "L551-L575",
+          "L576-L600",
+          "L601-L625",
+          "L626-L650",
+          "L651-L675",
+          "L676-L700",
+          "L701-L725",
+          "L726-L750",
+          "L751-L775",
+          "L776-L800",
+          "L801-L825",
+          "L826-L850",
+          "L851-L875",
+          "L876-L900"
         ],
         "long_lines": [
           {
@@ -40620,10 +40789,70 @@
               "C181-C360",
               "C361-C374"
             ]
+          },
+          {
+            "line": 505,
+            "length_codepoints": 251,
+            "ranges": [
+              "C1-C180",
+              "C181-C251"
+            ]
+          },
+          {
+            "line": 565,
+            "length_codepoints": 308,
+            "ranges": [
+              "C1-C180",
+              "C181-C308"
+            ]
+          },
+          {
+            "line": 601,
+            "length_codepoints": 268,
+            "ranges": [
+              "C1-C180",
+              "C181-C268"
+            ]
+          },
+          {
+            "line": 677,
+            "length_codepoints": 294,
+            "ranges": [
+              "C1-C180",
+              "C181-C294"
+            ]
+          },
+          {
+            "line": 753,
+            "length_codepoints": 576,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C540",
+              "C541-C576"
+            ]
+          },
+          {
+            "line": 755,
+            "length_codepoints": 202,
+            "ranges": [
+              "C1-C180",
+              "C181-C202"
+            ]
+          },
+          {
+            "line": 865,
+            "length_codepoints": 552,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C540",
+              "C541-C552"
+            ]
           }
         ],
         "unread_ranges": [
-          "L501-L2719"
+          "L901-L2719"
         ],
         "unreadable_ranges": []
       }
@@ -40660,18 +40889,18 @@
       "last_complete_ordinal": 997,
       "original_path": "live/2025-05-09.md",
       "current_path": "live/2025-05-09.md",
-      "coverage": "#996 partial L1-L500; next L501/C1; #997 complete",
-      "next_position": "#996 L501 C1",
-      "remaining_coverage": "#996 L501-L2719, then #995 onward",
+      "coverage": "#996 partial L1-L900; next L901/C1; #997 complete",
+      "next_position": "#996 L901 C1",
+      "remaining_coverage": "#996 L901-L2719, then #995 onward",
       "pre_edit_bytes": 226396,
       "pre_edit_physical_lines": 2719,
       "baseline_blob": "9002e8a5b1d6149659a3e46bb5a6d58e771e1eba",
       "body_blob": "9002e8a5b1d6149659a3e46bb5a6d58e771e1eba",
       "body_commit": null,
-      "coverage_record_commit": "fa67f4170ce9f1f2d8a7a6c130f1a9374b75ddca",
+      "coverage_record_commit": null,
       "coverage_record_path": "review/reverse/996-live-2025-05-09.md",
-      "coverage_record_blob": "4a0ea8dacc3653473dfed8c3776e75eea9b31415",
-      "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/fa67f4170ce9f1f2d8a7a6c130f1a9374b75ddca/review/reverse/996-live-2025-05-09.md#L1",
+      "coverage_record_blob": "775356a26805eba7ec8b6c0a3857e129ae3a1b43",
+      "coverage_record_url": null,
       "status": "partial",
       "date": "2025-05-09"
     },
@@ -40733,11 +40962,11 @@
       "actual_record_next": "live/2024-07-08.md",
       "actual_record_next_coverage": "下一位置为基线原始L1321/C1。",
       "actual_record_blob": "fcd8556ade71f8656db53a0612fbca38d3d32011",
-      "history_note": "2026-12-13复查origin/corpus-review至cd9db3e91813965fe44e5e186f6b051527456e14；正序#848逐文件覆盖仍为L1-L1320，下一L1321/C1。远程PROGRESS.md及逐文件记录blob未变，未推送实时位置无法确认。",
-      "latest_recheck_note": "#996覆盖至L500后刷新正序至cd9db3e91813965fe44e5e186f6b051527456e14；#848仍为L1-L1320 partial，下一L1321/C1。",
+      "history_note": "2026-12-13复查origin/corpus-review至cd9db3e91813965fe44e5e186f6b051527456e14；正序#848逐文件覆盖仍为L1-L1320，下一L1321/C1。PROGRESS.md与逐文件记录blob未变，未推送实时位置无法确认。",
+      "latest_recheck_note": "#996覆盖至L900后刷新正序至cd9db3e91813965fe44e5e186f6b051527456e14；#848仍为L1-L1320 partial，下一L1321/C1。",
       "coverage_uncertainty": "远端逐文件记录及PROGRESS.md确认#848 L1-L1320；未推送的正序实时位置无法确认。",
       "previous_confirmed_frontier_note": "上次可靠远端检查点#847 live/2024-07-07.md L1-L1263完整；最新#848已推送L1-L1320。",
-      "previous_check_commit": "c42ed1bd6232a5d3553d693f1e7f57a82fdaccee",
+      "previous_check_commit": "cd9db3e91813965fe44e5e186f6b051527456e14",
       "previous_confirmed_complete_count": 847,
       "previous_front_path": "live/2024-07-07.md",
       "last_complete_baseline_blob": "49a23c9bc498ddeea1388327322843efebea56e7",
@@ -40769,9 +40998,9 @@
       848,
       996
     ],
-    "uncovered_note": "正序#848 live/2024-07-08.md已覆盖L1-L1320，尚余L1321-L1863；倒序#996 live/2025-05-09.md已覆盖L1-L500，尚余L501-L2719；#849–#995共147份完整文件尚未覆盖。",
-    "coverage_uncertainty": "正序远程记录确认#848 L1-L1320；倒序本任务记录确认#996 L1-L500。正序未推送实时位置无法确认；已确认覆盖范围无重叠。",
-    "front_coverage": "#848 live/2024-07-08.md partial L1-L1320; reverse #996 live/2025-05-09.md partial L1-L500; #997 complete through L1501",
+    "uncovered_note": "正序#848 live/2024-07-08.md已覆盖L1-L1320，尚余L1321-L1863；倒序#996 live/2025-05-09.md已覆盖L1-L900，尚余L901-L2719；#849–#995共147份完整文件尚未覆盖。",
+    "coverage_uncertainty": "正序远端记录确认#848 L1-L1320；倒序本任务记录确认#996 L1-L900。正序未推送实时位置无法确认；已确认覆盖范围无重叠。",
+    "front_coverage": "#848 live/2024-07-08.md partial L1-L1320; reverse #996 live/2025-05-09.md partial L1-L900; #997 complete through L1501",
     "forward_pending_finalization_files_count": 0,
     "between_current_fronts_strict_file_count": 147,
     "checked_at": "2026-12-13",
@@ -40789,7 +41018,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "cd9db3e91813965fe44e5e186f6b051527456e14",
-    "basis": "正序#848 live/2024-07-08.md已确认L1-L1320，下一L1321；倒序#996 live/2025-05-09.md已覆盖L1-L500，下一L501/C1。两目标同属live/，日期相差305天；严格位于#848与#996之间的#849–#995有147份完整未审校文件。",
+    "basis": "正序#848 live/2024-07-08.md已确认L1-L1320，下一L1321；倒序#996 live/2025-05-09.md已覆盖L1-L900，下一L901/C1。两目标同属live/，日期相差305天；严格位于#848与#996之间的#849–#995有147份完整未审校文件。",
     "reason": "日期差大于1天，前沿间尚有147份完整文件；停止条件均未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
@@ -40802,9 +41031,9 @@
     "complete_files": 80,
     "complete_physical_lines": 144550,
     "partial_files": 1,
-    "partial_physical_lines": 200,
-    "note": "按逐文件记录计，80份已完整覆盖144,550个基线物理行；另有#996部分覆盖L1-L200，共200个原始物理行（空行计入）。"
+    "partial_physical_lines": 900,
+    "note": "按逐文件记录计，80份已完整覆盖144,550个基线物理行；另有#996部分覆盖L1-L900，共900个原始物理行（空行计入）。"
   },
-  "next_position": "#996 L501 C1",
-  "coverage_uncertainty": "正序远程记录确认#848 live/2024-07-08.md L1-L1320；倒序#996 live/2025-05-09.md L1-L500，下一L501。正序未推送实时位置无法确认；未发现已确认重叠。"
+  "next_position": "#996 L901 C1",
+  "coverage_uncertainty": "正序远程记录确认#848 live/2024-07-08.md L1-L1320；倒序#996 live/2025-05-09.md L1-L900，下一L901。正序未推送实时位置无法确认；未发现已确认重叠。"
 }
