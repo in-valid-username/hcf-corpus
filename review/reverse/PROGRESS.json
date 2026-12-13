@@ -62,7 +62,7 @@
     "previous_confirmed_frontier_note": "上一快照#837完整、#838部分覆盖L1-L1083；最新单文件报告现已明确确认#838完整覆盖L1-L1995。",
     "rename_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
     "last_complete_baseline_blob": "537c8519706d1d7de9573c530fbc311a9e15ea55",
-    "latest_recheck_note": "2026-12-13再次刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；最新单文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1003当前L1-L600部分覆盖；两前沿相差330天、剩余165份。"
+    "latest_recheck_note": "2026-12-13刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f；最新单文件记录确认#838原始L1-L1995完整、下一份#839，PROGRESS.md仍只报#837。倒序#1003已连续覆盖L1-L1080；两前沿相差330天、未完整覆盖165份。"
   },
   "reverse": {
     "complete_count": 73,
@@ -33477,7 +33477,7 @@
         ]
       }
     ],
-    "next_position": "#1003 L601 C1",
+    "next_position": "#1003 L1081 C1",
     "complete_source_bytes_cumulative": 11093001,
     "complete_source_physical_lines_cumulative": 129763,
     "current_reverse_partial": {
@@ -33490,12 +33490,12 @@
       "blank_lines_in_file": 862,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L600"
+        "L1-L1080"
       ],
-      "confirmed_next_position": "L601 C1",
+      "confirmed_next_position": "L1081 C1",
       "coverage_record": "review/reverse/1003-live-2025-05-21-INC.md",
       "coverage_record_status": "partial checkpoint; full report pending completion",
-      "note": "原始文件与共同基线完全一致；L1-L600已逐行读全，长行均连续分段读至行末。L601-L1725尚未审阅。",
+      "note": "原始文件与共同基线完全一致；L1-L1080已逐行读全，空行计入，长行均按连续字符区段读至行末。L1081-L1725尚未审阅。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -33594,6 +33594,103 @@
           ],
           "status": "retained_for_review",
           "reason": "学历问答有碎片拼接或提问重叠可能，标签与切点不清。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 655,
+          "quote": "范德瓦尔斯公式……犯的祸福",
+          "status": "retained_for_review",
+          "reason": "上下文重复同一物理名词，疑似近音转写，但本文件尚未读完。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 693,
+          "quote": "户子看位好，我先就看位",
+          "status": "retained_for_review",
+          "reason": "可能是直播中“看微/看微信”的简称，待全文核实。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 777,
+          "quote": "图目的要用AutoCAD",
+          "status": "retained_for_review",
+          "reason": "可能为“做图的”等表达，目标词未唯一确认。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 785,
+          "quote": "上外聊",
+          "status": "retained_for_review",
+          "reason": "可能是直播用语“上麦聊”，待完整语境复核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 805,
+          "quote": "专业领域的红 / 不支持红功能",
+          "status": "retained_for_review",
+          "reason": "Excel讨论中可能指“宏”功能，待核是否全部为同一术语。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 895,
+          "quote": "这是涂抹大泪",
+          "status": "retained_for_review",
+          "reason": "建筑环境专业之后的分类词疑似转写错误，待核。"
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_line": [
+            899,
+            901
+          ],
+          "quote": [
+            "上的是公立的私立的大学？",
+            "公立的。哎呀就这种人……"
+          ],
+          "status": "retained_for_review",
+          "reason": "问答轮次可能跨标签混行，但需全文及相邻语境复核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 917,
+          "quote": "你亏对了纳税人的钱",
+          "status": "retained_for_review",
+          "reason": "可能为近音错字，待核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 933,
+          "quote": "上了四年连大专业名字是什么都不记得",
+          "status": "retained_for_review",
+          "reason": "可能漏“学”字，但不排除口语断句。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 955,
+          "quote": "按我本专业建化",
+          "status": "retained_for_review",
+          "reason": "可能重复前文的专业简称“建环”，待核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 991,
+          "quote": "让妇人先来",
+          "status": "retained_for_review",
+          "reason": "私有化医疗讨论中可能是“富人先来”，待核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1027,
+          "quote": "事有话之后",
+          "status": "retained_for_review",
+          "reason": "前后均讨论私有化，可能为“私有化”误识，待核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1037,
+          "quote": "洛杉矶商户我国也感到我",
+          "status": "retained_for_review",
+          "reason": "山火讨论中的语音断续/误识较多，无法唯一恢复。"
         }
       ],
       "preliminary_scan_candidates_not_read": [
@@ -33608,6 +33705,89 @@
           "offset": "C5-C5254",
           "pattern": "也听了",
           "status": "not_read_yet"
+        }
+      ],
+      "read_windows": [
+        "L1-L120",
+        "L121-L240",
+        "L241-L360",
+        "L361-L480",
+        "L481-L600",
+        "L601-L720",
+        "L721-L840",
+        "L841-L960",
+        "L961-L1080"
+      ],
+      "long_line_windows": [
+        {
+          "line": 7,
+          "length_codepoints": 588,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C588"
+          ]
+        },
+        {
+          "line": 71,
+          "length_codepoints": 453,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C453"
+          ]
+        },
+        {
+          "line": 113,
+          "length_codepoints": 446,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C446"
+          ]
+        },
+        {
+          "line": 157,
+          "length_codepoints": 2725,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C600",
+            "C601-C800",
+            "C801-C1000",
+            "C1001-C1200",
+            "C1201-C1400",
+            "C1401-C1600",
+            "C1601-C1800",
+            "C1801-C2000",
+            "C2001-C2200",
+            "C2201-C2400",
+            "C2401-C2600",
+            "C2601-C2725"
+          ]
+        },
+        {
+          "line": 161,
+          "length_codepoints": 712,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C600",
+            "C601-C712"
+          ]
+        },
+        {
+          "line": 981,
+          "length_codepoints": 1276,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C600",
+            "C601-C800",
+            "C801-C1000",
+            "C1001-C1200",
+            "C1201-C1276"
+          ]
         }
       ]
     }
@@ -33723,12 +33903,12 @@
       "blank_lines_in_file": 862,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L600"
+        "L1-L1080"
       ],
-      "confirmed_next_position": "L601 C1",
+      "confirmed_next_position": "L1081 C1",
       "coverage_record": "review/reverse/1003-live-2025-05-21-INC.md",
       "coverage_record_status": "partial checkpoint; full report pending completion",
-      "note": "原始文件与共同基线完全一致；L1-L600已逐行读全，长行均连续分段读至行末。L601-L1725尚未审阅。",
+      "note": "原始文件与共同基线完全一致；L1-L1080已逐行读全，空行计入，长行均按连续字符区段读至行末。L1081-L1725尚未审阅。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -33827,6 +34007,103 @@
           ],
           "status": "retained_for_review",
           "reason": "学历问答有碎片拼接或提问重叠可能，标签与切点不清。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 655,
+          "quote": "范德瓦尔斯公式……犯的祸福",
+          "status": "retained_for_review",
+          "reason": "上下文重复同一物理名词，疑似近音转写，但本文件尚未读完。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 693,
+          "quote": "户子看位好，我先就看位",
+          "status": "retained_for_review",
+          "reason": "可能是直播中“看微/看微信”的简称，待全文核实。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 777,
+          "quote": "图目的要用AutoCAD",
+          "status": "retained_for_review",
+          "reason": "可能为“做图的”等表达，目标词未唯一确认。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 785,
+          "quote": "上外聊",
+          "status": "retained_for_review",
+          "reason": "可能是直播用语“上麦聊”，待完整语境复核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 805,
+          "quote": "专业领域的红 / 不支持红功能",
+          "status": "retained_for_review",
+          "reason": "Excel讨论中可能指“宏”功能，待核是否全部为同一术语。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 895,
+          "quote": "这是涂抹大泪",
+          "status": "retained_for_review",
+          "reason": "建筑环境专业之后的分类词疑似转写错误，待核。"
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_line": [
+            899,
+            901
+          ],
+          "quote": [
+            "上的是公立的私立的大学？",
+            "公立的。哎呀就这种人……"
+          ],
+          "status": "retained_for_review",
+          "reason": "问答轮次可能跨标签混行，但需全文及相邻语境复核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 917,
+          "quote": "你亏对了纳税人的钱",
+          "status": "retained_for_review",
+          "reason": "可能为近音错字，待核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 933,
+          "quote": "上了四年连大专业名字是什么都不记得",
+          "status": "retained_for_review",
+          "reason": "可能漏“学”字，但不排除口语断句。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 955,
+          "quote": "按我本专业建化",
+          "status": "retained_for_review",
+          "reason": "可能重复前文的专业简称“建环”，待核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 991,
+          "quote": "让妇人先来",
+          "status": "retained_for_review",
+          "reason": "私有化医疗讨论中可能是“富人先来”，待核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1027,
+          "quote": "事有话之后",
+          "status": "retained_for_review",
+          "reason": "前后均讨论私有化，可能为“私有化”误识，待核。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1037,
+          "quote": "洛杉矶商户我国也感到我",
+          "status": "retained_for_review",
+          "reason": "山火讨论中的语音断续/误识较多，无法唯一恢复。"
         }
       ],
       "preliminary_scan_candidates_not_read": [
@@ -33841,6 +34118,89 @@
           "offset": "C5-C5254",
           "pattern": "也听了",
           "status": "not_read_yet"
+        }
+      ],
+      "read_windows": [
+        "L1-L120",
+        "L121-L240",
+        "L241-L360",
+        "L361-L480",
+        "L481-L600",
+        "L601-L720",
+        "L721-L840",
+        "L841-L960",
+        "L961-L1080"
+      ],
+      "long_line_windows": [
+        {
+          "line": 7,
+          "length_codepoints": 588,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C588"
+          ]
+        },
+        {
+          "line": 71,
+          "length_codepoints": 453,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C453"
+          ]
+        },
+        {
+          "line": 113,
+          "length_codepoints": 446,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C446"
+          ]
+        },
+        {
+          "line": 157,
+          "length_codepoints": 2725,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C600",
+            "C601-C800",
+            "C801-C1000",
+            "C1001-C1200",
+            "C1201-C1400",
+            "C1401-C1600",
+            "C1601-C1800",
+            "C1801-C2000",
+            "C2001-C2200",
+            "C2201-C2400",
+            "C2401-C2600",
+            "C2601-C2725"
+          ]
+        },
+        {
+          "line": 161,
+          "length_codepoints": 712,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C600",
+            "C601-C712"
+          ]
+        },
+        {
+          "line": 981,
+          "length_codepoints": 1276,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C600",
+            "C601-C800",
+            "C801-C1000",
+            "C1001-C1200",
+            "C1201-C1276"
+          ]
         }
       ]
     },
@@ -33873,7 +34233,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
-    "basis": "正序#838逐文件记录确认live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md已连续覆盖L1-L600，下一位置L601/C1。两前沿同在live目录，当前日期差330天；固定清单#839–#1003仍有165份未完整覆盖。",
+    "basis": "正序#838逐文件记录确认live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md已连续覆盖L1-L1080，下一位置L1081/C1。两前沿同在live目录，当前日期差330天；固定清单#839–#1003仍有165份未完整覆盖。",
     "reason": "当前前沿日期差330天，固定清单未完整覆盖区间有165份；日期差和文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
@@ -33886,8 +34246,8 @@
     "complete_files": 73,
     "complete_physical_lines": 129763,
     "partial_files": 1,
-    "partial_physical_lines": 600,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；73份完整覆盖，另有#1003一份L1-L600部分覆盖，不含自动扫描或预计范围。"
+    "partial_physical_lines": 1080,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；73份完整覆盖，另有#1003一份L1-L1080部分覆盖，不含自动扫描或预计范围。"
   },
-  "next_position": "#1003 L601 C1"
+  "next_position": "#1003 L1081 C1"
 }
