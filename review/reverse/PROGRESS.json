@@ -13,8 +13,8 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_head": "d20b1ff642db62a3462d0e7ed0ee36282234eb23",
-    "remote_commit": "d20b1ff642db62a3462d0e7ed0ee36282234eb23",
+    "remote_head": "22d787dbf50febf2173284b0ce834b1aac684ff1",
+    "remote_commit": "22d787dbf50febf2173284b0ce834b1aac684ff1",
     "checked_at": "2026-12-13",
     "progress_commit": "d20b1ff642db62a3462d0e7ed0ee36282234eb23",
     "progress_file": "review/PROGRESS.md",
@@ -47,20 +47,20 @@
     "pre_edit_bytes": 226282,
     "pre_edit_physical_lines": 2519,
     "baseline_blob": "8da26819165ea874eb7ad976e532c4c7ff782142",
-    "body_blob": "8da26819165ea874eb7ad976e532c4c7ff782142",
-    "observed_front_body_blob": "8da26819165ea874eb7ad976e532c4c7ff782142",
-    "body_commit": null,
-    "observed_front_body_commit": null,
-    "observed_front_body_note": "逐文件检查点显式记录的覆盖范围用于判断；不根据正文blob推断覆盖。",
+    "body_blob": "39599a369c6d7a53ea70b071589e318ffc980336",
+    "observed_front_body_blob": "39599a369c6d7a53ea70b071589e318ffc980336",
+    "body_commit": "22d787dbf50febf2173284b0ce834b1aac684ff1",
+    "observed_front_body_commit": "22d787dbf50febf2173284b0ce834b1aac684ff1",
+    "observed_front_body_note": "HEAD 22d787d仅修改#856正文，没有更新覆盖记录；不依据正文修改推断审校覆盖。",
     "last_complete_record_path": "review/2024-07-21.md",
     "last_complete_record_commit": "e98b77451b0f6072c2c41bd035b9fc7539ebfcd2",
     "last_complete_record_blob": "5016779e66022ca12b4992885605a331eafebe50",
     "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e98b77451b0f6072c2c41bd035b9fc7539ebfcd2/review/2024-07-21.md#L1",
     "completed_last_body_blob": "105e3b19681a39b14b80f0eb76b407b4d5bc4b18",
     "next_file_baseline_blob": "8da26819165ea874eb7ad976e532c4c7ff782142",
-    "coverage_uncertainty": "最新PROGRESS.md声称#856连续覆盖L1-L1254并读到L1255 C110；逐文件记录的两个检查点之间没有记录L565 C22-C37，且标题状态仍称尚未开始。保守使用#856 L565/C22作为连续前沿，另记明确写出的不连续后续覆盖。未推送实时进度仍可能更后。",
-    "previously_observed_head": "3bb06269b874920f2260b698e941060584833ddf",
-    "previously_observed_front": "#856 live/2024-07-22.md had no line coverage recorded; next L1/C1",
+    "coverage_uncertainty": "最新HEAD 22d787d只修改#856正文，进度记录仍停在L1255 C110；逐文件记录所列L565 C22-C37缺口仍未解决，保守连续前沿仍是#856 L565/C22。未推送实时进度可能更后。",
+    "previously_observed_head": "d20b1ff642db62a3462d0e7ed0ee36282234eb23",
+    "previously_observed_front": "#856 live/2024-07-22.md conservative continuous frontier L565/C22; later logged ranges through L1255/C110",
     "previously_observed_head_is_ancestor": true,
     "next_front_record_path": "review/2024-07-22.md",
     "next_front_record_commit": "a05f160a9ee0145437c3a31b3f8e3c19f6ab9f77",
@@ -68,11 +68,11 @@
     "next_front_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/a05f160a9ee0145437c3a31b3f8e3c19f6ab9f77/review/2024-07-22.md#L11"
   },
   "reverse": {
-    "complete_count": 84,
-    "last_complete_original_ordinal": 993,
-    "last_complete_original_path": "live/2025-05-06.md",
-    "next_original_ordinal": 992,
-    "next_original_path": "live/2025-05-05-INC.md",
+    "complete_count": 85,
+    "last_complete_original_ordinal": 992,
+    "last_complete_original_path": "live/2025-05-05-INC.md",
+    "next_original_ordinal": 991,
+    "next_original_path": "live/2025-05-04.md",
     "reviewed_files": [
       {
         "ordinal": 1076,
@@ -49883,16 +49883,11 @@
         "pre_edit_physical_lines": 1993,
         "blank_lines_in_file": 996,
         "terminal_lf_before_edit": false,
-        "status": "partial",
+        "status": "complete_modified",
         "coverage": {
           "first_line": 1,
-          "last_line": 1775,
-          "unread_ranges": [
-            [
-              1776,
-              1993
-            ]
-          ],
+          "last_line": 1993,
+          "unread_ranges": [],
           "read_windows": [
             [
               1,
@@ -50181,6 +50176,42 @@
             [
               1751,
               1775
+            ],
+            [
+              1776,
+              1800
+            ],
+            [
+              1801,
+              1825
+            ],
+            [
+              1826,
+              1850
+            ],
+            [
+              1851,
+              1875
+            ],
+            [
+              1876,
+              1900
+            ],
+            [
+              1901,
+              1925
+            ],
+            [
+              1926,
+              1950
+            ],
+            [
+              1951,
+              1975
+            ],
+            [
+              1976,
+              1993
             ]
           ],
           "long_lines": [
@@ -50729,6 +50760,126 @@
                 [
                   141,
                   239
+                ]
+              ]
+            },
+            {
+              "line": 1965,
+              "codepoints": 709,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  280
+                ],
+                [
+                  281,
+                  420
+                ],
+                [
+                  421,
+                  560
+                ],
+                [
+                  561,
+                  700
+                ],
+                [
+                  701,
+                  709
+                ]
+              ]
+            },
+            {
+              "line": 1993,
+              "codepoints": 2878,
+              "read_chunks": [
+                [
+                  1,
+                  140
+                ],
+                [
+                  141,
+                  280
+                ],
+                [
+                  281,
+                  420
+                ],
+                [
+                  421,
+                  560
+                ],
+                [
+                  561,
+                  700
+                ],
+                [
+                  701,
+                  840
+                ],
+                [
+                  841,
+                  980
+                ],
+                [
+                  981,
+                  1120
+                ],
+                [
+                  1121,
+                  1260
+                ],
+                [
+                  1261,
+                  1400
+                ],
+                [
+                  1401,
+                  1540
+                ],
+                [
+                  1541,
+                  1680
+                ],
+                [
+                  1681,
+                  1820
+                ],
+                [
+                  1821,
+                  1960
+                ],
+                [
+                  1961,
+                  2100
+                ],
+                [
+                  2101,
+                  2240
+                ],
+                [
+                  2241,
+                  2380
+                ],
+                [
+                  2381,
+                  2520
+                ],
+                [
+                  2521,
+                  2660
+                ],
+                [
+                  2661,
+                  2800
+                ],
+                [
+                  2801,
+                  2878
                 ]
               ]
             }
@@ -52871,22 +53022,396 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1757"
             ],
             "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1821
+            ],
+            "quote": "你你一个人在湖州，你父母在哪？",
+            "correction": "“湖州”改为“福州”。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同一通话前文L1801、L1803两次确认来电者在福州；紧随其后L1823也说父母在福州。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1821"
+            ],
+            "final_review": "相邻问答反复确认城市名。",
+            "original_char_ranges": [
+              {
+                "line": 1821,
+                "first_char": 11,
+                "last_char": 12
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1965,
+              1975,
+              1983,
+              1985
+            ],
+            "quote": "“六位地方玩”1处、“六位地环”1处、“六维迪换完”3处",
+            "correction": "5处均改为“六味地黄丸”。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "来电者后续重述药名，主持人也重复复述并提到同仁堂；整段在讨论该药。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1965",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1975",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1983",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1985"
+            ],
+            "final_review": "多处语音变体由后续问答直接确认。",
+            "original_char_ranges": [
+              {
+                "line": 1965,
+                "first_char": 154,
+                "last_char": 158
+              },
+              {
+                "line": 1975,
+                "first_char": 35,
+                "last_char": 38
+              },
+              {
+                "line": 1983,
+                "first_char": 7,
+                "last_char": 11
+              },
+              {
+                "line": 1985,
+                "first_char": 7,
+                "last_char": 11
+              },
+              {
+                "line": 1985,
+                "first_char": 13,
+                "last_char": 17
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1965
+            ],
+            "quote": "推拿和六位地方玩螺旋飞机为什么不普及？",
+            "correction": "将两个话题整理为“推拿和六味地黄丸，螺旋桨飞机为什么不普及？”（药名及飞机术语另在同组记录修正）。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L1975随后谈六味地黄丸和推拿；L1991明确询问螺旋桨飞机为何没有普及，原句把两个话题误连。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1965"
+            ],
+            "final_review": "相邻通话明确出现两个话题。",
+            "original_char_ranges": [
+              {
+                "line": 1965,
+                "first_char": 159,
+                "last_char": 162
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1979
+            ],
+            "quote": "按摩推拿之魂",
+            "correction": "“按摩推拿之魂”改为“按摩推拿之类”。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "来电者在询问中医是否包含按摩、推拿等项目；固定表达“之类”明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1979"
+            ],
+            "final_review": "问句语义与口语表达一致。",
+            "original_char_ranges": [
+              {
+                "line": 1979,
+                "first_char": 46,
+                "last_char": 49
+              }
+            ]
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1795,
+              1797
+            ],
+            "quote": "你现在是多少？2000多？……不是你干什么一个月挣2000多啊？蜜雪冰城。 / 你个蜜雪冰城是吧？",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "可能包含主持人提问、来电者回答及主持人确认；边界无法唯一确定。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1795",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1797"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1799,
+              1801
+            ],
+            "quote": "那怎么不去星巴克了？去不了，不想去…… / 你在哪个城市？蜜雪冰城，福州哪个州？",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "来电者标签行中可能混入主持人回答；相邻短问答的说话人归属不够明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1799",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1801"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1815
+            ],
+            "quote": "你学英语是你的优势，这是你的优势，知道吧？",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "来电者重复主持人上一句，可能含主持人插话或复述。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1815"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1819,
+              1821
+            ],
+            "quote": "你父母是干什么的？打工呢，也是弄厂里的…… / 你一个人在湖州，你父母在哪？",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "父母职业、所在城市的问答可能跨说话人；“福州”已据明确相邻证据修正，其他边界保留。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1819",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1821"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1843,
+              1845,
+              1847
+            ],
+            "quote": "你是独生子女吗？ / 你问这个干嘛？我问一下。 / 是啊，是哦，是独生子女是吧？",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "关于是否独生子女的问答指向及“我问一下”的说话人不明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1843",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1845",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1847"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1851,
+              1853
+            ],
+            "quote": "你不要误导别人买苹果手机了…… / 我看刷了之前真的很影响我心情。",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "苹果手机话题中的语句边界和“刷了之前”目标词不明。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1851",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1853"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1867
+            ],
+            "quote": "你我喝过，我从没喝过，你去星巴克坐过没有？",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "存在漏字、误识或话轮混合可能，无法唯一修复。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1867"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1891
+            ],
+            "quote": "我不负担不起就不能问吗？",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "可能是双重否定或口语改口，保留原文。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1891"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1907,
+              1909,
+              1911,
+              1915
+            ],
+            "quote": "还有你把我号拉黑了……我都不记得你是谁……了你就是把我拉黑了……我的网名要告诉你吗？",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "直播间拉黑和网名话题中有短句跨行接续，边界不清。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1907",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1909",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1911",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1915"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1919,
+              1921
+            ],
+            "quote": "你网上搜怎么考我。 / 蜜雪冰城里面做一杯冰美式不？",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "可能有话题转换或短句漏并，暂不改。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1919",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1921"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1927
+            ],
+            "quote": "卖的最好的对就新品是蓝莓果粒茶，新品就新上线了新返场的。",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "出现口语重复和残句，但无法确定应删改部分。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1927"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1931
+            ],
+            "quote": "30的糖，30的那个糖蜜，然后加点正常冰……",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "饮料配方中的数量/单位表达不完整，无法确认原话。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1931"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1943
+            ],
+            "quote": "我肯定我我这缺人，但是你这没有专业技能不行，我这不卖饮料你不行……",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "可能含混合说话人或指代切换，无法确定边界。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1943"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1959
+            ],
+            "quote": "你现在就很和粉丝也处于一个很高尚的地位……",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "句子不顺，可能有漏字或误识，目标表达不唯一。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1959"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1965
+            ],
+            "quote": "感谢xxxx总；xxxx总……",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "直播致谢里有多处相同脱敏占位符，可能代表不同用户名，保留。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1965"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1993
+            ],
+            "quote": "xxxx总 × 473",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "末行连续列出473处脱敏占位符；可能是不同用户被统一匿名化，也可能含机械重复，无法判断，保留。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1993"
+            ],
+            "final_review": null
           }
         ],
         "rename": null,
         "body_modified": true,
-        "next_position": "#992 live/2025-05-05-INC.md L1776 C1",
+        "next_position": "#991 live/2025-05-04.md L1 C1",
         "record": "review/reverse/992-live-2025-05-05-INC.md",
-        "record_commit": "a9edab97b61efea78e6a8799c91cd41225ed0c75",
-        "record_blob": "908f2dc7ca39fe1029c67580605a5ad19586559a",
-        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/a9edab97b61efea78e6a8799c91cd41225ed0c75/review/reverse/992-live-2025-05-05-INC.md#L1",
-        "body_blob": "0f5322b8fef3c4ac25855c894a30f91bb8246110",
-        "body_commit": "a9edab97b61efea78e6a8799c91cd41225ed0c75",
-        "post_edit_bytes": 153716,
+        "record_commit": "7486e254658ef75a4941d93947d0c503fdb76ebb",
+        "record_blob": "bc73af84b35a721e443ca7e0576c3a543aff6e8b",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7486e254658ef75a4941d93947d0c503fdb76ebb/review/reverse/992-live-2025-05-05-INC.md#L1",
+        "body_blob": "e0c9e09b66784269b7de526e0008c25c2647e071",
+        "body_commit": "7486e254658ef75a4941d93947d0c503fdb76ebb",
+        "post_edit_bytes": 153725,
         "post_edit_physical_lines": 2061,
         "terminal_lf_after_edit": false,
-        "pending_candidate_group_count": 79,
-        "text_correction_count": 42,
+        "pending_candidate_group_count": 95,
+        "text_correction_count": 50,
         "text_correction_source_lines": [
           53,
           143,
@@ -52912,7 +53437,13 @@
           1651,
           1657,
           1665,
-          1715
+          1715,
+          1821,
+          1965,
+          1975,
+          1979,
+          1983,
+          1985
         ],
         "post_edit_blank_lines": 1030,
         "speaker_boundary_source_lines": [
@@ -52930,57 +53461,41 @@
           1619,
           1625
         ],
-        "text_correction_groups": 23,
+        "text_correction_groups": 27,
         "repeat_scan": {
           "threshold_consecutive_identical_characters": 20,
-          "reviewed_through_line": 1775,
+          "reviewed_through_line": 1993,
           "confirmed_mechanical_repeat_findings": 0
         },
-        "speaker_boundary_change_group_count": 13
+        "speaker_boundary_change_group_count": 13,
+        "initial_label_changes": [],
+        "mechanical_repeat_deletion": false,
+        "removed_qa_turns": false
       }
     ],
-    "next_position": "#992 live/2025-05-05-INC.md L1776 C1",
-    "complete_source_bytes_cumulative": 12817708,
-    "complete_source_physical_lines_cumulative": 153054,
-    "current_reverse_partial": {
-      "ordinal": 992,
-      "original_path": "live/2025-05-05-INC.md",
-      "current_path": "live/2025-05-05-INC.md",
-      "baseline_blob": "30ae9540de94b214f251f05e3f01aa8470fffff4",
-      "pre_edit_bytes": 153246,
-      "pre_edit_physical_lines": 1993,
-      "coverage": "L1-L1775",
-      "next_position": "L1776/C1",
-      "unread_ranges": [
-        [
-          1776,
-          1993
-        ]
-      ],
-      "record": "review/reverse/992-live-2025-05-05-INC.md",
-      "record_commit": "a9edab97b61efea78e6a8799c91cd41225ed0c75",
-      "record_blob": "908f2dc7ca39fe1029c67580605a5ad19586559a",
-      "body_blob": "0f5322b8fef3c4ac25855c894a30f91bb8246110"
-    },
-    "last_complete_record_path": "review/reverse/993-live-2025-05-06.md",
-    "last_complete_record_commit": "a32f467a8c752266ba93fb976da9663eb4cef951",
-    "last_complete_record_blob": "7a3ea6b1606a76a4429c86cb6d56bfb66f59bf44",
-    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/a32f467a8c752266ba93fb976da9663eb4cef951/review/reverse/993-live-2025-05-06.md#L1",
-    "last_complete_body_commit": "a32f467a8c752266ba93fb976da9663eb4cef951",
-    "last_complete_body_blob": "7d25966b6a3d2f07e6ea9aa422837b44600a7679"
+    "next_position": "#991 live/2025-05-04.md L1 C1",
+    "complete_source_bytes_cumulative": 12970954,
+    "complete_source_physical_lines_cumulative": 155047,
+    "current_reverse_partial": null,
+    "last_complete_record_path": "review/reverse/992-live-2025-05-05-INC.md",
+    "last_complete_record_commit": "7486e254658ef75a4941d93947d0c503fdb76ebb",
+    "last_complete_record_blob": "bc73af84b35a721e443ca7e0576c3a543aff6e8b",
+    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7486e254658ef75a4941d93947d0c503fdb76ebb/review/reverse/992-live-2025-05-05-INC.md#L1",
+    "last_complete_body_commit": "7486e254658ef75a4941d93947d0c503fdb76ebb",
+    "last_complete_body_blob": "e0c9e09b66784269b7de526e0008c25c2647e071"
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 287,
+    "date_gap_days": 286,
     "completed_front_date_gap_days": 288,
-    "current_front_date_gap_days": 287,
+    "current_front_date_gap_days": 286,
     "forward_front": {
       "ordinal": 856,
       "original_path": "live/2024-07-22.md",
       "current_path": "live/2024-07-22.md",
       "date": "2024-07-22",
       "status": "partial_with_coverage_gap",
-      "next_position": "conservative L565/C22; explicit later coverage through L1255/C110",
+      "next_position": "conservative L565/C22; later explicit ranges through L1255/C110",
       "last_complete_ordinal": 855,
       "last_complete_original_path": "live/2024-07-21.md",
       "pre_edit_bytes": 226282,
@@ -52989,25 +53504,21 @@
       "coverage": "L1-L564 and L565 C1-C21; separately L566-L1254 and L1255 C1-C110; L565 C22-C37 unconfirmed."
     },
     "reverse_front": {
-      "ordinal": 992,
-      "original_path": "live/2025-05-05-INC.md",
-      "current_path": "live/2025-05-05-INC.md",
-      "date": "2025-05-05",
-      "status": "partial",
-      "next_position": "#992 L1776/C1",
-      "last_complete_ordinal": 993,
-      "last_complete_original_path": "live/2025-05-06.md",
-      "pre_edit_bytes": 153246,
-      "pre_edit_physical_lines": 1993,
-      "baseline_blob": "30ae9540de94b214f251f05e3f01aa8470fffff4",
-      "coverage": "#992 L1-L1775 covered; unread L1776-L1993.",
-      "record_path": "review/reverse/992-live-2025-05-05-INC.md",
-      "record_commit": "a9edab97b61efea78e6a8799c91cd41225ed0c75",
-      "record_blob": "908f2dc7ca39fe1029c67580605a5ad19586559a"
+      "ordinal": 991,
+      "original_path": "live/2025-05-04.md",
+      "current_path": "live/2025-05-04.md",
+      "date": "2025-05-04",
+      "status": "unstarted",
+      "next_position": "#991 L1/C1",
+      "last_complete_ordinal": 992,
+      "last_complete_original_path": "live/2025-05-05-INC.md",
+      "pre_edit_bytes": 179852,
+      "pre_edit_physical_lines": 2597,
+      "baseline_blob": "ebeb38e1f670f9f32c874a0d842b050f95afd66b"
     },
     "current_forward_ref": {
       "branch": "corpus-review",
-      "remote_head": "d20b1ff642db62a3462d0e7ed0ee36282234eb23",
+      "remote_head": "22d787dbf50febf2173284b0ce834b1aac684ff1",
       "progress_commit": "d20b1ff642db62a3462d0e7ed0ee36282234eb23",
       "progress_blob": "932f8f70cbf0f506edefcebdc70fbbdb04047d45",
       "last_complete_ordinal": 855,
@@ -53015,39 +53526,39 @@
       "last_complete_coverage": "L1-L1831 complete",
       "next_ordinal": 856,
       "next_original_path": "live/2024-07-22.md",
-      "next_position": "conservative L565/C22; latest summary claims L1255/C111",
+      "next_position": "conservative L565/C22; progress summary claims L1255/C111",
       "partial_coverage_record_commit": "a05f160a9ee0145437c3a31b3f8e3c19f6ab9f77",
       "partial_coverage_record_blob": "3326c7129003b89007c3d8bfee52ef1ec4f2951a"
     },
     "next_frontier_dates": {
-      "current_gap_days": 287,
+      "current_gap_days": 286,
       "forward_current": "2024-07-22",
       "forward_last_complete": "2024-07-21",
       "forward_next_file": "2024-07-22",
-      "next_file_gap_days": 287,
-      "reverse_current": "2025-05-05",
-      "reverse_last_complete": "2025-05-06",
-      "reverse_next_file": "2025-05-05"
+      "next_file_gap_days": 286,
+      "reverse_current": "2025-05-04",
+      "reverse_last_complete": "2025-05-05",
+      "reverse_next_file": "2025-05-04"
     },
-    "uncovered_count": 137,
+    "uncovered_count": 136,
     "uncovered_full_files_count": 135,
-    "uncovered_partial_files_count": 2,
-    "uncovered_unreviewed_front_files_count": 0,
+    "uncovered_partial_files_count": 1,
+    "uncovered_unreviewed_front_files_count": 1,
     "uncovered_original_ordinal_range": [
       856,
-      992
+      991
     ],
-    "uncovered_note": "#856 live/2024-07-22.md存在未确认L565 C22-C37、L1255 C111-C418及L1256-L2519；#857–#991有135份完整文件未覆盖；#992 live/2025-05-05-INC.md尚余L1576-L1993（418行）。",
-    "coverage_uncertainty": "PROGRESS.md汇总与逐文件字符范围存在缺口；#856保守连续前沿为L565/C22。",
-    "front_coverage": "forward #856 conservative continuous frontier L565/C22, with explicit later ranges through L1255/C110; reverse #992 L1-L1575 next L1576/C1; #857-#991 are 135 strict full files.",
+    "uncovered_note": "#856 live/2024-07-22.md存在未确认L565 C22-C37、L1255 C111-C418及L1256-L2519；#857–#991有135份完整文件尚未审校，其中#991是倒序下一份；共135份整份未读及1份部分覆盖文件。",
+    "coverage_uncertainty": "正序汇总与逐文件字符范围不一致；保守连续前沿#856 L565/C22。HEAD 22d787d的正文修改不作覆盖证据。",
+    "front_coverage": "forward #856 conservative continuous frontier L565/C22, with explicit later ranges through L1255/C110; reverse #991 unstarted at L1/C1; #857-#990 are 134 strict full files; #991 is unstarted reverse-front file.",
     "forward_pending_finalization_files_count": 0,
-    "between_current_fronts_strict_file_count": 135,
+    "between_current_fronts_strict_file_count": 134,
     "checked_at": "2026-12-13"
   },
   "state_counts": {
-    "complete_modified": 84,
+    "complete_modified": 85,
     "complete_no_change": 0,
-    "partial": 1,
+    "partial": 0,
     "unread_or_uncertain": 0,
     "unreviewed": 991
   },
@@ -53055,60 +53566,60 @@
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "d20b1ff642db62a3462d0e7ed0ee36282234eb23",
+    "checked_forward_commit": "22d787dbf50febf2173284b0ce834b1aac684ff1",
     "basis": {
       "same_original_directory": true,
       "forward_front": "#856 detailed record covers L1-L564 and L565 C1-C21, then L566-L1254 and L1255 C1-C110; conservative continuous next L565/C22",
-      "reverse_front": "#992 live/2025-05-05-INC.md partial L1-L1775; next L1776/C1",
-      "date_gap_days": 287,
-      "strict_uncovered_full_files": 135,
+      "reverse_front": "#991 live/2025-05-04.md is unstarted; next L1/C1",
+      "date_gap_days": 286,
+      "strict_uncovered_full_files": 134,
       "uncovered_partial_suffixes": [
-        "#856 L565 C22-C37; L1255 C111-C418; L1256-L2519",
-        "#992 L1576-L1993"
-      ]
+        "#856 L565 C22-C37; L1255 C111-C418; L1256-L2519"
+      ],
+      "unstarted_reverse_front_file": "#991 live/2025-05-04.md"
     },
-    "reason": "同一live目录内待审前沿日期差287天，超过1天；#856与#992之间仍有135份完整文件，且两份前沿文件均有未确认或未读正文，超过1份阈值。停止条件未触发。"
+    "reason": "同一live目录待审前沿日期相差286天，超过1天；前沿间仍有134份完整文件，另有#991整份未开始及#856未确认范围，超过1份阈值。停止条件未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
-    "files": 84,
-    "pre_edit_bytes": 12817708,
-    "pre_edit_physical_lines": 153054
+    "files": 85,
+    "pre_edit_bytes": 12970954,
+    "pre_edit_physical_lines": 155047
   },
   "reverse_actual_coverage": {
-    "complete_files": 84,
-    "complete_physical_lines": 153054,
-    "partial_files": 1,
-    "partial_physical_lines": 1775,
-    "note": "84份完整覆盖153,054个基线物理行；另有#992部分覆盖L1-L1775，下一位置L1776/C1。"
+    "complete_files": 85,
+    "complete_physical_lines": 155047,
+    "partial_files": 0,
+    "partial_physical_lines": 0,
+    "note": "85份完整覆盖155,047个基线物理行；下一份倒序#991 live/2025-05-04.md从L1/C1开始。"
   },
-  "next_position": "#992 live/2025-05-05-INC.md L1776 C1",
-  "coverage_uncertainty": "正序最新远端HEAD d20b1ff的PROGRESS.md称#856连续覆盖L1-L1254及L1255 C1-C110；逐文件记录明确L1-L564、L565 C1-C21、L566-L1254、L1255 C1-C110，未记录L565 C22-C37，且文档标题仍称尚未开始。保守连续前沿为#856 L565/C22，另记后续明确覆盖区间；未推送实时进度可能更后。倒序#992连续覆盖L1-L1575，下一L1576/C1。",
+  "next_position": "#991 live/2025-05-04.md L1 C1",
+  "coverage_uncertainty": "正序最新远端HEAD 22d787d只修改#856正文，覆盖记录仍称至L1255 C110；逐文件覆盖记录有L565 C22-C37缺口，故保守连续前沿为#856 L565/C22。倒序#992已完整覆盖L1-L1993，下一份#991 live/2025-05-04.md L1/C1。正序实时位置可能更后。",
   "coordination": {
     "forward_reachable_frontier": {
       "ordinal": 856,
       "path": "live/2024-07-22.md",
       "date": "2024-07-22",
       "coverage": "L1-L565 C1-C21 continuous; next C22; later ranges L566-L1254 and L1255 C1-C110 explicitly read but gap noted",
-      "remote_head": "d20b1ff642db62a3462d0e7ed0ee36282234eb23"
+      "remote_head": "22d787dbf50febf2173284b0ce834b1aac684ff1"
     },
     "forward_previous_observed_frontier": {
       "ordinal": 855,
       "path": "live/2024-07-21.md",
       "date": "2024-07-21",
       "coverage": "L1-L1831 complete",
-      "remote_head": "3bb06269b874920f2260b698e941060584833ddf",
+      "remote_head": "d20b1ff642db62a3462d0e7ed0ee36282234eb23",
       "currently_ancestor": true
     },
     "reverse_frontier": {
-      "ordinal": 992,
-      "path": "live/2025-05-05-INC.md",
-      "date": "2025-05-05",
-      "coverage": "L1-L1775; next L1776/C1"
+      "ordinal": 991,
+      "path": "live/2025-05-04.md",
+      "date": "2025-05-04",
+      "coverage": "unstarted; next L1/C1"
     },
     "same_directory": true,
-    "date_gap_days_current_reachable": 287,
-    "whole_files_between_current_reachable_frontiers": 135,
+    "date_gap_days_current_reachable": 286,
+    "whole_files_between_current_reachable_frontiers": 134,
     "stop_condition_met": false,
     "confirmed_overlap": []
   }
