@@ -62,7 +62,7 @@
     "previous_confirmed_frontier_note": "上一快照#837完整、#838部分覆盖L1-L1083；最新单文件报告现已明确确认#838完整覆盖L1-L1995。",
     "rename_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
     "last_complete_baseline_blob": "537c8519706d1d7de9573c530fbc311a9e15ea55",
-    "latest_recheck_note": "2026-12-13显式刷新origin/corpus-review，HEAD 34649322471e63b535b50bfdf8c72742039a7e6f。review/2024-06-25-INC.md当前blob 8810291c7b0302923e8354f742c6088a3a25e460（记录最初提交27460238d467ddeac7e12efb87e3520be781031d，之后移至现路径）。该逐文件记录证实#838原始L1-L1995完整覆盖；PROGRESS.md blob 5b3d4d43ddb24811464f9f9b688647e77ab84dcd仍只报#837。"
+    "latest_recheck_note": "2026-12-13再次刷新origin/corpus-review，HEAD仍为34649322471e63b535b50bfdf8c72742039a7e6f。review/2024-06-25-INC.md blob 8810291c7b0302923e8354f742c6088a3a25e460明确确认#838原始L1-L1995完整覆盖；下一份#839。PROGRESS.md blob 5b3d4d43ddb24811464f9f9b688647e77ab84dcd仍只报#837，本进度按逐文件报告记录。"
   },
   "reverse": {
     "complete_count": 72,
@@ -32907,7 +32907,7 @@
         ]
       }
     ],
-    "next_position": "#1004 L601 C1",
+    "next_position": "#1004 L1201 C1",
     "complete_source_bytes_cumulative": 10941748,
     "complete_source_physical_lines_cumulative": 128062,
     "current_reverse_partial": {
@@ -32920,12 +32920,23 @@
       "blank_lines_in_file": 850,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L600"
+        "L1-L1200"
       ],
-      "confirmed_next_position": "L601 C1",
+      "confirmed_next_position": "L1201 C1",
       "coverage_record": "review/reverse/1004-live-2025-05-22-INC.md",
       "coverage_record_status": "partial checkpoint; full report pending completion",
-      "note": "原始文件与共同基线blob相同；L1-L600已逐行读全，长行均连续分段读全。L601-L1701尚未审阅。"
+      "issues": [
+        {
+          "type": "mechanical_repetition_candidate",
+          "original_line": 997,
+          "offset": "C148-C1593",
+          "quote": "“不啊”及逗号连续重复约482轮，末尾接“感触播播播播播播……”",
+          "status": "retained_for_review",
+          "confidence": "高置信度异常重复；删除边界置信度不足",
+          "reason": "已逐字读完整行及L995-L999。重复前为未完成的“你敢不……”，重复后尾语不清，无法确认删除后的问答范围和接缝；按规则保留原文和-INC。"
+        }
+      ],
+      "note": "原始文件与共同基线blob相同；L1-L1200已逐行读全，长行均连续分段读至行尾。L1201-L1701尚未审阅。"
     }
   },
   "between_fronts": {
@@ -33037,12 +33048,23 @@
       "blank_lines_in_file": 850,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L600"
+        "L1-L1200"
       ],
-      "confirmed_next_position": "L601 C1",
+      "confirmed_next_position": "L1201 C1",
       "coverage_record": "review/reverse/1004-live-2025-05-22-INC.md",
       "coverage_record_status": "partial checkpoint; full report pending completion",
-      "note": "原始文件与共同基线blob相同；L1-L600已逐行读全，长行均连续分段读全。L601-L1701尚未审阅。"
+      "issues": [
+        {
+          "type": "mechanical_repetition_candidate",
+          "original_line": 997,
+          "offset": "C148-C1593",
+          "quote": "“不啊”及逗号连续重复约482轮，末尾接“感触播播播播播播……”",
+          "status": "retained_for_review",
+          "confidence": "高置信度异常重复；删除边界置信度不足",
+          "reason": "已逐字读完整行及L995-L999。重复前为未完成的“你敢不……”，重复后尾语不清，无法确认删除后的问答范围和接缝；按规则保留原文和-INC。"
+        }
+      ],
+      "note": "原始文件与共同基线blob相同；L1-L1200已逐行读全，长行均连续分段读至行尾。L1201-L1701尚未审阅。"
     },
     "next_frontier_dates": {
       "forward_current": "2024-06-25",
@@ -33073,7 +33095,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
-    "basis": "正序#838逐文件记录确认live/2024-06-25.md原始L1-L1995完整；倒序#1004 live/2025-05-22-INC.md目前连续覆盖L1-L600，下一位置L601/C1。两前沿同在live目录，日期差331天；固定清单#839–#1004仍有166份未完整覆盖（#839–#1003共165份未审，#1004部分覆盖）。",
+    "basis": "正序#838逐文件记录确认live/2024-06-25.md原始L1-L1995完整；倒序#1004 live/2025-05-22-INC.md目前连续覆盖L1-L1200，下一位置L1201/C1。两前沿同在live目录，日期差331天；固定清单#839–#1004仍有166份未完整覆盖（#839–#1003共165份未审，#1004部分覆盖）。",
     "reason": "当前前沿日期差331天，固定清单未完整覆盖区间有166份；日期差和文件数两项停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
@@ -33086,8 +33108,8 @@
     "complete_files": 72,
     "complete_physical_lines": 128062,
     "partial_files": 1,
-    "partial_physical_lines": 600,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；72份完整覆盖，另有#1004一份L1-L600部分覆盖，不含自动扫描或预计范围。"
+    "partial_physical_lines": 1200,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；72份完整覆盖，另有#1004一份L1-L1200部分覆盖，不含自动扫描或预计范围。"
   },
-  "next_position": "#1004 L601 C1"
+  "next_position": "#1004 L1201 C1"
 }
