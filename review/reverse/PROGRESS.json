@@ -49882,10 +49882,10 @@
         "status": "partial",
         "coverage": {
           "first_line": 1,
-          "last_line": 975,
+          "last_line": 1175,
           "unread_ranges": [
             [
-              976,
+              1176,
               1993
             ]
           ],
@@ -50049,6 +50049,38 @@
             [
               951,
               975
+            ],
+            [
+              976,
+              1000
+            ],
+            [
+              1001,
+              1025
+            ],
+            [
+              1026,
+              1050
+            ],
+            [
+              1051,
+              1075
+            ],
+            [
+              1076,
+              1100
+            ],
+            [
+              1101,
+              1125
+            ],
+            [
+              1126,
+              1150
+            ],
+            [
+              1151,
+              1175
             ]
           ],
           "long_lines": [
@@ -50307,6 +50339,36 @@
                 [
                   1,
                   276
+                ]
+              ]
+            },
+            {
+              "line": 1025,
+              "codepoints": 184,
+              "read_chunks": [
+                [
+                  1,
+                  184
+                ]
+              ]
+            },
+            {
+              "line": 1137,
+              "codepoints": 285,
+              "read_chunks": [
+                [
+                  1,
+                  285
+                ]
+              ]
+            },
+            {
+              "line": 1149,
+              "codepoints": 599,
+              "read_chunks": [
+                [
+                  1,
+                  599
                 ]
               ]
             }
@@ -51259,22 +51321,352 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L963"
             ],
             "final_review": "“加值”所指内容不明，保留待核。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              989
+            ],
+            "quote": "绿皮要做多久",
+            "correction": "绿皮要坐多久",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "前句问是否坐绿皮火车、来电者答“对啊”，后接乘车时长。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L989"
+            ],
+            "final_review": "前句问是否坐绿皮火车、来电者答“对啊”，后接乘车时长。",
+            "original_char_ranges": [
+              {
+                "line": 989,
+                "first_char": 63,
+                "last_char": 65
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1021
+            ],
+            "quote": "出入管待着呗",
+            "correction": "图书馆待着呗",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "主持人问天热且无处可待时去哪里，语境为建议在图书馆待着。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1021"
+            ],
+            "final_review": "主持人问天热且无处可待时去哪里，语境为建议在图书馆待着。",
+            "original_char_ranges": [
+              {
+                "line": 1021,
+                "first_char": 31,
+                "last_char": 33
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1153
+            ],
+            "quote": "感谢我xxxx总的见长",
+            "correction": "感谢我xxxx总的舰长",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "该段在读B站SC并致谢直播支持，“舰长”为平台称谓。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1153"
+            ],
+            "final_review": "该段在读B站SC并致谢直播支持，“舰长”为平台称谓。",
+            "original_char_ranges": [
+              {
+                "line": 1153,
+                "first_char": 14,
+                "last_char": 15
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1163
+            ],
+            "quote": "优绩主义……或者是优绩主义，幽记",
+            "correction": "优绩主义……或者是优绩主义，优绩",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同句重复讨论优绩主义，末尾同音误识。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1163"
+            ],
+            "final_review": "同句重复讨论优绩主义，末尾同音误识。",
+            "original_char_ranges": [
+              {
+                "line": 1163,
+                "first_char": 54,
+                "last_char": 55
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1175
+            ],
+            "quote": "说这个购买利益，说这个购买利益",
+            "correction": "说这个购买力，说这个购买力",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "前后均在讨论购买力，重复术语明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1175"
+            ],
+            "final_review": "前后均在讨论购买力，重复术语明确。",
+            "original_char_ranges": [
+              {
+                "line": 1175,
+                "first_char": 31,
+                "last_char": 34
+              },
+              {
+                "line": 1175,
+                "first_char": 39,
+                "last_char": 42
+              }
+            ]
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              989
+            ],
+            "quote": "你用坐啊绿皮？对啊，哎呦，你可以啊，绿皮要做多久？",
+            "correction": "主持人提问；来电者答“对啊”；主持人继续追问。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "“对啊”直接回答主持人是否坐绿皮火车，下一轮来电者答乘车16个小时。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L989"
+            ],
+            "final_review": "“对啊”直接回答主持人是否坐绿皮火车，下一轮来电者答乘车16个小时。",
+            "original_char_ranges": [
+              {
+                "line": 989,
+                "first_char": 49,
+                "last_char": 50
+              }
+            ]
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1093
+            ],
+            "quote": "去上海？你明天要去上海了？对啊，去上海挣钱，什么意思？找个活干呗。",
+            "correction": "主持人提问；来电者答“对啊，去上海挣钱”；主持人继续追问。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "紧接来电者L1091说次日去上海挣钱；后半句“什么意思”是主持人追问工作安排。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1093"
+            ],
+            "final_review": "紧接来电者L1091说次日去上海挣钱；后半句“什么意思”是主持人追问工作安排。",
+            "original_char_ranges": [
+              {
+                "line": 1093,
+                "first_char": 18,
+                "last_char": 25
+              }
+            ]
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1095
+            ],
+            "quote": "找个活干，你想干什么？嗯，不知道，去的再说吧。",
+            "correction": "来电者说找活；主持人问想做什么；来电者回答再看。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "主持人L1093刚说“找个活干呗”，来电者接话后主持人追问，问答顺序明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1095"
+            ],
+            "final_review": "主持人L1093刚说“找个活干呗”，来电者接话后主持人追问，问答顺序明确。",
+            "original_char_ranges": [
+              {
+                "line": 1095,
+                "first_char": 10,
+                "last_char": 15
+              }
+            ]
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1115
+            ],
+            "quote": "他租的是整租还是合租的公寓？整租的，就是自己自己租公寓，多少钱？",
+            "correction": "主持人提问；来电者回答；主持人追问租金。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "前后L1113、L1117均为主持人问话，来电者在两问之间回答整租。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1115"
+            ],
+            "final_review": "前后L1113、L1117均为主持人问话，来电者在两问之间回答整租。",
+            "original_char_ranges": [
+              {
+                "line": 1115,
+                "first_char": 5,
+                "last_char": 18
+              },
+              {
+                "line": 1115,
+                "first_char": 33,
+                "last_char": 36
+              }
+            ]
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1019
+            ],
+            "quote": "我在我屋里待……就是你在自己屋子里面待着不出来",
+            "correction": "来电者标签行后半可能插入主持人复述，但文本边界不明确。",
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": null,
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1019"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1031,
+              1035
+            ],
+            "quote": "没什么选择到的权利；他到时候想让我工作",
+            "correction": "有误识可能，但目标词无法唯一确定。",
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": null,
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1031",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1035"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1059
+            ],
+            "quote": "我没什么想表达的，弄我吓了",
+            "correction": "后半句不合常见表达，无法判断是“给我吓了”等哪种说法。",
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": null,
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1059"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1081
+            ],
+            "quote": "我下了，你别急，我们做个总结吧",
+            "correction": "来电者提到下线后，同一行可能混有主持人挽留，切换点不明。",
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": null,
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1081"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1107
+            ],
+            "quote": "咋就去了咋办？你住哪儿首先是？",
+            "correction": "尾句疑似主持人插问，但缺少明确切换证据。",
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": null,
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1107"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1111
+            ],
+            "quote": "我不想说了，我挂了。你是不住你女朋友那儿？",
+            "correction": "前半是来电者，末尾问题可能是来电者或主持人，后续主持人重复类似问句，切换不明。",
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": null,
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1111"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1141
+            ],
+            "quote": "很点的流子拿不到最低时薪",
+            "correction": "SC内容中的“很点的流子”目标词不明，保留。",
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": null,
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1141"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1149
+            ],
+            "quote": "去京小两这种东西确实没遇到过；看不到旅员吗",
+            "correction": "SC原话的商品/名词转写不明，无法从当前上下文唯一还原。",
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": null,
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-05-INC.md#L1149"
+            ],
+            "final_review": null
           }
         ],
         "rename": null,
         "body_modified": true,
-        "next_position": "#992 live/2025-05-05-INC.md L976 C1",
+        "next_position": "#992 live/2025-05-05-INC.md L1176 C1",
         "record": "review/reverse/992-live-2025-05-05-INC.md",
-        "record_commit": "e64a3200aeeb0bfe03159a73724d07bcb138feb7",
-        "record_blob": "a85e237486bdaa68e60a339653a36d2438202660",
-        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e64a3200aeeb0bfe03159a73724d07bcb138feb7/review/reverse/992-live-2025-05-05-INC.md#L1",
-        "body_blob": "11ee70e271d237f27b05979fd254082a884da207",
-        "body_commit": "40e053773f25e09146925e83d1334d663d138e5a",
-        "post_edit_bytes": 153330,
-        "post_edit_physical_lines": 2005,
+        "record_commit": "4bb673a038f346e11ea86a4eef4ebdb42a9abe7e",
+        "record_blob": "b7f8ea0702ef5701e1ec1fd9a5601770255c443b",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/4bb673a038f346e11ea86a4eef4ebdb42a9abe7e/review/reverse/992-live-2025-05-05-INC.md#L1",
+        "body_blob": "abfe55f2b4daab01b5dc661652bd197039946066",
+        "body_commit": "4bb673a038f346e11ea86a4eef4ebdb42a9abe7e",
+        "post_edit_bytes": 153436,
+        "post_edit_physical_lines": 2021,
         "terminal_lf_after_edit": false,
-        "pending_candidate_group_count": 45,
-        "text_correction_count": 13,
+        "pending_candidate_group_count": 53,
+        "text_correction_count": 19,
         "text_correction_source_lines": [
           53,
           143,
@@ -51284,19 +51676,29 @@
           761,
           767,
           923,
-          975
+          975,
+          989,
+          1021,
+          1153,
+          1163,
+          1175
         ],
-        "post_edit_blank_lines": 1002,
+        "post_edit_blank_lines": 1010,
         "speaker_boundary_source_lines": [
           259,
-          455
+          455,
+          989,
+          1093,
+          1095,
+          1115
         ],
-        "text_correction_groups": 8,
+        "text_correction_groups": 13,
         "repeat_scan": {
           "threshold_consecutive_identical_characters": 20,
-          "reviewed_through_line": 975,
+          "reviewed_through_line": 1175,
           "confirmed_mechanical_repeat_findings": 0
-        }
+        },
+        "speaker_boundary_change_group_count": 6
       }
     ],
     "next_position": "#992 live/2025-05-05-INC.md L476 C1",
