@@ -78,7 +78,7 @@
     "previous_confirmed_frontier_note": "上一快照#841原始L1-L240已覆盖；最新单文件记录确认#841原始L1-L840连续覆盖。",
     "rename_commit": null,
     "last_complete_baseline_blob": "9f8783c61fca87c13898458303745fe3e913778d",
-    "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L1080后刷新origin/corpus-review，HEAD仍为78b48b9fc4874926fe31722b6f667cbc9a18ab30；PROGRESS.md与逐文件记录确认正序#841 live/2024-06-30.md覆盖L1-L840、下一L841/C1。倒序#1002覆盖L1-L1080、下一L1081/C1；当前前沿日期差324天，#841–#1002共162份未完整覆盖，其中#842–#1001共160份未开始、两个前沿文件部分覆盖。"
+    "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L1200后刷新origin/corpus-review，HEAD仍为78b48b9fc4874926fe31722b6f667cbc9a18ab30；PROGRESS.md与逐文件记录确认正序#841 live/2024-06-30.md覆盖L1-L840、下一L841/C1。倒序#1002覆盖L1-L1200、下一L1201/C1；当前前沿日期差324天，#841–#1002共162份未完整覆盖，其中#842–#1001共160份未开始、两个前沿文件部分覆盖。"
   },
   "reverse": {
     "complete_count": 74,
@@ -34100,7 +34100,7 @@
         ]
       }
     ],
-    "next_position": "#1002 L1081 C1",
+    "next_position": "#1002 L1201 C1",
     "complete_source_bytes_cumulative": 11247811,
     "complete_source_physical_lines_cumulative": 131488,
     "current_reverse_partial": {
@@ -34113,12 +34113,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L1080"
+        "L1-L1200"
       ],
-      "confirmed_next_position": "L1081 C1",
+      "confirmed_next_position": "L1201 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L1080; file review incomplete",
-      "note": "共同基线L1-L1080已逐字读全，空行计入；累计21组、35处高置信度修正。L1081-L2521尚未审校；L735、L755、L787、L823、L913、L975、L987、L1003、L1035、L1037、L1065共32条中低置信度候选保留。",
+      "coverage_record_status": "partial checkpoint updated through L1200; file review incomplete",
+      "note": "共同基线L1-L1200已逐字读全，空行计入；累计23组、37处高置信度修正。L1201-L2521尚未审校；L735、L755、L787、L823、L913、L975、L987、L1003、L1035、L1037、L1065及L1081-L1145共40条中低置信度候选保留。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -34564,6 +34564,86 @@
           "confidence": "high",
           "status": "corrected",
           "reason": "网友刚说销售推荐特斯拉分期，随后解释无需一次拿出大笔现金，语境唯一对应分期。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 1081,
+          "original_char_range": "C706-C709",
+          "quote": "户载程度",
+          "correction": "户子成都",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "同句问成都天气并提到穿无袖；“户子”是对主播的称呼。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1081,
+          "quote": "户子看危",
+          "status": "retained_for_review",
+          "reason": "重复短语所指不明，可能涉及“看微”等平台/操作用语。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1081,
+          "quote": "全身灯光汗",
+          "status": "retained_for_review",
+          "reason": "描述热天出门后的出汗情况，但具体原词不唯一。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 1083,
+          "original_char_range": "C11-C12",
+          "quote": "柯子",
+          "correction": "户子",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "该网友回应主播刚读到的“户子不仅有高中毕业证”弹幕，指称对象明确。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1083,
+          "quote": "币友",
+          "status": "retained_for_review",
+          "reason": "可能是群体称呼或误识，暂不替换。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1093,
+            1095,
+            1097
+          ],
+          "quote": "low me/漏米",
+          "status": "retained_for_review",
+          "reason": "同一谈话中重复出现，可能是网络用语或同音误识，保留原文。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1113,
+          "quote": "查复古是刀了吗",
+          "status": "retained_for_review",
+          "reason": "句子识别明显不稳，但整句目标无法唯一恢复。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1115,
+          "quote": "回国回国复古行吧",
+          "status": "retained_for_review",
+          "reason": "疑似误识或口语重复，目标词不明。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1135,
+          "quote": "第一任职完全第一任职",
+          "status": "retained_for_review",
+          "reason": "上下文与词组不清，不能据此猜测具体学历或任职表达。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1145,
+          "quote": "你看似户晨风我告诉你",
+          "status": "retained_for_review",
+          "reason": "可能有句界或误识问题，具体表达不明。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -34585,7 +34665,9 @@
         "L841-L900",
         "L901-L960",
         "L961-L1020",
-        "L1021-L1080"
+        "L1021-L1080",
+        "L1081-L1140",
+        "L1141-L1200"
       ],
       "long_line_windows": [
         {
@@ -34630,12 +34712,56 @@
             "C201-C400",
             "C401-C420"
           ]
+        },
+        {
+          "line": 1081,
+          "length_codepoints": 875,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C600",
+            "C601-C800",
+            "C801-C875"
+          ]
+        },
+        {
+          "line": 1103,
+          "length_codepoints": 512,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C512"
+          ]
+        },
+        {
+          "line": 1119,
+          "length_codepoints": 224,
+          "ranges": [
+            "C1-C200",
+            "C201-C224"
+          ]
+        },
+        {
+          "line": 1135,
+          "length_codepoints": 249,
+          "ranges": [
+            "C1-C200",
+            "C201-C249"
+          ]
+        },
+        {
+          "line": 1145,
+          "length_codepoints": 274,
+          "ranges": [
+            "C1-C200",
+            "C201-C274"
+          ]
         }
       ],
-      "last_body_commit": "1d47ec3b500ba3ff5bfde119cef643169156cd6e",
-      "body_blob": "ff8c42d192ad2ebe28841e8ebec234560e1d8d41",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8a5be4555b4d060adf5171d26de34c1a73f49390/review/reverse/1002-live-2025-05-20.md#L1",
-      "record_blob": "de584ebe75c519fe87313d247bf0bf64840ae719"
+      "last_body_commit": "3421a6094e9df84edf93124fc2aaaa653bd5fe89",
+      "body_blob": "ffd44d2e9a97a0a7c4d1878adaaf455a84a67789",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/34b990f0809e6182e562baa2095404b840836c93/review/reverse/1002-live-2025-05-20.md#L1",
+      "record_blob": "93268d2d95bba304d0b808703810d0637b9c23c8"
     }
   },
   "between_fronts": {
@@ -34752,7 +34878,7 @@
       "previous_confirmed_frontier_note": "上一快照#841原始L1-L240已覆盖；最新单文件记录确认#841原始L1-L840连续覆盖。",
       "rename_commit": null,
       "last_complete_baseline_blob": "9f8783c61fca87c13898458303745fe3e913778d",
-      "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L1080后刷新origin/corpus-review，HEAD仍为78b48b9fc4874926fe31722b6f667cbc9a18ab30；PROGRESS.md与逐文件记录确认正序#841 live/2024-06-30.md覆盖L1-L840、下一L841/C1。倒序#1002覆盖L1-L1080、下一L1081/C1；当前前沿日期差324天，#841–#1002共162份未完整覆盖，其中#842–#1001共160份未开始、两个前沿文件部分覆盖。"
+      "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L1200后刷新origin/corpus-review，HEAD仍为78b48b9fc4874926fe31722b6f667cbc9a18ab30；PROGRESS.md与逐文件记录确认正序#841 live/2024-06-30.md覆盖L1-L840、下一L841/C1。倒序#1002覆盖L1-L1200、下一L1201/C1；当前前沿日期差324天，#841–#1002共162份未完整覆盖，其中#842–#1001共160份未开始、两个前沿文件部分覆盖。"
     },
     "current_reverse_partial": {
       "ordinal": 1002,
@@ -34764,12 +34890,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L1080"
+        "L1-L1200"
       ],
-      "confirmed_next_position": "L1081 C1",
+      "confirmed_next_position": "L1201 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L1080; file review incomplete",
-      "note": "共同基线L1-L1080已逐字读全，空行计入；累计21组、35处高置信度修正。L1081-L2521尚未审校；L735、L755、L787、L823、L913、L975、L987、L1003、L1035、L1037、L1065共32条中低置信度候选保留。",
+      "coverage_record_status": "partial checkpoint updated through L1200; file review incomplete",
+      "note": "共同基线L1-L1200已逐字读全，空行计入；累计23组、37处高置信度修正。L1201-L2521尚未审校；L735、L755、L787、L823、L913、L975、L987、L1003、L1035、L1037、L1065及L1081-L1145共40条中低置信度候选保留。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -35215,6 +35341,86 @@
           "confidence": "high",
           "status": "corrected",
           "reason": "网友刚说销售推荐特斯拉分期，随后解释无需一次拿出大笔现金，语境唯一对应分期。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 1081,
+          "original_char_range": "C706-C709",
+          "quote": "户载程度",
+          "correction": "户子成都",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "同句问成都天气并提到穿无袖；“户子”是对主播的称呼。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1081,
+          "quote": "户子看危",
+          "status": "retained_for_review",
+          "reason": "重复短语所指不明，可能涉及“看微”等平台/操作用语。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1081,
+          "quote": "全身灯光汗",
+          "status": "retained_for_review",
+          "reason": "描述热天出门后的出汗情况，但具体原词不唯一。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 1083,
+          "original_char_range": "C11-C12",
+          "quote": "柯子",
+          "correction": "户子",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "该网友回应主播刚读到的“户子不仅有高中毕业证”弹幕，指称对象明确。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1083,
+          "quote": "币友",
+          "status": "retained_for_review",
+          "reason": "可能是群体称呼或误识，暂不替换。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1093,
+            1095,
+            1097
+          ],
+          "quote": "low me/漏米",
+          "status": "retained_for_review",
+          "reason": "同一谈话中重复出现，可能是网络用语或同音误识，保留原文。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1113,
+          "quote": "查复古是刀了吗",
+          "status": "retained_for_review",
+          "reason": "句子识别明显不稳，但整句目标无法唯一恢复。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1115,
+          "quote": "回国回国复古行吧",
+          "status": "retained_for_review",
+          "reason": "疑似误识或口语重复，目标词不明。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1135,
+          "quote": "第一任职完全第一任职",
+          "status": "retained_for_review",
+          "reason": "上下文与词组不清，不能据此猜测具体学历或任职表达。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1145,
+          "quote": "你看似户晨风我告诉你",
+          "status": "retained_for_review",
+          "reason": "可能有句界或误识问题，具体表达不明。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -35236,7 +35442,9 @@
         "L841-L900",
         "L901-L960",
         "L961-L1020",
-        "L1021-L1080"
+        "L1021-L1080",
+        "L1081-L1140",
+        "L1141-L1200"
       ],
       "long_line_windows": [
         {
@@ -35281,12 +35489,56 @@
             "C201-C400",
             "C401-C420"
           ]
+        },
+        {
+          "line": 1081,
+          "length_codepoints": 875,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C600",
+            "C601-C800",
+            "C801-C875"
+          ]
+        },
+        {
+          "line": 1103,
+          "length_codepoints": 512,
+          "ranges": [
+            "C1-C200",
+            "C201-C400",
+            "C401-C512"
+          ]
+        },
+        {
+          "line": 1119,
+          "length_codepoints": 224,
+          "ranges": [
+            "C1-C200",
+            "C201-C224"
+          ]
+        },
+        {
+          "line": 1135,
+          "length_codepoints": 249,
+          "ranges": [
+            "C1-C200",
+            "C201-C249"
+          ]
+        },
+        {
+          "line": 1145,
+          "length_codepoints": 274,
+          "ranges": [
+            "C1-C200",
+            "C201-C274"
+          ]
         }
       ],
-      "last_body_commit": "1d47ec3b500ba3ff5bfde119cef643169156cd6e",
-      "body_blob": "ff8c42d192ad2ebe28841e8ebec234560e1d8d41",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8a5be4555b4d060adf5171d26de34c1a73f49390/review/reverse/1002-live-2025-05-20.md#L1",
-      "record_blob": "de584ebe75c519fe87313d247bf0bf64840ae719"
+      "last_body_commit": "3421a6094e9df84edf93124fc2aaaa653bd5fe89",
+      "body_blob": "ffd44d2e9a97a0a7c4d1878adaaf455a84a67789",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/34b990f0809e6182e562baa2095404b840836c93/review/reverse/1002-live-2025-05-20.md#L1",
+      "record_blob": "93268d2d95bba304d0b808703810d0637b9c23c8"
     },
     "next_frontier_dates": {
       "forward_current": "2024-06-30",
@@ -35303,7 +35555,7 @@
       841,
       1002
     ],
-    "uncovered_note": "正序#841 live/2024-06-30.md已部分覆盖L1-L840、L841以后未审；倒序#1002 live/2025-05-20.md已部分覆盖L1-L1080、L1081-L2521未审；固定清单#842–#1001共160份未开始，两个前沿文件部分审校，未完整覆盖共162份。"
+    "uncovered_note": "正序#841 live/2024-06-30.md已部分覆盖L1-L840、L841以后未审；倒序#1002 live/2025-05-20.md已部分覆盖L1-L1200、L1201-L2521未审；固定清单#842–#1001共160份未开始，两个前沿文件部分审校，未完整覆盖共162份。"
   },
   "state_counts": {
     "complete_modified": 74,
@@ -35317,7 +35569,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "78b48b9fc4874926fe31722b6f667cbc9a18ab30",
-    "basis": "正序#841 live/2024-06-30.md原始L1-L840已确认覆盖，下一位置L841/C1；倒序#1002 live/2025-05-20.md原始L1-L1080已确认覆盖，下一位置L1081/C1。当前前沿均在live目录，日期差324天；固定清单#841–#1002有162份未完整覆盖。",
+    "basis": "正序#841 live/2024-06-30.md原始L1-L840已确认覆盖，下一位置L841/C1；倒序#1002 live/2025-05-20.md原始L1-L1200已确认覆盖，下一位置L1201/C1。当前前沿均在live目录，日期差324天；固定清单#841–#1002有162份未完整覆盖。",
     "reason": "当前前沿日期差324天、两个前沿之间仍有162份文件未完整审校，日期差和文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
@@ -35330,8 +35582,8 @@
     "complete_files": 74,
     "complete_physical_lines": 131488,
     "partial_files": 1,
-    "partial_physical_lines": 1080,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，另有#1002一份L1-L1080部分覆盖，不含自动扫描或预计范围。"
+    "partial_physical_lines": 1200,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，另有#1002一份L1-L1200部分覆盖，不含自动扫描或预计范围。"
   },
-  "next_position": "#1002 L1081 C1"
+  "next_position": "#1002 L1201 C1"
 }
