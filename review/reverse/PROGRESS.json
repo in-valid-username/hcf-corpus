@@ -13,8 +13,8 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "5c7283ed069c2ada276dc999ea9804abeb37248e",
-    "remote_head": "5c7283ed069c2ada276dc999ea9804abeb37248e",
+    "remote_commit": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
+    "remote_head": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
     "progress_file": "review/PROGRESS.md",
     "progress_file_blob_sha": "6e7d9f59fc2d628711c85fd48ebd8885216534b4",
     "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/5c7283ed069c2ada276dc999ea9804abeb37248e/review/PROGRESS.md",
@@ -29,7 +29,7 @@
     "coverage_record_path": "review/2024-07-08.md",
     "coverage_record_blob_sha": "5aa3dc9f5db9447bd651a92fc2e90bc95b1d350b",
     "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/b786b960bd799947fe72b70a0f9bae30607cd481/review/2024-07-08.md#L1",
-    "front_coverage": "#848 live/2024-07-08.md complete L1-L1863; #849 live/2024-07-09.md is the next file per latest remote progress page, actual unpushed coverage unknown",
+    "front_coverage": "#848 live/2024-07-08.md complete L1-L1863; latest progress page lists #849 live/2024-07-09.md from L1/C1; current branch changes its body but coverage remains unknown",
     "next_position": "#849 L1 C1",
     "front_ordinal": 849,
     "front_path": "live/2024-07-09.md",
@@ -51,13 +51,13 @@
     "actual_record_path": "review/2024-07-08.md",
     "actual_record_coverage": "#848 live/2024-07-08.md连续覆盖基线L1-L1863，正文提交cd9db3e91813965fe44e5e186f6b051527456e14。",
     "actual_record_next": "live/2024-07-09.md",
-    "actual_record_next_coverage": "#849无已确认逐文件覆盖记录；最新PROGRESS.md在提交5c7283e注明#849从L1/C1开始；不能排除未推送覆盖。",
+    "actual_record_next_coverage": "#849无已确认逐文件覆盖记录；最新进度页提交5c7283e将其列为从L1/C1开始的下一份。远程头083183d只修改#849正文，不据此推断审校覆盖。",
     "actual_record_blob": "5aa3dc9f5db9447bd651a92fc2e90bc95b1d350b",
-    "history_note": "2026-12-13刷新origin/corpus-review至5c7283ed069c2ada276dc999ea9804abeb37248e。最新review/PROGRESS.md blob 6e7d9f59fc2d628711c85fd48ebd8885216534b4确认#848 live/2024-07-08.md完整、下一#849 live/2024-07-09.md从L1/C1；#848逐文件记录仍为b786b960bd799947fe72b70a0f9bae30607cd481。#849无已确认逐文件覆盖记录，且不能排除正序未推送进度。",
-    "latest_recheck_note": "#996覆盖至L1400后刷新正序至5c7283ed069c2ada276dc999ea9804abeb37248e；PROGRESS.md确认#848完成，当前下一份#849 live/2024-07-09.md从L1/C1开始。",
-    "coverage_uncertainty": "最新远程进度页确认#848完整并将#849 live/2024-07-09.md列为从L1/C1开始的下一份；#849无已确认逐文件覆盖记录，正序未推送的实际位置无法确定。",
+    "history_note": "2026-12-13刷新origin/corpus-review至083183dc01cde0bcdb74a9f8ccddbd7e51007773。该头部提交只修改#849 live/2024-07-09.md正文（blob 29984e943a6aac15e8346011bc901deab4b30abb，基线blob 8f319f0e2e0be712964021ffcd840503c3118159），没有更新进度记录；未据正文差异推断覆盖。最近可靠进度页仍是提交5c7283ed069c2ada276dc999ea9804abeb37248e、blob 6e7d9f59fc2d628711c85fd48ebd8885216534b4，确认#848完整且下一#849从L1/C1开始。#849未推送阅读位置未知。",
+    "latest_recheck_note": "#996覆盖至L2000后刷新正序至083183dc01cde0bcdb74a9f8ccddbd7e51007773；该提交仅修改#849正文，无覆盖记录。最近可靠进度页5c7283ed069c2ada276dc999ea9804abeb37248e确认#848完成、下一#849从L1/C1；未推送位置未知。",
+    "coverage_uncertainty": "正序最近可确认逐文件审校记录仍为#848 live/2024-07-08.md完整L1-L1863；进度页提交5c7283e列#849 live/2024-07-09.md从L1/C1开始。最新头部083183d只改#849正文，没有覆盖记录，不据此推断进度；未推送位置无法确认。",
     "previous_confirmed_frontier_note": "上次可靠远程覆盖#848 L1-L1320；最新逐文件记录提交b786b96确认#848已完成至L1863。",
-    "previous_check_commit": "5c7283ed069c2ada276dc999ea9804abeb37248e",
+    "previous_check_commit": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
     "previous_confirmed_complete_count": 848,
     "previous_front_path": "live/2024-07-08.md",
     "last_complete_baseline_blob": "3d9d475a94bccaf879a2cf4af8077f899c75f984",
@@ -74,8 +74,14 @@
       "next_path": "live/2024-07-09.md",
       "next_position": "L1/C1",
       "conflicts_with_latest_file_record": false,
-      "unpushed_progress_unknown": true
-    }
+      "unpushed_progress_unknown": true,
+      "branch_head_with_unlogged_body_change": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
+      "body_blob": "29984e943a6aac15e8346011bc901deab4b30abb",
+      "body_change_not_counted_as_coverage": true
+    },
+    "observed_front_body_commit": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
+    "observed_front_body_blob": "29984e943a6aac15e8346011bc901deab4b30abb",
+    "observed_front_body_note": "该提交仅改#849正文；依据用户规则不作为实际审校覆盖证据。"
   },
   "reverse": {
     "complete_count": 80,
@@ -40191,7 +40197,7 @@
         "completion_record_commit": "62da33b20d058d5f3c1ca53f2727e6280918e1b8"
       }
     ],
-    "next_position": "#996 L1801 C1",
+    "next_position": "#996 L2001 C1",
     "complete_source_bytes_cumulative": 12192313,
     "complete_source_physical_lines_cumulative": 144550,
     "current_reverse_partial": {
@@ -40203,9 +40209,9 @@
       "pre_edit_physical_lines": 2719,
       "status": "partial",
       "covered_ranges": [
-        "L1-L1800"
+        "L1-L2000"
       ],
-      "next_position": "#996 L1801 C1",
+      "next_position": "#996 L2001 C1",
       "body_blob": "9002e8a5b1d6149659a3e46bb5a6d58e771e1eba",
       "body_commit": null,
       "record": "review/reverse/996-live-2025-05-09.md",
@@ -41219,12 +41225,169 @@
           "supporting_lines": [
             1737
           ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1873,
+            1875
+          ],
+          "quote": "搞边形",
+          "correction": "候选：两处“搞边形”改为“搞鞭刑”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "上下文谈惩罚，来电者接着说“打会死人”，指鞭刑。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1873",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1875"
+          ],
+          "supporting_lines": [
+            1869,
+            1875,
+            1877
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1905
+          ],
+          "quote": "双手要在胸前可以格打……要格打防止他攻击你",
+          "correction": "候选：两处“格打”改为“格挡”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "上下文描述防身时用双手格挡攻击。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1905"
+          ],
+          "supporting_lines": [
+            1901,
+            1905
+          ]
+        },
+        {
+          "type": "speaker_label_flip_candidate",
+          "original_lines": [
+            1891,
+            1893,
+            1895
+          ],
+          "quote": "户晨风：户子你不是会有路边上看……因为我看你的切片……",
+          "correction": "候选：L1893整行标签改为某网友。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "该行称呼主持人为“户子”并说“我看你的切片”，随后叙述自己的遭遇；相邻行继续谈这段经历。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1891",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1893",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1895"
+          ],
+          "supporting_lines": [
+            1891,
+            1895
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1979
+          ],
+          "quote": "的一扬顿挫",
+          "correction": "候选：“一扬顿挫”→“抑扬顿挫”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "相声评书语境及“该停停，该快快”均支持固定表达“抑扬顿挫”。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1979"
+          ],
+          "supporting_lines": [
+            1979,
+            1981
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1989
+          ],
+          "quote": "保险三天总是32块钱意外险",
+          "correction": "候选：“总是”→“总共”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "上下文说三天保险费用为32元，量词表达应为“总共”。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1989"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1989
+          ],
+          "quote": "别让你的来骚扰我了",
+          "correction": "候选：补“人”，为“别让你的人来骚扰我了”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "主持人同句紧接“没有人骚扰你的啊”，支持指代“你的人”。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1989"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1993
+          ],
+          "quote": "高铁也不剪片",
+          "correction": "候选：“剪片”→“检票”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "该SC段落讨论高铁检票流程；紧接着谈到买短乘长。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1993"
+          ],
+          "supporting_lines": [
+            1737,
+            1993
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1993
+          ],
+          "quote": "有人满短成长",
+          "correction": "候选：“满短成长”→“买短乘长”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "上下文为高铁客票和少停小站；L1737也谈到同一术语。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1993"
+          ],
+          "supporting_lines": [
+            1737,
+            1993
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1997
+          ],
+          "quote": "上纽昆都",
+          "correction": "候选：“昆都”→“昆杜”。",
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "上下文比较上海纽约大学与昆山杜克大学，简称可能为“上纽昆杜”；全文终审后确认。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1997"
+          ]
         }
       ],
-      "pending_candidate_count": 60,
+      "pending_candidate_count": 69,
       "coverage": {
         "first_line": 1,
-        "last_line": 1800,
+        "last_line": 2000,
         "read_windows": [
           "L1-L25",
           "L26-L50",
@@ -41289,7 +41452,11 @@
           "L1601-L1650",
           "L1651-L1700",
           "L1701-L1750",
-          "L1751-L1800"
+          "L1751-L1800",
+          "L1801-L1850",
+          "L1851-L1900",
+          "L1901-L1950",
+          "L1951-L2000"
         ],
         "long_lines": [
           {
@@ -41685,10 +41852,103 @@
               "C541-C720",
               "C721-C864"
             ]
+          },
+          {
+            "line": 1841,
+            "length_codepoints": 225,
+            "ranges": [
+              "C1-C180",
+              "C181-C225"
+            ]
+          },
+          {
+            "line": 1843,
+            "length_codepoints": 284,
+            "ranges": [
+              "C1-C180",
+              "C181-C284"
+            ]
+          },
+          {
+            "line": 1845,
+            "length_codepoints": 345,
+            "ranges": [
+              "C1-C180",
+              "C181-C345"
+            ]
+          },
+          {
+            "line": 1855,
+            "length_codepoints": 181,
+            "ranges": [
+              "C1-C180",
+              "C181-C181"
+            ]
+          },
+          {
+            "line": 1857,
+            "length_codepoints": 311,
+            "ranges": [
+              "C1-C180",
+              "C181-C311"
+            ]
+          },
+          {
+            "line": 1893,
+            "length_codepoints": 231,
+            "ranges": [
+              "C1-C180",
+              "C181-C231"
+            ]
+          },
+          {
+            "line": 1929,
+            "length_codepoints": 239,
+            "ranges": [
+              "C1-C180",
+              "C181-C239"
+            ]
+          },
+          {
+            "line": 1939,
+            "length_codepoints": 201,
+            "ranges": [
+              "C1-C180",
+              "C181-C201"
+            ]
+          },
+          {
+            "line": 1989,
+            "length_codepoints": 889,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C540",
+              "C541-C720",
+              "C721-C889"
+            ]
+          },
+          {
+            "line": 1993,
+            "length_codepoints": 600,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C540",
+              "C541-C600"
+            ]
+          },
+          {
+            "line": 1997,
+            "length_codepoints": 313,
+            "ranges": [
+              "C1-C180",
+              "C181-C313"
+            ]
           }
         ],
         "unread_ranges": [
-          "L1801-L2719"
+          "L2001-L2719"
         ],
         "unreadable_ranges": []
       }
@@ -41704,32 +41964,35 @@
       "last_complete_ordinal": 848,
       "original_path": "live/2024-07-09.md",
       "current_path": "live/2024-07-09.md",
-      "coverage": "#848 complete L1-L1863; latest progress page lists #849 live/2024-07-09.md from L1/C1; unpushed progress unknown",
+      "coverage": "#848 complete L1-L1863; latest progress page (5c7283e) lists #849 from L1/C1; branch head 083183d changes #849 body but has no coverage record, actual progress unknown",
       "next_position": "#849 L1 C1",
       "remaining_coverage": "#849 L1-L1153, then #850 onward",
       "pre_edit_bytes": 96154,
       "pre_edit_physical_lines": 1153,
       "baseline_blob": "8f319f0e2e0be712964021ffcd840503c3118159",
-      "body_blob": "8f319f0e2e0be712964021ffcd840503c3118159",
+      "body_blob": "29984e943a6aac15e8346011bc901deab4b30abb",
       "body_commit": null,
-      "coverage_record_commit": null,
-      "coverage_record_path": null,
-      "coverage_record_blob": null,
+      "coverage_record_commit": "b786b960bd799947fe72b70a0f9bae30607cd481",
+      "coverage_record_path": "review/2024-07-08.md",
+      "coverage_record_blob": "5aa3dc9f5db9447bd651a92fc2e90bc95b1d350b",
       "coverage_record_url": null,
-      "remote_head_when_confirmed": "5c7283ed069c2ada276dc999ea9804abeb37248e",
-      "status": "unreviewed_next",
+      "remote_head_when_confirmed": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
+      "status": "coverage_unconfirmed",
       "date": "2024-07-09",
       "previous_complete_record_commit": "b786b960bd799947fe72b70a0f9bae30607cd481",
       "previous_complete_record_path": "review/2024-07-08.md",
-      "previous_complete_record_blob": "5aa3dc9f5db9447bd651a92fc2e90bc95b1d350b"
+      "previous_complete_record_blob": "5aa3dc9f5db9447bd651a92fc2e90bc95b1d350b",
+      "observed_body_commit": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
+      "progress_commit": "5c7283ed069c2ada276dc999ea9804abeb37248e",
+      "progress_blob": "6e7d9f59fc2d628711c85fd48ebd8885216534b4"
     },
     "reverse_front": {
       "ordinal": 996,
       "last_complete_ordinal": 997,
       "original_path": "live/2025-05-09.md",
       "current_path": "live/2025-05-09.md",
-      "coverage": "#996 partial L1-L1800; next L1801; #997 complete",
-      "next_position": "#996 L1801 C1",
+      "coverage": "#996 partial L1-L2000; next L2001; #997 complete",
+      "next_position": "#996 L2001 C1",
       "remaining_coverage": "#996 L1101-L2719, then #995 onward",
       "pre_edit_bytes": 226396,
       "pre_edit_physical_lines": 2719,
@@ -41745,8 +42008,8 @@
     },
     "current_forward_ref": {
       "branch": "corpus-review",
-      "remote_commit": "5c7283ed069c2ada276dc999ea9804abeb37248e",
-      "remote_head": "5c7283ed069c2ada276dc999ea9804abeb37248e",
+      "remote_commit": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
+      "remote_head": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
       "progress_file": "review/PROGRESS.md",
       "progress_file_blob_sha": "6e7d9f59fc2d628711c85fd48ebd8885216534b4",
       "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/5c7283ed069c2ada276dc999ea9804abeb37248e/review/PROGRESS.md",
@@ -41761,7 +42024,7 @@
       "coverage_record_path": "review/2024-07-08.md",
       "coverage_record_blob_sha": "5aa3dc9f5db9447bd651a92fc2e90bc95b1d350b",
       "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/b786b960bd799947fe72b70a0f9bae30607cd481/review/2024-07-08.md#L1",
-      "front_coverage": "#848 live/2024-07-08.md complete L1-L1863; #849 live/2024-07-09.md is the next file per latest remote progress page, actual unpushed coverage unknown",
+      "front_coverage": "#848 live/2024-07-08.md complete L1-L1863; latest progress page lists #849 live/2024-07-09.md from L1/C1; current branch changes its body but coverage remains unknown",
       "next_position": "#849 L1 C1",
       "front_ordinal": 849,
       "front_path": "live/2024-07-09.md",
@@ -41783,13 +42046,13 @@
       "actual_record_path": "review/2024-07-08.md",
       "actual_record_coverage": "#848 live/2024-07-08.md连续覆盖基线L1-L1863，正文提交cd9db3e91813965fe44e5e186f6b051527456e14。",
       "actual_record_next": "live/2024-07-09.md",
-      "actual_record_next_coverage": "#849无已确认逐文件覆盖记录；最新PROGRESS.md在提交5c7283e注明#849从L1/C1开始；不能排除未推送覆盖。",
+      "actual_record_next_coverage": "#849无已确认逐文件覆盖记录；最新进度页提交5c7283e将其列为从L1/C1开始的下一份。远程头083183d只修改#849正文，不据此推断审校覆盖。",
       "actual_record_blob": "5aa3dc9f5db9447bd651a92fc2e90bc95b1d350b",
-      "history_note": "2026-12-13刷新origin/corpus-review至5c7283ed069c2ada276dc999ea9804abeb37248e。最新review/PROGRESS.md blob 6e7d9f59fc2d628711c85fd48ebd8885216534b4确认#848 live/2024-07-08.md完整、下一#849 live/2024-07-09.md从L1/C1；#848逐文件记录仍为b786b960bd799947fe72b70a0f9bae30607cd481。#849无已确认逐文件覆盖记录，且不能排除正序未推送进度。",
-      "latest_recheck_note": "#996覆盖至L1400后刷新正序至5c7283ed069c2ada276dc999ea9804abeb37248e；PROGRESS.md确认#848完成，当前下一份#849 live/2024-07-09.md从L1/C1开始。",
-      "coverage_uncertainty": "最新远程进度页确认#848完整并将#849 live/2024-07-09.md列为从L1/C1开始的下一份；#849无已确认逐文件覆盖记录，正序未推送的实际位置无法确定。",
+      "history_note": "2026-12-13刷新origin/corpus-review至083183dc01cde0bcdb74a9f8ccddbd7e51007773。该头部提交只修改#849 live/2024-07-09.md正文（blob 29984e943a6aac15e8346011bc901deab4b30abb，基线blob 8f319f0e2e0be712964021ffcd840503c3118159），没有更新进度记录；未据正文差异推断覆盖。最近可靠进度页仍是提交5c7283ed069c2ada276dc999ea9804abeb37248e、blob 6e7d9f59fc2d628711c85fd48ebd8885216534b4，确认#848完整且下一#849从L1/C1开始。#849未推送阅读位置未知。",
+      "latest_recheck_note": "#996覆盖至L2000后刷新正序至083183dc01cde0bcdb74a9f8ccddbd7e51007773；该提交仅修改#849正文，无覆盖记录。最近可靠进度页5c7283ed069c2ada276dc999ea9804abeb37248e确认#848完成、下一#849从L1/C1；未推送位置未知。",
+      "coverage_uncertainty": "正序最近可确认逐文件审校记录仍为#848 live/2024-07-08.md完整L1-L1863；进度页提交5c7283e列#849 live/2024-07-09.md从L1/C1开始。最新头部083183d只改#849正文，没有覆盖记录，不据此推断进度；未推送位置无法确认。",
       "previous_confirmed_frontier_note": "上次可靠远程覆盖#848 L1-L1320；最新逐文件记录提交b786b96确认#848已完成至L1863。",
-      "previous_check_commit": "5c7283ed069c2ada276dc999ea9804abeb37248e",
+      "previous_check_commit": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
       "previous_confirmed_complete_count": 848,
       "previous_front_path": "live/2024-07-08.md",
       "last_complete_baseline_blob": "3d9d475a94bccaf879a2cf4af8077f899c75f984",
@@ -41806,8 +42069,14 @@
         "next_path": "live/2024-07-09.md",
         "next_position": "L1/C1",
         "conflicts_with_latest_file_record": false,
-        "unpushed_progress_unknown": true
-      }
+        "unpushed_progress_unknown": true,
+        "branch_head_with_unlogged_body_change": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
+        "body_blob": "29984e943a6aac15e8346011bc901deab4b30abb",
+        "body_change_not_counted_as_coverage": true
+      },
+      "observed_front_body_commit": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
+      "observed_front_body_blob": "29984e943a6aac15e8346011bc901deab4b30abb",
+      "observed_front_body_note": "该提交仅改#849正文；依据用户规则不作为实际审校覆盖证据。"
     },
     "next_frontier_dates": {
       "forward_current": "2024-07-09",
@@ -41826,9 +42095,9 @@
       849,
       996
     ],
-    "uncovered_note": "正序最新远程进度页确认#848 live/2024-07-08.md完整、#849 live/2024-07-09.md为从L1/C1开始的下一份；未推送实际覆盖无法确认。倒序#996 live/2025-05-09.md已覆盖L1-L1800，尚余L1801-L2719；严格位于#849与#996之间的#850–#995有146份完整文件。",
-    "coverage_uncertainty": "最新远程进度页确认#848完整并将#849 live/2024-07-09.md列为从L1/C1开始的下一份；#849无已确认逐文件覆盖记录，正序未推送的实际位置无法确定。",
-    "front_coverage": "forward last confirmed #848 live/2024-07-08.md complete L1-L1863; #849 live/2024-07-09.md next at L1/C1 per remote progress, unpushed progress unknown; reverse #996 live/2025-05-09.md partial L1-L1800",
+    "uncovered_note": "正序#848的逐文件记录确认完整；最新可靠进度页列#849 live/2024-07-09.md从L1/C1开始。远程头083183d修改#849正文但没有覆盖记录，无法据此判断审校位置，未推送进度也未知。倒序#996 live/2025-05-09.md已覆盖L1-L2000，尚余L2001-L2719；#850–#995仍有146份完整文件严格位于两前沿之间。",
+    "coverage_uncertainty": "正序最近可确认逐文件审校记录仍为#848 live/2024-07-08.md完整L1-L1863；进度页提交5c7283e列#849 live/2024-07-09.md从L1/C1开始。最新头部083183d只改#849正文，没有覆盖记录，不据此推断进度；未推送位置无法确认。",
+    "front_coverage": "forward last confirmed #848 live/2024-07-08.md complete L1-L1863; #849 live/2024-07-09.md next at L1/C1 per last progress page but unlogged body changes exist and coverage is unknown; reverse #996 live/2025-05-09.md partial L1-L2000",
     "forward_pending_finalization_files_count": 0,
     "between_current_fronts_strict_file_count": 146,
     "checked_at": "2026-12-13",
@@ -41845,9 +42114,9 @@
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "5c7283ed069c2ada276dc999ea9804abeb37248e",
-    "basis": "最新正序PROGRESS.md提交5c7283e确认#848 live/2024-07-08.md完整，下一#849 live/2024-07-09.md从L1/C1开始；倒序#996 live/2025-05-09.md已覆盖L1-L1800。两端同属live/，前沿日期相差304天；严格位于#849与#996之间的#850–#995有146份文件。正序未推送进度无法确认。",
-    "reason": "前沿日期相差304天，严格位于两前沿之间仍有146份文件；两个自动停止条件均未触发。"
+    "checked_forward_commit": "083183dc01cde0bcdb74a9f8ccddbd7e51007773",
+    "basis": "最近可靠正序逐文件记录提交b786b96确认#848 live/2024-07-08.md完整；进度页5c7283e将#849 live/2024-07-09.md列为从L1/C1开始。远程头083183d修改#849正文但无覆盖记录，不据此推断进度。倒序#996已覆盖L1-L2000；同属live/的目标文件日期相差304天，严格中间#850–#995共146份。",
+    "reason": "可靠前沿日期相差304天，严格位于两端之间仍有146份文件；正序#849实际覆盖未知，两个可确认停止条件均未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
@@ -41859,9 +42128,9 @@
     "complete_files": 80,
     "complete_physical_lines": 144550,
     "partial_files": 1,
-    "partial_physical_lines": 1800,
-    "note": "按逐文件记录计，80份已完整覆盖144,550个基线物理行；另有#996部分覆盖L1-L1800，共1,800个原始物理行（空行计入）。"
+    "partial_physical_lines": 2000,
+    "note": "按逐文件记录计，80份已完整覆盖144,550个基线物理行；另有#996部分覆盖L1-L2000，共2,000个原始物理行（空行计入）。"
   },
-  "next_position": "#996 L1801 C1",
-  "coverage_uncertainty": "最新远程进度页确认#848完整并将#849 live/2024-07-09.md列为从L1/C1开始的下一份；#849无已确认逐文件覆盖记录，正序未推送的实际位置无法确定。"
+  "next_position": "#996 L2001 C1",
+  "coverage_uncertainty": "正序最近可确认逐文件审校记录仍为#848 live/2024-07-08.md完整L1-L1863；进度页提交5c7283e列#849 live/2024-07-09.md从L1/C1开始。最新头部083183d只改#849正文，没有覆盖记录，不据此推断进度；未推送位置无法确认。"
 }
