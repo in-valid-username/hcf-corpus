@@ -10,7 +10,7 @@
 
 - 原路径和现路径均为 `live/2024-07-26.md`；无 `-inc/-INC` 标记；基线blob `1e2bbd0a5f405d1befe830f6b9a9b0471479ac57`。原文148,894字节、1,783个原始物理行（892行有内容、891空行），无末尾换行；L1–L1783连续逐字覆盖，12个阅读窗口全部读完；103条超过120字符的长行均从C1读至行末，没有拆分或截断。第787–954窗口初次输出被截断，后拆分重读并补足L866空行，覆盖连续。
 - 修订正文149,197字节、1,823行、无末尾换行；22组高置信度文字修正（27处），11条说话人混合行拆分；机械重复扫描无异常，未删除问答、未改名或改变标记。中低置信度候选保留原文并列于记录。
-- 正文提交：[2ade83fcddc80c85415e51aa4dfe34b7d86eda98](https://github.com/in-valid-username/hcf-corpus/commit/2ade83fcddc80c85415e51aa4dfe34b7d86eda98)；逐文件记录提交：[e011e8830b0ff184a710b9e6ae1dae21ff9b3c86](https://github.com/in-valid-username/hcf-corpus/commit/e011e8830b0ff184a710b9e6ae1dae21ff9b3c86)。
+- 正文提交：[2ade83fcddc80c85415e51aa4dfe34b7d86eda98](https://github.com/in-valid-username/hcf-corpus/commit/2ade83fcddc80c85415e51aa4dfe34b7d86eda98)；逐文件记录提交：[ff6bf7d7709cde42d060aa948ab505590f6a976d](https://github.com/in-valid-username/hcf-corpus/commit/ff6bf7d7709cde42d060aa948ab505590f6a976d)。
 - 累计完成859/1,076份：基线原文33,669,105字节、400,303个物理行；尚余217份。全量审校仍未完成，续接第860份 `live/2024-07-27.md` L1/C1。
 
 ## 第858份完成（2026-12-13）
