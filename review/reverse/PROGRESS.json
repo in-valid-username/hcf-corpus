@@ -54,7 +54,7 @@
     "actual_record_next_coverage": "第848份尚未审校，下一位置为基线原始L1/C1。",
     "actual_record_blob": "70dc8cf47a1b8ecb39c49439d9772a5de806e30c",
     "history_note": "2026-12-13刷新origin/corpus-review至11195c0f91b1622e9263f1a994de4cf063c10e63。正序逐文件记录提交e9ac4e9d3ed12039d959e88da7451a75751217cc确认#847 live/2024-07-07.md L1-L1263完整；PROGRESS.md确认累计847份完整，下一#848 live/2024-07-08.md L1/C1。此前正文提交6eefc5c已由#847完整覆盖记录纳入确认。",
-    "latest_recheck_note": "#997覆盖至L1075后刷新正序；远端仍为11195c0f91b1622e9263f1a994de4cf063c10e63，正序#847完整，下一#848 live/2024-07-08.md L1/C1。",
+    "latest_recheck_note": "#997覆盖至L1175后刷新正序；远端仍为11195c0f91b1622e9263f1a994de4cf063c10e63，正序#847完整，下一#848 live/2024-07-08.md L1/C1。",
     "coverage_uncertainty": "正序最新逐文件记录和PROGRESS.md一致确认#847完整；未推送实时位置仍无法确认。",
     "previous_confirmed_frontier_note": "上一可靠远端记录为#847 L1-L1140；当前e9ac4e9逐文件记录已确认#847 L1-L1263完整。",
     "previous_check_commit": "6eefc5c4b198b8b691df1ebfb80b1bb643f38340",
@@ -39058,7 +39058,7 @@
         "next_position": "#997 L1 C1"
       }
     ],
-    "next_position": "#997 L1076 C1",
+    "next_position": "#997 L1176 C1",
     "complete_source_bytes_cumulative": 12055739,
     "complete_source_physical_lines_cumulative": 143049,
     "current_reverse_partial": {
@@ -39070,9 +39070,9 @@
       "pre_edit_physical_lines": 1501,
       "status": "partial",
       "covered_ranges": [
-        "L1-L1075"
+        "L1-L1175"
       ],
-      "next_position": "#997 L1076 C1",
+      "next_position": "#997 L1176 C1",
       "record": "review/reverse/997-live-2025-05-10.md",
       "record_commit": "241f39273ce8cc5814dffa574abaabcebd883098",
       "record_blob": "b0583d6dd9b9b54b6579d155ee03b1ad01e22f08",
@@ -39110,9 +39110,9 @@
       "last_complete_ordinal": 998,
       "original_path": "live/2025-05-10.md",
       "current_path": "live/2025-05-10.md",
-      "coverage": "#997 partial L1-L1075; next L1076/C1; #998 complete",
-      "next_position": "#997 L1076 C1",
-      "remaining_coverage": "#997 L1076-L1501, then #996 onward",
+      "coverage": "#997 partial L1-L1175; next L1176/C1; #998 complete",
+      "next_position": "#997 L1176 C1",
+      "remaining_coverage": "#997 L1176-L1501, then #996 onward",
       "pre_edit_bytes": 136574,
       "pre_edit_physical_lines": 1501,
       "baseline_blob": "5761fcaa9979a5a3f9539e69a0132afeaa8ca59f",
@@ -39208,9 +39208,9 @@
       848,
       997
     ],
-    "uncovered_note": "正序下一文件#848 live/2024-07-08.md尚未审校（1,863行）；#849–#996共148份完整文件尚未覆盖；倒序#997 live/2025-05-10.md已覆盖L1-L1075，尚余L1076-L1501。",
-    "coverage_uncertainty": "正序#847 L1-L1263完整、#848尚未审校；倒序本任务#997 L1-L1075；未推送实时位置无法确认，已确认范围无重叠。",
-    "front_coverage": "forward #848 live/2024-07-08.md not started; reverse #997 live/2025-05-10.md partial L1-L1075; next unread #848 L1 and #997 L1076",
+    "uncovered_note": "正序下一文件#848 live/2024-07-08.md尚未审校（1,863行）；#849–#996共148份完整文件尚未覆盖；倒序#997 live/2025-05-10.md已覆盖L1-L1175，尚余L1176-L1501。",
+    "coverage_uncertainty": "正序#847 L1-L1263完整、#848尚未审校；倒序本任务#997 L1-L1175；未推送实时位置无法确认，已确认范围无重叠。",
+    "front_coverage": "forward #848 live/2024-07-08.md not started; reverse #997 live/2025-05-10.md partial L1-L1175; next unread #848 L1 and #997 L1176",
     "forward_pending_finalization_files_count": 0,
     "between_current_fronts_strict_file_count": 148,
     "checked_at": "2026-12-13",
@@ -39241,9 +39241,9 @@
     "complete_files": 79,
     "complete_physical_lines": 143049,
     "partial_files": 1,
-    "partial_physical_lines": 1075,
-    "note": "按逐文件记录计，79份已完整覆盖，共143,049个基线物理行（含空行）；另有#997部分覆盖L1-L1075，共1,075个原始物理行。"
+    "partial_physical_lines": 1175,
+    "note": "按逐文件记录计，79份已完整覆盖，共143,049个基线物理行（含空行）；另有#997部分覆盖L1-L1175，共1,175个原始物理行。"
   },
   "next_position": "#997 L951 C1",
-  "coverage_uncertainty": "正序#847已完整审校，下一#848 live/2024-07-08.md尚未审校；倒序#997 live/2025-05-10.md L1-L1075，下一L1076。未推送实时位置无法确认；未发现已确认重叠。"
+  "coverage_uncertainty": "正序#847已完整审校，下一#848 live/2024-07-08.md尚未审校；倒序#997 live/2025-05-10.md L1-L1175，下一L1176。未推送实时位置无法确认；未发现已确认重叠。"
 }
