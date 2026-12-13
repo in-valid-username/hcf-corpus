@@ -18,7 +18,7 @@
 
 - live/2024-07-02.md 原路径、现路径相同；基线blob 1238b4b7fe527923f9b762373fd07aaa02fc5230。原文132,969字节、1,777个物理行（888空行），无末尾换行；原始L1–L1777连续逐字覆盖，全部37条长行按字符偏移读全。
 - 43处高置信度修正涉及28个原始行；修订后132,968字节、1,777行，无末尾换行。未删除内容/问答、未改名或修改 -inc 标记；无确认的错标说话人。24个连续“诶”及其他口语重复保留，无大段机械重复。
-- 17条中低置信度候选和全部长行偏移见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/21fb3abedf979fb03b47b7bf7b1962ceae5a711e/review/2024-07-02.md#L1)。正文提交：[7e5857ca2f787f4d651c83846268775e2bb3ba08](https://github.com/in-valid-username/hcf-corpus/commit/7e5857ca2f787f4d651c83846268775e2bb3ba08)；逐文件记录提交：[21fb3abedf979fb03b47b7bf7b1962ceae5a711e](https://github.com/in-valid-username/hcf-corpus/commit/21fb3abedf979fb03b47b7bf7b1962ceae5a711e)。
+- 18条中低置信度候选和全部长行偏移见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/21fb3abedf979fb03b47b7bf7b1962ceae5a711e/review/2024-07-02.md#L1)。正文提交：[7e5857ca2f787f4d651c83846268775e2bb3ba08](https://github.com/in-valid-username/hcf-corpus/commit/7e5857ca2f787f4d651c83846268775e2bb3ba08)；逐文件记录提交：[21fb3abedf979fb03b47b7bf7b1962ceae5a711e](https://github.com/in-valid-username/hcf-corpus/commit/21fb3abedf979fb03b47b7bf7b1962ceae5a711e)。
 - 累计完成842/1,076份：基线原文累计30,968,326字节、368,396个物理行；尚余234份。下一份第843份 live/2024-07-03.md 从原始L1/C1开始，基线blob 9b59b0dd314f5af89cc4fa8142cc2e64386b578d。
 
 ## 第840份完成（2026-12-13）
