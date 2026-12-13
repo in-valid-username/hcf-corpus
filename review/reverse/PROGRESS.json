@@ -78,7 +78,7 @@
     "previous_confirmed_frontier_note": "上一快照#841原始L1-L240已覆盖；最新单文件记录确认#841原始L1-L840连续覆盖。",
     "rename_commit": null,
     "last_complete_baseline_blob": "9f8783c61fca87c13898458303745fe3e913778d",
-    "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L960后刷新origin/corpus-review，HEAD为78b48b9fc4874926fe31722b6f667cbc9a18ab30；PROGRESS.md与逐文件记录确认正序#841 live/2024-06-30.md覆盖L1-L840、下一L841/C1。倒序#1002覆盖L1-L960、下一L961/C1；当前前沿日期差324天，#841–#1002共162份未完整覆盖，其中#842–#1001共160份未开始、两个前沿文件部分覆盖。"
+    "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L1080后刷新origin/corpus-review，HEAD仍为78b48b9fc4874926fe31722b6f667cbc9a18ab30；PROGRESS.md与逐文件记录确认正序#841 live/2024-06-30.md覆盖L1-L840、下一L841/C1。倒序#1002覆盖L1-L1080、下一L1081/C1；当前前沿日期差324天，#841–#1002共162份未完整覆盖，其中#842–#1001共160份未开始、两个前沿文件部分覆盖。"
   },
   "reverse": {
     "complete_count": 74,
@@ -34100,7 +34100,7 @@
         ]
       }
     ],
-    "next_position": "#1002 L961 C1",
+    "next_position": "#1002 L1081 C1",
     "complete_source_bytes_cumulative": 11247811,
     "complete_source_physical_lines_cumulative": 131488,
     "current_reverse_partial": {
@@ -34113,12 +34113,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L960"
+        "L1-L1080"
       ],
-      "confirmed_next_position": "L961 C1",
+      "confirmed_next_position": "L1081 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L960; file review incomplete",
-      "note": "共同基线L1-L960已逐字读全，空行计入；累计19组、33处高置信度修正。L961-L2521尚未审校；L735、L755、L787、L823、L913共25条中低置信度候选保留。",
+      "coverage_record_status": "partial checkpoint updated through L1080; file review incomplete",
+      "note": "共同基线L1-L1080已逐字读全，空行计入；累计21组、35处高置信度修正。L1081-L2521尚未审校；L735、L755、L787、L823、L913、L975、L987、L1003、L1035、L1037、L1065共32条中低置信度候选保留。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -34495,6 +34495,75 @@
           "confidence": "high",
           "status": "corrected",
           "reason": "主播L921先确认“你这个没说错，是这样的”，网友随后是在确认自己买车也享受不到北美版FSD效果。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 967,
+          "original_char_range": "C5-C8",
+          "quote": "做得了吗",
+          "correction": "坐得了吗",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "前后正在讨论Model 3后排空间和能否坐进去，动词明确。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 975,
+          "quote": "我看一下你是不是要去吧",
+          "status": "retained_for_review",
+          "reason": "正在要求开视频核实身高，但句尾目标不明。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 987,
+          "quote": "快怕什么",
+          "status": "retained_for_review",
+          "reason": "可能是“还怕什么”或“害怕什么”，无法唯一确定。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1003,
+          "quote": "不露脸不是露脸",
+          "status": "retained_for_review",
+          "reason": "可能是口语重复或自我修正，句界不明。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1003,
+          "quote": "把家里面什么都造出来来来达到",
+          "status": "retained_for_review",
+          "reason": "词语和切分疑点，无法唯一恢复。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1035,
+          "quote": "ChinaN",
+          "status": "retained_for_review",
+          "reason": "鞋码标签可能是China、CN或其他写法，未能确认。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1037,
+          "quote": "正常的40和41都可以穿了40.5",
+          "status": "retained_for_review",
+          "reason": "尺码与句界表述不清，不能唯一恢复。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1065,
+          "quote": "北美那边他是买是给自己买",
+          "status": "retained_for_review",
+          "reason": "保险语境大致可理解，但重复处的原句形式不明。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 1079,
+          "original_char_range": "C14-C15",
+          "quote": "分析",
+          "correction": "分期",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "网友刚说销售推荐特斯拉分期，随后解释无需一次拿出大笔现金，语境唯一对应分期。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -34514,7 +34583,9 @@
         "L721-L780",
         "L781-L840",
         "L841-L900",
-        "L901-L960"
+        "L901-L960",
+        "L961-L1020",
+        "L1021-L1080"
       ],
       "long_line_windows": [
         {
@@ -34561,10 +34632,10 @@
           ]
         }
       ],
-      "last_body_commit": "1f2ac376f634c714e2e17e72728989777d13bc18",
-      "body_blob": "f3bd927fa6e0968fd51f83ccdbe62ba873370bba",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/ffa0c33acd10de79a672fa66c37661cb6815b692/review/reverse/1002-live-2025-05-20.md#L1",
-      "record_blob": "22b121dda0534b6ac423e5606c7cd9fc3a8f4193"
+      "last_body_commit": "1d47ec3b500ba3ff5bfde119cef643169156cd6e",
+      "body_blob": "ff8c42d192ad2ebe28841e8ebec234560e1d8d41",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8a5be4555b4d060adf5171d26de34c1a73f49390/review/reverse/1002-live-2025-05-20.md#L1",
+      "record_blob": "de584ebe75c519fe87313d247bf0bf64840ae719"
     }
   },
   "between_fronts": {
@@ -34681,7 +34752,7 @@
       "previous_confirmed_frontier_note": "上一快照#841原始L1-L240已覆盖；最新单文件记录确认#841原始L1-L840连续覆盖。",
       "rename_commit": null,
       "last_complete_baseline_blob": "9f8783c61fca87c13898458303745fe3e913778d",
-      "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L960后刷新origin/corpus-review，HEAD为78b48b9fc4874926fe31722b6f667cbc9a18ab30；PROGRESS.md与逐文件记录确认正序#841 live/2024-06-30.md覆盖L1-L840、下一L841/C1。倒序#1002覆盖L1-L960、下一L961/C1；当前前沿日期差324天，#841–#1002共162份未完整覆盖，其中#842–#1001共160份未开始、两个前沿文件部分覆盖。"
+      "latest_recheck_note": "2026-12-13在倒序#1002覆盖至L1080后刷新origin/corpus-review，HEAD仍为78b48b9fc4874926fe31722b6f667cbc9a18ab30；PROGRESS.md与逐文件记录确认正序#841 live/2024-06-30.md覆盖L1-L840、下一L841/C1。倒序#1002覆盖L1-L1080、下一L1081/C1；当前前沿日期差324天，#841–#1002共162份未完整覆盖，其中#842–#1001共160份未开始、两个前沿文件部分覆盖。"
     },
     "current_reverse_partial": {
       "ordinal": 1002,
@@ -34693,12 +34764,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L960"
+        "L1-L1080"
       ],
-      "confirmed_next_position": "L961 C1",
+      "confirmed_next_position": "L1081 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L960; file review incomplete",
-      "note": "共同基线L1-L960已逐字读全，空行计入；累计19组、33处高置信度修正。L961-L2521尚未审校；L735、L755、L787、L823、L913共25条中低置信度候选保留。",
+      "coverage_record_status": "partial checkpoint updated through L1080; file review incomplete",
+      "note": "共同基线L1-L1080已逐字读全，空行计入；累计21组、35处高置信度修正。L1081-L2521尚未审校；L735、L755、L787、L823、L913、L975、L987、L1003、L1035、L1037、L1065共32条中低置信度候选保留。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -35075,6 +35146,75 @@
           "confidence": "high",
           "status": "corrected",
           "reason": "主播L921先确认“你这个没说错，是这样的”，网友随后是在确认自己买车也享受不到北美版FSD效果。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 967,
+          "original_char_range": "C5-C8",
+          "quote": "做得了吗",
+          "correction": "坐得了吗",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "前后正在讨论Model 3后排空间和能否坐进去，动词明确。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 975,
+          "quote": "我看一下你是不是要去吧",
+          "status": "retained_for_review",
+          "reason": "正在要求开视频核实身高，但句尾目标不明。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 987,
+          "quote": "快怕什么",
+          "status": "retained_for_review",
+          "reason": "可能是“还怕什么”或“害怕什么”，无法唯一确定。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1003,
+          "quote": "不露脸不是露脸",
+          "status": "retained_for_review",
+          "reason": "可能是口语重复或自我修正，句界不明。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1003,
+          "quote": "把家里面什么都造出来来来达到",
+          "status": "retained_for_review",
+          "reason": "词语和切分疑点，无法唯一恢复。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1035,
+          "quote": "ChinaN",
+          "status": "retained_for_review",
+          "reason": "鞋码标签可能是China、CN或其他写法，未能确认。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1037,
+          "quote": "正常的40和41都可以穿了40.5",
+          "status": "retained_for_review",
+          "reason": "尺码与句界表述不清，不能唯一恢复。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 1065,
+          "quote": "北美那边他是买是给自己买",
+          "status": "retained_for_review",
+          "reason": "保险语境大致可理解，但重复处的原句形式不明。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 1079,
+          "original_char_range": "C14-C15",
+          "quote": "分析",
+          "correction": "分期",
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "网友刚说销售推荐特斯拉分期，随后解释无需一次拿出大笔现金，语境唯一对应分期。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -35094,7 +35234,9 @@
         "L721-L780",
         "L781-L840",
         "L841-L900",
-        "L901-L960"
+        "L901-L960",
+        "L961-L1020",
+        "L1021-L1080"
       ],
       "long_line_windows": [
         {
@@ -35141,10 +35283,10 @@
           ]
         }
       ],
-      "last_body_commit": "1f2ac376f634c714e2e17e72728989777d13bc18",
-      "body_blob": "f3bd927fa6e0968fd51f83ccdbe62ba873370bba",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/ffa0c33acd10de79a672fa66c37661cb6815b692/review/reverse/1002-live-2025-05-20.md#L1",
-      "record_blob": "22b121dda0534b6ac423e5606c7cd9fc3a8f4193"
+      "last_body_commit": "1d47ec3b500ba3ff5bfde119cef643169156cd6e",
+      "body_blob": "ff8c42d192ad2ebe28841e8ebec234560e1d8d41",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8a5be4555b4d060adf5171d26de34c1a73f49390/review/reverse/1002-live-2025-05-20.md#L1",
+      "record_blob": "de584ebe75c519fe87313d247bf0bf64840ae719"
     },
     "next_frontier_dates": {
       "forward_current": "2024-06-30",
@@ -35161,7 +35303,7 @@
       841,
       1002
     ],
-    "uncovered_note": "正序#841 live/2024-06-30.md已部分覆盖L1-L840、L841以后未审；倒序#1002 live/2025-05-20.md已部分覆盖L1-L960、L961-L2521未审；固定清单#842–#1001共160份未开始，两个前沿文件部分审校，未完整覆盖共162份。"
+    "uncovered_note": "正序#841 live/2024-06-30.md已部分覆盖L1-L840、L841以后未审；倒序#1002 live/2025-05-20.md已部分覆盖L1-L1080、L1081-L2521未审；固定清单#842–#1001共160份未开始，两个前沿文件部分审校，未完整覆盖共162份。"
   },
   "state_counts": {
     "complete_modified": 74,
@@ -35175,7 +35317,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "78b48b9fc4874926fe31722b6f667cbc9a18ab30",
-    "basis": "正序#841 live/2024-06-30.md原始L1-L840已确认覆盖，下一位置L841/C1；倒序#1002 live/2025-05-20.md原始L1-L960已确认覆盖，下一位置L961/C1。当前前沿均在live目录，日期差324天；固定清单#841–#1002有162份未完整覆盖。",
+    "basis": "正序#841 live/2024-06-30.md原始L1-L840已确认覆盖，下一位置L841/C1；倒序#1002 live/2025-05-20.md原始L1-L1080已确认覆盖，下一位置L1081/C1。当前前沿均在live目录，日期差324天；固定清单#841–#1002有162份未完整覆盖。",
     "reason": "当前前沿日期差324天、两个前沿之间仍有162份文件未完整审校，日期差和文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
@@ -35188,8 +35330,8 @@
     "complete_files": 74,
     "complete_physical_lines": 131488,
     "partial_files": 1,
-    "partial_physical_lines": 960,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，另有#1002一份L1-L960部分覆盖，不含自动扫描或预计范围。"
+    "partial_physical_lines": 1080,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖，另有#1002一份L1-L1080部分覆盖，不含自动扫描或预计范围。"
   },
-  "next_position": "#1002 L961 C1"
+  "next_position": "#1002 L1081 C1"
 }
