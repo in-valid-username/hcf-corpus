@@ -40196,7 +40196,7 @@
         "completion_record_commit": "62da33b20d058d5f3c1ca53f2727e6280918e1b8"
       }
     ],
-    "next_position": "#996 L2001 C1",
+    "next_position": "#996 L2201 C1",
     "complete_source_bytes_cumulative": 12192313,
     "complete_source_physical_lines_cumulative": 144550,
     "current_reverse_partial": {
@@ -40208,9 +40208,9 @@
       "pre_edit_physical_lines": 2719,
       "status": "partial",
       "covered_ranges": [
-        "L1-L2000"
+        "L1-L2200"
       ],
-      "next_position": "#996 L2001 C1",
+      "next_position": "#996 L2201 C1",
       "body_blob": "9002e8a5b1d6149659a3e46bb5a6d58e771e1eba",
       "body_commit": null,
       "record": "review/reverse/996-live-2025-05-09.md",
@@ -41381,12 +41381,112 @@
           "source_urls": [
             "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1997"
           ]
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_lines": [
+            2051,
+            2053,
+            2055,
+            2057,
+            2059,
+            2061,
+            2063
+          ],
+          "quote": "吗？／上。／海纽约大。／学……／相提并论。／并论。",
+          "correction": null,
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "连续对话中出现多处词语和短句在标签间断开；说话人有重叠，具体移动范围不唯一。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2051",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2053",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2055",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2057",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2059",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2061",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2063"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            2075
+          ],
+          "quote": "这些深学的过程中",
+          "correction": "候选：“深学”→“深造”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "同一对话多次讨论境外深造、读研与博士项目。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2075"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            2131
+          ],
+          "quote": "部分硕士深造院校级项目",
+          "correction": "候选：“院校级项目”→“院校及项目”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "上下文是在屏幕上列举硕士深造院校及项目。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2131"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            2143
+          ],
+          "quote": "他们绝对名字都不一样",
+          "correction": "候选：“绝对”可能是“的”。",
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "语境在比较硕博项目名称、内容和经费；更可能是“他们的名字都不一样”，全文终审后确认。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2143"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            2155
+          ],
+          "quote": "你直接在会员的搜索",
+          "correction": "词形不明，暂不修正。",
+          "confidence": "low",
+          "status": "pending_full_file_review",
+          "reason": "讨论在线查找学校报告，可能涉及网页搜索，但无法唯一还原。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2155"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            2193
+          ],
+          "quote": "分数限高不等于含金量",
+          "correction": "候选：“分数限高”→“分数线高”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "L1381同一文件重复出现此误写，且长行中也有正确“分数线高”的用例。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L2193"
+          ],
+          "supporting_lines": [
+            1381,
+            2193
+          ]
         }
       ],
-      "pending_candidate_count": 69,
+      "pending_candidate_count": 75,
       "coverage": {
         "first_line": 1,
-        "last_line": 2000,
+        "last_line": 2200,
         "read_windows": [
           "L1-L25",
           "L26-L50",
@@ -41455,7 +41555,11 @@
           "L1801-L1850",
           "L1851-L1900",
           "L1901-L1950",
-          "L1951-L2000"
+          "L1951-L2000",
+          "L2001-L2050",
+          "L2051-L2100",
+          "L2101-L2150",
+          "L2151-L2200"
         ],
         "long_lines": [
           {
@@ -41944,10 +42048,109 @@
               "C1-C180",
               "C181-C313"
             ]
+          },
+          {
+            "line": 2003,
+            "length_codepoints": 188,
+            "ranges": [
+              "C1-C180",
+              "C181-C188"
+            ]
+          },
+          {
+            "line": 2021,
+            "length_codepoints": 237,
+            "ranges": [
+              "C1-C180",
+              "C181-C237"
+            ]
+          },
+          {
+            "line": 2071,
+            "length_codepoints": 251,
+            "ranges": [
+              "C1-C180",
+              "C181-C251"
+            ]
+          },
+          {
+            "line": 2089,
+            "length_codepoints": 188,
+            "ranges": [
+              "C1-C180",
+              "C181-C188"
+            ]
+          },
+          {
+            "line": 2091,
+            "length_codepoints": 286,
+            "ranges": [
+              "C1-C180",
+              "C181-C286"
+            ]
+          },
+          {
+            "line": 2101,
+            "length_codepoints": 238,
+            "ranges": [
+              "C1-C180",
+              "C181-C238"
+            ]
+          },
+          {
+            "line": 2129,
+            "length_codepoints": 281,
+            "ranges": [
+              "C1-C180",
+              "C181-C281"
+            ]
+          },
+          {
+            "line": 2131,
+            "length_codepoints": 371,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C371"
+            ]
+          },
+          {
+            "line": 2147,
+            "length_codepoints": 249,
+            "ranges": [
+              "C1-C180",
+              "C181-C249"
+            ]
+          },
+          {
+            "line": 2157,
+            "length_codepoints": 200,
+            "ranges": [
+              "C1-C180",
+              "C181-C200"
+            ]
+          },
+          {
+            "line": 2193,
+            "length_codepoints": 609,
+            "ranges": [
+              "C1-C180",
+              "C181-C360",
+              "C361-C540",
+              "C541-C609"
+            ]
+          },
+          {
+            "line": 2197,
+            "length_codepoints": 346,
+            "ranges": [
+              "C1-C180",
+              "C181-C346"
+            ]
           }
         ],
         "unread_ranges": [
-          "L2001-L2719"
+          "L2201-L2719"
         ],
         "unreadable_ranges": []
       }
@@ -41991,8 +42194,8 @@
       "last_complete_ordinal": 997,
       "original_path": "live/2025-05-09.md",
       "current_path": "live/2025-05-09.md",
-      "coverage": "#996 partial L1-L2000; next L2001; #997 complete",
-      "next_position": "#996 L2001 C1",
+      "coverage": "#996 partial L1-L2200; next L2201; #997 complete",
+      "next_position": "#996 L2201 C1",
       "remaining_coverage": "#996 L1101-L2719, then #995 onward",
       "pre_edit_bytes": 226396,
       "pre_edit_physical_lines": 2719,
@@ -42094,9 +42297,9 @@
       850,
       996
     ],
-    "uncovered_note": "正序最新逐文件记录确认#849 live/2024-07-09.md完整覆盖L1-L1153，下一#850 live/2024-07-11.md从L1/C1开始；未推送实时覆盖无法确认。倒序#996 live/2025-05-09.md已覆盖L1-L2000，尚余L2001-L2719；严格位于#850与#996两前沿之间的#851–#995有145份完整文件。",
+    "uncovered_note": "正序最新逐文件记录确认#849 live/2024-07-09.md完整覆盖L1-L1153，下一#850 live/2024-07-11.md从L1/C1开始；未推送实时覆盖无法确认。倒序#996 live/2025-05-09.md已覆盖L1-L2200，尚余L2201-L2719；严格位于#850与#996两前沿之间的#851–#995有145份完整文件。",
     "coverage_uncertainty": "正序最新逐文件记录确认#849 live/2024-07-09.md完整覆盖L1-L1153；最新进度页将#850 live/2024-07-11.md列为从L1/C1开始的下一份。正序未推送的实时进度无法确认。",
-    "front_coverage": "forward last confirmed #849 live/2024-07-09.md complete L1-L1153; next #850 live/2024-07-11.md L1/C1 per latest remote progress; reverse #996 live/2025-05-09.md partial L1-L2000",
+    "front_coverage": "forward last confirmed #849 live/2024-07-09.md complete L1-L1153; next #850 live/2024-07-11.md L1/C1 per latest remote progress; reverse #996 live/2025-05-09.md partial L1-L2200",
     "forward_pending_finalization_files_count": 0,
     "between_current_fronts_strict_file_count": 145,
     "checked_at": "2026-12-13",
@@ -42114,7 +42317,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "b871e9d3df5753bea53aca6aace0bf16dab9ddb3",
-    "basis": "最新正序逐文件记录提交8b7cac88f645f94ce5f33f63b4bc8a8e1b806ad5确认#849 live/2024-07-09.md完整覆盖L1-L1153；下一#850 live/2024-07-11.md从L1/C1开始。倒序#996 live/2025-05-09.md已覆盖L1-L2000。两端同属live/，前沿目标日期相差302天；严格位于#850与#996之间的#851–#995共145份文件。正序未推送进度无法确认。",
+    "basis": "最新正序逐文件记录提交8b7cac8确认#849 live/2024-07-09.md完整覆盖L1-L1153；下一#850 live/2024-07-11.md从L1/C1开始。倒序#996已覆盖L1-L2200。两端同属live/，前沿目标日期相差302天；严格位于#850与#996之间的#851–#995共145份。正序未推送进度无法确认。",
     "reason": "前沿日期相差302天，严格位于两前沿之间仍有145份文件；两个自动停止条件均未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
@@ -42127,8 +42330,8 @@
     "complete_files": 80,
     "complete_physical_lines": 144550,
     "partial_files": 1,
-    "partial_physical_lines": 2000,
-    "note": "按逐文件记录计，80份已完整覆盖144,550个基线物理行；另有#996部分覆盖L1-L2000，共2,000个原始物理行（空行计入）。"
+    "partial_physical_lines": 2200,
+    "note": "按逐文件记录计，80份已完整覆盖144,550个基线物理行；另有#996部分覆盖L1-L2200，共2,200个原始物理行（空行计入）。"
   },
   "next_position": "#996 L2001 C1",
   "coverage_uncertainty": "正序最新逐文件记录确认#849 live/2024-07-09.md完整覆盖L1-L1153；最新进度页将#850 live/2024-07-11.md列为从L1/C1开始的下一份。正序未推送的实时进度无法确认。"
