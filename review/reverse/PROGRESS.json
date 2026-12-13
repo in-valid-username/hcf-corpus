@@ -53484,10 +53484,10 @@
         "status": "partial",
         "coverage": {
           "first_line": 1,
-          "last_line": 1480,
+          "last_line": 1630,
           "unread_ranges": [
             [
-              1481,
+              1631,
               2597
             ]
           ],
@@ -53631,6 +53631,26 @@
             [
               1469,
               1480
+            ],
+            [
+              1481,
+              1505
+            ],
+            [
+              1506,
+              1530
+            ],
+            [
+              1531,
+              1560
+            ],
+            [
+              1561,
+              1580
+            ],
+            [
+              1581,
+              1630
             ]
           ],
           "long_lines": [
@@ -54715,6 +54735,48 @@
                   722
                 ]
               ]
+            },
+            {
+              "line": 1513,
+              "codepoints": 144,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  144
+                ]
+              ]
+            },
+            {
+              "line": 1605,
+              "codepoints": 240,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  240
+                ]
+              ]
+            },
+            {
+              "line": 1613,
+              "codepoints": 130,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  130
+                ]
+              ]
             }
           ],
           "discarded_truncated_output_reread": [
@@ -54745,72 +54807,6 @@
         },
         "issues": [
           {
-            "type": "transcription_correction",
-            "original_lines": [
-              69
-            ],
-            "quote": "火里满满",
-            "correction": "活力满满",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "随后连续说“不瞌睡了、腰也不疼了、背也不酸了”，与“活力满满”固定表达吻合。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L69"
-            ],
-            "final_review": "结合上下文，原词明确。",
-            "original_char_ranges": [
-              {
-                "line": 69,
-                "first_char": 262,
-                "last_char": 265
-              }
-            ]
-          },
-          {
-            "type": "transcription_correction",
-            "original_lines": [
-              117
-            ],
-            "quote": "朱自兴",
-            "correction": "朱自清",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "语境明确提到作家及其文章，人名为朱自清。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L117"
-            ],
-            "final_review": "只修正可明确确认的人名；同句其他词暂不改。",
-            "original_char_ranges": [
-              {
-                "line": 117,
-                "first_char": 180,
-                "last_char": 182
-              }
-            ]
-          },
-          {
-            "type": "transcription_correction",
-            "original_lines": [
-              121
-            ],
-            "quote": "上西",
-            "correction": "山西",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "相邻对话明确提及大同、太原，指山西。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L121"
-            ],
-            "final_review": "根据相邻城市名确认。",
-            "original_char_ranges": [
-              {
-                "line": 121,
-                "first_char": 37,
-                "last_char": 38
-              }
-            ]
-          },
-          {
             "type": "preliminary_candidate",
             "original_lines": [
               1
@@ -54839,6 +54835,28 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L43"
             ],
             "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              69
+            ],
+            "quote": "火里满满",
+            "correction": "活力满满",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "随后连续说“不瞌睡了、腰也不疼了、背也不酸了”，与“活力满满”固定表达吻合。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L69"
+            ],
+            "final_review": "结合上下文，原词明确。",
+            "original_char_ranges": [
+              {
+                "line": 69,
+                "first_char": 262,
+                "last_char": 265
+              }
+            ]
           },
           {
             "type": "preliminary_candidate",
@@ -54873,6 +54891,28 @@
             "final_review": null
           },
           {
+            "type": "transcription_correction",
+            "original_lines": [
+              117
+            ],
+            "quote": "朱自兴",
+            "correction": "朱自清",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "语境明确提到作家及其文章，人名为朱自清。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L117"
+            ],
+            "final_review": "只修正可明确确认的人名；同句其他词暂不改。",
+            "original_char_ranges": [
+              {
+                "line": 117,
+                "first_char": 180,
+                "last_char": 182
+              }
+            ]
+          },
+          {
             "type": "preliminary_candidate",
             "original_lines": [
               117
@@ -54886,6 +54926,28 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L117"
             ],
             "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              121
+            ],
+            "quote": "上西",
+            "correction": "山西",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "相邻对话明确提及大同、太原，指山西。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L121"
+            ],
+            "final_review": "根据相邻城市名确认。",
+            "original_char_ranges": [
+              {
+                "line": 121,
+                "first_char": 37,
+                "last_char": 38
+              }
+            ]
           },
           {
             "type": "preliminary_candidate",
@@ -55046,6 +55108,36 @@
             ]
           },
           {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              201
+            ],
+            "quote": "你成个人取决于个人",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "句子可能是口语改口或漏字，无法唯一复原，保留原文。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L201"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              223
+            ],
+            "quote": "得灵得清；他问题是他挣什么更多的钱了呢？",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "故事细节和短语可能有误识，但无法唯一复原；整体仍可能是来电者连贯发言，故不拆标签。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L223"
+            ],
+            "final_review": null
+          },
+          {
             "type": "transcription_correction",
             "original_lines": [
               225,
@@ -55090,78 +55182,6 @@
                 "last_char": 61
               }
             ]
-          },
-          {
-            "type": "transcription_correction",
-            "original_lines": [
-              335
-            ],
-            "quote": "弹 ×5",
-            "correction": "谈 ×5",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "上文询问谈过几段恋爱，此处继续讨论交往人数。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L335"
-            ],
-            "final_review": "上文询问谈过几段恋爱，此处继续讨论交往人数。",
-            "original_char_ranges": [
-              {
-                "line": 335,
-                "first_char": 24,
-                "last_char": 24
-              },
-              {
-                "line": 335,
-                "first_char": 33,
-                "last_char": 33
-              },
-              {
-                "line": 335,
-                "first_char": 39,
-                "last_char": 39
-              },
-              {
-                "line": 335,
-                "first_char": 74,
-                "last_char": 74
-              },
-              {
-                "line": 335,
-                "first_char": 79,
-                "last_char": 79
-              }
-            ]
-          },
-          {
-            "type": "preliminary_candidate",
-            "original_lines": [
-              201
-            ],
-            "quote": "你成个人取决于个人",
-            "correction": null,
-            "confidence": "low",
-            "status": "pending_user_review",
-            "reason": "句子可能是口语改口或漏字，无法唯一复原，保留原文。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L201"
-            ],
-            "final_review": null
-          },
-          {
-            "type": "preliminary_candidate",
-            "original_lines": [
-              223
-            ],
-            "quote": "得灵得清；他问题是他挣什么更多的钱了呢？",
-            "correction": null,
-            "confidence": "medium",
-            "status": "pending_user_review",
-            "reason": "故事细节和短语可能有误识，但无法唯一复原；整体仍可能是来电者连贯发言，故不拆标签。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L223"
-            ],
-            "final_review": null
           },
           {
             "type": "preliminary_candidate",
@@ -55236,6 +55256,48 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L325"
             ],
             "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              335
+            ],
+            "quote": "弹 ×5",
+            "correction": "谈 ×5",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "上文询问谈过几段恋爱，此处继续讨论交往人数。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L335"
+            ],
+            "final_review": "上文询问谈过几段恋爱，此处继续讨论交往人数。",
+            "original_char_ranges": [
+              {
+                "line": 335,
+                "first_char": 24,
+                "last_char": 24
+              },
+              {
+                "line": 335,
+                "first_char": 33,
+                "last_char": 33
+              },
+              {
+                "line": 335,
+                "first_char": 39,
+                "last_char": 39
+              },
+              {
+                "line": 335,
+                "first_char": 74,
+                "last_char": 74
+              },
+              {
+                "line": 335,
+                "first_char": 79,
+                "last_char": 79
+              }
+            ]
           },
           {
             "type": "preliminary_candidate",
@@ -55334,6 +55396,21 @@
             "final_review": null
           },
           {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              433
+            ],
+            "quote": "感谢感谢姐的呼声；感谢张总的为你加冕",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "直播用户名及礼物相关词无法从上下文唯一还原。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L433"
+            ],
+            "final_review": null
+          },
+          {
             "type": "transcription_correction",
             "original_lines": [
               445
@@ -55354,110 +55431,6 @@
                 "last_char": 28
               }
             ]
-          },
-          {
-            "type": "transcription_correction",
-            "original_lines": [
-              549
-            ],
-            "quote": "新店长",
-            "correction": "新舰长",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "直播间礼物/舰长话题对应平台称谓。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L549"
-            ],
-            "final_review": "直播间礼物/舰长话题对应平台称谓。",
-            "original_char_ranges": [
-              {
-                "line": 549,
-                "first_char": 34,
-                "last_char": 36
-              }
-            ]
-          },
-          {
-            "type": "transcription_correction",
-            "original_lines": [
-              591
-            ],
-            "quote": "开明智",
-            "correction": "开民智",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "固定表达“开民智”与上下文相符。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L591"
-            ],
-            "final_review": "固定表达“开民智”与上下文相符。",
-            "original_char_ranges": [
-              {
-                "line": 591,
-                "first_char": 62,
-                "last_char": 64
-              }
-            ]
-          },
-          {
-            "type": "transcription_correction",
-            "original_lines": [
-              621
-            ],
-            "quote": "稍微勿躁",
-            "correction": "稍安勿躁",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "固定表达为“稍安勿躁”；同一行前面已正确出现。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L621"
-            ],
-            "final_review": "固定表达为“稍安勿躁”；同一行前面已正确出现。",
-            "original_char_ranges": [
-              {
-                "line": 621,
-                "first_char": 41,
-                "last_char": 44
-              }
-            ]
-          },
-          {
-            "type": "speaker_boundary_correction",
-            "original_lines": [
-              567
-            ],
-            "quote": "因为她平时她B站以前我给她推荐一封载嘛。你跟她什么关系啊？我他大哥嘛，哥哥，亲哥。",
-            "correction": "拆分为某网友讲述／户晨风插问“你跟她什么关系啊？”／某网友回答。",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "前一句是来电者解释惊讶于拉老师连线；主持人提出关系问题后，来电者立刻回答自己是其大哥。当前行内问答切换清楚。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L565",
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L567"
-            ],
-            "final_review": "相邻行L565主持人问“你想表达什么”，L567中插问后由来电者回答，确认混合话轮。",
-            "original_char_ranges": [
-              {
-                "line": 567,
-                "first_char": 57,
-                "last_char": 65
-              }
-            ]
-          },
-          {
-            "type": "preliminary_candidate",
-            "original_lines": [
-              433
-            ],
-            "quote": "感谢感谢姐的呼声；感谢张总的为你加冕",
-            "correction": null,
-            "confidence": "low",
-            "status": "pending_user_review",
-            "reason": "直播用户名及礼物相关词无法从上下文唯一还原。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L433"
-            ],
-            "final_review": null
           },
           {
             "type": "preliminary_candidate",
@@ -55562,6 +55535,28 @@
             "final_review": null
           },
           {
+            "type": "transcription_correction",
+            "original_lines": [
+              549
+            ],
+            "quote": "新店长",
+            "correction": "新舰长",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "直播间礼物/舰长话题对应平台称谓。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L549"
+            ],
+            "final_review": "直播间礼物/舰长话题对应平台称谓。",
+            "original_char_ranges": [
+              {
+                "line": 549,
+                "first_char": 34,
+                "last_char": 36
+              }
+            ]
+          },
+          {
             "type": "preliminary_candidate",
             "original_lines": [
               555
@@ -55598,6 +55593,29 @@
             "final_review": null
           },
           {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              567
+            ],
+            "quote": "因为她平时她B站以前我给她推荐一封载嘛。你跟她什么关系啊？我他大哥嘛，哥哥，亲哥。",
+            "correction": "拆分为某网友讲述／户晨风插问“你跟她什么关系啊？”／某网友回答。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "前一句是来电者解释惊讶于拉老师连线；主持人提出关系问题后，来电者立刻回答自己是其大哥。当前行内问答切换清楚。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L565",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L567"
+            ],
+            "final_review": "相邻行L565主持人问“你想表达什么”，L567中插问后由来电者回答，确认混合话轮。",
+            "original_char_ranges": [
+              {
+                "line": 567,
+                "first_char": 57,
+                "last_char": 65
+              }
+            ]
+          },
+          {
             "type": "preliminary_candidate",
             "original_lines": [
               587
@@ -55611,6 +55629,28 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L587"
             ],
             "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              591
+            ],
+            "quote": "开明智",
+            "correction": "开民智",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "固定表达“开民智”与上下文相符。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L591"
+            ],
+            "final_review": "固定表达“开民智”与上下文相符。",
+            "original_char_ranges": [
+              {
+                "line": 591,
+                "first_char": 62,
+                "last_char": 64
+              }
+            ]
           },
           {
             "type": "preliminary_candidate",
@@ -55628,6 +55668,28 @@
             "final_review": null
           },
           {
+            "type": "transcription_correction",
+            "original_lines": [
+              621
+            ],
+            "quote": "稍微勿躁",
+            "correction": "稍安勿躁",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "固定表达为“稍安勿躁”；同一行前面已正确出现。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L621"
+            ],
+            "final_review": "固定表达为“稍安勿躁”；同一行前面已正确出现。",
+            "original_char_ranges": [
+              {
+                "line": 621,
+                "first_char": 41,
+                "last_char": 44
+              }
+            ]
+          },
+          {
             "type": "preliminary_candidate",
             "original_lines": [
               625
@@ -55639,6 +55701,21 @@
             "reason": "可能是礼物名、口误或混合语音，不能唯一确定。",
             "source_urls": [
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L625"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              677
+            ],
+            "quote": "你不死尽吹呀",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "可能有漏字或混合语音，无法唯一判断。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L677"
             ],
             "final_review": null
           },
@@ -55709,122 +55786,6 @@
                 "last_char": 353
               }
             ]
-          },
-          {
-            "type": "transcription_correction",
-            "original_lines": [
-              869
-            ],
-            "quote": "心机梗死 ×2",
-            "correction": "心肌梗死 ×2",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "主播用“心肌梗死”作夸张表达连线烦闷，属于同音误转。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L869"
-            ],
-            "final_review": "主播用“心肌梗死”作夸张表达连线烦闷，属于同音误转。",
-            "original_char_ranges": [
-              {
-                "line": 869,
-                "first_char": 41,
-                "last_char": 44
-              },
-              {
-                "line": 869,
-                "first_char": 55,
-                "last_char": 58
-              }
-            ]
-          },
-          {
-            "type": "transcription_correction",
-            "original_lines": [
-              871
-            ],
-            "quote": "日本的现在",
-            "correction": "日本的现状",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "来电者准备介绍日本当前情况，固定搭配为“日本的现状”。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L871"
-            ],
-            "final_review": "来电者准备介绍日本当前情况，固定搭配为“日本的现状”。",
-            "original_char_ranges": [
-              {
-                "line": 871,
-                "first_char": 40,
-                "last_char": 44
-              }
-            ]
-          },
-          {
-            "type": "transcription_correction",
-            "original_lines": [
-              873
-            ],
-            "quote": "墙后",
-            "correction": "前后",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "同一长行前面已有“前后是完全不打扰的”，此处仍指新干线座位布局。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L873"
-            ],
-            "final_review": "同一长行前面已有“前后是完全不打扰的”，此处仍指新干线座位布局。",
-            "original_char_ranges": [
-              {
-                "line": 873,
-                "first_char": 531,
-                "last_char": 532
-              }
-            ]
-          },
-          {
-            "type": "speaker_boundary_correction",
-            "original_lines": [
-              855
-            ],
-            "quote": "下一个下一个，探索说话，探索说。请问你就是平时做一些公益事件……",
-            "correction": "拆分为户晨风“下一个下一个，探索说话，探索说。”和某网友提问。",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "“下一个/探索说话”是主持人接通下一位的提示；其后切为来电者询问公益捐款，后续主持人L857回答、来电者L859追问。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L853",
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L855",
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L857",
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L859"
-            ],
-            "final_review": "相邻对话能明确确认主持人提示与来电者问题的切换。",
-            "original_char_ranges": [
-              {
-                "line": 855,
-                "first_char": 5,
-                "last_char": 20
-              },
-              {
-                "line": 855,
-                "first_char": 21,
-                "last_char": 83
-              }
-            ]
-          },
-          {
-            "type": "preliminary_candidate",
-            "original_lines": [
-              677
-            ],
-            "quote": "你不死尽吹呀",
-            "correction": null,
-            "confidence": "low",
-            "status": "pending_user_review",
-            "reason": "可能有漏字或混合语音，无法唯一判断。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L677"
-            ],
-            "final_review": null
           },
           {
             "type": "preliminary_candidate",
@@ -55940,6 +55901,107 @@
             "final_review": null
           },
           {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              855
+            ],
+            "quote": "下一个下一个，探索说话，探索说。请问你就是平时做一些公益事件……",
+            "correction": "拆分为户晨风“下一个下一个，探索说话，探索说。”和某网友提问。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "“下一个/探索说话”是主持人接通下一位的提示；其后切为来电者询问公益捐款，后续主持人L857回答、来电者L859追问。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L853",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L855",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L857",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L859"
+            ],
+            "final_review": "相邻对话能明确确认主持人提示与来电者问题的切换。",
+            "original_char_ranges": [
+              {
+                "line": 855,
+                "first_char": 5,
+                "last_char": 20
+              },
+              {
+                "line": 855,
+                "first_char": 21,
+                "last_char": 83
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              869
+            ],
+            "quote": "心机梗死 ×2",
+            "correction": "心肌梗死 ×2",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "主播用“心肌梗死”作夸张表达连线烦闷，属于同音误转。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L869"
+            ],
+            "final_review": "主播用“心肌梗死”作夸张表达连线烦闷，属于同音误转。",
+            "original_char_ranges": [
+              {
+                "line": 869,
+                "first_char": 41,
+                "last_char": 44
+              },
+              {
+                "line": 869,
+                "first_char": 55,
+                "last_char": 58
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              871
+            ],
+            "quote": "日本的现在",
+            "correction": "日本的现状",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "来电者准备介绍日本当前情况，固定搭配为“日本的现状”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L871"
+            ],
+            "final_review": "来电者准备介绍日本当前情况，固定搭配为“日本的现状”。",
+            "original_char_ranges": [
+              {
+                "line": 871,
+                "first_char": 40,
+                "last_char": 44
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              873
+            ],
+            "quote": "墙后",
+            "correction": "前后",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同一长行前面已有“前后是完全不打扰的”，此处仍指新干线座位布局。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L873"
+            ],
+            "final_review": "同一长行前面已有“前后是完全不打扰的”，此处仍指新干线座位布局。",
+            "original_char_ranges": [
+              {
+                "line": 873,
+                "first_char": 531,
+                "last_char": 532
+              }
+            ]
+          },
+          {
             "type": "preliminary_candidate",
             "original_lines": [
               879
@@ -55951,6 +56013,40 @@
             "reason": "来电者多次改口且句子未完成，无法确定修正范围。",
             "source_urls": [
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L879"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              959,
+              957,
+              999
+            ],
+            "quote": "回音太大。／某网友：了。；还有回音是吧？",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "单字“了”可能是附和或延迟回声；L999也以“了”接续主持人的回音判断，无法确认应并入前句。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L959",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L957",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L999"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              983
+            ],
+            "quote": "现。",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "可能是测试回音时的重复或截断，保留原话。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L983"
             ],
             "final_review": null
           },
@@ -55999,62 +56095,6 @@
             ]
           },
           {
-            "type": "transcription_correction",
-            "original_lines": [
-              1043
-            ],
-            "quote": "长百草",
-            "correction": "尝百草",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "传统典故固定说法为“神农尝百草”。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1043"
-            ],
-            "final_review": "传统典故固定说法为“神农尝百草”。",
-            "original_char_ranges": [
-              {
-                "line": 1043,
-                "first_char": 26,
-                "last_char": 28
-              }
-            ]
-          },
-          {
-            "type": "preliminary_candidate",
-            "original_lines": [
-              959,
-              957,
-              999
-            ],
-            "quote": "回音太大。／某网友：了。；还有回音是吧？",
-            "correction": null,
-            "confidence": "medium",
-            "status": "pending_user_review",
-            "reason": "单字“了”可能是附和或延迟回声；L999也以“了”接续主持人的回音判断，无法确认应并入前句。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L959",
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L957",
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L999"
-            ],
-            "final_review": null
-          },
-          {
-            "type": "preliminary_candidate",
-            "original_lines": [
-              983
-            ],
-            "quote": "现。",
-            "correction": null,
-            "confidence": "low",
-            "status": "pending_user_review",
-            "reason": "可能是测试回音时的重复或截断，保留原话。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L983"
-            ],
-            "final_review": null
-          },
-          {
             "type": "preliminary_candidate",
             "original_lines": [
               1031
@@ -56087,6 +56127,28 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1039"
             ],
             "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1043
+            ],
+            "quote": "长百草",
+            "correction": "尝百草",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "传统典故固定说法为“神农尝百草”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1043"
+            ],
+            "final_review": "传统典故固定说法为“神农尝百草”。",
+            "original_char_ranges": [
+              {
+                "line": 1043,
+                "first_char": 26,
+                "last_char": 28
+              }
+            ]
           },
           {
             "type": "preliminary_candidate",
@@ -56225,62 +56287,6 @@
             ]
           },
           {
-            "type": "transcription_correction",
-            "original_lines": [
-              1257
-            ],
-            "quote": "你不玩犊子了",
-            "correction": "你不完犊子了",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "“完犊子”是常见口语表达；上下文讨论收入骤降和贷款后果，语义明确。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1257"
-            ],
-            "final_review": "结合语境确认固定口语表达。",
-            "original_char_ranges": [
-              {
-                "line": 1257,
-                "first_char": 54,
-                "last_char": 56
-              }
-            ]
-          },
-          {
-            "type": "speaker_boundary_correction",
-            "original_lines": [
-              1311
-            ],
-            "quote": "某网友：对，我们现在暂时没有这么，就是这个买房子只是说如果要是决定好的话，就现在开始攒钱，先攒首付。你们现在有多少钱？现在今年开始攒的，大概有五六万吧。一年下来能够因为两个人开始缩一解释的话，一年大概是有20个左右，能够攒20个左右。",
-            "correction": "拆为某网友陈述C1-C50、户晨风提问C51-C59、某网友回答C60-C117。",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "嵌入句“你们现在有多少钱？”是主持人对来电者的明确提问，后句直接回答；前接L1309主持人提到买房和生育负担，后接L1313主持人“但是”，话轮次序明确。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1309",
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1311",
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1313"
-            ],
-            "final_review": "由相邻问答确认话轮切换。",
-            "original_char_ranges": [
-              {
-                "line": 1311,
-                "first_char": 1,
-                "last_char": 50
-              },
-              {
-                "line": 1311,
-                "first_char": 51,
-                "last_char": 59
-              },
-              {
-                "line": 1311,
-                "first_char": 60,
-                "last_char": 117
-              }
-            ]
-          },
-          {
             "type": "preliminary_candidate",
             "original_lines": [
               1195
@@ -56341,6 +56347,28 @@
             "final_review": null
           },
           {
+            "type": "transcription_correction",
+            "original_lines": [
+              1257
+            ],
+            "quote": "你不玩犊子了",
+            "correction": "你不完犊子了",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "“完犊子”是常见口语表达；上下文讨论收入骤降和贷款后果，语义明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1257"
+            ],
+            "final_review": "结合语境确认固定口语表达。",
+            "original_char_ranges": [
+              {
+                "line": 1257,
+                "first_char": 54,
+                "last_char": 56
+              }
+            ]
+          },
+          {
             "type": "preliminary_candidate",
             "original_lines": [
               1279
@@ -56369,6 +56397,40 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1295"
             ],
             "final_review": null
+          },
+          {
+            "type": "speaker_boundary_correction",
+            "original_lines": [
+              1311
+            ],
+            "quote": "某网友：对，我们现在暂时没有这么，就是这个买房子只是说如果要是决定好的话，就现在开始攒钱，先攒首付。你们现在有多少钱？现在今年开始攒的，大概有五六万吧。一年下来能够因为两个人开始缩一解释的话，一年大概是有20个左右，能够攒20个左右。",
+            "correction": "拆为某网友陈述C1-C50、户晨风提问C51-C59、某网友回答C60-C117。",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "嵌入句“你们现在有多少钱？”是主持人对来电者的明确提问，后句直接回答；前接L1309主持人提到买房和生育负担，后接L1313主持人“但是”，话轮次序明确。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1309",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1311",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1313"
+            ],
+            "final_review": "由相邻问答确认话轮切换。",
+            "original_char_ranges": [
+              {
+                "line": 1311,
+                "first_char": 1,
+                "last_char": 50
+              },
+              {
+                "line": 1311,
+                "first_char": 51,
+                "last_char": 59
+              },
+              {
+                "line": 1311,
+                "first_char": 60,
+                "last_char": 117
+              }
+            ]
           },
           {
             "type": "preliminary_candidate",
@@ -56498,6 +56560,36 @@
             "final_review": null
           },
           {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1441
+            ],
+            "quote": "你对自己的未来太预期什么声音",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "对话中有背景杂音，后半句可能包含被打断的话，无法确定分界和修正。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1441"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1447
+            ],
+            "quote": "可能是我咬了猫吧",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "可能在说“我家猫”等情况，但不能确定原词。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1447"
+            ],
+            "final_review": null
+          },
+          {
             "type": "transcription_correction",
             "original_lines": [
               1449
@@ -56521,29 +56613,6 @@
                 "line": 1449,
                 "first_char": 857,
                 "last_char": 857
-              }
-            ]
-          },
-          {
-            "type": "transcription_correction",
-            "original_lines": [
-              1473
-            ],
-            "quote": "我不给任何图的意见",
-            "correction": "我不给任何投资意见",
-            "confidence": "high",
-            "status": "corrected",
-            "reason": "上下文在讨论房产投资；L1453同一长行两次清楚说“我不给任何投资意见”，可确认此处原词。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1453",
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1473"
-            ],
-            "final_review": "由同篇重复的完整说法确认。",
-            "original_char_ranges": [
-              {
-                "line": 1473,
-                "first_char": 503,
-                "last_char": 504
               }
             ]
           },
@@ -56579,36 +56648,6 @@
           {
             "type": "preliminary_candidate",
             "original_lines": [
-              1441
-            ],
-            "quote": "你对自己的未来太预期什么声音",
-            "correction": null,
-            "confidence": "low",
-            "status": "pending_user_review",
-            "reason": "对话中有背景杂音，后半句可能包含被打断的话，无法确定分界和修正。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1441"
-            ],
-            "final_review": null
-          },
-          {
-            "type": "preliminary_candidate",
-            "original_lines": [
-              1447
-            ],
-            "quote": "可能是我咬了猫吧",
-            "correction": null,
-            "confidence": "low",
-            "status": "pending_user_review",
-            "reason": "可能在说“我家猫”等情况，但不能确定原词。",
-            "source_urls": [
-              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1447"
-            ],
-            "final_review": null
-          },
-          {
-            "type": "preliminary_candidate",
-            "original_lines": [
               1461
             ],
             "quote": "慢下",
@@ -56618,6 +56657,44 @@
             "reason": "主播转入读评论时的起始词不清，保留。",
             "source_urls": [
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1461"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1473
+            ],
+            "quote": "我不给任何图的意见",
+            "correction": "我不给任何投资意见",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "上下文在讨论房产投资；L1453同一长行两次清楚说“我不给任何投资意见”，可确认此处原词。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1453",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1473"
+            ],
+            "final_review": "由同篇重复的完整说法确认。",
+            "original_char_ranges": [
+              {
+                "line": 1473,
+                "first_char": 503,
+                "last_char": 504
+              }
+            ]
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1479
+            ],
+            "quote": "就是小",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "回答在“小”处中断，无法确认是否准备说“小康”等词。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1479"
             ],
             "final_review": null
           },
@@ -56669,6 +56746,21 @@
           {
             "type": "preliminary_candidate",
             "original_lines": [
+              1513
+            ],
+            "quote": "没用，别留了，没用了",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "正在讨论留学，但不确定说话人是省略“留学”还是原话如此。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1513"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
               1519
             ],
             "quote": "有一个做生",
@@ -56695,22 +56787,75 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1521"
             ],
             "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1573
+            ],
+            "quote": "银河河",
+            "correction": "石家庄",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "来电者刚回答所在城市为石家庄；主播随后说马上去石家庄拍视频，是对该地名的复述确认。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1571",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1573"
+            ],
+            "final_review": "由前句城市回答和同句复述确认。",
+            "original_char_ranges": [
+              {
+                "line": 1573,
+                "first_char": 5,
+                "last_char": 7
+              }
+            ]
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1623
+            ],
+            "quote": "什么他不是我不是他狩猎的范围",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "对来电者转述并质疑主持人观点的句子，代词和片段关系不明。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1623"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              1629
+            ],
+            "quote": "慢下",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "主播转入读评论时的起始词不清，保留。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1629"
+            ],
+            "final_review": null
           }
         ],
         "rename": null,
         "body_modified": true,
-        "next_position": "#991 live/2025-05-04.md，从基线L1481/C1继续；L1-L1480连续完整覆盖。",
+        "next_position": "#991 live/2025-05-04.md，从基线L1631/C1继续；L1-L1630连续完整覆盖。",
         "record": "review/reverse/991-live-2025-05-04.md",
-        "record_commit": "a0dcbde4c5a56f76fdf8d4ccba753d16a5e90b26",
-        "record_blob": "5e5697c64384e7a6ec053eaa74288f44215c8e4a",
-        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/a0dcbde4c5a56f76fdf8d4ccba753d16a5e90b26/review/reverse/991-live-2025-05-04.md#L1",
-        "body_blob": "f5e5e74446efea26ce0dfe4919a39294bd496276",
-        "body_commit": "a0dcbde4c5a56f76fdf8d4ccba753d16a5e90b26",
+        "record_commit": "867e91ef1736e6b0b9c61dda8b5a9bf64cc8319d",
+        "record_blob": "8874e37e84d57fb8ff5a12dddb8b7a1a1042ce81",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/867e91ef1736e6b0b9c61dda8b5a9bf64cc8319d/review/reverse/991-live-2025-05-04.md#L1",
+        "body_blob": "a6d07949a055295407a794f52b4a6a2c0e7d6cff",
+        "body_commit": "867e91ef1736e6b0b9c61dda8b5a9bf64cc8319d",
         "post_edit_bytes": 179956,
         "post_edit_physical_lines": 2611,
         "terminal_lf_after_edit": false,
-        "pending_candidate_group_count": 70,
-        "text_correction_count": 51,
+        "pending_candidate_group_count": 74,
+        "text_correction_count": 52,
         "text_correction_source_lines": [
           69,
           117,
@@ -56744,7 +56889,8 @@
           1257,
           1351,
           1449,
-          1473
+          1473,
+          1573
         ],
         "post_edit_blank_lines": 1305,
         "speaker_boundary_source_lines": [
@@ -56754,10 +56900,10 @@
           1355,
           1461
         ],
-        "text_correction_groups": 25,
+        "text_correction_groups": 26,
         "repeat_scan": {
           "threshold_consecutive_identical_characters": 20,
-          "reviewed_through_line": 1480,
+          "reviewed_through_line": 1630,
           "confirmed_mechanical_repeat_findings": 0
         },
         "speaker_boundary_change_group_count": 5,
