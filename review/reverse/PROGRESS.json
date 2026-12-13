@@ -53484,10 +53484,10 @@
         "status": "partial",
         "coverage": {
           "first_line": 1,
-          "last_line": 1130,
+          "last_line": 1180,
           "unread_ranges": [
             [
-              1131,
+              1181,
               2597
             ]
           ],
@@ -53583,6 +53583,22 @@
             [
               1081,
               1130
+            ],
+            [
+              1131,
+              1150
+            ],
+            [
+              1151,
+              1160
+            ],
+            [
+              1161,
+              1175
+            ],
+            [
+              1176,
+              1180
             ]
           ],
           "long_lines": [
@@ -54377,7 +54393,31 @@
               ]
             }
           ],
-          "discarded_truncated_output_reread": []
+          "discarded_truncated_output_reread": [
+            {
+              "line_start": 1131,
+              "line_end": 1180,
+              "reread_windows": [
+                [
+                  1131,
+                  1150
+                ],
+                [
+                  1151,
+                  1160
+                ],
+                [
+                  1161,
+                  1175
+                ],
+                [
+                  1176,
+                  1180
+                ]
+              ],
+              "counted": false
+            }
+          ]
         },
         "issues": [
           {
@@ -55815,22 +55855,66 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1103"
             ],
             "final_review": null
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1151
+            ],
+            "quote": "正常的卖有回音的",
+            "correction": "正常的麦有回音的",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "相邻话语询问耳机、连线回音，并说明因此挂断；直播语境中的“麦”是麦克风简称。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1151"
+            ],
+            "final_review": "上下文明确指直播麦克风。",
+            "original_char_ranges": [
+              {
+                "line": 1151,
+                "first_char": 13,
+                "last_char": 13
+              }
+            ]
+          },
+          {
+            "type": "transcription_correction",
+            "original_lines": [
+              1171
+            ],
+            "quote": "做一站的价格",
+            "correction": "坐一站的价格",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "正在询问新干线乘车价格，后文继续举大阪到东京的乘车例子；此处应为“坐一站”。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L1171"
+            ],
+            "final_review": "结合相邻问答，动词明确为乘坐。",
+            "original_char_ranges": [
+              {
+                "line": 1171,
+                "first_char": 16,
+                "last_char": 18
+              }
+            ]
           }
         ],
         "rename": null,
         "body_modified": true,
-        "next_position": "#991 L1131/C1",
+        "next_position": "#991 live/2025-05-04.md，从基线L1181/C1继续；L1-L1180连续完整覆盖。",
         "record": "review/reverse/991-live-2025-05-04.md",
-        "record_commit": "6f245f9",
-        "record_blob": "05c8e971eb230aae6db7e8c77d80cf0225b0de11",
-        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/6f245f9/review/reverse/991-live-2025-05-04.md#L1",
-        "body_blob": "e434a477971b97e4ad8b721b8abfb9642df44543",
-        "body_commit": "6f245f9",
+        "record_commit": "da411ffb37d0c4701df0fa3890396a5447152769",
+        "record_blob": "8745374744c10274632245e55bd698509aa1dfd4",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/da411ffb37d0c4701df0fa3890396a5447152769/review/reverse/991-live-2025-05-04.md#L1",
+        "body_blob": "9f924e7a62253a49d8d777eb3018d9bfee2766a3",
+        "body_commit": "da411ffb37d0c4701df0fa3890396a5447152769",
         "post_edit_bytes": 179900,
         "post_edit_physical_lines": 2603,
         "terminal_lf_after_edit": false,
         "pending_candidate_group_count": 51,
-        "text_correction_count": 44,
+        "text_correction_count": 46,
         "text_correction_source_lines": [
           69,
           117,
@@ -55858,17 +55942,19 @@
           937,
           985,
           1001,
-          1043
+          1043,
+          1151,
+          1171
         ],
         "post_edit_blank_lines": 1301,
         "speaker_boundary_source_lines": [
           567,
           855
         ],
-        "text_correction_groups": 19,
+        "text_correction_groups": 21,
         "repeat_scan": {
           "threshold_consecutive_identical_characters": 20,
-          "reviewed_through_line": 1130,
+          "reviewed_through_line": 1180,
           "confirmed_mechanical_repeat_findings": 0
         },
         "speaker_boundary_change_group_count": 2,
