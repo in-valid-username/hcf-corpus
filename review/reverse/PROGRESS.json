@@ -68,11 +68,11 @@
     "next_front_record_url": null
   },
   "reverse": {
-    "complete_count": 85,
-    "last_complete_original_ordinal": 992,
-    "last_complete_original_path": "live/2025-05-05-INC.md",
-    "next_original_ordinal": 991,
-    "next_original_path": "live/2025-05-04.md",
+    "complete_count": 86,
+    "last_complete_original_ordinal": 991,
+    "last_complete_original_path": "live/2025-05-04.md",
+    "next_original_ordinal": 990,
+    "next_original_path": "live/2025-05-03.md",
     "reviewed_files": [
       {
         "ordinal": 1076,
@@ -53481,16 +53481,11 @@
         "pre_edit_physical_lines": 2597,
         "blank_lines_in_file": 1298,
         "terminal_lf_before_edit": false,
-        "status": "partial",
+        "status": "complete_modified",
         "coverage": {
           "first_line": 1,
-          "last_line": 2530,
-          "unread_ranges": [
-            [
-              2531,
-              2597
-            ]
-          ],
+          "last_line": 2597,
+          "unread_ranges": [],
           "read_windows": [
             [
               1,
@@ -53751,6 +53746,14 @@
             [
               2481,
               2530
+            ],
+            [
+              2531,
+              2565
+            ],
+            [
+              2566,
+              2597
             ]
           ],
           "long_lines": [
@@ -53777,6 +53780,20 @@
                 [
                   481,
                   558
+                ]
+              ]
+            },
+            {
+              "line": 3,
+              "codepoints": 156,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  156
                 ]
               ]
             },
@@ -54645,6 +54662,34 @@
               ]
             },
             {
+              "line": 1369,
+              "codepoints": 144,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  144
+                ]
+              ]
+            },
+            {
+              "line": 1371,
+              "codepoints": 154,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  154
+                ]
+              ]
+            },
+            {
               "line": 1383,
               "codepoints": 127,
               "read_chunks": [
@@ -55045,6 +55090,20 @@
               ]
             },
             {
+              "line": 1851,
+              "codepoints": 140,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  140
+                ]
+              ]
+            },
+            {
               "line": 2017,
               "codepoints": 205,
               "read_chunks": [
@@ -55271,6 +55330,122 @@
                   194
                 ]
               ]
+            },
+            {
+              "line": 2545,
+              "codepoints": 235,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  235
+                ]
+              ]
+            },
+            {
+              "line": 2549,
+              "codepoints": 176,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  176
+                ]
+              ]
+            },
+            {
+              "line": 2553,
+              "codepoints": 255,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  240
+                ],
+                [
+                  241,
+                  255
+                ]
+              ]
+            },
+            {
+              "line": 2567,
+              "codepoints": 172,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  172
+                ]
+              ]
+            },
+            {
+              "line": 2585,
+              "codepoints": 973,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  240
+                ],
+                [
+                  241,
+                  360
+                ],
+                [
+                  361,
+                  480
+                ],
+                [
+                  481,
+                  600
+                ],
+                [
+                  601,
+                  720
+                ],
+                [
+                  721,
+                  840
+                ],
+                [
+                  841,
+                  960
+                ],
+                [
+                  961,
+                  973
+                ]
+              ]
+            },
+            {
+              "line": 2597,
+              "codepoints": 166,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  166
+                ]
+              ]
             }
           ],
           "discarded_truncated_output_reread": [
@@ -55312,6 +55487,68 @@
               ],
               "counted": false,
               "note": "第一次L2081-L2106读取输出被截断，整段作废；之后以两个窗口重读。"
+            }
+          ],
+          "supplemental_long_line_rereads": [
+            {
+              "line": 3,
+              "codepoints": 156,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  156
+                ]
+              ],
+              "reason": "Offset entry was missing from the earlier long-line log; re-read in bounded chunks."
+            },
+            {
+              "line": 1369,
+              "codepoints": 144,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  144
+                ]
+              ],
+              "reason": "Offset entry was missing from the earlier long-line log; re-read in bounded chunks."
+            },
+            {
+              "line": 1371,
+              "codepoints": 154,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  154
+                ]
+              ],
+              "reason": "Offset entry was missing from the earlier long-line log; re-read in bounded chunks."
+            },
+            {
+              "line": 1851,
+              "codepoints": 140,
+              "read_chunks": [
+                [
+                  1,
+                  120
+                ],
+                [
+                  121,
+                  140
+                ]
+              ],
+              "reason": "Offset entry was missing from the earlier long-line log; re-read in bounded chunks."
             }
           ]
         },
@@ -58299,11 +58536,120 @@
               "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2525"
             ],
             "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2535
+            ],
+            "quote": "哎呀，你说这个事这一说我觉得又有疑点了",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "可能是来电者反思，也可能是主持人插话；相邻L2533、L2537不足以确认边界。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2535"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2539
+            ],
+            "quote": "我爷奶奶那是我吧心疼我嘛",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "句中“吧”前后可能有口误或漏字，无法唯一复原。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2539"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2543
+            ],
+            "quote": "借了25万，这只有还贷款的",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "“这只有”可能是“这只是”等，但具体句意无法确定。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2543"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2561,
+              2563,
+              2565
+            ],
+            "quote": "主持人与来电者关于“怎么感觉不对劲”的连续话语",
+            "correction": null,
+            "confidence": "medium",
+            "status": "pending_user_review",
+            "reason": "句子可能交叠，现有字幕不足以精确拆出各段归属。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2561",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2563",
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2565"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2567
+            ],
+            "quote": "然后报了吗？我有钱没？然后我自己先提前把一家还掉了",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "多个短句承接不清，“报了吗”无法确定是否误识。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2567"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2575
+            ],
+            "quote": "带那个包那个中地以前装修的……跟着我夜战的",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "工地与家庭成员经历的短语均断续，无法确认完整原词。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2575"
+            ],
+            "final_review": null
+          },
+          {
+            "type": "preliminary_candidate",
+            "original_lines": [
+              2577
+            ],
+            "quote": "我可接上我送两千",
+            "correction": null,
+            "confidence": "low",
+            "status": "pending_user_review",
+            "reason": "语流明显断续，无法依上下文唯一还原。",
+            "source_urls": [
+              "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-04.md#L2577"
+            ],
+            "final_review": null
           }
         ],
         "rename": null,
         "body_modified": true,
-        "next_position": "#991 live/2025-05-04.md，从基线L2531/C1继续；L1-L2530连续完整覆盖。",
+        "next_position": "#990 live/2025-05-03.md，从基线L1/C1开始。",
         "record": "review/reverse/991-live-2025-05-04.md",
         "record_commit": "d34b157e17ba4b97fe497f898d2eac8086a32fbe",
         "record_blob": "a7ebbe5c4778949bbef13a5643806d875fdb6bdd",
@@ -58313,7 +58659,7 @@
         "post_edit_bytes": 180012,
         "post_edit_physical_lines": 2619,
         "terminal_lf_after_edit": false,
-        "pending_candidate_group_count": 118,
+        "pending_candidate_group_count": 125,
         "text_correction_count": 66,
         "text_correction_source_lines": [
           69,
@@ -58376,7 +58722,7 @@
         "text_correction_groups": 35,
         "repeat_scan": {
           "threshold_consecutive_identical_characters": 20,
-          "reviewed_through_line": 2530,
+          "reviewed_through_line": 2597,
           "confirmed_mechanical_repeat_findings": 0
         },
         "speaker_boundary_change_group_count": 7,
@@ -58385,1871 +58731,22 @@
         "removed_qa_turns": false
       }
     ],
-    "next_position": "#991 live/2025-05-04.md L2031/C1",
-    "complete_source_bytes_cumulative": 12970954,
-    "complete_source_physical_lines_cumulative": 155047,
-    "current_reverse_partial": {
-      "ordinal": 991,
-      "original_path": "live/2025-05-04.md",
-      "current_path": "live/2025-05-04.md",
-      "baseline_blob": "ebeb38e1f670f9f32c874a0d842b050f95afd66b",
-      "status": "partial",
-      "coverage": {
-        "first_line": 1,
-        "last_line": 2530,
-        "unread_ranges": [
-          [
-            2531,
-            2597
-          ]
-        ],
-        "read_windows": [
-          [
-            1,
-            30
-          ],
-          [
-            31,
-            80
-          ],
-          [
-            81,
-            130
-          ],
-          [
-            131,
-            180
-          ],
-          [
-            181,
-            230
-          ],
-          [
-            231,
-            280
-          ],
-          [
-            281,
-            330
-          ],
-          [
-            331,
-            380
-          ],
-          [
-            381,
-            430
-          ],
-          [
-            431,
-            480
-          ],
-          [
-            481,
-            530
-          ],
-          [
-            531,
-            580
-          ],
-          [
-            581,
-            630
-          ],
-          [
-            631,
-            680
-          ],
-          [
-            681,
-            730
-          ],
-          [
-            731,
-            780
-          ],
-          [
-            781,
-            830
-          ],
-          [
-            831,
-            880
-          ],
-          [
-            881,
-            930
-          ],
-          [
-            931,
-            980
-          ],
-          [
-            981,
-            1030
-          ],
-          [
-            1031,
-            1080
-          ],
-          [
-            1081,
-            1130
-          ],
-          [
-            1131,
-            1150
-          ],
-          [
-            1151,
-            1160
-          ],
-          [
-            1161,
-            1175
-          ],
-          [
-            1176,
-            1180
-          ],
-          [
-            1181,
-            1200
-          ],
-          [
-            1201,
-            1230
-          ],
-          [
-            1231,
-            1330
-          ],
-          [
-            1331,
-            1430
-          ],
-          [
-            1431,
-            1440
-          ],
-          [
-            1441,
-            1455
-          ],
-          [
-            1456,
-            1468
-          ],
-          [
-            1469,
-            1480
-          ],
-          [
-            1481,
-            1505
-          ],
-          [
-            1506,
-            1530
-          ],
-          [
-            1531,
-            1560
-          ],
-          [
-            1561,
-            1580
-          ],
-          [
-            1581,
-            1630
-          ],
-          [
-            1631,
-            1730
-          ],
-          [
-            1731,
-            1780
-          ],
-          [
-            1781,
-            1830
-          ],
-          [
-            1831,
-            1880
-          ],
-          [
-            1881,
-            1930
-          ],
-          [
-            1931,
-            1980
-          ],
-          [
-            1981,
-            2005
-          ],
-          [
-            2006,
-            2030
-          ],
-          [
-            2031,
-            2080
-          ],
-          [
-            2081,
-            2095
-          ],
-          [
-            2096,
-            2106
-          ],
-          [
-            2107,
-            2107
-          ],
-          [
-            2108,
-            2112
-          ],
-          [
-            2113,
-            2113
-          ],
-          [
-            2114,
-            2130
-          ],
-          [
-            2131,
-            2160
-          ],
-          [
-            2161,
-            2190
-          ],
-          [
-            2191,
-            2220
-          ],
-          [
-            2221,
-            2230
-          ],
-          [
-            2231,
-            2280
-          ],
-          [
-            2281,
-            2330
-          ],
-          [
-            2331,
-            2380
-          ],
-          [
-            2381,
-            2430
-          ],
-          [
-            2431,
-            2480
-          ],
-          [
-            2481,
-            2530
-          ]
-        ],
-        "long_lines": [
-          {
-            "line": 1,
-            "codepoints": 558,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                480
-              ],
-              [
-                481,
-                558
-              ]
-            ]
-          },
-          {
-            "line": 37,
-            "codepoints": 295,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                295
-              ]
-            ]
-          },
-          {
-            "line": 43,
-            "codepoints": 126,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                126
-              ]
-            ]
-          },
-          {
-            "line": 49,
-            "codepoints": 175,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                175
-              ]
-            ]
-          },
-          {
-            "line": 59,
-            "codepoints": 150,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                150
-              ]
-            ]
-          },
-          {
-            "line": 69,
-            "codepoints": 418,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                418
-              ]
-            ]
-          },
-          {
-            "line": 81,
-            "codepoints": 159,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                159
-              ]
-            ]
-          },
-          {
-            "line": 101,
-            "codepoints": 131,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                131
-              ]
-            ]
-          },
-          {
-            "line": 105,
-            "codepoints": 162,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                162
-              ]
-            ]
-          },
-          {
-            "line": 117,
-            "codepoints": 233,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                233
-              ]
-            ]
-          },
-          {
-            "line": 143,
-            "codepoints": 379,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                379
-              ]
-            ]
-          },
-          {
-            "line": 189,
-            "codepoints": 135,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                135
-              ]
-            ]
-          },
-          {
-            "line": 193,
-            "codepoints": 357,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                357
-              ]
-            ]
-          },
-          {
-            "line": 217,
-            "codepoints": 665,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                480
-              ],
-              [
-                481,
-                600
-              ],
-              [
-                601,
-                665
-              ]
-            ]
-          },
-          {
-            "line": 221,
-            "codepoints": 147,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                147
-              ]
-            ]
-          },
-          {
-            "line": 223,
-            "codepoints": 236,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                236
-              ]
-            ]
-          },
-          {
-            "line": 231,
-            "codepoints": 332,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                332
-              ]
-            ]
-          },
-          {
-            "line": 233,
-            "codepoints": 289,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                289
-              ]
-            ]
-          },
-          {
-            "line": 245,
-            "codepoints": 1184,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                480
-              ],
-              [
-                481,
-                600
-              ],
-              [
-                601,
-                720
-              ],
-              [
-                721,
-                840
-              ],
-              [
-                841,
-                960
-              ],
-              [
-                961,
-                1080
-              ],
-              [
-                1081,
-                1184
-              ]
-            ]
-          },
-          {
-            "line": 287,
-            "codepoints": 182,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                182
-              ]
-            ]
-          },
-          {
-            "line": 303,
-            "codepoints": 145,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                145
-              ]
-            ]
-          },
-          {
-            "line": 335,
-            "codepoints": 231,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                231
-              ]
-            ]
-          },
-          {
-            "line": 337,
-            "codepoints": 127,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                127
-              ]
-            ]
-          },
-          {
-            "line": 349,
-            "codepoints": 124,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                124
-              ]
-            ]
-          },
-          {
-            "line": 353,
-            "codepoints": 217,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                217
-              ]
-            ]
-          },
-          {
-            "line": 485,
-            "codepoints": 255,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                255
-              ]
-            ]
-          },
-          {
-            "line": 503,
-            "codepoints": 168,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                168
-              ]
-            ]
-          },
-          {
-            "line": 509,
-            "codepoints": 133,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                133
-              ]
-            ]
-          },
-          {
-            "line": 513,
-            "codepoints": 143,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                143
-              ]
-            ]
-          },
-          {
-            "line": 521,
-            "codepoints": 398,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                398
-              ]
-            ]
-          },
-          {
-            "line": 549,
-            "codepoints": 295,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                295
-              ]
-            ]
-          },
-          {
-            "line": 673,
-            "codepoints": 177,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                177
-              ]
-            ]
-          },
-          {
-            "line": 677,
-            "codepoints": 192,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                192
-              ]
-            ]
-          },
-          {
-            "line": 687,
-            "codepoints": 435,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                435
-              ]
-            ]
-          },
-          {
-            "line": 691,
-            "codepoints": 242,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                242
-              ]
-            ]
-          },
-          {
-            "line": 693,
-            "codepoints": 186,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                186
-              ]
-            ]
-          },
-          {
-            "line": 697,
-            "codepoints": 249,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                249
-              ]
-            ]
-          },
-          {
-            "line": 723,
-            "codepoints": 187,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                187
-              ]
-            ]
-          },
-          {
-            "line": 769,
-            "codepoints": 818,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                480
-              ],
-              [
-                481,
-                600
-              ],
-              [
-                601,
-                720
-              ],
-              [
-                721,
-                818
-              ]
-            ]
-          },
-          {
-            "line": 831,
-            "codepoints": 153,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                153
-              ]
-            ]
-          },
-          {
-            "line": 871,
-            "codepoints": 155,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                155
-              ]
-            ]
-          },
-          {
-            "line": 873,
-            "codepoints": 580,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                480
-              ],
-              [
-                481,
-                580
-              ]
-            ]
-          },
-          {
-            "line": 883,
-            "codepoints": 131,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                131
-              ]
-            ]
-          },
-          {
-            "line": 889,
-            "codepoints": 155,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                155
-              ]
-            ]
-          },
-          {
-            "line": 893,
-            "codepoints": 358,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                358
-              ]
-            ]
-          },
-          {
-            "line": 1199,
-            "codepoints": 184,
-            "read_chunks": [
-              [
-                1,
-                100
-              ],
-              [
-                101,
-                184
-              ]
-            ]
-          },
-          {
-            "line": 1247,
-            "codepoints": 671,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                480
-              ],
-              [
-                481,
-                600
-              ],
-              [
-                601,
-                671
-              ]
-            ]
-          },
-          {
-            "line": 1249,
-            "codepoints": 157,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                157
-              ]
-            ]
-          },
-          {
-            "line": 1281,
-            "codepoints": 140,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                140
-              ]
-            ]
-          },
-          {
-            "line": 1299,
-            "codepoints": 130,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                130
-              ]
-            ]
-          },
-          {
-            "line": 1327,
-            "codepoints": 131,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                131
-              ]
-            ]
-          },
-          {
-            "line": 1383,
-            "codepoints": 127,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                127
-              ]
-            ]
-          },
-          {
-            "line": 1429,
-            "codepoints": 134,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                134
-              ]
-            ]
-          },
-          {
-            "line": 1431,
-            "codepoints": 214,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                214
-              ]
-            ]
-          },
-          {
-            "line": 1449,
-            "codepoints": 863,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                480
-              ],
-              [
-                481,
-                600
-              ],
-              [
-                601,
-                720
-              ],
-              [
-                721,
-                840
-              ],
-              [
-                841,
-                863
-              ]
-            ]
-          },
-          {
-            "line": 1451,
-            "codepoints": 248,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                248
-              ]
-            ]
-          },
-          {
-            "line": 1453,
-            "codepoints": 228,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                228
-              ]
-            ]
-          },
-          {
-            "line": 1457,
-            "codepoints": 343,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                343
-              ]
-            ]
-          },
-          {
-            "line": 1461,
-            "codepoints": 143,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                143
-              ]
-            ]
-          },
-          {
-            "line": 1463,
-            "codepoints": 214,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                214
-              ]
-            ]
-          },
-          {
-            "line": 1473,
-            "codepoints": 722,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                360
-              ],
-              [
-                361,
-                480
-              ],
-              [
-                481,
-                600
-              ],
-              [
-                601,
-                720
-              ],
-              [
-                721,
-                722
-              ]
-            ]
-          },
-          {
-            "line": 1513,
-            "codepoints": 144,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                144
-              ]
-            ]
-          },
-          {
-            "line": 1605,
-            "codepoints": 240,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ]
-            ]
-          },
-          {
-            "line": 1613,
-            "codepoints": 130,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                130
-              ]
-            ]
-          },
-          {
-            "line": 1645,
-            "codepoints": 241,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                241
-              ]
-            ]
-          },
-          {
-            "line": 1647,
-            "codepoints": 243,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                243
-              ]
-            ]
-          },
-          {
-            "line": 1671,
-            "codepoints": 124,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                124
-              ]
-            ]
-          },
-          {
-            "line": 1675,
-            "codepoints": 196,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                196
-              ]
-            ]
-          },
-          {
-            "line": 1705,
-            "codepoints": 137,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                137
-              ]
-            ]
-          },
-          {
-            "line": 1725,
-            "codepoints": 166,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                166
-              ]
-            ]
-          },
-          {
-            "line": 1731,
-            "codepoints": 172,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                172
-              ]
-            ]
-          },
-          {
-            "line": 1733,
-            "codepoints": 304,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                304
-              ]
-            ]
-          },
-          {
-            "line": 1749,
-            "codepoints": 171,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                171
-              ]
-            ]
-          },
-          {
-            "line": 1795,
-            "codepoints": 144,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                144
-              ]
-            ]
-          },
-          {
-            "line": 1813,
-            "codepoints": 138,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                138
-              ]
-            ]
-          },
-          {
-            "line": 2017,
-            "codepoints": 205,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                205
-              ]
-            ]
-          },
-          {
-            "line": 2041,
-            "codepoints": 125,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                125
-              ]
-            ]
-          },
-          {
-            "line": 2049,
-            "codepoints": 161,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                161
-              ]
-            ]
-          },
-          {
-            "line": 2073,
-            "codepoints": 193,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                193
-              ]
-            ]
-          },
-          {
-            "line": 2081,
-            "codepoints": 137,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                137
-              ]
-            ]
-          },
-          {
-            "line": 2107,
-            "codepoints": 216,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                216
-              ]
-            ]
-          },
-          {
-            "line": 2113,
-            "codepoints": 305,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                240
-              ],
-              [
-                241,
-                305
-              ]
-            ]
-          },
-          {
-            "line": 2145,
-            "codepoints": 139,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                139
-              ]
-            ]
-          },
-          {
-            "line": 2179,
-            "codepoints": 187,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                187
-              ]
-            ]
-          },
-          {
-            "line": 2225,
-            "codepoints": 168,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                168
-              ]
-            ]
-          },
-          {
-            "line": 2229,
-            "codepoints": 170,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                170
-              ]
-            ]
-          },
-          {
-            "line": 2257,
-            "codepoints": 189,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                189
-              ]
-            ]
-          },
-          {
-            "line": 2479,
-            "codepoints": 168,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                168
-              ]
-            ]
-          },
-          {
-            "line": 2499,
-            "codepoints": 146,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                146
-              ]
-            ]
-          },
-          {
-            "line": 2509,
-            "codepoints": 152,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                152
-              ]
-            ]
-          },
-          {
-            "line": 2525,
-            "codepoints": 194,
-            "read_chunks": [
-              [
-                1,
-                120
-              ],
-              [
-                121,
-                194
-              ]
-            ]
-          }
-        ],
-        "discarded_truncated_output_reread": [
-          {
-            "line_start": 1131,
-            "line_end": 1180,
-            "reread_windows": [
-              [
-                1131,
-                1150
-              ],
-              [
-                1151,
-                1160
-              ],
-              [
-                1161,
-                1175
-              ],
-              [
-                1176,
-                1180
-              ]
-            ],
-            "counted": false
-          },
-          {
-            "line_start": 2081,
-            "line_end": 2106,
-            "reread_windows": [
-              [
-                2081,
-                2095
-              ],
-              [
-                2096,
-                2106
-              ]
-            ],
-            "counted": false,
-            "note": "第一次L2081-L2106读取输出被截断，整段作废；之后以两个窗口重读。"
-          }
-        ]
-      },
-      "next_position": "#991 live/2025-05-04.md，从基线L2531/C1继续；L1-L2530连续完整覆盖。",
-      "record": "review/reverse/991-live-2025-05-04.md",
-      "record_commit": "d34b157e17ba4b97fe497f898d2eac8086a32fbe",
-      "record_blob": "a7ebbe5c4778949bbef13a5643806d875fdb6bdd",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/d34b157e17ba4b97fe497f898d2eac8086a32fbe/review/reverse/991-live-2025-05-04.md#L1",
-      "body_blob": "850362dfc56ec2d25f1fa258d81cdcc32dfb23cf",
-      "body_commit": "b7cbac019001da1f1012bc12d85bba190c33c7e8",
-      "pending_candidate_group_count": 118,
-      "text_correction_count": 66,
-      "speaker_boundary_change_group_count": 7
-    },
-    "last_complete_record_path": "review/reverse/992-live-2025-05-05-INC.md",
+    "next_position": "#990 live/2025-05-03.md L1/C1",
+    "complete_source_bytes_cumulative": 13150806,
+    "complete_source_physical_lines_cumulative": 157644,
+    "current_reverse_partial": null,
+    "last_complete_record_path": "review/reverse/991-live-2025-05-04.md",
     "last_complete_record_commit": "7486e254658ef75a4941d93947d0c503fdb76ebb",
     "last_complete_record_blob": "bc73af84b35a721e443ca7e0576c3a543aff6e8b",
     "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7486e254658ef75a4941d93947d0c503fdb76ebb/review/reverse/992-live-2025-05-05-INC.md#L1",
-    "last_complete_body_commit": "7486e254658ef75a4941d93947d0c503fdb76ebb",
-    "last_complete_body_blob": "e0c9e09b66784269b7de526e0008c25c2647e071"
+    "last_complete_body_commit": "b7cbac019001da1f1012bc12d85bba190c33c7e8",
+    "last_complete_body_blob": "850362dfc56ec2d25f1fa258d81cdcc32dfb23cf"
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 279,
-    "completed_front_date_gap_days": 282,
-    "current_front_date_gap_days": 279,
+    "date_gap_days": 278,
+    "completed_front_date_gap_days": 281,
+    "current_front_date_gap_days": 278,
     "forward_front": {
       "ordinal": 861,
       "original_path": "live/2024-07-29.md",
@@ -60265,18 +58762,18 @@
       "coverage": "unstarted; next L1/C1"
     },
     "reverse_front": {
-      "ordinal": 991,
-      "original_path": "live/2025-05-04.md",
-      "current_path": "live/2025-05-04.md",
-      "date": "2025-05-04",
-      "status": "partial",
-      "next_position": "#991 L2531/C1",
-      "coverage": "L1-L2530 continuous; next L2531/C1",
-      "last_complete_ordinal": 992,
-      "last_complete_original_path": "live/2025-05-05-INC.md",
-      "pre_edit_bytes": 179852,
-      "pre_edit_physical_lines": 2597,
-      "baseline_blob": "ebeb38e1f670f9f32c874a0d842b050f95afd66b"
+      "ordinal": 990,
+      "original_path": "live/2025-05-03.md",
+      "current_path": "live/2025-05-03.md",
+      "date": "2025-05-03",
+      "status": "unstarted",
+      "next_position": "#990 L1/C1",
+      "last_complete_ordinal": 991,
+      "last_complete_original_path": "live/2025-05-04.md",
+      "pre_edit_bytes": 135631,
+      "pre_edit_physical_lines": 1951,
+      "baseline_blob": "34eb7c82a7e4e1b7d1e810f1615d6da22c26c4fe",
+      "coverage": "unstarted; next L1/C1"
     },
     "current_forward_ref": {
       "branch": "corpus-review",
@@ -60296,34 +58793,34 @@
       "next_file_baseline_blob": "b4439106fe11d7468dac344c420be34723b42fb0"
     },
     "next_frontier_dates": {
-      "current_gap_days": 279,
+      "current_gap_days": 278,
       "forward_current": "2024-07-29",
       "forward_last_complete": "2024-07-27",
       "forward_next_file": "2024-07-29",
-      "next_file_gap_days": 279,
-      "reverse_current": "2025-05-04",
-      "reverse_last_complete": "2025-05-05",
-      "reverse_next_file": "2025-05-04"
+      "next_file_gap_days": 278,
+      "reverse_current": "2025-05-03",
+      "reverse_last_complete": "2025-05-04",
+      "reverse_next_file": "2025-05-03"
     },
-    "uncovered_count": 131,
-    "uncovered_full_files_count": 129,
-    "uncovered_partial_files_count": 1,
-    "uncovered_unreviewed_front_files_count": 1,
+    "uncovered_count": 130,
+    "uncovered_full_files_count": 128,
+    "uncovered_partial_files_count": 0,
+    "uncovered_unreviewed_front_files_count": 2,
     "uncovered_original_ordinal_range": [
       861,
-      991
+      990
     ],
-    "uncovered_note": "#861 live/2024-07-29.md未开始；#862–#990尚有129份完整文件；#991 live/2025-05-04.md L2531–L2597尚未读。",
-    "coverage_uncertainty": "正序HEAD a9c1816确认#860完整、#861未开始；倒序#991连续覆盖L1-L2530。前沿同属live目录，日期差279天，前沿间尚有129份完整文件；停止条件未触发。",
-    "front_coverage": "正序#860 L1-L2079完整，#861未开始L1/C1；倒序#991 L1-L2530连续，剩余L2531-L2597。",
+    "uncovered_note": "#861 live/2024-07-29.md和#990 live/2025-05-03.md尚未开始；#862–#989尚有128份完整文件。",
+    "coverage_uncertainty": "正序HEAD a9c1816确认#860完整、#861未开始；倒序#991 live/2025-05-04.md L1-L2597完整、下一份#990未开始。前沿同属live目录，日期差278天，前沿间尚有128份完整文件；停止条件未触发。",
+    "front_coverage": "正序#860 L1-L2079完整，#861未开始L1/C1；倒序#991 L1-L2597完整，#990未开始L1/C1。",
     "forward_pending_finalization_files_count": 0,
-    "between_current_fronts_strict_file_count": 129,
+    "between_current_fronts_strict_file_count": 128,
     "checked_at": "2026-12-13"
   },
   "state_counts": {
-    "complete_modified": 85,
+    "complete_modified": 86,
     "complete_no_change": 0,
-    "partial": 1,
+    "partial": 0,
     "unread_or_uncertain": 0,
     "unreviewed": 990
   },
@@ -60335,32 +58832,30 @@
     "basis": {
       "same_original_directory": true,
       "forward_front": "#861 live/2024-07-29.md未开始，从L1/C1开始；#860 live/2024-07-27.md L1-L2079完整。",
-      "reverse_front": "#991 live/2025-05-04.md已连续覆盖L1-L2530，下一位置L2531/C1。",
-      "date_gap_days": 279,
-      "strict_uncovered_full_files": 129,
-      "uncovered_partial_suffixes": [
-        "#991 L2531-L2597未读。"
-      ],
-      "unstarted_reverse_front_file": null,
+      "reverse_front": "#990 live/2025-05-03.md未开始，从L1/C1开始；#991 live/2025-05-04.md L1-L2597完整。",
+      "date_gap_days": 278,
+      "strict_uncovered_full_files": 128,
+      "uncovered_partial_suffixes": [],
+      "unstarted_reverse_front_file": "#990 live/2025-05-03.md",
       "unstarted_forward_front_file": "#861 live/2024-07-29.md"
     },
-    "reason": "同一live目录待审前沿日期相差279天，超过1天；前沿间仍有129份完整文件，且#861尚未开始、#991仍有L2531-L2597未读，停止条件未触发。"
+    "reason": "同属live目录的待审前沿日期相差278天，超过1天；前沿间仍有128份完整文件，停止条件未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
-    "files": 85,
-    "pre_edit_bytes": 12970954,
-    "pre_edit_physical_lines": 155047
+    "files": 86,
+    "pre_edit_bytes": 13150806,
+    "pre_edit_physical_lines": 157644
   },
   "reverse_actual_coverage": {
-    "complete_files": 85,
-    "complete_physical_lines": 155047,
-    "partial_files": 1,
-    "partial_physical_lines": 2530,
-    "note": "85份完整覆盖155,047个基线物理行；另有#991 live/2025-05-04.md从L1连续读到L2530，下一位置L2531/C1。"
+    "complete_files": 86,
+    "complete_physical_lines": 157644,
+    "partial_files": 0,
+    "partial_physical_lines": 0,
+    "note": "86份完整覆盖157,644个基线物理行；倒序下一份为#990 live/2025-05-03.md，从L1/C1开始。"
   },
-  "next_position": "#991 live/2025-05-04.md L2531/C1",
-  "coverage_uncertainty": "正序HEAD a9c1816的进度记录确认#860 live/2024-07-27.md L1-L2079完整、#861 live/2024-07-29.md未开始；倒序#991 live/2025-05-04.md已连续覆盖L1-L2530，下一位置L2531/C1。前沿同属live目录，日期差279天，前沿间仍有129份完整文件，自动停止条件未触发。",
+  "next_position": "#990 live/2025-05-03.md L1/C1",
+  "coverage_uncertainty": "正序HEAD a9c1816的进度记录确认#860 live/2024-07-27.md L1-L2079完整、#861 live/2024-07-29.md未开始；倒序#991 live/2025-05-04.md L1-L2597完整，下一份#990 live/2025-05-03.md未开始。前沿同属live目录，日期差278天，前沿间仍有128份完整文件，停止条件未触发。",
   "coordination": {
     "forward_reachable_frontier": {
       "ordinal": 861,
@@ -60380,15 +58875,23 @@
       "currently_ancestor": true
     },
     "reverse_frontier": {
+      "ordinal": 990,
+      "path": "live/2025-05-03.md",
+      "date": "2025-05-03",
+      "coverage": "unstarted; next L1/C1"
+    },
+    "same_directory": true,
+    "date_gap_days_current_reachable": 278,
+    "whole_files_between_current_reachable_frontiers": 128,
+    "stop_condition_met": false,
+    "confirmed_overlap": [],
+    "reverse_previous_observed_frontier": {
       "ordinal": 991,
       "path": "live/2025-05-04.md",
       "date": "2025-05-04",
-      "coverage": "partial L1-L2530; next L2531/C1"
-    },
-    "same_directory": true,
-    "date_gap_days_current_reachable": 279,
-    "whole_files_between_current_reachable_frontiers": 129,
-    "stop_condition_met": false,
-    "confirmed_overlap": []
+      "coverage": "L1-L2597 complete",
+      "record_commit": null,
+      "record_blob": null
+    }
   }
 }
