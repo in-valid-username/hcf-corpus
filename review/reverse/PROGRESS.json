@@ -13,14 +13,14 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_head": "e51aa217b20616c3bff4188014995f576c35fcfe",
-    "remote_commit": "e51aa217b20616c3bff4188014995f576c35fcfe",
+    "remote_head": "a3b78bbbc2bfa17e8150e775e06bc2fa4b7a5f66",
+    "remote_commit": "a3b78bbbc2bfa17e8150e775e06bc2fa4b7a5f66",
     "checked_at": "2026-12-13",
     "progress_commit": "e51aa217b20616c3bff4188014995f576c35fcfe",
     "progress_file": "review/PROGRESS.md",
     "progress_file_blob_sha": "0c8e5c94cac01f1525fc7bea7f912ba002b7a118",
     "progress_blob": "0c8e5c94cac01f1525fc7bea7f912ba002b7a118",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/e51aa217b20616c3bff4188014995f576c35fcfe/review/PROGRESS.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/a3b78bbbc2bfa17e8150e775e06bc2fa4b7a5f66/review/PROGRESS.md",
     "coverage_checkpoint_commit": "e51aa217b20616c3bff4188014995f576c35fcfe",
     "progress_file_content_through_ordinal": 850,
     "confirmed_complete_count": 850,
@@ -38,8 +38,8 @@
     "coverage_record_path": "review/2024-07-11.md",
     "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/0f205ac7c1bb3c02317c9c3e9fdc5112080fcb7d/review/2024-07-11.md#L1",
     "actual_record_coverage": "#850 live/2024-07-11.md连续覆盖基线L1-L1449；正文提交906472c734df42be60ddcf249f9937e16328cde4。",
-    "front_coverage": "#850 live/2024-07-11.md complete L1-L1449; next #851 live/2024-07-12.md L1/C1",
-    "actual_record_next": "#851 live/2024-07-12.md L1/C1；正序未推送的当前覆盖位置无法确认。",
+    "front_coverage": "#850 live/2024-07-11.md complete L1-L1449; #851 live/2024-07-12.md next at L1/C1; a newer body commit exists for #851 but has no coverage record, so its actual coverage is unknown.",
+    "actual_record_next": "#851 live/2024-07-12.md L1/C1 per latest pushed progress page; a3b78bb updates that body but has no coverage record, so actual coverage is unknown.",
     "next_original_ordinal": 851,
     "next_original_path": "live/2024-07-12.md",
     "front_ordinal": 851,
@@ -80,14 +80,17 @@
       "next_position": "L1/C1",
       "unpushed_progress_unknown": true
     },
-    "coverage_uncertainty": "正序最新进度页与最新逐文件记录均确认#850 live/2024-07-11.md完整覆盖L1-L1449，下一#851 live/2024-07-12.md从L1/C1开始。正序未推送的实时进度无法确认。",
+    "coverage_uncertainty": "a3b78bb changes the body of #851 live/2024-07-12.md, but remote review/PROGRESS.md and review/2024-07-11.md remain the latest coverage evidence; #851 line coverage and completion cannot be determined. Do not infer review coverage from changed body files.",
     "history_note": "2026-12-13刷新origin/corpus-review至e51aa217b20616c3bff4188014995f576c35fcfe。进度页blob 0c8e5c94cac01f1525fc7bea7f912ba002b7a118确认850份完整；逐文件记录提交0f205ac7c1bb3c02317c9c3e9fdc5112080fcb7d、blob 211a5739805ea0cce7aafbd4ee5db1e24fae84e0确认#850 live/2024-07-11.md完整覆盖L1-L1449，正文提交906472c734df42be60ddcf249f9937e16328cde4；下一#851 live/2024-07-12.md从L1/C1开始，基线blob ea7a05606ce7ab2659ae76208e2293ad7ce34fab。未推送的正序实时位置无法确认。",
     "related_body_commits": [
       "906472c734df42be60ddcf249f9937e16328cde4"
     ],
     "rename_commit": null,
     "current_partial": null,
-    "pending_finalization": null
+    "pending_finalization": null,
+    "observed_newer_body_commit": "a3b78bbbc2bfa17e8150e775e06bc2fa4b7a5f66",
+    "observed_newer_body_path": "live/2024-07-12.md",
+    "observed_newer_body_commit_is_coverage_evidence": false
   },
   "reverse": {
     "complete_count": 82,
@@ -45296,7 +45299,7 @@
       "original_path": "live/2024-07-12.md",
       "current_path": "live/2024-07-12.md",
       "date": "2024-07-12",
-      "status": "unreviewed_next",
+      "status": "unreviewed_next_or_partial_unknown",
       "next_position": "#851 L1 C1",
       "last_complete_ordinal": 850,
       "last_complete_original_path": "live/2024-07-11.md",
@@ -45304,18 +45307,19 @@
       "pre_edit_physical_lines": 2629,
       "baseline_blob": "ea7a05606ce7ab2659ae76208e2293ad7ce34fab",
       "body_blob": "ea7a05606ce7ab2659ae76208e2293ad7ce34fab",
-      "coverage": "#850 complete L1-L1449; #851 live/2024-07-12.md next at L1/C1; unpushed progress unknown",
+      "coverage": "#850 complete L1-L1449; latest pushed progress lists #851 live/2024-07-12.md from L1/C1. Commit a3b78bb changed #851 body but has no coverage record; its actual range is unknown.",
       "coverage_record_commit": "0f205ac7c1bb3c02317c9c3e9fdc5112080fcb7d",
       "coverage_record_blob": "211a5739805ea0cce7aafbd4ee5db1e24fae84e0",
       "coverage_record_path": "review/2024-07-11.md",
       "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/0f205ac7c1bb3c02317c9c3e9fdc5112080fcb7d/review/2024-07-11.md#L1",
       "progress_commit": "e51aa217b20616c3bff4188014995f576c35fcfe",
       "progress_blob": "0c8e5c94cac01f1525fc7bea7f912ba002b7a118",
-      "remote_head_when_confirmed": "e51aa217b20616c3bff4188014995f576c35fcfe",
-      "remaining_coverage": "#851 L1-L2629, then #852 onward",
-      "observed_body_commit": null,
+      "remote_head_when_confirmed": "a3b78bbbc2bfa17e8150e775e06bc2fa4b7a5f66",
+      "remaining_coverage": "#851 coverage unknown; then #852 onward",
+      "observed_body_commit": "a3b78bbbc2bfa17e8150e775e06bc2fa4b7a5f66",
       "current_partial": null,
-      "pending_finalization": null
+      "pending_finalization": null,
+      "actual_body_coverage_unknown": true
     },
     "reverse_front": {
       "ordinal": 994,
@@ -45335,7 +45339,7 @@
     },
     "current_forward_ref": {
       "branch": "corpus-review",
-      "remote_head": "e51aa217b20616c3bff4188014995f576c35fcfe",
+      "remote_head": "a3b78bbbc2bfa17e8150e775e06bc2fa4b7a5f66",
       "progress_commit": "e51aa217b20616c3bff4188014995f576c35fcfe",
       "progress_blob": "0c8e5c94cac01f1525fc7bea7f912ba002b7a118",
       "last_complete_ordinal": 850,
@@ -45343,10 +45347,14 @@
       "last_complete_coverage": "L1-L1449",
       "next_ordinal": 851,
       "next_original_path": "live/2024-07-12.md",
-      "next_position": "L1/C1",
+      "next_position": "L1/C1 per progress page",
       "coverage_record_commit": "0f205ac7c1bb3c02317c9c3e9fdc5112080fcb7d",
       "coverage_record_blob": "211a5739805ea0cce7aafbd4ee5db1e24fae84e0",
-      "unpushed_progress_unknown": true
+      "unpushed_progress_unknown": true,
+      "latest_remote_commit": "a3b78bbbc2bfa17e8150e775e06bc2fa4b7a5f66",
+      "observed_body_commit": "a3b78bbbc2bfa17e8150e775e06bc2fa4b7a5f66",
+      "observed_body_path": "live/2024-07-12.md",
+      "actual_coverage_after_850": "unknown"
     },
     "next_frontier_dates": {
       "current_gap_days": 299,
@@ -45365,9 +45373,9 @@
       851,
       994
     ],
-    "uncovered_note": "正序远程记录确认#850 live/2024-07-11.md完整覆盖L1-L1449，下一#851 live/2024-07-12.md从L1/C1开始；正序未推送实时进度无法确认。倒序#995 live/2025-05-08.md已完整覆盖L1-L2145，下一#994 live/2025-05-07.md从L1/C1开始；严格位于#851与#994之间的#852–#993有142份完整文件。",
-    "coverage_uncertainty": "正序最新远程进度只确认至#850 live/2024-07-11.md L1-L1449，下一#851从L1/C1开始；未推送的实时位置未知。倒序#995已完整覆盖，下一#994从L1/C1开始。",
-    "front_coverage": "forward last confirmed #850 live/2024-07-11.md complete L1-L1449; next #851 live/2024-07-12.md L1/C1 per latest remote progress; reverse #995 live/2025-05-08.md complete L1-L2145; next #994 live/2025-05-07.md L1/C1",
+    "uncovered_note": "正序最新已推送覆盖记录确认#850 live/2024-07-11.md完整覆盖L1-L1449，进度页列出下一#851 live/2024-07-12.md L1/C1。提交a3b78bb修改了#851正文，但无对应覆盖记录，实际范围无法确定，不能据此推断审校进度。倒序#995 live/2025-05-08.md完整覆盖L1-L2145，下一#994 live/2025-05-07.md L1/C1；按最近可靠前沿，严格位于#851与#994之间的#852–#993有142份完整文件。",
+    "coverage_uncertainty": "正序最新可靠覆盖仍为#850 live/2024-07-11.md L1-L1449；进度页下一项为#851 live/2024-07-12.md L1/C1。a3b78bb只可确认修改了#851正文；无逐文件覆盖记录，实际审校范围未知。",
+    "front_coverage": "forward last confirmed #850 live/2024-07-11.md complete L1-L1449; progress page lists #851 live/2024-07-12.md L1/C1; a3b78bb body edit has no coverage record, so actual coverage unknown; reverse #995 live/2025-05-08.md complete L1-L2145; next #994 live/2025-05-07.md L1/C1",
     "forward_pending_finalization_files_count": 0,
     "between_current_fronts_strict_file_count": 142,
     "checked_at": "2026-12-13",
@@ -45384,9 +45392,9 @@
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "e51aa217b20616c3bff4188014995f576c35fcfe",
-    "basis": "最新正序逐文件记录确认#850 live/2024-07-11.md完整覆盖L1-L1449、下一#851 live/2024-07-12.md L1/C1；倒序#995 live/2025-05-08.md已完整覆盖，下一#994 live/2025-05-07.md L1/C1。两端同属live/，当前前沿日期相差299天；严格位于#851与#994之间的#852–#993共142份。正序未推送进度无法确认。",
-    "reason": "前沿日期相差299天，严格位于两前沿之间仍有142份文件；两个自动停止条件均未触发。"
+    "checked_forward_commit": "a3b78bbbc2bfa17e8150e775e06bc2fa4b7a5f66",
+    "basis": "最新可靠正序覆盖记录仍确认#850 live/2024-07-11.md L1-L1449；进度页列出#851 live/2024-07-12.md L1/C1。提交a3b78bb改动#851正文但没有覆盖记录，实际审校范围未知，不能据正文修改推断进度。倒序#995 live/2025-05-08.md已完整覆盖，下一#994 live/2025-05-07.md L1/C1。按最新可靠前沿，两端同属live/，日期相差299天，严格位于#851与#994之间的#852–#993共142份；停止条件均未触发。",
+    "reason": "按最近可靠逐文件覆盖记录，前沿日期相差299天且严格间隔142份；正序#851是否已覆盖及覆盖到哪里无法确认，故不虚构进度或触发自动停止。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
@@ -45402,5 +45410,5 @@
     "note": "按逐文件记录计，82份已完整覆盖149,414个基线物理行；无部分审校文件。"
   },
   "next_position": "#994 live/2025-05-07.md L1 C1",
-  "coverage_uncertainty": "正序远程已推送记录确认完整覆盖至#850 live/2024-07-11.md L1-L1449，下一#851 live/2024-07-12.md L1/C1；未推送的正序实时位置无法确认。倒序#995 live/2025-05-08.md完整覆盖L1-L2145，下一#994 live/2025-05-07.md L1/C1。"
+  "coverage_uncertainty": "正序最新可靠远程覆盖记录确认至#850 live/2024-07-11.md L1-L1449，进度页下一#851 live/2024-07-12.md L1/C1。新提交a3b78bb仅确认改动#851正文，缺少覆盖记录，实际审校范围未知；不根据正文改动推断进度。倒序#995完整审校，下一#994 L1/C1。"
 }
