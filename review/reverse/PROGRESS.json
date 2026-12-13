@@ -13,8 +13,8 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "22ce46f11992d5ae613422e864d8b183522211fe",
-    "remote_head": "22ce46f11992d5ae613422e864d8b183522211fe",
+    "remote_commit": "aa9cb28e09ae8dc61a7b47a2b11198409a76b742",
+    "remote_head": "aa9cb28e09ae8dc61a7b47a2b11198409a76b742",
     "progress_file": "review/PROGRESS.md",
     "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/7909b7cc153e1c8db7caca827f1b6e6aea0f074a/review/PROGRESS.md",
     "progress_file_blob_sha": "9170d7e21104bf401faa568724fe5b1fa9432c22",
@@ -39,8 +39,10 @@
       "coverage_record_commit": "5de3e1a4fa4db0cc8a1e1d0f15c5385e497095c8",
       "coverage_record_blob": "a05231d5db641d826043385cdf7aeedb90c48953",
       "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2024-06-24.md#L1",
-      "related_body_commits": [],
-      "note": "该分支逐文件记录确认L1-L1057连续覆盖，包含空行；L1058之后未覆盖。没有依据正文差异推断审校范围。"
+      "related_body_commits": [
+        "aa9cb28e09ae8dc61a7b47a2b11198409a76b742"
+      ],
+      "note": "逐文件记录提交5de3e1a4fa4db0cc8a1e1d0f15c5385e497095c8确认L1-L1057连续覆盖、下一位置L1058/C1。HEAD aa9cb28对同一正文有修改提交，但不据正文差异推断审校覆盖。"
     },
     "coverage_record_commit": "9cfcfb299436f6428ae6dcf34cda5ac1d3c17add",
     "coverage_record_path": "review/2024-06-23.md",
@@ -76,12 +78,12 @@
     "actual_record_next": "live/2024-06-24.md",
     "actual_record_next_coverage": "L1-L1057 partial; next L1058 C1",
     "actual_record_blob": "fa64f6068e00e6a05be8c5d93f91f035173176f4",
-    "history_note": "更新倒序#1007进度后再次只读刷新，正序远程HEAD 7909b7cc报告#835已完成、下一份#836 live/2024-06-23.md。逐文件记录ab4346c003e427fd80625b5993bc442ef16165d8确认原始live/2024-06-22.md L1-L1601完整，修改前138,858字节、1,601行，无改名；正文提交d619b7fa9183c132c2dc41ed57122a2ae9540d65。#836覆盖未知。此前#1007报告已更正：#834记录在HEAD9ea01795已存在，尽管当时PROGRESS.md落后。 最新只读刷新（2026-12-13）未见远程HEAD变化；#835逐文件记录确认L1-L1601，#836覆盖未知。 最新只读刷新（2026-12-13）：远程HEAD从7909b7cc推进到22ce46f；#836 live/2024-06-23.md已完整覆盖，#837 live/2024-06-24.md L1-L1057部分覆盖，下一位置L1058/C1。",
+    "history_note": "更新倒序#1007进度后再次只读刷新，正序远程HEAD 7909b7cc报告#835已完成、下一份#836 live/2024-06-23.md。逐文件记录ab4346c003e427fd80625b5993bc442ef16165d8确认原始live/2024-06-22.md L1-L1601完整，修改前138,858字节、1,601行，无改名；正文提交d619b7fa9183c132c2dc41ed57122a2ae9540d65。#836覆盖未知。此前#1007报告已更正：#834记录在HEAD9ea01795已存在，尽管当时PROGRESS.md落后。 最新只读刷新（2026-12-13）未见远程HEAD变化；#835逐文件记录确认L1-L1601，#836覆盖未知。 最新只读刷新（2026-12-13）：远程HEAD从7909b7cc推进到22ce46f；#836 live/2024-06-23.md已完整覆盖，#837 live/2024-06-24.md L1-L1057部分覆盖，下一位置L1058/C1。 再次刷新（2026-12-13）HEAD推进至aa9cb28；同一文件有正文提交，但最新逐文件覆盖记录仍为L1-L1057，不作修改范围推断。",
     "previous_confirmed_frontier_note": "上次快照为正序#834；本次逐文件记录已确认#835完整，#836尚无覆盖证据。",
     "front_current_path": "live/2024-06-23.md",
     "rename_commit": null,
     "last_complete_baseline_blob": "37579682e84f079a6e6703b27c316392b6de8734",
-    "latest_recheck_note": "2026-12-13以显式refspec刷新origin/corpus-review；HEAD 22ce46f11992d5ae613422e864d8b183522211fe，#836完成；review/2024-06-24.md逐文件记录提交5de3e1a确认#837从L1至L1057连续覆盖、下一位置L1058/C1。"
+    "latest_recheck_note": "2026-12-13显式refspec刷新origin/corpus-review，HEAD为aa9cb28e09ae8dc61a7b47a2b11198409a76b742。该HEAD有live/2024-06-24.md正文提交，但PROGRESS.md及逐文件记录仍只确认#837 L1-L1057、下一位置L1058/C1；不据正文差异推断覆盖。"
   },
   "reverse": {
     "complete_count": 71,
@@ -32246,8 +32248,8 @@
     },
     "current_forward_ref": {
       "branch": "corpus-review",
-      "remote_commit": "22ce46f11992d5ae613422e864d8b183522211fe",
-      "remote_head": "22ce46f11992d5ae613422e864d8b183522211fe",
+      "remote_commit": "aa9cb28e09ae8dc61a7b47a2b11198409a76b742",
+      "remote_head": "aa9cb28e09ae8dc61a7b47a2b11198409a76b742",
       "progress_file": "review/PROGRESS.md",
       "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/7909b7cc153e1c8db7caca827f1b6e6aea0f074a/review/PROGRESS.md",
       "progress_file_blob_sha": "9170d7e21104bf401faa568724fe5b1fa9432c22",
@@ -32272,8 +32274,10 @@
         "coverage_record_commit": "5de3e1a4fa4db0cc8a1e1d0f15c5385e497095c8",
         "coverage_record_blob": "a05231d5db641d826043385cdf7aeedb90c48953",
         "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2024-06-24.md#L1",
-        "related_body_commits": [],
-        "note": "该分支逐文件记录确认L1-L1057连续覆盖，包含空行；L1058之后未覆盖。没有依据正文差异推断审校范围。"
+        "related_body_commits": [
+          "aa9cb28e09ae8dc61a7b47a2b11198409a76b742"
+        ],
+        "note": "逐文件记录提交5de3e1a4fa4db0cc8a1e1d0f15c5385e497095c8确认L1-L1057连续覆盖、下一位置L1058/C1。HEAD aa9cb28对同一正文有修改提交，但不据正文差异推断审校覆盖。"
       },
       "coverage_record_commit": "9cfcfb299436f6428ae6dcf34cda5ac1d3c17add",
       "coverage_record_path": "review/2024-06-23.md",
@@ -32309,12 +32313,12 @@
       "actual_record_next": "live/2024-06-24.md",
       "actual_record_next_coverage": "L1-L1057 partial; next L1058 C1",
       "actual_record_blob": "fa64f6068e00e6a05be8c5d93f91f035173176f4",
-      "history_note": "更新倒序#1007进度后再次只读刷新，正序远程HEAD 7909b7cc报告#835已完成、下一份#836 live/2024-06-23.md。逐文件记录ab4346c003e427fd80625b5993bc442ef16165d8确认原始live/2024-06-22.md L1-L1601完整，修改前138,858字节、1,601行，无改名；正文提交d619b7fa9183c132c2dc41ed57122a2ae9540d65。#836覆盖未知。此前#1007报告已更正：#834记录在HEAD9ea01795已存在，尽管当时PROGRESS.md落后。 最新只读刷新（2026-12-13）未见远程HEAD变化；#835逐文件记录确认L1-L1601，#836覆盖未知。 最新只读刷新（2026-12-13）：远程HEAD从7909b7cc推进到22ce46f；#836 live/2024-06-23.md已完整覆盖，#837 live/2024-06-24.md L1-L1057部分覆盖，下一位置L1058/C1。",
+      "history_note": "更新倒序#1007进度后再次只读刷新，正序远程HEAD 7909b7cc报告#835已完成、下一份#836 live/2024-06-23.md。逐文件记录ab4346c003e427fd80625b5993bc442ef16165d8确认原始live/2024-06-22.md L1-L1601完整，修改前138,858字节、1,601行，无改名；正文提交d619b7fa9183c132c2dc41ed57122a2ae9540d65。#836覆盖未知。此前#1007报告已更正：#834记录在HEAD9ea01795已存在，尽管当时PROGRESS.md落后。 最新只读刷新（2026-12-13）未见远程HEAD变化；#835逐文件记录确认L1-L1601，#836覆盖未知。 最新只读刷新（2026-12-13）：远程HEAD从7909b7cc推进到22ce46f；#836 live/2024-06-23.md已完整覆盖，#837 live/2024-06-24.md L1-L1057部分覆盖，下一位置L1058/C1。 再次刷新（2026-12-13）HEAD推进至aa9cb28；同一文件有正文提交，但最新逐文件覆盖记录仍为L1-L1057，不作修改范围推断。",
       "previous_confirmed_frontier_note": "上次快照为正序#834；本次逐文件记录已确认#835完整，#836尚无覆盖证据。",
       "front_current_path": "live/2024-06-23.md",
       "rename_commit": null,
       "last_complete_baseline_blob": "37579682e84f079a6e6703b27c316392b6de8734",
-      "latest_recheck_note": "2026-12-13以显式refspec刷新origin/corpus-review；HEAD 22ce46f11992d5ae613422e864d8b183522211fe，#836完成；review/2024-06-24.md逐文件记录提交5de3e1a确认#837从L1至L1057连续覆盖、下一位置L1058/C1。"
+      "latest_recheck_note": "2026-12-13显式refspec刷新origin/corpus-review，HEAD为aa9cb28e09ae8dc61a7b47a2b11198409a76b742。该HEAD有live/2024-06-24.md正文提交，但PROGRESS.md及逐文件记录仍只确认#837 L1-L1057、下一位置L1058/C1；不据正文差异推断覆盖。"
     },
     "current_reverse_partial": null,
     "next_frontier_dates": {
@@ -32345,8 +32349,8 @@
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "22ce46f11992d5ae613422e864d8b183522211fe",
-    "basis": "正序#836 live/2024-06-23.md逐文件记录确认L1–L1807完整；正序当前文件#837 live/2024-06-24.md逐文件记录确认L1–L1057连续覆盖，下一位置L1058/C1。倒序#1006 live/2025-05-24.md L1–L2701完整。正序当前前沿与倒序完整前沿日期相差334天；固定清单#837–#1005共169份未完成覆盖。",
+    "checked_forward_commit": "aa9cb28e09ae8dc61a7b47a2b11198409a76b742",
+    "basis": "正序#836 live/2024-06-23.md逐文件记录确认L1–L1807完整；正序当前文件#837 live/2024-06-24.md逐文件记录确认L1–L1057连续覆盖，下一位置L1058/C1。倒序#1006 live/2025-05-24.md L1–L2701完整。正序当前前沿与倒序完整前沿日期相差334天；固定清单#837–#1005共169份未完成覆盖。 另观察到正序HEAD aa9cb28包含该部分文件的正文提交；覆盖仍仅按逐文件记录计算。",
     "reason": "正序当前前沿#837与倒序#1006同在live/目录但日期相差334天；中间仍有#837未读尾段及#838–#1005共168份，未达到日期差不超过1天或剩余不超过1份。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
