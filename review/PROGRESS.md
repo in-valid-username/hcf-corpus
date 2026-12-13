@@ -3,7 +3,7 @@
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
 - 已连续完整逐字覆盖873/1,076份：基线原文累计35,899,385字节、428,801个物理行；尚余203份。全量审校仍未完成。
-- 第872份 `live/2024-08-11.md` 已完整覆盖；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/f05529b2894fb3a09bedbaed9d700706af976c11/review/2024-08-11.md#L1)。最终正文提交：[950757b4afe5d6d95830fed5b2a40708bc7351f9](https://github.com/in-valid-username/hcf-corpus/commit/950757b4afe5d6d95830fed5b2a40708bc7351f9)。
+- 第873份 `live/2024-08-12.md` 已完整覆盖；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2024-08-12.md#L1)。最终正文提交：[3fb2be8764e0b0d41eb26e8bfc72c8356560fb12](https://github.com/in-valid-username/hcf-corpus/commit/3fb2be8764e0b0d41eb26e8bfc72c8356560fb12)。
 - 下一份第874份 `live/2024-08-29.md`：基线blob `807da72f17633159618604d64642e644b3f6d427`，163,006字节、1,267个原始物理行；从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
 ## 第873份完成（2026-12-13）
