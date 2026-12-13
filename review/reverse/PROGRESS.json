@@ -34104,7 +34104,7 @@
         ]
       }
     ],
-    "next_position": "#1002 L1621 C1",
+    "next_position": "#1002 L1681 C1",
     "complete_source_bytes_cumulative": 11247811,
     "complete_source_physical_lines_cumulative": 131488,
     "current_reverse_partial": {
@@ -34117,12 +34117,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L1620"
+        "L1-L1680"
       ],
-      "confirmed_next_position": "L1621 C1",
+      "confirmed_next_position": "L1681 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L1620; file review incomplete",
-      "note": "共同基线L1-L1620已逐字读全，空行计入；累计35组、52处高置信度修正。L1621-L2521尚未审校；已记录69条中低置信度候选。",
+      "coverage_record_status": "partial checkpoint updated through L1680; file review incomplete",
+      "note": "共同基线L1-L1680已逐字读全，空行计入；累计36组、55处高置信度文字修正。L1681-L2521尚未审校；已记录77条中低置信度候选。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -35011,9 +35011,112 @@
         {
           "type": "transcription_candidate",
           "original_line": 1619,
-          "quote": "随。",
+          "quote": "随/便找",
           "status": "retained_for_review",
-          "reason": "短促未完片段，目标表达不明。"
+          "reason": "L1619网友说“随。”、L1621主播接“便找”，可能是跨标签叠话或边界偏移，无法确定原始归属，不改标签。"
+        },
+        {
+          "type": "transcription_correction",
+          "original_line": 1627,
+          "original_char_ranges": [
+            "C36-C39",
+            "C43-C46",
+            "C70-C74"
+          ],
+          "quote": "听不。懂；对不。对；了解一。下",
+          "correction": "听不懂；对不对；了解一下",
+          "occurrences": 3,
+          "confidence": "high",
+          "status": "corrected",
+          "reason": "仅去掉插在固定词组内部的句号，词语和口语内容不变。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1623,
+            1625
+          ],
+          "quote": "认知确实低了/点",
+          "status": "retained_for_review",
+          "reason": "片段被分在网友和主播两行，可能是叠话，保留标签。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1629,
+            1631
+          ],
+          "quote": "你你干什么/的？呃，少儿编程老师",
+          "status": "retained_for_review",
+          "reason": "疑有问句尾字跨标签，但也可能是回应时复述；没有足够把握，不改。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1635,
+            1637
+          ],
+          "quote": "上/海",
+          "status": "retained_for_review",
+          "reason": "可能是网友答“上海”与主播复述确认的叠话，不改标签。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1645,
+            1647
+          ],
+          "quote": "我只是跟你说一/下",
+          "status": "retained_for_review",
+          "reason": "跨标签片段可能是叠话，原话归属不明。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1649,
+            1651,
+            1653
+          ],
+          "quote": "行业/的；计算/机；代码",
+          "status": "retained_for_review",
+          "reason": "短语跨相邻话轮，叠话边界不清，保留原文标签。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1653,
+            1655,
+            1657,
+            1659,
+            1661,
+            1663
+          ],
+          "quote": "代码没写；不多；多少行",
+          "status": "retained_for_review",
+          "reason": "连续问答片段跨标签衔接，可能是对话重叠，无法确认归属。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1665,
+            1667
+          ],
+          "quote": "编程老师/的？",
+          "status": "retained_for_review",
+          "reason": "疑似问句尾词跨标签，后续回答支持问答关系，但不能确认说话人是否复述。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": [
+            1669,
+            1671,
+            1673,
+            1675,
+            1677
+          ],
+          "quote": "你/在什/么运气啊；也去/了",
+          "status": "retained_for_review",
+          "reason": "短片段跨说话人标签，疑有重叠，标签归属不唯一。"
         }
       ],
       "preliminary_scan_candidates_not_read": [],
@@ -35044,7 +35147,8 @@
         "L1381-L1440",
         "L1441-L1500",
         "L1501-L1560",
-        "L1561-L1620"
+        "L1561-L1620",
+        "L1621-L1680"
       ],
       "long_line_windows": [
         {
@@ -35151,14 +35255,15 @@
           ]
         }
       ],
-      "last_body_commit": "e09b51686c573937e0b50d2c664f19083a65f4d9",
-      "body_blob": "b36f1bc1be6f486e9e375e7951037c036be8f5ca",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/0a18a1840cf5d00b84cf189a14cdc38ce133d918/review/reverse/1002-live-2025-05-20.md#L1",
-      "record_blob": "f6f6172878ff11c1fba8c5b08052f33783528733",
-      "confirmed_correction_groups": 35,
-      "confirmed_correction_occurrences": 52,
-      "retained_candidate_count": 69,
-      "last_record_commit": "0a18a1840cf5d00b84cf189a14cdc38ce133d918"
+      "last_body_commit": "fc7df58b20b4972c1fd72a52b1866c7ba21bffbf",
+      "body_blob": "c212a8670fface774a1634d7dcc78f2b8857ebc4",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/ec2559f99db4d0937ca686e351fa7653fa3fa22e/review/reverse/1002-live-2025-05-20.md#L1",
+      "record_blob": "1ebc8c29c6bbfaa8e056e1ea0a8c9118a7f3cbe4",
+      "confirmed_correction_groups": 36,
+      "confirmed_correction_occurrences": 55,
+      "retained_candidate_count": 77,
+      "last_record_commit": "ec2559f99db4d0937ca686e351fa7653fa3fa22e",
+      "confirmed_speaker_label_corrections": 0
     }
   },
   "between_fronts": {
@@ -35257,12 +35362,12 @@
       "blank_lines_in_file": 1260,
       "coverage_status": "partial",
       "confirmed_covered_ranges": [
-        "L1-L1620"
+        "L1-L1680"
       ],
-      "confirmed_next_position": "L1621 C1",
+      "confirmed_next_position": "L1681 C1",
       "coverage_record": "review/reverse/1002-live-2025-05-20.md",
       "coverage_record_status": "partial checkpoint updated through L1560; file review incomplete",
-      "note": "倒序#1002 live/2025-05-20.md原始L1-L1620已连续覆盖；下一位置L1621/C1。",
+      "note": "倒序#1002 live/2025-05-20.md原始L1-L1680已连续覆盖；下一位置L1681/C1。",
       "issues": [
         {
           "type": "transcription_candidate",
@@ -36169,10 +36274,10 @@
           ]
         }
       ],
-      "last_body_commit": "e09b51686c573937e0b50d2c664f19083a65f4d9",
-      "body_blob": "b36f1bc1be6f486e9e375e7951037c036be8f5ca",
+      "last_body_commit": "fc7df58b20b4972c1fd72a52b1866c7ba21bffbf",
+      "body_blob": "c212a8670fface774a1634d7dcc78f2b8857ebc4",
       "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/06d5fe48b60d992918c6d5f678036ec65fd040c3/review/reverse/1002-live-2025-05-20.md#L1",
-      "record_blob": "f6f6172878ff11c1fba8c5b08052f33783528733"
+      "record_blob": "1ebc8c29c6bbfaa8e056e1ea0a8c9118a7f3cbe4"
     },
     "next_frontier_dates": {
       "forward_current": "2024-07-02",
@@ -36205,7 +36310,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "da94a712daa3c1714c5bcaf9320296878fca9184",
-    "basis": "正序#841 live/2024-06-30.md原始L1-L2187完整，#842 live/2024-07-02.md原始L1-L1000连续覆盖、下一L1001/C1；倒序#1002 live/2025-05-20.md原始L1-L1620覆盖，下一L1621。前沿同在live目录，当前文件名日期差322天；固定清单#842–#1002共161份尚未完整覆盖。",
+    "basis": "正序#841 live/2024-06-30.md原始L1-L2187完整，#842 live/2024-07-02.md原始L1-L1000连续覆盖、下一L1001/C1；倒序#1002 live/2025-05-20.md原始L1-L1680覆盖，下一L1681。前沿同在live目录，当前文件名日期差322天；固定清单#842–#1002共161份尚未完整覆盖。",
     "reason": "当前前沿日期差322天，仍有161份文件未完整覆盖；日期差和剩余文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
@@ -36218,9 +36323,9 @@
     "complete_files": 74,
     "complete_physical_lines": 131488,
     "partial_files": 1,
-    "partial_physical_lines": 1620,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖共131,488行，另有#1002一份L1-L1620部分覆盖；总覆盖133,108行，不含自动扫描或预计范围。"
+    "partial_physical_lines": 1680,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；74份完整覆盖共131,488行，另有#1002一份L1-L1680部分覆盖；总覆盖133,168行，不含自动扫描或预计范围。"
   },
-  "next_position": "#1002 L1621 C1",
+  "next_position": "#1002 L1681 C1",
   "coverage_uncertainty": "正序逐文件记录头部摘要残留L800，但PROGRESS.md以及逐文件记录新增批次明确确认L801-L1000连续覆盖；本进度按L1-L1000记录，并保留摘要未同步说明。"
 }
