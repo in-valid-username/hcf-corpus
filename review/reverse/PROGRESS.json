@@ -33477,16 +33477,117 @@
         ]
       }
     ],
-    "next_position": "#1003 L1 C1",
+    "next_position": "#1003 L361 C1",
     "complete_source_bytes_cumulative": 11093001,
     "complete_source_physical_lines_cumulative": 129763,
-    "current_reverse_partial": null
+    "current_reverse_partial": {
+      "ordinal": 1003,
+      "original_path": "live/2025-05-21-INC.md",
+      "current_path": "live/2025-05-21-INC.md",
+      "baseline_blob": "abb936ee8b95aeb64ef96940cff4578b96ce8b20",
+      "pre_edit_bytes": 154810,
+      "pre_edit_physical_lines": 1725,
+      "blank_lines_in_file": 862,
+      "coverage_status": "partial",
+      "confirmed_covered_ranges": [
+        "L1-L360"
+      ],
+      "confirmed_next_position": "L361 C1",
+      "coverage_record": "review/reverse/1003-live-2025-05-21-INC.md",
+      "coverage_record_status": "partial checkpoint; full report pending completion",
+      "note": "原始文件与共同基线完全一致；L1-L360已逐行读全，长行均连续分段读至行末。L361-L1725尚未审阅。",
+      "issues": [
+        {
+          "type": "transcription_candidate",
+          "original_line": 35,
+          "quote": "根据那个什么爱我",
+          "status": "retained_for_review",
+          "reason": "可能指学习软件或记忆法，名称不唯一。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 69,
+          "quote": "非常辣",
+          "status": "retained_for_review",
+          "reason": "可能是口语“拉”或“烂”，仅凭上下文不能定字。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 99,
+          "quote": "周遭",
+          "status": "retained_for_review",
+          "reason": "相邻L91明确提到“周周”，可能是人名转写错误；等全文核实后决定。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 109,
+          "quote": "官方行业链链接",
+          "status": "retained_for_review",
+          "reason": "相邻L105为“官方旗舰店的链接”，但具体原词不唯一。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 127,
+          "quote": "一金妙计",
+          "status": "retained_for_review",
+          "reason": "可能含熟语误识或漏字，完整原话不唯一。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 281,
+          "quote": "德国刀具什么乘索林根",
+          "status": "retained_for_review",
+          "reason": "前文L265有“德国刀具之城索林根”的相近重复转述，待全文后确认。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 345,
+          "quote": "削假如",
+          "status": "retained_for_review",
+          "reason": "上下文涉及指甲钳，但说话人切分及目标词不明。"
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_line": [
+            143,
+            149,
+            243,
+            263
+          ],
+          "quote": [
+            "你",
+            "好说",
+            "清晰",
+            "吗？听得清，讲。",
+            "就",
+            "确",
+            "的是吧？"
+          ],
+          "status": "retained_for_review",
+          "reason": "连麦提示及碎片话轮交替，不能确认具体说话人标签或切点。"
+        }
+      ],
+      "preliminary_scan_candidates_not_read": [
+        {
+          "line": 1173,
+          "offset": "C341-C354",
+          "pattern": "呃",
+          "count": 14
+        },
+        {
+          "line": 1245,
+          "offset": "C5-C5254",
+          "pattern": "也听了",
+          "status": "not_read_yet"
+        }
+      ]
+    }
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 331,
+    "date_gap_days": 330,
     "completed_front_date_gap_days": 331,
-    "current_front_date_gap_days": 331,
+    "current_front_date_gap_days": 330,
     "forward_front": {
       "ordinal": 838,
       "last_complete_ordinal": 838,
@@ -33583,38 +33684,139 @@
       "last_complete_baseline_blob": "537c8519706d1d7de9573c530fbc311a9e15ea55",
       "latest_recheck_note": "2026-12-13刷新origin/corpus-review，HEAD为34649322471e63b535b50bfdf8c72742039a7e6f。最新单文件记录review/2024-06-25-INC.md确认#838原始L1-L1995完整覆盖；尚未发现#839记录。PROGRESS.md仍只报#837，进度按逐文件记录核实。"
     },
-    "current_reverse_partial": null,
+    "current_reverse_partial": {
+      "ordinal": 1003,
+      "original_path": "live/2025-05-21-INC.md",
+      "current_path": "live/2025-05-21-INC.md",
+      "baseline_blob": "abb936ee8b95aeb64ef96940cff4578b96ce8b20",
+      "pre_edit_bytes": 154810,
+      "pre_edit_physical_lines": 1725,
+      "blank_lines_in_file": 862,
+      "coverage_status": "partial",
+      "confirmed_covered_ranges": [
+        "L1-L360"
+      ],
+      "confirmed_next_position": "L361 C1",
+      "coverage_record": "review/reverse/1003-live-2025-05-21-INC.md",
+      "coverage_record_status": "partial checkpoint; full report pending completion",
+      "note": "原始文件与共同基线完全一致；L1-L360已逐行读全，长行均连续分段读至行末。L361-L1725尚未审阅。",
+      "issues": [
+        {
+          "type": "transcription_candidate",
+          "original_line": 35,
+          "quote": "根据那个什么爱我",
+          "status": "retained_for_review",
+          "reason": "可能指学习软件或记忆法，名称不唯一。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 69,
+          "quote": "非常辣",
+          "status": "retained_for_review",
+          "reason": "可能是口语“拉”或“烂”，仅凭上下文不能定字。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 99,
+          "quote": "周遭",
+          "status": "retained_for_review",
+          "reason": "相邻L91明确提到“周周”，可能是人名转写错误；等全文核实后决定。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 109,
+          "quote": "官方行业链链接",
+          "status": "retained_for_review",
+          "reason": "相邻L105为“官方旗舰店的链接”，但具体原词不唯一。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 127,
+          "quote": "一金妙计",
+          "status": "retained_for_review",
+          "reason": "可能含熟语误识或漏字，完整原话不唯一。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 281,
+          "quote": "德国刀具什么乘索林根",
+          "status": "retained_for_review",
+          "reason": "前文L265有“德国刀具之城索林根”的相近重复转述，待全文后确认。"
+        },
+        {
+          "type": "transcription_candidate",
+          "original_line": 345,
+          "quote": "削假如",
+          "status": "retained_for_review",
+          "reason": "上下文涉及指甲钳，但说话人切分及目标词不明。"
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_line": [
+            143,
+            149,
+            243,
+            263
+          ],
+          "quote": [
+            "你",
+            "好说",
+            "清晰",
+            "吗？听得清，讲。",
+            "就",
+            "确",
+            "的是吧？"
+          ],
+          "status": "retained_for_review",
+          "reason": "连麦提示及碎片话轮交替，不能确认具体说话人标签或切点。"
+        }
+      ],
+      "preliminary_scan_candidates_not_read": [
+        {
+          "line": 1173,
+          "offset": "C341-C354",
+          "pattern": "呃",
+          "count": 14
+        },
+        {
+          "line": 1245,
+          "offset": "C5-C5254",
+          "pattern": "也听了",
+          "status": "not_read_yet"
+        }
+      ]
+    },
     "next_frontier_dates": {
       "forward_current": "2024-06-25",
-      "reverse_current": "2025-05-22",
-      "current_gap_days": 331,
+      "reverse_current": "2025-05-21",
+      "current_gap_days": 330,
       "forward_next_file": "2024-06-26",
-      "reverse_next_file": "2025-05-21",
-      "next_file_gap_days": 329
+      "reverse_next_file": "2025-05-20",
+      "next_file_gap_days": 328
     },
     "uncovered_count": 165,
-    "uncovered_full_files_count": 165,
-    "uncovered_partial_files_count": 0,
+    "uncovered_full_files_count": 164,
+    "uncovered_partial_files_count": 1,
     "uncovered_original_ordinal_range": [
       839,
       1003
     ],
-    "uncovered_note": "正序#838 live/2024-06-25.md原始L1-L1995已完整覆盖；倒序#1004 live/2025-05-22-INC.md原始L1-L1701已完整覆盖。固定清单#839–#1003共165份尚未确认覆盖。"
+    "uncovered_note": "正序#838 live/2024-06-25.md原始L1-L1995完整覆盖；倒序#1003 live/2025-05-21-INC.md部分覆盖L1-L360，L361-L1725未审。固定清单#839–#1002共164份未审，#1003一份部分审校，未完整覆盖区间共165份。"
   },
   "state_counts": {
     "complete_modified": 73,
     "complete_no_change": 0,
-    "partial": 0,
+    "partial": 1,
     "unread_or_uncertain": 0,
-    "unreviewed": 1003
+    "unreviewed": 1002
   },
   "stop": {
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "34649322471e63b535b50bfdf8c72742039a7e6f",
-    "basis": "正序#838逐文件记录确认live/2024-06-25.md原始L1-L1995完整；倒序#1004 live/2025-05-22-INC.md原始L1-L1701完整，下一份#1003 live/2025-05-21-INC.md。两前沿同在live目录，完整前沿日期差331天；固定清单#839–#1003仍有165份未覆盖。",
-    "reason": "当前完整前沿日期差331天，固定清单未覆盖区间有165份；日期差和剩余文件数两项自动停止条件均未满足。"
+    "basis": "正序#838逐文件记录确认live/2024-06-25.md原始L1-L1995完整；倒序#1003 live/2025-05-21-INC.md已连续覆盖L1-L360，下一位置L361/C1。两前沿同在live目录，当前日期差330天；固定清单#839–#1003仍有165份未完整覆盖。",
+    "reason": "当前前沿日期差330天，固定清单未完整覆盖区间有165份；日期差和文件数两项自动停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
@@ -33625,9 +33827,9 @@
   "reverse_actual_coverage": {
     "complete_files": 73,
     "complete_physical_lines": 129763,
-    "partial_files": 0,
-    "partial_physical_lines": 0,
-    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；73份完整覆盖，不含自动扫描或预计范围。"
+    "partial_files": 1,
+    "partial_physical_lines": 360,
+    "note": "仅统计逐文件记录证明已实际覆盖的基线物理行；73份完整覆盖，另有#1003一份L1-L360部分覆盖，不含自动扫描或预计范围。"
   },
-  "next_position": "#1003 L1 C1"
+  "next_position": "#1003 L361 C1"
 }
