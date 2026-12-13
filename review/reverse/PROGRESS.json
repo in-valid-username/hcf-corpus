@@ -40191,7 +40191,7 @@
         "completion_record_commit": "62da33b20d058d5f3c1ca53f2727e6280918e1b8"
       }
     ],
-    "next_position": "#996 L1401 C1",
+    "next_position": "#996 L1601 C1",
     "complete_source_bytes_cumulative": 12192313,
     "complete_source_physical_lines_cumulative": 144550,
     "current_reverse_partial": {
@@ -40203,9 +40203,9 @@
       "pre_edit_physical_lines": 2719,
       "status": "partial",
       "covered_ranges": [
-        "L1-L1400"
+        "L1-L1600"
       ],
-      "next_position": "#996 L1401 C1",
+      "next_position": "#996 L1601 C1",
       "body_blob": "9002e8a5b1d6149659a3e46bb5a6d58e771e1eba",
       "body_commit": null,
       "record": "review/reverse/996-live-2025-05-09.md",
@@ -41034,12 +41034,123 @@
           "source_urls": [
             "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1381"
           ]
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_lines": [
+            1403,
+            1405,
+            1407,
+            1409
+          ],
+          "quote": "怎么我必须要。／有本科学历啊？／你自己有什么关。／系啊？",
+          "correction": null,
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "相邻对话有未完词和打断，可能跨话轮补字；完整边界不唯一。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1403",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1405",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1407",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1409"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1451
+          ],
+          "quote": "回答我，牛丁卡。／我的高校分数线",
+          "correction": "候选词形无法唯一确定。",
+          "confidence": "low",
+          "status": "pending_full_file_review",
+          "reason": "当前讨论昆山杜克和上海纽约，转写词形不明；不按意思猜词。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1451"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1485,
+            1487
+          ],
+          "quote": "西郊利物浦",
+          "correction": "候选：“西郊利物浦”→“西交利物浦”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "同一行先后出现正确校名“西交利物浦”，来电者下一行也说“西交利物浦”。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1485",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1487"
+          ],
+          "supporting_lines": [
+            1487
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1491
+          ],
+          "quote": "哎，我主播",
+          "correction": "候选：“我主播”可能为“主播”。",
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "可能是口语中的称呼断点；保留待核。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1491"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1517
+          ],
+          "quote": "两个人除几百万的有多少？",
+          "correction": "候选：在“除”后补“以”。",
+          "confidence": "medium",
+          "status": "pending_full_file_review",
+          "reason": "主持人在计算两人相对于数百万人的比例，口语目标可能是“除以”；先保留。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1517"
+          ]
+        },
+        {
+          "type": "speaker_boundary_candidate",
+          "original_lines": [
+            1521,
+            1531
+          ],
+          "quote": "是啊，没错……／连基本常识都没有，由HR决定，不是，我不是我的观点。",
+          "correction": null,
+          "confidence": "low",
+          "status": "pending_full_file_review",
+          "reason": "长行中的回应可能混有对方插话，但当前标签和切分无法唯一判断。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1521",
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1531"
+          ]
+        },
+        {
+          "type": "transcription_candidate",
+          "original_lines": [
+            1583
+          ],
+          "quote": "大学历大家都在玩手机",
+          "correction": "候选：“大学历”→“大学里”。",
+          "confidence": "high",
+          "status": "pending_full_file_review",
+          "reason": "句义与常见表达“大学里大家都在玩手机”吻合；全文终审后确认。",
+          "source_urls": [
+            "https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-05-09.md#L1583"
+          ]
         }
       ],
-      "pending_candidate_count": 49,
+      "pending_candidate_count": 56,
       "coverage": {
         "first_line": 1,
-        "last_line": 1400,
+        "last_line": 1600,
         "read_windows": [
           "L1-L25",
           "L26-L50",
@@ -41096,7 +41207,11 @@
           "L1301-L1325",
           "L1326-L1350",
           "L1351-L1375",
-          "L1376-L1400"
+          "L1376-L1400",
+          "L1401-L1450",
+          "L1451-L1500",
+          "L1501-L1550",
+          "L1551-L1600"
         ],
         "long_lines": [
           {
@@ -41463,7 +41578,7 @@
           }
         ],
         "unread_ranges": [
-          "L1401-L2719"
+          "L1601-L2719"
         ],
         "unreadable_ranges": []
       }
@@ -41503,8 +41618,8 @@
       "last_complete_ordinal": 997,
       "original_path": "live/2025-05-09.md",
       "current_path": "live/2025-05-09.md",
-      "coverage": "#996 partial L1-L1400; next L1401; #997 complete",
-      "next_position": "#996 L1401 C1",
+      "coverage": "#996 partial L1-L1600; next L1601; #997 complete",
+      "next_position": "#996 L1601 C1",
       "remaining_coverage": "#996 L1101-L2719, then #995 onward",
       "pre_edit_bytes": 226396,
       "pre_edit_physical_lines": 2719,
@@ -41601,9 +41716,9 @@
       849,
       996
     ],
-    "uncovered_note": "正序最新远程进度页确认#848 live/2024-07-08.md完整、#849 live/2024-07-09.md为从L1/C1开始的下一份；未推送实际覆盖无法确认。倒序#996 live/2025-05-09.md已覆盖L1-L1400，尚余L1401-L2719；严格位于#849与#996之间的#850–#995有146份完整文件。",
+    "uncovered_note": "正序最新远程进度页确认#848 live/2024-07-08.md完整、#849 live/2024-07-09.md为从L1/C1开始的下一份；未推送实际覆盖无法确认。倒序#996 live/2025-05-09.md已覆盖L1-L1600，尚余L1601-L2719；严格位于#849与#996之间的#850–#995有146份完整文件。",
     "coverage_uncertainty": "最新远程进度页确认#848完整并将#849 live/2024-07-09.md列为从L1/C1开始的下一份；#849无已确认逐文件覆盖记录，正序未推送的实际位置无法确定。",
-    "front_coverage": "forward last confirmed #848 live/2024-07-08.md complete L1-L1863; #849 live/2024-07-09.md next at L1/C1 per remote progress, unpushed progress unknown; reverse #996 live/2025-05-09.md partial L1-L1400",
+    "front_coverage": "forward last confirmed #848 live/2024-07-08.md complete L1-L1863; #849 live/2024-07-09.md next at L1/C1 per remote progress, unpushed progress unknown; reverse #996 live/2025-05-09.md partial L1-L1600",
     "forward_pending_finalization_files_count": 0,
     "between_current_fronts_strict_file_count": 146,
     "checked_at": "2026-12-13",
@@ -41621,7 +41736,7 @@
     "date_condition_met": false,
     "file_gap_condition_met": false,
     "checked_forward_commit": "5c7283ed069c2ada276dc999ea9804abeb37248e",
-    "basis": "最新正序PROGRESS.md提交5c7283e确认#848 live/2024-07-08.md完整，下一#849 live/2024-07-09.md从L1/C1开始；倒序#996 live/2025-05-09.md已覆盖L1-L1400。两端同属live/，前沿日期相差304天；严格位于#849与#996之间的#850–#995有146份文件。正序未推送进度无法确认。",
+    "basis": "最新正序PROGRESS.md提交5c7283e确认#848 live/2024-07-08.md完整，下一#849 live/2024-07-09.md从L1/C1开始；倒序#996 live/2025-05-09.md已覆盖L1-L1600。两端同属live/，前沿日期相差304天；严格位于#849与#996之间的#850–#995有146份文件。正序未推送进度无法确认。",
     "reason": "前沿日期相差304天，严格位于两前沿之间仍有146份文件；两个自动停止条件均未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
@@ -41634,9 +41749,9 @@
     "complete_files": 80,
     "complete_physical_lines": 144550,
     "partial_files": 1,
-    "partial_physical_lines": 1400,
-    "note": "按逐文件记录计，80份已完整覆盖144,550个基线物理行；另有#996部分覆盖L1-L1400，共1,400个原始物理行（空行计入）。"
+    "partial_physical_lines": 1600,
+    "note": "按逐文件记录计，80份已完整覆盖144,550个基线物理行；另有#996部分覆盖L1-L1600，共1,600个原始物理行（空行计入）。"
   },
-  "next_position": "#996 L1401 C1",
+  "next_position": "#996 L1601 C1",
   "coverage_uncertainty": "最新远程进度页确认#848完整并将#849 live/2024-07-09.md列为从L1/C1开始的下一份；#849无已确认逐文件覆盖记录，正序未推送的实际位置无法确定。"
 }
