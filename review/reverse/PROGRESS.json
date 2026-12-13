@@ -13,8 +13,8 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_head": "1587611f90b927857065d7c57125c42f69c4ead5",
-    "remote_commit": "1587611f90b927857065d7c57125c42f69c4ead5",
+    "remote_head": "c41ffd7a2ad7e9758f03248a6f2936510c4c4bf7",
+    "remote_commit": "c41ffd7a2ad7e9758f03248a6f2936510c4c4bf7",
     "checked_at": "2026-12-13",
     "progress_commit": "1587611f90b927857065d7c57125c42f69c4ead5",
     "progress_file": "review/PROGRESS.md",
@@ -43,14 +43,14 @@
     "front_date": "2024-07-30",
     "current_front_date": "2024-07-30",
     "current_path": "live/2024-07-30.md",
-    "next_position": "#862 live/2024-07-30.md未开始，从L1/C1开始。",
+    "next_position": "#862 live/2024-07-30.md；正文有修改，但无逐文件覆盖记录，覆盖范围未知。",
     "pre_edit_bytes": 151627,
     "pre_edit_physical_lines": 1751,
     "baseline_blob": "a8e9699be1afe4b1a3d911c011216686dcc6b6c4",
-    "body_blob": "a8e9699be1afe4b1a3d911c011216686dcc6b6c4",
-    "observed_front_body_blob": "a8e9699be1afe4b1a3d911c011216686dcc6b6c4",
-    "body_commit": null,
-    "observed_front_body_commit": null,
+    "body_blob": "fa9068fcec3acd3234d157626d179a98cc644521",
+    "observed_front_body_blob": "fa9068fcec3acd3234d157626d179a98cc644521",
+    "body_commit": "c41ffd7a2ad7e9758f03248a6f2936510c4c4bf7",
+    "observed_front_body_commit": "c41ffd7a2ad7e9758f03248a6f2936510c4c4bf7",
     "observed_front_body_note": "正序HEAD进度记录确认#861完整、#862下一份未开始；#862正文blob与共同基线一致。",
     "last_complete_record_path": "review/2024-07-29.md",
     "last_complete_record_commit": "8784944e7b4f528c61ea8e43be6c94f7afb7a47d",
@@ -58,14 +58,18 @@
     "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8784944e7b4f528c61ea8e43be6c94f7afb7a47d/review/2024-07-29.md#L1",
     "completed_last_body_blob": "94eaa677a0ed4d92fb26825d72fafab44549383f",
     "next_file_baseline_blob": "a8e9699be1afe4b1a3d911c011216686dcc6b6c4",
-    "coverage_uncertainty": "正序HEAD 1587611f90b927857065d7c57125c42f69c4ead5 的进度记录及逐文件记录确认#861完整、#862未开始；远程记录仅代表可确认位置。",
-    "previously_observed_head": "1587611f90b927857065d7c57125c42f69c4ead5",
-    "previously_observed_front": "#862 live/2024-07-30.md未开始，从L1/C1开始。",
+    "coverage_uncertainty": "正序可确认覆盖仍止于#861 live/2024-07-29.md L1-L1729；#862 live/2024-07-30.md在最新HEAD c41ffd7有正文修改，但无实际覆盖记录，逐字覆盖范围无法确认。远程记录仅代表可确认进度。",
+    "previously_observed_head": "c41ffd7a2ad7e9758f03248a6f2936510c4c4bf7",
+    "previously_observed_front": "#862 live/2024-07-30.md；HEAD正文有修改，但覆盖范围无记录，无法确定。",
     "previously_observed_head_is_ancestor": true,
     "next_front_record_path": null,
     "next_front_record_commit": null,
     "next_front_record_blob": null,
-    "next_front_record_url": null
+    "next_front_record_url": null,
+    "latest_observed_body_commit": "c41ffd7a2ad7e9758f03248a6f2936510c4c4bf7",
+    "latest_observed_body_blob": "fa9068fcec3acd3234d157626d179a98cc644521",
+    "latest_observed_body_path": "live/2024-07-30.md",
+    "latest_observed_body_note": "正序最新提交只修改#862正文（84行增、58行删），未提供逐文件覆盖记录；进度文件仍记#861完整、#862下一份。依要求不从正文差异推断覆盖，#862行号/字符覆盖范围未知，作为活动前沿参考。"
   },
   "reverse": {
     "complete_count": 87,
@@ -61877,10 +61881,10 @@
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "1587611f90b927857065d7c57125c42f69c4ead5",
+    "checked_forward_commit": "c41ffd7a2ad7e9758f03248a6f2936510c4c4bf7",
     "basis": {
       "same_original_directory": true,
-      "forward_front": "#862 live/2024-07-30.md未开始，从L1/C1开始；#861 live/2024-07-29.md L1-L1729完整。",
+      "forward_front": "#862 live/2024-07-30.md；最新HEAD正文有修改但无覆盖记录，实际覆盖范围未知。",
       "reverse_front": "#989 live/2025-05-02.md未开始，从L1/C1开始；#990 live/2025-05-03.md L1-L1951完整。",
       "date_gap_days": 276,
       "strict_uncovered_full_files": 126,
@@ -61889,7 +61893,7 @@
       "unstarted_reverse_front_file": "#989 live/2025-05-02.md",
       "unstarted_forward_front_file": "#862 live/2024-07-30.md"
     },
-    "reason": "同属live目录的下一份前沿日期相差276天；#862–#989尚有128份完整未覆盖文件，停止条件未触发。"
+    "reason": "正序最新提交c41ffd7修改#862正文但未提供覆盖记录；当前可确认前沿参考为#862与倒序#989，同属live目录，日期差276天，#862–#989共128份尚未确认连续覆盖，停止条件未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
@@ -61905,21 +61909,24 @@
     "note": "87份完整覆盖159,595个基线物理行；倒序下一份为#989 live/2025-05-02.md，从L1/C1开始。"
   },
   "next_position": "#989 live/2025-05-02.md L1/C1",
-  "coverage_uncertainty": "正序HEAD 1587611f90b927857065d7c57125c42f69c4ead5的记录确认#861 live/2024-07-29.md L1-L1729完整、#862未开始；倒序#990 live/2025-05-03.md L1-L1951完整，下一份#989 live/2025-05-02.md未开始。同属live目录，下一前沿日期差276天，#862–#989尚有128份完整文件；停止条件未触发。",
+  "coverage_uncertainty": "正序进度文件在HEAD 1587611确认#861完整、#862下一份；最新HEAD c41ffd7仅修改#862正文但没有逐文件覆盖记录，故无法确认#862覆盖范围。倒序#990已完整，下一份#989未开始。相向前沿日期差276天，#862–#989共128份未确认连续覆盖，自动停止条件未触发。",
   "coordination": {
     "forward_reachable_frontier": {
       "ordinal": 862,
       "path": "live/2024-07-30.md",
       "date": "2024-07-30",
-      "coverage": "unstarted; next L1/C1",
-      "remote_head": "1587611f90b927857065d7c57125c42f69c4ead5"
+      "coverage": "最新HEAD有正文修改，但无逐文件覆盖记录；不能确认连续覆盖范围，参考前沿#862。",
+      "remote_head": "c41ffd7a2ad7e9758f03248a6f2936510c4c4bf7",
+      "body_commit": "c41ffd7a2ad7e9758f03248a6f2936510c4c4bf7",
+      "body_blob": "fa9068fcec3acd3234d157626d179a98cc644521",
+      "baseline_blob": "a8e9699be1afe4b1a3d911c011216686dcc6b6c4"
     },
     "forward_previous_observed_frontier": {
       "ordinal": 861,
       "path": "live/2024-07-29.md",
       "date": "2024-07-29",
-      "coverage": "L1-L1729 complete",
-      "remote_head": "1587611f90b927857065d7c57125c42f69c4ead5",
+      "coverage": "L1-L1729 complete；#862后续正文提交未提供覆盖记录。",
+      "remote_head": "c41ffd7a2ad7e9758f03248a6f2936510c4c4bf7",
       "record_commit": "8784944e7b4f528c61ea8e43be6c94f7afb7a47d",
       "record_blob": "4abb7395deb4e925c57cc5113c3132c93616985d",
       "currently_ancestor": true
