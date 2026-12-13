@@ -13,83 +13,81 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_commit": "8cfd92a303a167aeed6cf53dfa1d89764bc877ae",
-    "remote_head": "8cfd92a303a167aeed6cf53dfa1d89764bc877ae",
+    "remote_commit": "0020e98c928d7f78c64a02fdc3c79058083c8e8b",
+    "remote_head": "0020e98c928d7f78c64a02fdc3c79058083c8e8b",
     "progress_file": "review/PROGRESS.md",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/8cfd92a303a167aeed6cf53dfa1d89764bc877ae/review/PROGRESS.md",
-    "progress_file_blob_sha": "ad9ec4b92852aba479e6407d3e6624f96f82e667",
-    "confirmed_complete_count": 842,
-    "last_complete_ordinal": 842,
-    "last_complete_original_path": "live/2024-07-02.md",
-    "next_original_ordinal": 843,
-    "next_original_path": "live/2024-07-03.md",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/0020e98c928d7f78c64a02fdc3c79058083c8e8b/review/PROGRESS.md",
+    "progress_file_blob_sha": "ba4520cd9ac236e52e49b164c25f1b5f90968dc1",
+    "confirmed_complete_count": 843,
+    "last_complete_ordinal": 843,
+    "last_complete_original_path": "live/2024-07-03.md",
+    "next_original_ordinal": 844,
+    "next_original_path": "live/2024-07-04.md",
     "current_partial": {
-      "ordinal": 843,
-      "original_path": "live/2024-07-03.md",
-      "current_path": "live/2024-07-03.md",
-      "baseline_blob": "9b59b0dd314f5af89cc4fa8142cc2e64386b578d",
-      "pre_edit_bytes": 189159,
-      "pre_edit_physical_lines": 2847,
-      "coverage_status": "partial",
-      "confirmed_covered_ranges": [
-        "L1-L2300"
-      ],
-      "confirmed_next_position": "L2301 C1",
-      "coverage_record": "review/2024-07-03.md",
-      "coverage_record_commit": "7fe3018d141acb3e01a115912e0fb0176d8545d7",
-      "coverage_record_blob": "bc19dc1c070803cb2106ff63827b865af70234d8",
-      "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7fe3018d141acb3e01a115912e0fb0176d8545d7/review/2024-07-03.md#L1",
-      "body_blob": "9b59b0dd314f5af89cc4fa8142cc2e64386b578d",
+      "ordinal": 844,
+      "original_path": "live/2024-07-04.md",
+      "current_path": "live/2024-07-04.md",
+      "baseline_blob": "736533cd1c8523791c05bcb83ef1d0e369305e88",
+      "pre_edit_bytes": 115191,
+      "pre_edit_physical_lines": 1563,
+      "coverage_status": "unreviewed",
+      "confirmed_covered_ranges": [],
+      "confirmed_next_position": "L1 C1",
+      "coverage_record": "review/2024-07-04.md",
+      "coverage_record_commit": "e803995a235f60b72676273f98c788d9e50c3edd",
+      "coverage_record_blob": "c8552f90a239fdb6fb34402c777149efc68433ca",
+      "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e803995a235f60b72676273f98c788d9e50c3edd/review/2024-07-04.md#L1",
+      "body_blob": "736533cd1c8523791c05bcb83ef1d0e369305e88",
       "body_commit": null,
-      "note": "PROGRESS.md及逐文件L1201-L2300批次明细确认#843连续覆盖L1-L2300、下一L2301/C1；逐文件记录顶部概览仍显示L1-L200，按连续批次明细和PROGRESS记录确认。"
+      "note": "逐文件记录明确尚未覆盖正文行；下一位置原始L1/C1。"
     },
-    "coverage_record_commit": "7fe3018d141acb3e01a115912e0fb0176d8545d7",
-    "coverage_record_path": "review/2024-07-03.md",
-    "coverage_record_blob_sha": "bc19dc1c070803cb2106ff63827b865af70234d8",
-    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7fe3018d141acb3e01a115912e0fb0176d8545d7/review/2024-07-03.md#L1",
-    "front_coverage": "#842 complete; #843 L1-L2300 partial",
-    "next_position": "#843 L2301 C1",
-    "front_ordinal": 842,
-    "front_path": "live/2024-07-02.md",
-    "front_current_path": "live/2024-07-02.md",
-    "front_date": "2024-07-02",
-    "current_front_date": "2024-07-03",
-    "pre_edit_bytes": 132969,
-    "pre_edit_physical_lines": 1777,
-    "body_blob": "ae3ebd024c15057420e0a9c37e8093ee14ea466c",
-    "body_commit": "7e5857ca2f787f4d651c83846268775e2bb3ba08",
+    "coverage_record_commit": "e803995a235f60b72676273f98c788d9e50c3edd",
+    "coverage_record_path": "review/2024-07-04.md",
+    "coverage_record_blob_sha": "c8552f90a239fdb6fb34402c777149efc68433ca",
+    "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e803995a235f60b72676273f98c788d9e50c3edd/review/2024-07-04.md#L1",
+    "front_coverage": "#843 live/2024-07-03.md complete L1-L2847; #844 live/2024-07-04.md unreviewed, no body lines covered",
+    "next_position": "#844 L1 C1",
+    "front_ordinal": 843,
+    "front_path": "live/2024-07-03.md",
+    "front_current_path": "live/2024-07-03.md",
+    "front_date": "2024-07-03",
+    "current_front_date": "2024-07-04",
+    "pre_edit_bytes": 189159,
+    "pre_edit_physical_lines": 2847,
+    "body_blob": "28db5fc05fbcaacf52a36ca1c5520a5bbe23513b",
+    "body_commit": "30d5530b08fc6e94d9297abe65d50c88aff33d74",
     "related_body_commits": [
-      "0dc343cf2db0913243fec782b4273d74548c97cf",
-      "79ab164929278161553940ef7e7206d5ba5f2231"
+      "30d5530b08fc6e94d9297abe65d50c88aff33d74"
     ],
-    "completion_record_commit": "21fb3abedf979fb03b47b7bf7b1962ceae5a711e",
-    "coverage_checkpoint_commit": "30813c8fb1f0b76ec6943ff81ba92a01e7b7d420",
-    "progress_commit": "8cfd92a303a167aeed6cf53dfa1d89764bc877ae",
-    "progress_file_content_through_ordinal": 843,
+    "completion_record_commit": "1eff625ac397e138217ade1076e8d9211f40d372",
+    "coverage_checkpoint_commit": "1eff625ac397e138217ade1076e8d9211f40d372",
+    "progress_commit": "0020e98c928d7f78c64a02fdc3c79058083c8e8b",
+    "progress_file_content_through_ordinal": 844,
     "checked_at": "2026-12-13",
-    "previous_check_commit": "9b11970f97ccca4770b0c9dc071270253aa3a3e3",
+    "previous_check_commit": "8cfd92a303a167aeed6cf53dfa1d89764bc877ae",
     "previous_confirmed_complete_count": 842,
     "previous_front_path": "live/2024-07-02.md",
-    "actual_record_confirmed_complete_count": 842,
-    "actual_record_confirmed_last_complete": "live/2024-07-02.md",
-    "actual_record_commit": "7fe3018d141acb3e01a115912e0fb0176d8545d7",
-    "actual_record_path": "review/2024-07-03.md",
-    "actual_record_coverage": "#843 live/2024-07-03.md连续覆盖原始L1-L2300，partial；报告头部概览残留L200",
-    "actual_record_next": "live/2024-07-03.md",
-    "actual_record_next_coverage": "原始L2301/C1",
-    "actual_record_blob": "bc19dc1c070803cb2106ff63827b865af70234d8",
-    "history_note": "2026-12-13刷新origin/corpus-review至8cfd92a303a167aeed6cf53dfa1d89764bc877ae。PROGRESS.md和逐文件L1201-L2300批次明细确认#843覆盖L1-L2300；报告头部仍显示L200。",
-    "previous_confirmed_frontier_note": "最新进度记录确认#843已连续覆盖原始L1-L2300，下一L2301/C1。",
+    "actual_record_confirmed_complete_count": 843,
+    "actual_record_confirmed_last_complete": "live/2024-07-03.md",
+    "actual_record_commit": "e803995a235f60b72676273f98c788d9e50c3edd",
+    "actual_record_path": "review/2024-07-04.md",
+    "actual_record_coverage": "#844 live/2024-07-04.md尚未覆盖正文行，状态unreviewed",
+    "actual_record_next": "live/2024-07-04.md",
+    "actual_record_next_coverage": "原始L1/C1，尚无正文覆盖",
+    "actual_record_blob": "c8552f90a239fdb6fb34402c777149efc68433ca",
+    "history_note": "2026-12-13刷新origin/corpus-review至0020e98c928d7f78c64a02fdc3c79058083c8e8b。PROGRESS完成节及#843逐文件记录确认#843完整覆盖L1-L2847；#844逐文件记录确认尚未覆盖正文。",
+    "previous_confirmed_frontier_note": "前次远端进度#843覆盖L1-L2300；最新完成记录推进到#843 L1-L2847。",
     "rename_commit": null,
-    "last_complete_baseline_blob": "1238b4b7fe527923f9b762373fd07aaa02fc5230",
-    "latest_recheck_note": "倒序#1002 L2101-L2320阶段后刷新远端。正序#842完整；#843 live/2024-07-03.md的PROGRESS和逐文件批次明细确认L1-L2300，下一L2301/C1（顶部概览仍显示L200）。倒序#1002 live/2025-05-20.md覆盖L1-L2320、下一L2321。当前前沿日期差321天；#844–#1001共158份未开始，#843和#1002各部分审校，共160份尚未完整审校。"
+    "last_complete_baseline_blob": "9b59b0dd314f5af89cc4fa8142cc2e64386b578d",
+    "latest_recheck_note": "倒序#1002完整审校后刷新远端。正序#843 live/2024-07-03.md完成L1-L2847；#844 live/2024-07-04.md已开启但逐文件记录确认正文尚无覆盖、下一L1/C1。倒序#1002 live/2025-05-20.md完成L1-L2521；下一#1001 live/2025-05-19.md。当前目录均为live，文件名日期差319天；固定清单#844–#1001共158份未完整覆盖。",
+    "coverage_uncertainty": "正序PROGRESS.md顶部仍显示旧的#843 L1-L200概览，但同一进度文件的#843完成节、逐文件审校记录及L2301-L2847批次明细确认全篇L1-L2847连续覆盖；#844逐文件记录确认尚无正文覆盖。"
   },
   "reverse": {
-    "complete_count": 74,
-    "last_complete_original_ordinal": 1003,
-    "last_complete_original_path": "live/2025-05-21-INC.md",
-    "next_original_ordinal": 1002,
-    "next_original_path": "live/2025-05-20.md",
+    "complete_count": 75,
+    "last_complete_original_ordinal": 1002,
+    "last_complete_original_path": "live/2025-05-20.md",
+    "next_original_ordinal": 1001,
+    "next_original_path": "live/2025-05-19.md",
     "reviewed_files": [
       {
         "ordinal": 1032,
@@ -34102,2784 +34100,2215 @@
             "reason": "上下文中是短碎片，具体原话无法确认。"
           }
         ]
+      },
+      {
+        "ordinal": 1002,
+        "original_path": "live/2025-05-20.md",
+        "current_path": "live/2025-05-20.md",
+        "baseline_blob": "eae1ca0a89447821d3d362af4314a36645b8dc97",
+        "pre_edit_bytes": 152082,
+        "pre_edit_physical_lines": 2521,
+        "blank_lines_in_file": 1260,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 2521,
+          "read_windows": [
+            "L1-L60",
+            "L61-L120",
+            "L121-L180",
+            "L181-L240",
+            "L241-L300",
+            "L301-L360",
+            "L361-L420",
+            "L421-L480",
+            "L481-L540",
+            "L541-L600",
+            "L601-L660",
+            "L661-L720",
+            "L721-L780",
+            "L781-L840",
+            "L841-L900",
+            "L901-L960",
+            "L961-L1020",
+            "L1021-L1080",
+            "L1081-L1140",
+            "L1141-L1200",
+            "L1201-L1260",
+            "L1261-L1320",
+            "L1321-L1380",
+            "L1381-L1440",
+            "L1441-L1500",
+            "L1501-L1560",
+            "L1561-L1620",
+            "L1621-L1680",
+            "L1681-L1740",
+            "L1741-L1820",
+            "L1821-L1900",
+            "L1901-L1960",
+            "L1961-L2020",
+            "L2021-L2100",
+            "L2101-L2140",
+            "L2141-L2200",
+            "L2201-L2260",
+            "L2261-L2320",
+            "L2321-L2380",
+            "L2381-L2440",
+            "L2441-L2480",
+            "L2481-L2521"
+          ],
+          "long_line_windows": [
+            {
+              "line": 13,
+              "length_codepoints": 327,
+              "ranges": [
+                "C1-C200",
+                "C201-C327"
+              ]
+            },
+            {
+              "line": 809,
+              "length_codepoints": 775,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C600",
+                "C601-C775"
+              ]
+            },
+            {
+              "line": 817,
+              "length_codepoints": 231,
+              "ranges": [
+                "C1-C200",
+                "C201-C231"
+              ]
+            },
+            {
+              "line": 829,
+              "length_codepoints": 279,
+              "ranges": [
+                "C1-C200",
+                "C201-C279"
+              ]
+            },
+            {
+              "line": 869,
+              "length_codepoints": 420,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C420"
+              ]
+            },
+            {
+              "line": 1081,
+              "length_codepoints": 875,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C600",
+                "C601-C800",
+                "C801-C875"
+              ]
+            },
+            {
+              "line": 1103,
+              "length_codepoints": 512,
+              "ranges": [
+                "C1-C200",
+                "C201-C400",
+                "C401-C512"
+              ]
+            },
+            {
+              "line": 1119,
+              "length_codepoints": 224,
+              "ranges": [
+                "C1-C200",
+                "C201-C224"
+              ]
+            },
+            {
+              "line": 1135,
+              "length_codepoints": 249,
+              "ranges": [
+                "C1-C200",
+                "C201-C249"
+              ]
+            },
+            {
+              "line": 1145,
+              "length_codepoints": 274,
+              "ranges": [
+                "C1-C200",
+                "C201-C274"
+              ]
+            },
+            {
+              "line": 1389,
+              "length_codepoints": 203,
+              "ranges": [
+                "C1-C200",
+                "C201-C203"
+              ]
+            },
+            {
+              "line": 1575,
+              "length_codepoints": 345,
+              "ranges": [
+                "C1-C200",
+                "C201-C345"
+              ]
+            },
+            {
+              "line": 2099,
+              "length_codepoints": 223,
+              "ranges": [
+                "C1-C200",
+                "C201-C223"
+              ]
+            },
+            {
+              "line": 2265,
+              "length_codepoints": 304,
+              "ranges": [
+                "C1-C180",
+                "C181-C304"
+              ]
+            },
+            {
+              "line": 2317,
+              "length_codepoints": 332,
+              "ranges": [
+                "C1-C180",
+                "C181-C332"
+              ]
+            },
+            {
+              "line": 2341,
+              "length_codepoints": 652,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C652"
+              ]
+            },
+            {
+              "line": 2369,
+              "length_codepoints": 190,
+              "ranges": [
+                "C1-C180",
+                "C181-C190"
+              ]
+            },
+            {
+              "line": 2377,
+              "length_codepoints": 219,
+              "ranges": [
+                "C1-C180",
+                "C181-C219"
+              ]
+            },
+            {
+              "line": 2381,
+              "length_codepoints": 219,
+              "ranges": [
+                "C1-C180",
+                "C181-C219"
+              ]
+            },
+            {
+              "line": 2389,
+              "length_codepoints": 212,
+              "ranges": [
+                "C1-C180",
+                "C181-C212"
+              ]
+            },
+            {
+              "line": 2393,
+              "length_codepoints": 288,
+              "ranges": [
+                "C1-C180",
+                "C181-C288"
+              ]
+            },
+            {
+              "line": 2397,
+              "length_codepoints": 595,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C595"
+              ]
+            },
+            {
+              "line": 2425,
+              "length_codepoints": 181,
+              "ranges": [
+                "C1-C180",
+                "C181-C181"
+              ]
+            },
+            {
+              "line": 2457,
+              "length_codepoints": 1085,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C720",
+                "C721-C900",
+                "C901-C1080",
+                "C1081-C1085"
+              ]
+            },
+            {
+              "line": 2461,
+              "length_codepoints": 284,
+              "ranges": [
+                "C1-C180",
+                "C181-C284"
+              ]
+            },
+            {
+              "line": 2465,
+              "length_codepoints": 579,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C540",
+                "C541-C579"
+              ]
+            },
+            {
+              "line": 2469,
+              "length_codepoints": 338,
+              "ranges": [
+                "C1-C180",
+                "C181-C338"
+              ]
+            },
+            {
+              "line": 2473,
+              "length_codepoints": 341,
+              "ranges": [
+                "C1-C180",
+                "C181-C341"
+              ]
+            },
+            {
+              "line": 2477,
+              "length_codepoints": 424,
+              "ranges": [
+                "C1-C180",
+                "C181-C360",
+                "C361-C424"
+              ]
+            },
+            {
+              "line": 2479,
+              "length_codepoints": 241,
+              "ranges": [
+                "C1-C180",
+                "C181-C241"
+              ]
+            },
+            {
+              "line": 2521,
+              "length_codepoints": 215,
+              "ranges": [
+                "C1-C180",
+                "C181-C215"
+              ]
+            }
+          ]
+        },
+        "post_edit_bytes": 152047,
+        "post_edit_physical_lines": 2519,
+        "post_edit_blank_lines": 1259,
+        "post_edit_blob": "636b9e6222ab1b471cbc72c5051f134c7af66a92",
+        "body_commit": "15f15eba5b09d4fe1a0f8de168b2182ee91bb0a0",
+        "related_body_commits": [
+          "5a520dd9838022298b1ec1ac7113827583d68abd",
+          "31e4b2565149e44e1252596ac251c9a5aa533acf",
+          "15f15eba5b09d4fe1a0f8de168b2182ee91bb0a0"
+        ],
+        "record": "review/reverse/1002-live-2025-05-20.md",
+        "record_blob": "799e74a82b3d87ea3b7f70067d66e369d1cafd89",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/3d466a226f3cac74a52b89d2f1000548608fc4e7/review/reverse/1002-live-2025-05-20.md#L1",
+        "completion_record_commit": "3d466a226f3cac74a52b89d2f1000548608fc4e7",
+        "issues": [
+          {
+            "type": "transcription_candidate",
+            "original_line": 65,
+            "quote": "尤其只有一个选项是无线蓝牙耳机吗？",
+            "status": "retained_for_review",
+            "reason": "句内连接不顺，但可能是口语重复或漏字，不能唯一补全。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 105,
+            "quote": "怎么你经口预言呢？",
+            "status": "retained_for_review",
+            "reason": "末尾疑似误识，目标短语不确定。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 115,
+            "quote": "有电卡",
+            "correction": "有点卡",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L111和L113正在讨论网络卡顿，L115答话明确为“有点卡”。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 149,
+            "quote": "电影重重",
+            "status": "retained_for_review",
+            "reason": "前后在猜电影名，但具体原词不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 163,
+            "quote": "你能户载你能举出",
+            "status": "retained_for_review",
+            "reason": "可能是口语重复或误识，无法确定具体目标词。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 177,
+            "quote": "你买很像笔记啊",
+            "status": "retained_for_review",
+            "reason": "耳机讨论中的词组不清，无法唯一还原。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 203,
+            "quote": "高层的解决方案",
+            "correction": "高通的解决方案",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "前文L195同一术语明确为“高通的解决方案”。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 287,
+            "quote": "各频率的删断",
+            "status": "retained_for_review",
+            "reason": "耳机音质术语词组不明，不猜改。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 293,
+            "quote": "什么海森",
+            "status": "retained_for_review",
+            "reason": "可能是耳机品牌简称或倒序误识，目标不唯一。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 301,
+            "quote": "发多花等号",
+            "correction": "画等号",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "在比较销量与产品力，固定搭配为“画等号”。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 319,
+            "quote": "笃定断切言论",
+            "status": "retained_for_review",
+            "reason": "耳机争论中的表达不清，无法唯一恢复。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 329,
+            "quote": "独内的HiFi耳机",
+            "status": "retained_for_review",
+            "reason": "疑似词语误识，但具体修正不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 331,
+            "quote": "精致监听的不知道啊",
+            "status": "retained_for_review",
+            "reason": "耳机术语表达不清，目标词不唯一。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 337,
+            "quote": "软件失败",
+            "correction": "软件适配",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "耳机与iOS的软件适配话题，前一轮L319直接重复该术语。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 361,
+            "quote": "你说纯土就要蛮长户子",
+            "status": "retained_for_review",
+            "reason": "对话中该词组不清，无法唯一恢复。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 383,
+            "quote": "软件适配和建造（2处）",
+            "correction": "软件适配和降噪（2处）",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "耳机技术讨论，紧接L385说通话和隔绝噪音。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 399,
+            "quote": "有点字不清了",
+            "correction": "有点记不清了",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "正在回忆耳机型号。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 423,
+            "quote": "那是能说。明什么的虚高；标语实际售价是见价更快",
+            "status": "retained_for_review",
+            "reason": "长句有多处词语/切分疑点，无法确定具体原话。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": [
+              427,
+              429
+            ],
+            "quote": "行号（2处）",
+            "correction": "型号（2处）",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "前后在核对Final耳机型号，L439也明确提到品牌与型号。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 461,
+            "quote": "真无限",
+            "correction": "真无线",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "上下文是新一代旗舰真无线蓝牙耳机，该术语在前文已多次出现。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 487,
+            "quote": "咱们就读你是苹果他辞了吗",
+            "status": "retained_for_review",
+            "reason": "读AI对比内容时的句子不清，不能唯一补全。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": [
+              491,
+              541,
+              551,
+              553
+            ],
+            "quote": "建造（5处）",
+            "correction": "降噪（5处）",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同段反复比较耳机降噪与生态，L537直接说“降噪模式”。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 491,
+            "quote": "转态音",
+            "status": "retained_for_review",
+            "reason": "耳机相关术语可能有误，但目标词不唯一。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": [
+              525,
+              527
+            ],
+            "quote": "霸卖（3处）",
+            "correction": "霸麦（3处）",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "两位说话人打断争论，指持续占用麦克风。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 525,
+            "quote": "地度感应器",
+            "correction": "力度感应器",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同句提到按压操作，传感器词语明确。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 533,
+            "quote": "Fano",
+            "status": "retained_for_review",
+            "reason": "可能是品牌名误识，不能仅凭近邻猜写。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": [
+              541,
+              563,
+              565,
+              567
+            ],
+            "quote": "英制（5处）",
+            "correction": "音质（5处）",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "耳机声音品质讨论；L547-L551直接重复“音质”。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 563,
+            "quote": "韩国的一个爱立和",
+            "status": "retained_for_review",
+            "reason": "疑似品牌专名，目标名称不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 575,
+            "quote": "友算是因为我的专业方向也是音乐相关的",
+            "status": "retained_for_review",
+            "reason": "短语开头疑似误识，句子切分不清。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 663,
+            "quote": "袁山代",
+            "status": "retained_for_review",
+            "reason": "可能是用户或网名，不能据字面猜改。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 693,
+            "quote": "ZE8000MK22",
+            "correction": "ZE8000 MK2",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "前文L443和L447分别确认ZE8000型号与MK2后缀。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 709,
+            "quote": "十副价格1958",
+            "status": "retained_for_review",
+            "reason": "价格短语疑似误识，但可能的目标表达不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 735,
+            "quote": "不同的侧重方位",
+            "status": "retained_for_review",
+            "reason": "耳机特点语境下可能为“侧重点”等误识，也可能是说话人原措辞，目标不唯一。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 737,
+            "original_char_ranges": [
+              "C10-C14",
+              "C21-C25"
+            ],
+            "quote": "真实的废话（2处）",
+            "correction": "正确的废话（2处）",
+            "occurrences": 2,
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L745在相同争论中用“正确的废话”描述同一观点，确认该固定搭配。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 755,
+            "quote": "你别笃定的评价。了好",
+            "status": "retained_for_review",
+            "reason": "有重复和疑似话轮/句界碎片，无法可靠确定应如何切分。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 787,
+            "quote": "呼应是别人做好去找你来说",
+            "status": "retained_for_review",
+            "reason": "编曲语境中的词句不清，可能有误识或话轮碎片，目标不唯一。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 795,
+            "original_char_range": "C19-C22",
+            "quote": "笃定凭借",
+            "correction": "笃定评价",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同一网友在L755说“你别笃定的评价”，明确支持此处词语。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 823,
+            "quote": "路上的烙印下面",
+            "status": "retained_for_review",
+            "reason": "所指环境不明，可能存在转录误识。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 823,
+            "quote": "日降噪非降噪",
+            "status": "retained_for_review",
+            "reason": "谈降噪时的异常感受，可能是口语重复或误识，具体表达不唯一。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 829,
+            "original_char_range": "C129-C130",
+            "quote": "推掉",
+            "correction": "退掉",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L825主播刚说“那直接退掉就行了”，同句随后提到14天无理由退货。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 869,
+            "original_char_ranges": [
+              "C335-C335",
+              "C340-C340"
+            ],
+            "quote": "挨（2处）",
+            "correction": "AA（2处）",
+            "occurrences": 2,
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "在谈低收入者连外出吃饭的费用都承担不起，语境明确为“AA不起”；保留原话中“你”的重复。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 869,
+            "original_char_range": "C385-C390",
+            "quote": "收入水苹果大",
+            "correction": "收入水平差太大",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同句先说相近收入水平才能成为朋友，随后对比收入差距大的人并重复“那根本就不叫朋友”，目标表达明确。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 913,
+            "quote": "直接摆了观点",
+            "status": "retained_for_review",
+            "reason": "可能是“直接表达观点”等，也可能是原话“摆观点”，目标不唯一。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 923,
+            "original_char_range": "C5-C6",
+            "quote": "错的",
+            "correction": "对的",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "主播L921先确认“你这个没说错，是这样的”，网友随后是在确认自己买车也享受不到北美版FSD效果。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 967,
+            "original_char_range": "C5-C8",
+            "quote": "做得了吗",
+            "correction": "坐得了吗",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "前后正在讨论Model 3后排空间和能否坐进去，动词明确。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 975,
+            "quote": "我看一下你是不是要去吧",
+            "status": "retained_for_review",
+            "reason": "正在要求开视频核实身高，但句尾目标不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 987,
+            "quote": "快怕什么",
+            "status": "retained_for_review",
+            "reason": "可能是“还怕什么”或“害怕什么”，无法唯一确定。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1003,
+            "quote": "不露脸不是露脸",
+            "status": "retained_for_review",
+            "reason": "可能是口语重复或自我修正，句界不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1003,
+            "quote": "把家里面什么都造出来来来达到",
+            "status": "retained_for_review",
+            "reason": "词语和切分疑点，无法唯一恢复。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1035,
+            "quote": "ChinaN",
+            "status": "retained_for_review",
+            "reason": "鞋码标签可能是China、CN或其他写法，未能确认。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1037,
+            "quote": "正常的40和41都可以穿了40.5",
+            "status": "retained_for_review",
+            "reason": "尺码与句界表述不清，不能唯一恢复。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1065,
+            "quote": "北美那边他是买是给自己买",
+            "status": "retained_for_review",
+            "reason": "保险语境大致可理解，但重复处的原句形式不明。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1079,
+            "original_char_range": "C14-C15",
+            "quote": "分析",
+            "correction": "分期",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "网友刚说销售推荐特斯拉分期，随后解释无需一次拿出大笔现金，语境唯一对应分期。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1081,
+            "original_char_range": "C706-C709",
+            "quote": "户载程度",
+            "correction": "户子成都",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同句问成都天气并提到穿无袖；“户子”是对主播的称呼。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1081,
+            "quote": "户子看危",
+            "status": "retained_for_review",
+            "reason": "重复短语所指不明，可能涉及“看微”等平台/操作用语。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1081,
+            "quote": "全身灯光汗",
+            "status": "retained_for_review",
+            "reason": "描述热天出门后的出汗情况，但具体原词不唯一。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1083,
+            "original_char_range": "C11-C12",
+            "quote": "柯子",
+            "correction": "户子",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "该网友回应主播刚读到的“户子不仅有高中毕业证”弹幕，指称对象明确。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1083,
+            "quote": "币友",
+            "status": "retained_for_review",
+            "reason": "可能是群体称呼或误识，暂不替换。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1093,
+              1095,
+              1097
+            ],
+            "quote": "low me/漏米",
+            "status": "retained_for_review",
+            "reason": "同一谈话中重复出现，可能是网络用语或同音误识，保留原文。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1113,
+            "quote": "查复古是刀了吗",
+            "status": "retained_for_review",
+            "reason": "句子识别明显不稳，但整句目标无法唯一恢复。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1115,
+            "quote": "回国回国复古行吧",
+            "status": "retained_for_review",
+            "reason": "疑似误识或口语重复，目标词不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1135,
+            "quote": "第一任职完全第一任职",
+            "status": "retained_for_review",
+            "reason": "上下文与词组不清，不能据此猜测具体学历或任职表达。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1145,
+            "quote": "你看似户晨风我告诉你",
+            "status": "retained_for_review",
+            "reason": "可能有句界或误识问题，具体表达不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1227,
+            "quote": "高中学历毕业人",
+            "status": "retained_for_review",
+            "reason": "可能缺助词或是话轮碎片，具体原话不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1249,
+              1253
+            ],
+            "quote": "我不打醒",
+            "status": "retained_for_review",
+            "reason": "两次重复出现，可能是主播固定说法或转录误识，保留。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1281,
+            "original_char_range": "C27-C28",
+            "quote": "年纪",
+            "correction": "年级",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "前面网友明确报的是“全年级排名”，此处指同一学业排名。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1283,
+            "quote": "信万一就是",
+            "status": "retained_for_review",
+            "reason": "回应“运气好有可能”时的句子不完整，目标不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1293,
+            "quote": "赌那你就认输吧；如果说你是你的没毛病",
+            "status": "retained_for_review",
+            "reason": "有漏字或切分疑点，未能唯一恢复。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1297,
+            "quote": "了，我不给你",
+            "status": "retained_for_review",
+            "reason": "行首像承接上句的片段，是否缺字或跨话轮无法确认。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1301,
+            "quote": "如果你的没有毛病",
+            "status": "retained_for_review",
+            "reason": "可能是省略了宾语，也可能是转录错误，保留。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1305,
+            "quote": "联合国儿童",
+            "status": "retained_for_review",
+            "reason": "可能是未说完的“联合国儿童基金会”，但不能据常用名称补写。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1319,
+            "original_char_range": "C5-C5",
+            "quote": "接",
+            "correction": "这",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L1311网友刚说主播“人设也立上了”，此处是在指代同一人设。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1323,
+            "quote": "我接了一个小时工资，你的一个小时工资",
+            "status": "retained_for_review",
+            "reason": "正在争论工资与捐款，句段重复且目标词不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1347,
+            "quote": "你怎么老我没要钱啊",
+            "status": "retained_for_review",
+            "reason": "可能漏了“说”等字，也可能是叠话。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1385,
+            "quote": "说学斗唱演（2处）",
+            "status": "retained_for_review",
+            "reason": "可能是“说学逗唱演”的转录误识，也可能是谈武术时有意用“斗”作双关。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1389,
+            "quote": "买了480，我能家常懒生吗",
+            "status": "retained_for_review",
+            "reason": "长SC中的金额及后半句不清，不猜写。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1407,
+            "quote": "怎么给谁人跑了",
+            "status": "retained_for_review",
+            "reason": "连麦退出语境可知在找人，但准确词串不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1415,
+            "quote": "捐等",
+            "status": "retained_for_review",
+            "reason": "在等候捐款/转账时的片段，具体原词不明。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1445,
+            "original_char_range": "C81-C84",
+            "quote": "双飞一本",
+            "correction": "双非一本",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同句和SC原话稍早都明确说“双非一本”，此处重复该学历类别。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1449,
+            "quote": "传武传统传武患者",
+            "status": "retained_for_review",
+            "reason": "可能是圈内称呼或口语重复，保留。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1453,
+            "original_char_range": "C25-C30",
+            "quote": "跟我一个余额",
+            "correction": "给我一个余额",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "主播要求看5月15日以前的转账记录，意思是不能只给出余额数字。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1459,
+            "original_char_range": "C9-C17",
+            "quote": "个单的所得税APP",
+            "correction": "个人所得税APP",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "前一句明确让网友登录“个人所得税APP”，此处复述同一个应用名称。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": [
+              1463,
+              1467
+            ],
+            "original_char_ranges": [
+              "L1463 C20-C21",
+              "L1467 C7-C8"
+            ],
+            "quote": "公章（2处）",
+            "correction": "公账（2处）",
+            "occurrences": 2,
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "讨论工资转账和个人所得税记录；后续主播反复说“走公账”，此处不是公司印章。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1463,
+              1467
+            ],
+            "quote": "实习发实习发工资不通过公账…的是公账",
+            "status": "retained_for_review",
+            "reason": "有叠话和截断，标签与句界不明，除明确的“公账”外保留。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": [
+              1473,
+              1477
+            ],
+            "original_char_ranges": [
+              "L1473 C9-C10",
+              "L1477 C19-C20"
+            ],
+            "quote": "工账（2处）",
+            "correction": "公账（2处）",
+            "occurrences": 2,
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同一工资转账语境，L1473和L1485都明确说“公账”。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1477,
+            "quote": "是没意思",
+            "status": "retained_for_review",
+            "reason": "开头像承接前一轮的片段，无法确认是否完整。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1485,
+            "original_char_range": "C24-C26",
+            "quote": "漏数字",
+            "correction": "露数字",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同一物理行前文两次说“露个数字/露数字”，均指只展示收入金额没有意义。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1501,
+            "quote": "这才是玩不起",
+            "status": "retained_for_review",
+            "reason": "语气与上下文可能是反问或讽刺。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1513,
+              1515
+            ],
+            "quote": "证/明被分到不同说话人行",
+            "status": "retained_for_review",
+            "reason": "可能是网友插话补全，也可能是话轮归属错误，证据不足，不改标签。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1519,
+            "quote": "什么说什。么",
+            "status": "retained_for_review",
+            "reason": "句内疑似重复或分段识别问题，准确原话不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1525,
+            "quote": "跟时不时期没有关系",
+            "status": "retained_for_review",
+            "reason": "结合实习工资语境可能指“跟实习不实习没关系”，但原话形式不确定。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1537,
+              1541
+            ],
+            "quote": "你让我下载一千块；载，下载我",
+            "status": "retained_for_review",
+            "reason": "同在个人所得税APP操作语境，可能涉及下载、转账或捐款，目标不唯一。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1569,
+            "original_char_ranges": [
+              "C18-C19",
+              "C66-C67"
+            ],
+            "quote": "工账（2处）",
+            "correction": "公账（2处）",
+            "occurrences": 2,
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "讨论实习工资公司账户发放和个税记录；本段及前文同一讨论明确使用“公账”。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1575,
+            "original_char_range": "C26-C37",
+            "quote": "off for show",
+            "correction": "OfferShow",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同句明确将其称为分享实习工资的小程序，名称音近拆写对应该产品名。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1575,
+            "original_char_range": "C286-C288",
+            "quote": "小声音",
+            "correction": "小程序",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同一长句前面已明确介绍该分享实习工资的小程序，此处重复指称。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1577,
+            "original_char_range": "C12-C14",
+            "quote": "扭关了",
+            "correction": "都关了",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "紧接着要求连麦者重新申请上麦，指已把连麦都关闭。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1575,
+            "quote": "可能会到期限",
+            "status": "retained_for_review",
+            "reason": "估算实习工资和补贴后的金额词不清，无法确定具体数额表达。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1579,
+            "quote": "你打不打我家我",
+            "status": "retained_for_review",
+            "reason": "紧接L1581主播回应“打你”，但前句准确词串不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1595,
+              1597
+            ],
+            "quote": "电气自动化呀，具 / 体是在厂里面干什么的？",
+            "status": "retained_for_review",
+            "reason": "“具/体”跨网友和主播标签，可能是词语跨话轮或叠话；无法确定发音归属，不改标签。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1599,
+            "quote": "你在工厂做什。么呢？我不在工厂，我在企业…",
+            "status": "retained_for_review",
+            "reason": "同一标签行含问答式转折，可能是在转述也可能混入两人话语，证据不足不拆分标签。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1603,
+              1605,
+              1607
+            ],
+            "quote": "不/止哦；再/见",
+            "status": "retained_for_review",
+            "reason": "片段跨标签衔接，可能是叠话或标签边界偏移；不据片段猜改。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1611,
+              1613
+            ],
+            "quote": "法律问/题",
+            "status": "retained_for_review",
+            "reason": "网友警告与主播回复之间分开“问题”，可能是叠话，无法确认“题”属于谁，不改标签。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1615,
+              1617
+            ],
+            "quote": "提醒一/下哦",
+            "status": "retained_for_review",
+            "reason": "“一下”跨标签断开，保留原文并待核标签边界。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1619,
+            "quote": "随/便找",
+            "status": "retained_for_review",
+            "reason": "L1619网友说“随。”、L1621主播接“便找”，可能是跨标签叠话或边界偏移，无法确定原始归属，不改标签。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1627,
+            "original_char_ranges": [
+              "C36-C39",
+              "C43-C46",
+              "C70-C74"
+            ],
+            "quote": "听不。懂；对不。对；了解一。下",
+            "correction": "听不懂；对不对；了解一下",
+            "occurrences": 3,
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "仅去掉插在固定词组内部的句号，词语和口语内容不变。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1623,
+              1625
+            ],
+            "quote": "认知确实低了/点",
+            "status": "retained_for_review",
+            "reason": "片段被分在网友和主播两行，可能是叠话，保留标签。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1629,
+              1631
+            ],
+            "quote": "你你干什么/的？呃，少儿编程老师",
+            "status": "retained_for_review",
+            "reason": "疑有问句尾字跨标签，但也可能是回应时复述；没有足够把握，不改。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1635,
+              1637
+            ],
+            "quote": "上/海",
+            "status": "retained_for_review",
+            "reason": "可能是网友答“上海”与主播复述确认的叠话，不改标签。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1645,
+              1647
+            ],
+            "quote": "我只是跟你说一/下",
+            "status": "retained_for_review",
+            "reason": "跨标签片段可能是叠话，原话归属不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1649,
+              1651,
+              1653
+            ],
+            "quote": "行业/的；计算/机；代码",
+            "status": "retained_for_review",
+            "reason": "短语跨相邻话轮，叠话边界不清，保留原文标签。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1653,
+              1655,
+              1657,
+              1659,
+              1661,
+              1663
+            ],
+            "quote": "代码没写；不多；多少行",
+            "status": "retained_for_review",
+            "reason": "连续问答片段跨标签衔接，可能是对话重叠，无法确认归属。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1665,
+              1667
+            ],
+            "quote": "编程老师/的？",
+            "status": "retained_for_review",
+            "reason": "疑似问句尾词跨标签，后续回答支持问答关系，但不能确认说话人是否复述。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1669,
+              1671,
+              1673,
+              1675,
+              1677
+            ],
+            "quote": "你/在什/么运气啊；也去/了",
+            "status": "retained_for_review",
+            "reason": "短片段跨说话人标签，疑有重叠，标签归属不唯一。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1683,
+            "original_char_range": "C29-C36",
+            "quote": "DickSack",
+            "correction": "DeepSeek",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "网友建议用该工具了解实习和编程工作相关信息，语境明确指AI助手DeepSeek。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1683,
+            "original_char_range": "C45-C47",
+            "quote": "东。西",
+            "correction": "东西",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "去掉插在双音节词内部的句号。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1691,
+            "original_char_range": "C45-C46",
+            "quote": "迎接毕业生",
+            "correction": "应届毕业生",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "上下文在讨论就业和工作问题，指向标准就业类别“应届毕业生”。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1689,
+            "quote": "说速度",
+            "status": "retained_for_review",
+            "reason": "后文主播也说“现在讲速度”，但无法确认是否指语速或其他操作。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1693,
+              1695
+            ],
+            "quote": "不清/晰",
+            "status": "retained_for_review",
+            "reason": "跨主播和网友标签，可能是音频叠话，不改标签。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1695,
+              1697
+            ],
+            "quote": "调整一/下",
+            "status": "retained_for_review",
+            "reason": "跨标签，主播紧接着说“下什么？”，可能是打断，保留。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1701,
+            "quote": "圈他都没钱换手机",
+            "status": "retained_for_review",
+            "reason": "批评手机的句子有误识疑点，但目标词不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1719,
+            "quote": "快简短的视频",
+            "status": "retained_for_review",
+            "reason": "可能指快节奏短视频，也可能是其他说法，不能唯一还原。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1731,
+            "quote": "然后就是这样开短视频",
+            "status": "retained_for_review",
+            "reason": "表达关系不清，保留原文。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1785,
+            "original_char_range": "C34",
+            "quote": "你哥后面听",
+            "correction": "你搁后面听",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "上下文指对方来直播间前主播已聊了两年手机；“搁后面听”指后来听会听腻，语义和口语用法明确。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1771,
+            "quote": "就整个整天跪舔",
+            "status": "retained_for_review",
+            "reason": "可能是口语重复或误识，目标词不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1803,
+            "quote": "在你27年的",
+            "status": "retained_for_review",
+            "reason": "句子可能省略“人生里”等成分，但补全目标不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1827,
+            "quote": "中医啊，说这个中餐啊",
+            "status": "retained_for_review",
+            "reason": "整段在谈中餐，但可能是说话人先口误再自我纠正；保留原话。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1875,
+            "quote": "你说你事说事",
+            "status": "retained_for_review",
+            "reason": "句段不清，可能有识别错误或重复，准确原话不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1893,
+            "quote": "跟他批，跟他批",
+            "status": "retained_for_review",
+            "reason": "可能是“跟他PK”或“跟他比”，无法唯一确定。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1909,
+            "original_char_range": "C47-C48",
+            "quote": "张嘴逼的全是钱",
+            "correction": "张嘴闭嘴全是钱",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "固定表达与批评对方总谈钱的上下文相符。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1903,
+            "quote": "有你中间，你中间连了多少人",
+            "status": "retained_for_review",
+            "reason": "连麦话题中有重复片段，具体句界不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1905,
+            "quote": "没上等我结果",
+            "status": "retained_for_review",
+            "reason": "上下文可能包含停顿或自我修正，目标表达不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1917,
+            "quote": "收入来",
+            "status": "retained_for_review",
+            "reason": "正在指导展示个税界面，可能指收入栏或其他项目，不猜改。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              1921,
+              1923,
+              1925
+            ],
+            "quote": "20块钱其中/的20/块钱不要",
+            "status": "retained_for_review",
+            "reason": "跨话轮拆开，可能是叠话，保留原标签。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1949,
+            "quote": "不问好，不着急",
+            "status": "retained_for_review",
+            "reason": "前半句意思不明，不能唯一还原。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1951,
+            "quote": "我玩得起来这个图片",
+            "status": "retained_for_review",
+            "reason": "可能有误识或口误，修正目标不清。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 1969,
+            "original_char_range": "C32",
+            "quote": "你别他拿百度上的给我",
+            "correction": "你别拿百度上的给我",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "相邻L1971重复“你怎么能拿百度上的给我”，支持删除多余字。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2003,
+            "original_char_ranges": [
+              "C5-C7",
+              "C9-C11",
+              "C13-C15"
+            ],
+            "quote": "真能量（3处）",
+            "correction": "正能量（3处）",
+            "occurrences": 3,
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "固定直播用语“正能量打在公屏上”与句式完全吻合。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1973,
+            "quote": "百度上你当然不要起诉我",
+            "status": "retained_for_review",
+            "reason": "像是对来源的补充说明或口误，具体意图不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 1979,
+            "quote": "那499不所谓一块钱吧",
+            "status": "retained_for_review",
+            "reason": "正在比较499元和500元捐款，后半句不清。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2001,
+            "quote": "这不但是撒谎的啊",
+            "status": "retained_for_review",
+            "reason": "语句不完整，无法确定是否为“这不都是…”等说法。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              2005,
+              2007
+            ],
+            "quote": "亲爱的/的。",
+            "status": "retained_for_review",
+            "reason": "跨主播和网友标签，可能是叠话或称呼片段，不改标签。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2085,
+            "original_char_range": "C27-C28",
+            "quote": "性情一下",
+            "correction": "即兴一下",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "主播要求连麦者即兴表演一段rap，目标词明确。"
+          },
+          {
+            "type": "speaker_label_correction",
+            "original_line": [
+              2087,
+              2089
+            ],
+            "quote": "某网友：直。 / 户晨风：播间干什么都有",
+            "correction": "户晨风：直播间干什么都有",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "L2085主播刚要求“来一段rap”；孤立“直”无独立语义，紧接主播说“播间干什么都有”，同句后段也说“我直播间”，确认该字属于主播行。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2037,
+            "quote": "叫我是？",
+            "status": "retained_for_review",
+            "reason": "紧接网友仅说“他。”，上下文片段不完整。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2043,
+            "quote": "0能退税吗？",
+            "status": "retained_for_review",
+            "reason": "开头可能是数字0，也可能是代词误识，不能唯一判断。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2047,
+            "quote": "你还真脸到",
+            "status": "retained_for_review",
+            "reason": "语义不完整，目标表达不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2061,
+            "quote": "B啊",
+            "status": "retained_for_review",
+            "reason": "可能是“对啊”等口头应答，也可能为原话，不猜改。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2067,
+            "quote": "中专转身为RAP",
+            "status": "retained_for_review",
+            "reason": "可能是玩笑式说法或误识，无法唯一还原。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2079,
+            "quote": "搭乘飞机和春风精灵卡拉佛度的歌",
+            "status": "retained_for_review",
+            "reason": "目标歌名或歌手不明，不猜写。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2091,
+            "quote": "笑，你让我找找我找找我歌词",
+            "status": "retained_for_review",
+            "reason": "开头可能是笑声或应答词，保留待核。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": [
+              2161,
+              2163
+            ],
+            "quote": "脏便",
+            "correction": "脏辫",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "正在模仿rapper造型；来电者紧接着重复同一个发辫名称。",
+            "original_char_ranges": [
+              "L2161 C13-C14",
+              "L2163 C6-C7",
+              "L2163 C11-C12"
+            ],
+            "occurrences": 3
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2175,
+            "quote": "张嘴右就是",
+            "correction": "张嘴就是",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同句描述rapper戴NY帽、张口谈西海岸的刻板印象，删除夹入的“右”后句意和搭配明确。",
+            "original_char_range": "C57-C61"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2213,
+            "quote": "青宫水上飘",
+            "correction": "轻功水上飘",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同句与“万里穿杨、凌波微步、降龙十八掌”并列，明确在列举武侠轻功。",
+            "original_char_range": "C17-C21"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2213,
+            "quote": "万里穿阳",
+            "correction": "万里穿杨",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "“万里穿杨”是该武侠典故的固定写法。",
+            "original_char_range": "C29-C32"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2213,
+            "quote": "灵波微步",
+            "correction": "凌波微步",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "与“降龙十八掌”等并列，明确指武侠招式“凌波微步”。",
+            "original_char_range": "C49-C52"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": [
+              2213,
+              2215
+            ],
+            "quote": "杀人记",
+            "correction": "杀人技",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "双方讨论传统武术的实战用途；来电者紧接着复述“都是杀人技”。",
+            "original_char_ranges": [
+              "L2213 C81-C83",
+              "L2215 C7-C9"
+            ],
+            "occurrences": 2
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2221,
+            "quote": "地中地",
+            "correction": "垫底的",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "句子明确比较传统武术与现代搏击，语义是传统武术垫底。",
+            "original_char_range": "C35-C37"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2229,
+            "quote": "三下五出",
+            "correction": "三下五除二",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "固定说法“三下五除二”用于描述太极拳的反应速度。",
+            "original_char_range": "C40-C43"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2239,
+            "quote": "地中计",
+            "correction": "垫底的",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "来电者复述主播前文对传统武术的评价“垫底的”。",
+            "original_char_range": "C12-C14"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2247,
+            "quote": "综合格斗舞的一个",
+            "correction": "综合格斗的一个",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "该句介绍UFC是综合格斗赛事，术语中多出的“舞”使短语不成立。",
+            "original_char_range": "C42-C42"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2251,
+            "quote": "嘴炮扛大",
+            "correction": "嘴炮康纳",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "UFC话题中所称“嘴炮康纳”与后文对格斗选手的描述吻合。",
+            "original_char_range": "C7-C8"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2291,
+            "quote": "整很活",
+            "correction": "整狠活",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "问是否靠“整狠活”获得流量，属于固定网络用语。",
+            "original_char_range": "C29-C31"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2115,
+            "quote": "父子你父子是最强大脑",
+            "status": "retained_for_review",
+            "reason": "可能是在称呼“户子”，也可能是原话或梗；证据不足，不猜改。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2139,
+            "quote": "因为去公立中专错学出去赚了一篇被开除了",
+            "status": "retained_for_review",
+            "reason": "叙述中专、外出工作及被开除的句子识别不稳，修正目标无法唯一确定。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2153,
+            "quote": "小张张董……本将专考试",
+            "status": "retained_for_review",
+            "reason": "读SC的长句有多处人名、术语及句界疑点，无法可靠复原。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2165,
+            "quote": "撒月不洗头",
+            "status": "retained_for_review",
+            "reason": "可能是“仨月/三月”，原话形式不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2213,
+            "quote": "何东师侯何东师侯",
+            "status": "retained_for_review",
+            "reason": "人物或招式名称不明，不依据上下文猜改。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2251,
+            "quote": "这超级剧情",
+            "status": "retained_for_review",
+            "reason": "可能有误识，但目标词不唯一。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              2255,
+              2261
+            ],
+            "quote": "贾康哥/假看哥",
+            "status": "retained_for_review",
+            "reason": "两处疑似同一人名，但身份及准确字形无法确认。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2263,
+            "quote": "没有可笑",
+            "status": "retained_for_review",
+            "reason": "含义和句界不明，无法确定是口误、误识还是断句问题。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2293,
+            "quote": "现在是大家想想要有意思，我有",
+            "status": "retained_for_review",
+            "reason": "可能有口吃或误识，句子后半目标不清。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2295,
+            "quote": "个打火机都没人看",
+            "status": "retained_for_review",
+            "reason": "句首似有缺漏，但无法确认缺少什么。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2301,
+            "quote": "我的幕后下一个啊，讲打开我的讲说事。说事。",
+            "status": "retained_for_review",
+            "reason": "句段识别不稳，无法唯一恢复。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": [
+              2313,
+              2315
+            ],
+            "quote": "回国约束率太低",
+            "status": "retained_for_review",
+            "reason": "通常说“回国约束力”，但说话人可能在复述拒签信或口误，保留原词。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2315,
+            "quote": "你让我在我也不在啊",
+            "status": "retained_for_review",
+            "reason": "省略或误识位置不明，不能唯一补全。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2341,
+            "original_char_range": "C325-C326",
+            "quote": "斗崴",
+            "correction": "抖音",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同一长句前面已明确说“我在抖音上”，后文仍在讨论该平台用户年龄。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2369,
+            "original_char_range": "C58-C61",
+            "quote": "四目基金",
+            "correction": "私募基金",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "上下文谈入职基金公司、个人投资亏损及证券市场，词语目标为“私募基金”。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2465,
+            "original_char_range": "C28-C31",
+            "quote": "2300人民币",
+            "correction": "两三百人民币",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "同句接着说三顿饭约一千多元，每顿“打底两三百”与总额吻合；数字转写成“2300”明显不合原意。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2469,
+            "original_char_range": "C127-C129",
+            "quote": "到家站",
+            "correction": "到加油站",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "正在还租车并说明需要给车加油，目标地点明确为加油站。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2469,
+            "original_char_range": "C148-C149",
+            "quote": "摆动那个机器",
+            "correction": "摆弄那个机器",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "上下文是在操作加油机，描述尝试按钮应为“摆弄”。"
+          },
+          {
+            "type": "transcription_correction",
+            "original_line": 2477,
+            "original_char_range": "C106-C112",
+            "quote": "发过微你没回复",
+            "correction": "发过微信你没回复",
+            "confidence": "high",
+            "status": "corrected",
+            "reason": "说此前给主播发消息；“发过微信你没回复”是完整搭配，漏“信”使“微”成为残词。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2333,
+            "quote": "真刚追求",
+            "status": "retained_for_review",
+            "reason": "可能是“真正追求”或“更高追求”，无法唯一确定。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2377,
+            "quote": "不喜x总去旅游景点",
+            "status": "retained_for_review",
+            "reason": "可能有弹幕叠入或误识，无法确定应如何分切。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2399,
+            "quote": "管来都来了",
+            "status": "retained_for_review",
+            "reason": "下一句主播回应“来都来了”，但前置的“管”无法还原。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2457,
+            "quote": "户子看微好，我先就看微",
+            "status": "retained_for_review",
+            "reason": "可能涉及平台或操作词，目标不明。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2457,
+            "quote": "幽山美地",
+            "status": "retained_for_review",
+            "reason": "可能是专名或修辞，无法确认具体词形。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2465,
+            "quote": "这个钱正好够这个平台；给我去之后",
+            "status": "retained_for_review",
+            "reason": "超市结账叙述中的词语和句界不清。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2473,
+            "quote": "小心记不三",
+            "status": "retained_for_review",
+            "reason": "礼物评论内容不明，目标表达无法确认。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2477,
+            "quote": "令人啊就是琢磨不到头脑啊，摸不到头脑；你刀了换了换了人民币",
+            "status": "retained_for_review",
+            "reason": "疑有口误或误识，无法唯一恢复。"
+          },
+          {
+            "type": "transcription_candidate",
+            "original_line": 2521,
+            "quote": "xxxx总啊（21处）",
+            "status": "retained_for_review",
+            "reason": "收尾长行里匿名占位字符串出现21次。前文有多次感谢舰长/打赏留言，可能是不同用户名被统一匿名化；无法确认是逐个致谢还是异常重复，保留整行交由复核。"
+          }
+        ],
+        "text_corrections": {
+          "groups": 62,
+          "occurrences": 86,
+          "confidence": "high",
+          "record": "review/reverse/1002-live-2025-05-20.md"
+        },
+        "speaker_label_changes": 1,
+        "unresolved_candidate_count": 127,
+        "filename_change": null,
+        "next_position": "#1001 L1 C1",
+        "repeat_scan": {
+          "automated_scan_performed": false,
+          "manual_reviewed_through_line": 2521,
+          "confirmed_mechanical_repetitions": 0,
+          "findings": 1,
+          "retained_findings": 1,
+          "details": [
+            {
+              "line": 2521,
+              "chars": [
+                "C21-C26",
+                "C46-C51",
+                "C53-C58",
+                "C60-C65",
+                "C67-C72",
+                "C74-C79",
+                "C81-C86",
+                "C88-C93",
+                "C95-C100",
+                "C102-C107",
+                "C109-C114",
+                "C116-C121",
+                "C123-C128",
+                "C130-C135",
+                "C137-C142",
+                "C144-C149",
+                "C151-C156",
+                "C158-C163",
+                "C165-C170",
+                "C172-C177",
+                "C179-C184"
+              ],
+              "pattern": "xxxx总啊",
+              "count": 21,
+              "retained_count": 21,
+              "deleted_count": 0,
+              "retained": true,
+              "resolved": false
+            }
+          ],
+          "manual_unresolved_repeat_candidates": [
+            {
+              "line": 2521,
+              "chars": [
+                "C21-C26",
+                "C46-C51",
+                "C53-C58",
+                "C60-C65",
+                "C67-C72",
+                "C74-C79",
+                "C81-C86",
+                "C88-C93",
+                "C95-C100",
+                "C102-C107",
+                "C109-C114",
+                "C116-C121",
+                "C123-C128",
+                "C130-C135",
+                "C137-C142",
+                "C144-C149",
+                "C151-C156",
+                "C158-C163",
+                "C165-C170",
+                "C172-C177",
+                "C179-C184"
+              ],
+              "pattern": "xxxx总啊",
+              "count": 21,
+              "status": "retained_for_review"
+            }
+          ],
+          "resolved_findings": [],
+          "retained_regions": [
+            {
+              "line": 2521,
+              "reason": "匿名化占位词可能代表不同打赏用户名；当前无证据确认机械重复，保留。"
+            }
+          ]
+        }
       }
     ],
-    "next_position": "#1002 L2321 C1",
-    "complete_source_bytes_cumulative": 11247811,
-    "complete_source_physical_lines_cumulative": 131488,
-    "current_reverse_partial": {
-      "ordinal": 1002,
-      "original_path": "live/2025-05-20.md",
-      "current_path": "live/2025-05-20.md",
-      "baseline_blob": "eae1ca0a89447821d3d362af4314a36645b8dc97",
-      "pre_edit_bytes": 152082,
-      "pre_edit_physical_lines": 2521,
-      "blank_lines_in_file": 1260,
-      "coverage_status": "partial",
-      "confirmed_covered_ranges": [
-        "L1-L2320"
-      ],
-      "confirmed_next_position": "L2321 C1",
-      "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial",
-      "note": "原始L1-L2320已连续逐字覆盖，空行计入；L2265与L2317长行均按字符偏移读至行尾。当前仍为部分审校，下一位置L2321/C1。",
-      "issues": [
-        {
-          "type": "transcription_candidate",
-          "original_line": 65,
-          "quote": "尤其只有一个选项是无线蓝牙耳机吗？",
-          "status": "retained_for_review",
-          "reason": "句内连接不顺，但可能是口语重复或漏字，不能唯一补全。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 105,
-          "quote": "怎么你经口预言呢？",
-          "status": "retained_for_review",
-          "reason": "末尾疑似误识，目标短语不确定。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 115,
-          "quote": "有电卡",
-          "correction": "有点卡",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L111和L113正在讨论网络卡顿，L115答话明确为“有点卡”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 149,
-          "quote": "电影重重",
-          "status": "retained_for_review",
-          "reason": "前后在猜电影名，但具体原词不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 163,
-          "quote": "你能户载你能举出",
-          "status": "retained_for_review",
-          "reason": "可能是口语重复或误识，无法确定具体目标词。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 177,
-          "quote": "你买很像笔记啊",
-          "status": "retained_for_review",
-          "reason": "耳机讨论中的词组不清，无法唯一还原。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 203,
-          "quote": "高层的解决方案",
-          "correction": "高通的解决方案",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前文L195同一术语明确为“高通的解决方案”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 287,
-          "quote": "各频率的删断",
-          "status": "retained_for_review",
-          "reason": "耳机音质术语词组不明，不猜改。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 293,
-          "quote": "什么海森",
-          "status": "retained_for_review",
-          "reason": "可能是耳机品牌简称或倒序误识，目标不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 301,
-          "quote": "发多花等号",
-          "correction": "画等号",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "在比较销量与产品力，固定搭配为“画等号”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 319,
-          "quote": "笃定断切言论",
-          "status": "retained_for_review",
-          "reason": "耳机争论中的表达不清，无法唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 329,
-          "quote": "独内的HiFi耳机",
-          "status": "retained_for_review",
-          "reason": "疑似词语误识，但具体修正不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 331,
-          "quote": "精致监听的不知道啊",
-          "status": "retained_for_review",
-          "reason": "耳机术语表达不清，目标词不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 337,
-          "quote": "软件失败",
-          "correction": "软件适配",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "耳机与iOS的软件适配话题，前一轮L319直接重复该术语。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 361,
-          "quote": "你说纯土就要蛮长户子",
-          "status": "retained_for_review",
-          "reason": "对话中该词组不清，无法唯一恢复。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 383,
-          "quote": "软件适配和建造（2处）",
-          "correction": "软件适配和降噪（2处）",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "耳机技术讨论，紧接L385说通话和隔绝噪音。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 399,
-          "quote": "有点字不清了",
-          "correction": "有点记不清了",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "正在回忆耳机型号。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 423,
-          "quote": "那是能说。明什么的虚高；标语实际售价是见价更快",
-          "status": "retained_for_review",
-          "reason": "长句有多处词语/切分疑点，无法确定具体原话。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            427,
-            429
-          ],
-          "quote": "行号（2处）",
-          "correction": "型号（2处）",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前后在核对Final耳机型号，L439也明确提到品牌与型号。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 461,
-          "quote": "真无限",
-          "correction": "真无线",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "上下文是新一代旗舰真无线蓝牙耳机，该术语在前文已多次出现。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 487,
-          "quote": "咱们就读你是苹果他辞了吗",
-          "status": "retained_for_review",
-          "reason": "读AI对比内容时的句子不清，不能唯一补全。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            491,
-            541,
-            551,
-            553
-          ],
-          "quote": "建造（5处）",
-          "correction": "降噪（5处）",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同段反复比较耳机降噪与生态，L537直接说“降噪模式”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 491,
-          "quote": "转态音",
-          "status": "retained_for_review",
-          "reason": "耳机相关术语可能有误，但目标词不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            525,
-            527
-          ],
-          "quote": "霸卖（3处）",
-          "correction": "霸麦（3处）",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "两位说话人打断争论，指持续占用麦克风。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 525,
-          "quote": "地度感应器",
-          "correction": "力度感应器",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句提到按压操作，传感器词语明确。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 533,
-          "quote": "Fano",
-          "status": "retained_for_review",
-          "reason": "可能是品牌名误识，不能仅凭近邻猜写。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            541,
-            563,
-            565,
-            567
-          ],
-          "quote": "英制（5处）",
-          "correction": "音质（5处）",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "耳机声音品质讨论；L547-L551直接重复“音质”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 563,
-          "quote": "韩国的一个爱立和",
-          "status": "retained_for_review",
-          "reason": "疑似品牌专名，目标名称不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 575,
-          "quote": "友算是因为我的专业方向也是音乐相关的",
-          "status": "retained_for_review",
-          "reason": "短语开头疑似误识，句子切分不清。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 663,
-          "quote": "袁山代",
-          "status": "retained_for_review",
-          "reason": "可能是用户或网名，不能据字面猜改。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 693,
-          "quote": "ZE8000MK22",
-          "correction": "ZE8000 MK2",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前文L443和L447分别确认ZE8000型号与MK2后缀。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 709,
-          "quote": "十副价格1958",
-          "status": "retained_for_review",
-          "reason": "价格短语疑似误识，但可能的目标表达不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 735,
-          "quote": "不同的侧重方位",
-          "status": "retained_for_review",
-          "reason": "耳机特点语境下可能为“侧重点”等误识，也可能是说话人原措辞，目标不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 737,
-          "original_char_ranges": [
-            "C10-C14",
-            "C21-C25"
-          ],
-          "quote": "真实的废话（2处）",
-          "correction": "正确的废话（2处）",
-          "occurrences": 2,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L745在相同争论中用“正确的废话”描述同一观点，确认该固定搭配。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 755,
-          "quote": "你别笃定的评价。了好",
-          "status": "retained_for_review",
-          "reason": "有重复和疑似话轮/句界碎片，无法可靠确定应如何切分。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 787,
-          "quote": "呼应是别人做好去找你来说",
-          "status": "retained_for_review",
-          "reason": "编曲语境中的词句不清，可能有误识或话轮碎片，目标不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 795,
-          "original_char_range": "C19-C22",
-          "quote": "笃定凭借",
-          "correction": "笃定评价",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同一网友在L755说“你别笃定的评价”，明确支持此处词语。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 823,
-          "quote": "路上的烙印下面",
-          "status": "retained_for_review",
-          "reason": "所指环境不明，可能存在转录误识。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 823,
-          "quote": "日降噪非降噪",
-          "status": "retained_for_review",
-          "reason": "谈降噪时的异常感受，可能是口语重复或误识，具体表达不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 829,
-          "original_char_range": "C129-C130",
-          "quote": "推掉",
-          "correction": "退掉",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L825主播刚说“那直接退掉就行了”，同句随后提到14天无理由退货。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 869,
-          "original_char_ranges": [
-            "C335-C335",
-            "C340-C340"
-          ],
-          "quote": "挨（2处）",
-          "correction": "AA（2处）",
-          "occurrences": 2,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "在谈低收入者连外出吃饭的费用都承担不起，语境明确为“AA不起”；保留原话中“你”的重复。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 869,
-          "original_char_range": "C385-C390",
-          "quote": "收入水苹果大",
-          "correction": "收入水平差太大",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句先说相近收入水平才能成为朋友，随后对比收入差距大的人并重复“那根本就不叫朋友”，目标表达明确。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 913,
-          "quote": "直接摆了观点",
-          "status": "retained_for_review",
-          "reason": "可能是“直接表达观点”等，也可能是原话“摆观点”，目标不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 923,
-          "original_char_range": "C5-C6",
-          "quote": "错的",
-          "correction": "对的",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "主播L921先确认“你这个没说错，是这样的”，网友随后是在确认自己买车也享受不到北美版FSD效果。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 967,
-          "original_char_range": "C5-C8",
-          "quote": "做得了吗",
-          "correction": "坐得了吗",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前后正在讨论Model 3后排空间和能否坐进去，动词明确。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 975,
-          "quote": "我看一下你是不是要去吧",
-          "status": "retained_for_review",
-          "reason": "正在要求开视频核实身高，但句尾目标不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 987,
-          "quote": "快怕什么",
-          "status": "retained_for_review",
-          "reason": "可能是“还怕什么”或“害怕什么”，无法唯一确定。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1003,
-          "quote": "不露脸不是露脸",
-          "status": "retained_for_review",
-          "reason": "可能是口语重复或自我修正，句界不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1003,
-          "quote": "把家里面什么都造出来来来达到",
-          "status": "retained_for_review",
-          "reason": "词语和切分疑点，无法唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1035,
-          "quote": "ChinaN",
-          "status": "retained_for_review",
-          "reason": "鞋码标签可能是China、CN或其他写法，未能确认。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1037,
-          "quote": "正常的40和41都可以穿了40.5",
-          "status": "retained_for_review",
-          "reason": "尺码与句界表述不清，不能唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1065,
-          "quote": "北美那边他是买是给自己买",
-          "status": "retained_for_review",
-          "reason": "保险语境大致可理解，但重复处的原句形式不明。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1079,
-          "original_char_range": "C14-C15",
-          "quote": "分析",
-          "correction": "分期",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "网友刚说销售推荐特斯拉分期，随后解释无需一次拿出大笔现金，语境唯一对应分期。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1081,
-          "original_char_range": "C706-C709",
-          "quote": "户载程度",
-          "correction": "户子成都",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句问成都天气并提到穿无袖；“户子”是对主播的称呼。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1081,
-          "quote": "户子看危",
-          "status": "retained_for_review",
-          "reason": "重复短语所指不明，可能涉及“看微”等平台/操作用语。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1081,
-          "quote": "全身灯光汗",
-          "status": "retained_for_review",
-          "reason": "描述热天出门后的出汗情况，但具体原词不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1083,
-          "original_char_range": "C11-C12",
-          "quote": "柯子",
-          "correction": "户子",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "该网友回应主播刚读到的“户子不仅有高中毕业证”弹幕，指称对象明确。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1083,
-          "quote": "币友",
-          "status": "retained_for_review",
-          "reason": "可能是群体称呼或误识，暂不替换。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1093,
-            1095,
-            1097
-          ],
-          "quote": "low me/漏米",
-          "status": "retained_for_review",
-          "reason": "同一谈话中重复出现，可能是网络用语或同音误识，保留原文。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1113,
-          "quote": "查复古是刀了吗",
-          "status": "retained_for_review",
-          "reason": "句子识别明显不稳，但整句目标无法唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1115,
-          "quote": "回国回国复古行吧",
-          "status": "retained_for_review",
-          "reason": "疑似误识或口语重复，目标词不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1135,
-          "quote": "第一任职完全第一任职",
-          "status": "retained_for_review",
-          "reason": "上下文与词组不清，不能据此猜测具体学历或任职表达。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1145,
-          "quote": "你看似户晨风我告诉你",
-          "status": "retained_for_review",
-          "reason": "可能有句界或误识问题，具体表达不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1227,
-          "quote": "高中学历毕业人",
-          "status": "retained_for_review",
-          "reason": "可能缺助词或是话轮碎片，具体原话不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1249,
-            1253
-          ],
-          "quote": "我不打醒",
-          "status": "retained_for_review",
-          "reason": "两次重复出现，可能是主播固定说法或转录误识，保留。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1281,
-          "original_char_range": "C27-C28",
-          "quote": "年纪",
-          "correction": "年级",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前面网友明确报的是“全年级排名”，此处指同一学业排名。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1283,
-          "quote": "信万一就是",
-          "status": "retained_for_review",
-          "reason": "回应“运气好有可能”时的句子不完整，目标不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1293,
-          "quote": "赌那你就认输吧；如果说你是你的没毛病",
-          "status": "retained_for_review",
-          "reason": "有漏字或切分疑点，未能唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1297,
-          "quote": "了，我不给你",
-          "status": "retained_for_review",
-          "reason": "行首像承接上句的片段，是否缺字或跨话轮无法确认。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1301,
-          "quote": "如果你的没有毛病",
-          "status": "retained_for_review",
-          "reason": "可能是省略了宾语，也可能是转录错误，保留。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1305,
-          "quote": "联合国儿童",
-          "status": "retained_for_review",
-          "reason": "可能是未说完的“联合国儿童基金会”，但不能据常用名称补写。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1319,
-          "original_char_range": "C5-C5",
-          "quote": "接",
-          "correction": "这",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L1311网友刚说主播“人设也立上了”，此处是在指代同一人设。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1323,
-          "quote": "我接了一个小时工资，你的一个小时工资",
-          "status": "retained_for_review",
-          "reason": "正在争论工资与捐款，句段重复且目标词不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1347,
-          "quote": "你怎么老我没要钱啊",
-          "status": "retained_for_review",
-          "reason": "可能漏了“说”等字，也可能是叠话。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1385,
-          "quote": "说学斗唱演（2处）",
-          "status": "retained_for_review",
-          "reason": "可能是“说学逗唱演”的转录误识，也可能是谈武术时有意用“斗”作双关。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1389,
-          "quote": "买了480，我能家常懒生吗",
-          "status": "retained_for_review",
-          "reason": "长SC中的金额及后半句不清，不猜写。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1407,
-          "quote": "怎么给谁人跑了",
-          "status": "retained_for_review",
-          "reason": "连麦退出语境可知在找人，但准确词串不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1415,
-          "quote": "捐等",
-          "status": "retained_for_review",
-          "reason": "在等候捐款/转账时的片段，具体原词不明。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1445,
-          "original_char_range": "C81-C84",
-          "quote": "双飞一本",
-          "correction": "双非一本",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句和SC原话稍早都明确说“双非一本”，此处重复该学历类别。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1449,
-          "quote": "传武传统传武患者",
-          "status": "retained_for_review",
-          "reason": "可能是圈内称呼或口语重复，保留。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1453,
-          "original_char_range": "C25-C30",
-          "quote": "跟我一个余额",
-          "correction": "给我一个余额",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "主播要求看5月15日以前的转账记录，意思是不能只给出余额数字。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1459,
-          "original_char_range": "C9-C17",
-          "quote": "个单的所得税APP",
-          "correction": "个人所得税APP",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前一句明确让网友登录“个人所得税APP”，此处复述同一个应用名称。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            1463,
-            1467
-          ],
-          "original_char_ranges": [
-            "L1463 C20-C21",
-            "L1467 C7-C8"
-          ],
-          "quote": "公章（2处）",
-          "correction": "公账（2处）",
-          "occurrences": 2,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "讨论工资转账和个人所得税记录；后续主播反复说“走公账”，此处不是公司印章。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1463,
-            1467
-          ],
-          "quote": "实习发实习发工资不通过公账…的是公账",
-          "status": "retained_for_review",
-          "reason": "有叠话和截断，标签与句界不明，除明确的“公账”外保留。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            1473,
-            1477
-          ],
-          "original_char_ranges": [
-            "L1473 C9-C10",
-            "L1477 C19-C20"
-          ],
-          "quote": "工账（2处）",
-          "correction": "公账（2处）",
-          "occurrences": 2,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同一工资转账语境，L1473和L1485都明确说“公账”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1477,
-          "quote": "是没意思",
-          "status": "retained_for_review",
-          "reason": "开头像承接前一轮的片段，无法确认是否完整。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1485,
-          "original_char_range": "C24-C26",
-          "quote": "漏数字",
-          "correction": "露数字",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同一物理行前文两次说“露个数字/露数字”，均指只展示收入金额没有意义。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1501,
-          "quote": "这才是玩不起",
-          "status": "retained_for_review",
-          "reason": "语气与上下文可能是反问或讽刺。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1513,
-            1515
-          ],
-          "quote": "证/明被分到不同说话人行",
-          "status": "retained_for_review",
-          "reason": "可能是网友插话补全，也可能是话轮归属错误，证据不足，不改标签。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1519,
-          "quote": "什么说什。么",
-          "status": "retained_for_review",
-          "reason": "句内疑似重复或分段识别问题，准确原话不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1525,
-          "quote": "跟时不时期没有关系",
-          "status": "retained_for_review",
-          "reason": "结合实习工资语境可能指“跟实习不实习没关系”，但原话形式不确定。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1537,
-            1541
-          ],
-          "quote": "你让我下载一千块；载，下载我",
-          "status": "retained_for_review",
-          "reason": "同在个人所得税APP操作语境，可能涉及下载、转账或捐款，目标不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1569,
-          "original_char_ranges": [
-            "C18-C19",
-            "C66-C67"
-          ],
-          "quote": "工账（2处）",
-          "correction": "公账（2处）",
-          "occurrences": 2,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "讨论实习工资公司账户发放和个税记录；本段及前文同一讨论明确使用“公账”。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1575,
-          "original_char_range": "C26-C37",
-          "quote": "off for show",
-          "correction": "OfferShow",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句明确将其称为分享实习工资的小程序，名称音近拆写对应该产品名。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1575,
-          "original_char_range": "C286-C288",
-          "quote": "小声音",
-          "correction": "小程序",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同一长句前面已明确介绍该分享实习工资的小程序，此处重复指称。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1577,
-          "original_char_range": "C12-C14",
-          "quote": "扭关了",
-          "correction": "都关了",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "紧接着要求连麦者重新申请上麦，指已把连麦都关闭。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1575,
-          "quote": "可能会到期限",
-          "status": "retained_for_review",
-          "reason": "估算实习工资和补贴后的金额词不清，无法确定具体数额表达。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1579,
-          "quote": "你打不打我家我",
-          "status": "retained_for_review",
-          "reason": "紧接L1581主播回应“打你”，但前句准确词串不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1595,
-            1597
-          ],
-          "quote": "电气自动化呀，具 / 体是在厂里面干什么的？",
-          "status": "retained_for_review",
-          "reason": "“具/体”跨网友和主播标签，可能是词语跨话轮或叠话；无法确定发音归属，不改标签。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1599,
-          "quote": "你在工厂做什。么呢？我不在工厂，我在企业…",
-          "status": "retained_for_review",
-          "reason": "同一标签行含问答式转折，可能是在转述也可能混入两人话语，证据不足不拆分标签。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1603,
-            1605,
-            1607
-          ],
-          "quote": "不/止哦；再/见",
-          "status": "retained_for_review",
-          "reason": "片段跨标签衔接，可能是叠话或标签边界偏移；不据片段猜改。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1611,
-            1613
-          ],
-          "quote": "法律问/题",
-          "status": "retained_for_review",
-          "reason": "网友警告与主播回复之间分开“问题”，可能是叠话，无法确认“题”属于谁，不改标签。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1615,
-            1617
-          ],
-          "quote": "提醒一/下哦",
-          "status": "retained_for_review",
-          "reason": "“一下”跨标签断开，保留原文并待核标签边界。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1619,
-          "quote": "随/便找",
-          "status": "retained_for_review",
-          "reason": "L1619网友说“随。”、L1621主播接“便找”，可能是跨标签叠话或边界偏移，无法确定原始归属，不改标签。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1627,
-          "original_char_ranges": [
-            "C36-C39",
-            "C43-C46",
-            "C70-C74"
-          ],
-          "quote": "听不。懂；对不。对；了解一。下",
-          "correction": "听不懂；对不对；了解一下",
-          "occurrences": 3,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "仅去掉插在固定词组内部的句号，词语和口语内容不变。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1623,
-            1625
-          ],
-          "quote": "认知确实低了/点",
-          "status": "retained_for_review",
-          "reason": "片段被分在网友和主播两行，可能是叠话，保留标签。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1629,
-            1631
-          ],
-          "quote": "你你干什么/的？呃，少儿编程老师",
-          "status": "retained_for_review",
-          "reason": "疑有问句尾字跨标签，但也可能是回应时复述；没有足够把握，不改。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1635,
-            1637
-          ],
-          "quote": "上/海",
-          "status": "retained_for_review",
-          "reason": "可能是网友答“上海”与主播复述确认的叠话，不改标签。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1645,
-            1647
-          ],
-          "quote": "我只是跟你说一/下",
-          "status": "retained_for_review",
-          "reason": "跨标签片段可能是叠话，原话归属不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1649,
-            1651,
-            1653
-          ],
-          "quote": "行业/的；计算/机；代码",
-          "status": "retained_for_review",
-          "reason": "短语跨相邻话轮，叠话边界不清，保留原文标签。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1653,
-            1655,
-            1657,
-            1659,
-            1661,
-            1663
-          ],
-          "quote": "代码没写；不多；多少行",
-          "status": "retained_for_review",
-          "reason": "连续问答片段跨标签衔接，可能是对话重叠，无法确认归属。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1665,
-            1667
-          ],
-          "quote": "编程老师/的？",
-          "status": "retained_for_review",
-          "reason": "疑似问句尾词跨标签，后续回答支持问答关系，但不能确认说话人是否复述。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1669,
-            1671,
-            1673,
-            1675,
-            1677
-          ],
-          "quote": "你/在什/么运气啊；也去/了",
-          "status": "retained_for_review",
-          "reason": "短片段跨说话人标签，疑有重叠，标签归属不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1683,
-          "original_char_range": "C29-C36",
-          "quote": "DickSack",
-          "correction": "DeepSeek",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "网友建议用该工具了解实习和编程工作相关信息，语境明确指AI助手DeepSeek。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1683,
-          "original_char_range": "C45-C47",
-          "quote": "东。西",
-          "correction": "东西",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "去掉插在双音节词内部的句号。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1691,
-          "original_char_range": "C45-C46",
-          "quote": "迎接毕业生",
-          "correction": "应届毕业生",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "上下文在讨论就业和工作问题，指向标准就业类别“应届毕业生”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1689,
-          "quote": "说速度",
-          "status": "retained_for_review",
-          "reason": "后文主播也说“现在讲速度”，但无法确认是否指语速或其他操作。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1693,
-            1695
-          ],
-          "quote": "不清/晰",
-          "status": "retained_for_review",
-          "reason": "跨主播和网友标签，可能是音频叠话，不改标签。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1695,
-            1697
-          ],
-          "quote": "调整一/下",
-          "status": "retained_for_review",
-          "reason": "跨标签，主播紧接着说“下什么？”，可能是打断，保留。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1701,
-          "quote": "圈他都没钱换手机",
-          "status": "retained_for_review",
-          "reason": "批评手机的句子有误识疑点，但目标词不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1719,
-          "quote": "快简短的视频",
-          "status": "retained_for_review",
-          "reason": "可能指快节奏短视频，也可能是其他说法，不能唯一还原。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1731,
-          "quote": "然后就是这样开短视频",
-          "status": "retained_for_review",
-          "reason": "表达关系不清，保留原文。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1785,
-          "original_char_range": "C34",
-          "quote": "你哥后面听",
-          "correction": "你搁后面听",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "上下文指对方来直播间前主播已聊了两年手机；“搁后面听”指后来听会听腻，语义和口语用法明确。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1771,
-          "quote": "就整个整天跪舔",
-          "status": "retained_for_review",
-          "reason": "可能是口语重复或误识，目标词不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1803,
-          "quote": "在你27年的",
-          "status": "retained_for_review",
-          "reason": "句子可能省略“人生里”等成分，但补全目标不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1827,
-          "quote": "中医啊，说这个中餐啊",
-          "status": "retained_for_review",
-          "reason": "整段在谈中餐，但可能是说话人先口误再自我纠正；保留原话。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1875,
-          "quote": "你说你事说事",
-          "status": "retained_for_review",
-          "reason": "句段不清，可能有识别错误或重复，准确原话不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1893,
-          "quote": "跟他批，跟他批",
-          "status": "retained_for_review",
-          "reason": "可能是“跟他PK”或“跟他比”，无法唯一确定。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1909,
-          "original_char_range": "C47-C48",
-          "quote": "张嘴逼的全是钱",
-          "correction": "张嘴闭嘴全是钱",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "固定表达与批评对方总谈钱的上下文相符。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1903,
-          "quote": "有你中间，你中间连了多少人",
-          "status": "retained_for_review",
-          "reason": "连麦话题中有重复片段，具体句界不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1905,
-          "quote": "没上等我结果",
-          "status": "retained_for_review",
-          "reason": "上下文可能包含停顿或自我修正，目标表达不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1917,
-          "quote": "收入来",
-          "status": "retained_for_review",
-          "reason": "正在指导展示个税界面，可能指收入栏或其他项目，不猜改。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1921,
-            1923,
-            1925
-          ],
-          "quote": "20块钱其中/的20/块钱不要",
-          "status": "retained_for_review",
-          "reason": "跨话轮拆开，可能是叠话，保留原标签。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1949,
-          "quote": "不问好，不着急",
-          "status": "retained_for_review",
-          "reason": "前半句意思不明，不能唯一还原。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1951,
-          "quote": "我玩得起来这个图片",
-          "status": "retained_for_review",
-          "reason": "可能有误识或口误，修正目标不清。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1969,
-          "original_char_range": "C32",
-          "quote": "你别他拿百度上的给我",
-          "correction": "你别拿百度上的给我",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "相邻L1971重复“你怎么能拿百度上的给我”，支持删除多余字。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2003,
-          "original_char_ranges": [
-            "C5-C7",
-            "C9-C11",
-            "C13-C15"
-          ],
-          "quote": "真能量（3处）",
-          "correction": "正能量（3处）",
-          "occurrences": 3,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "固定直播用语“正能量打在公屏上”与句式完全吻合。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1973,
-          "quote": "百度上你当然不要起诉我",
-          "status": "retained_for_review",
-          "reason": "像是对来源的补充说明或口误，具体意图不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1979,
-          "quote": "那499不所谓一块钱吧",
-          "status": "retained_for_review",
-          "reason": "正在比较499元和500元捐款，后半句不清。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2001,
-          "quote": "这不但是撒谎的啊",
-          "status": "retained_for_review",
-          "reason": "语句不完整，无法确定是否为“这不都是…”等说法。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            2005,
-            2007
-          ],
-          "quote": "亲爱的/的。",
-          "status": "retained_for_review",
-          "reason": "跨主播和网友标签，可能是叠话或称呼片段，不改标签。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2085,
-          "original_char_range": "C27-C28",
-          "quote": "性情一下",
-          "correction": "即兴一下",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "主播要求连麦者即兴表演一段rap，目标词明确。"
-        },
-        {
-          "type": "speaker_label_correction",
-          "original_line": [
-            2087,
-            2089
-          ],
-          "quote": "某网友：直。 / 户晨风：播间干什么都有",
-          "correction": "户晨风：直播间干什么都有",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L2085主播刚要求“来一段rap”；孤立“直”无独立语义，紧接主播说“播间干什么都有”，同句后段也说“我直播间”，确认该字属于主播行。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2037,
-          "quote": "叫我是？",
-          "status": "retained_for_review",
-          "reason": "紧接网友仅说“他。”，上下文片段不完整。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2043,
-          "quote": "0能退税吗？",
-          "status": "retained_for_review",
-          "reason": "开头可能是数字0，也可能是代词误识，不能唯一判断。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2047,
-          "quote": "你还真脸到",
-          "status": "retained_for_review",
-          "reason": "语义不完整，目标表达不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2061,
-          "quote": "B啊",
-          "status": "retained_for_review",
-          "reason": "可能是“对啊”等口头应答，也可能为原话，不猜改。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2067,
-          "quote": "中专转身为RAP",
-          "status": "retained_for_review",
-          "reason": "可能是玩笑式说法或误识，无法唯一还原。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2079,
-          "quote": "搭乘飞机和春风精灵卡拉佛度的歌",
-          "status": "retained_for_review",
-          "reason": "目标歌名或歌手不明，不猜写。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2091,
-          "quote": "笑，你让我找找我找找我歌词",
-          "status": "retained_for_review",
-          "reason": "开头可能是笑声或应答词，保留待核。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            2161,
-            2163
-          ],
-          "quote": "脏便",
-          "correction": "脏辫",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "正在模仿rapper造型；来电者紧接着重复同一个发辫名称。",
-          "original_char_ranges": [
-            "L2161 C13-C14",
-            "L2163 C6-C7",
-            "L2163 C11-C12"
-          ],
-          "occurrences": 3
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2175,
-          "quote": "张嘴右就是",
-          "correction": "张嘴就是",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句描述rapper戴NY帽、张口谈西海岸的刻板印象，删除夹入的“右”后句意和搭配明确。",
-          "original_char_range": "C57-C61"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2213,
-          "quote": "青宫水上飘",
-          "correction": "轻功水上飘",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句与“万里穿杨、凌波微步、降龙十八掌”并列，明确在列举武侠轻功。",
-          "original_char_range": "C17-C21"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2213,
-          "quote": "万里穿阳",
-          "correction": "万里穿杨",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "“万里穿杨”是该武侠典故的固定写法。",
-          "original_char_range": "C29-C32"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2213,
-          "quote": "灵波微步",
-          "correction": "凌波微步",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "与“降龙十八掌”等并列，明确指武侠招式“凌波微步”。",
-          "original_char_range": "C49-C52"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            2213,
-            2215
-          ],
-          "quote": "杀人记",
-          "correction": "杀人技",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "双方讨论传统武术的实战用途；来电者紧接着复述“都是杀人技”。",
-          "original_char_ranges": [
-            "L2213 C81-C83",
-            "L2215 C7-C9"
-          ],
-          "occurrences": 2
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2221,
-          "quote": "地中地",
-          "correction": "垫底的",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "句子明确比较传统武术与现代搏击，语义是传统武术垫底。",
-          "original_char_range": "C35-C37"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2229,
-          "quote": "三下五出",
-          "correction": "三下五除二",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "固定说法“三下五除二”用于描述太极拳的反应速度。",
-          "original_char_range": "C40-C43"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2239,
-          "quote": "地中计",
-          "correction": "垫底的",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "来电者复述主播前文对传统武术的评价“垫底的”。",
-          "original_char_range": "C12-C14"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2247,
-          "quote": "综合格斗舞的一个",
-          "correction": "综合格斗的一个",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "该句介绍UFC是综合格斗赛事，术语中多出的“舞”使短语不成立。",
-          "original_char_range": "C42-C42"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2251,
-          "quote": "嘴炮扛大",
-          "correction": "嘴炮康纳",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "UFC话题中所称“嘴炮康纳”与后文对格斗选手的描述吻合。",
-          "original_char_range": "C7-C8"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 2291,
-          "quote": "整很活",
-          "correction": "整狠活",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "问是否靠“整狠活”获得流量，属于固定网络用语。",
-          "original_char_range": "C29-C31"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2115,
-          "quote": "父子你父子是最强大脑",
-          "status": "retained_for_review",
-          "reason": "可能是在称呼“户子”，也可能是原话或梗；证据不足，不猜改。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2139,
-          "quote": "因为去公立中专错学出去赚了一篇被开除了",
-          "status": "retained_for_review",
-          "reason": "叙述中专、外出工作及被开除的句子识别不稳，修正目标无法唯一确定。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2153,
-          "quote": "小张张董……本将专考试",
-          "status": "retained_for_review",
-          "reason": "读SC的长句有多处人名、术语及句界疑点，无法可靠复原。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2165,
-          "quote": "撒月不洗头",
-          "status": "retained_for_review",
-          "reason": "可能是“仨月/三月”，原话形式不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2213,
-          "quote": "何东师侯何东师侯",
-          "status": "retained_for_review",
-          "reason": "人物或招式名称不明，不依据上下文猜改。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2251,
-          "quote": "这超级剧情",
-          "status": "retained_for_review",
-          "reason": "可能有误识，但目标词不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            2255,
-            2261
-          ],
-          "quote": "贾康哥/假看哥",
-          "status": "retained_for_review",
-          "reason": "两处疑似同一人名，但身份及准确字形无法确认。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2263,
-          "quote": "没有可笑",
-          "status": "retained_for_review",
-          "reason": "含义和句界不明，无法确定是口误、误识还是断句问题。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2293,
-          "quote": "现在是大家想想要有意思，我有",
-          "status": "retained_for_review",
-          "reason": "可能有口吃或误识，句子后半目标不清。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2295,
-          "quote": "个打火机都没人看",
-          "status": "retained_for_review",
-          "reason": "句首似有缺漏，但无法确认缺少什么。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2301,
-          "quote": "我的幕后下一个啊，讲打开我的讲说事。说事。",
-          "status": "retained_for_review",
-          "reason": "句段识别不稳，无法唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            2313,
-            2315
-          ],
-          "quote": "回国约束率太低",
-          "status": "retained_for_review",
-          "reason": "通常说“回国约束力”，但说话人可能在复述拒签信或口误，保留原词。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 2315,
-          "quote": "你让我在我也不在啊",
-          "status": "retained_for_review",
-          "reason": "省略或误识位置不明，不能唯一补全。"
-        }
-      ],
-      "preliminary_scan_candidates_not_read": [],
-      "read_windows": [
-        "L1-L60",
-        "L61-L120",
-        "L121-L180",
-        "L181-L240",
-        "L241-L300",
-        "L301-L360",
-        "L361-L420",
-        "L421-L480",
-        "L481-L540",
-        "L541-L600",
-        "L601-L660",
-        "L661-L720",
-        "L721-L780",
-        "L781-L840",
-        "L841-L900",
-        "L901-L960",
-        "L961-L1020",
-        "L1021-L1080",
-        "L1081-L1140",
-        "L1141-L1200",
-        "L1201-L1260",
-        "L1261-L1320",
-        "L1321-L1380",
-        "L1381-L1440",
-        "L1441-L1500",
-        "L1501-L1560",
-        "L1561-L1620",
-        "L1621-L1680",
-        "L1681-L1740",
-        "L1741-L1820",
-        "L1821-L1900",
-        "L1901-L1960",
-        "L1961-L2020",
-        "L2021-L2100",
-        "L2101-L2140",
-        "L2141-L2200",
-        "L2201-L2260",
-        "L2261-L2320"
-      ],
-      "long_line_windows": [
-        {
-          "line": 13,
-          "length_codepoints": 327,
-          "ranges": [
-            "C1-C200",
-            "C201-C327"
-          ]
-        },
-        {
-          "line": 809,
-          "length_codepoints": 775,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C775"
-          ]
-        },
-        {
-          "line": 817,
-          "length_codepoints": 231,
-          "ranges": [
-            "C1-C200",
-            "C201-C231"
-          ]
-        },
-        {
-          "line": 829,
-          "length_codepoints": 279,
-          "ranges": [
-            "C1-C200",
-            "C201-C279"
-          ]
-        },
-        {
-          "line": 869,
-          "length_codepoints": 420,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C420"
-          ]
-        },
-        {
-          "line": 1081,
-          "length_codepoints": 875,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C800",
-            "C801-C875"
-          ]
-        },
-        {
-          "line": 1103,
-          "length_codepoints": 512,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C512"
-          ]
-        },
-        {
-          "line": 1119,
-          "length_codepoints": 224,
-          "ranges": [
-            "C1-C200",
-            "C201-C224"
-          ]
-        },
-        {
-          "line": 1135,
-          "length_codepoints": 249,
-          "ranges": [
-            "C1-C200",
-            "C201-C249"
-          ]
-        },
-        {
-          "line": 1145,
-          "length_codepoints": 274,
-          "ranges": [
-            "C1-C200",
-            "C201-C274"
-          ]
-        },
-        {
-          "line": 1389,
-          "length_codepoints": 203,
-          "ranges": [
-            "C1-C200",
-            "C201-C203"
-          ]
-        },
-        {
-          "line": 1575,
-          "length_codepoints": 345,
-          "ranges": [
-            "C1-C200",
-            "C201-C345"
-          ]
-        },
-        {
-          "line": 2099,
-          "length_codepoints": 223,
-          "ranges": [
-            "C1-C200",
-            "C201-C223"
-          ]
-        },
-        {
-          "line": 2265,
-          "length_codepoints": 304,
-          "ranges": [
-            "C1-C180",
-            "C181-C304"
-          ]
-        },
-        {
-          "line": 2317,
-          "length_codepoints": 332,
-          "ranges": [
-            "C1-C180",
-            "C181-C332"
-          ]
-        }
-      ],
-      "last_body_commit": "31e4b2565149e44e1252596ac251c9a5aa533acf",
-      "body_blob": "7e92ca860d7d14a382f8d9edeefc3831a8c1a40b",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e67275dbc62a9cf35349616180bbccc2069bef99/review/reverse/1002-live-2025-05-20.md#L1",
-      "record_blob": "35d921a09534ebc3ef8c7278c6a281637222c320",
-      "confirmed_correction_groups": 56,
-      "confirmed_correction_occurrences": 80,
-      "retained_candidate_count": 118,
-      "last_record_commit": "e67275dbc62a9cf35349616180bbccc2069bef99",
-      "confirmed_speaker_label_corrections": 1
-    }
+    "next_position": "#1001 L1 C1",
+    "complete_source_bytes_cumulative": 11399893,
+    "complete_source_physical_lines_cumulative": 134009,
+    "current_reverse_partial": null
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 321,
-    "completed_front_date_gap_days": 323,
-    "current_front_date_gap_days": 321,
+    "date_gap_days": 319,
+    "completed_front_date_gap_days": 321,
+    "current_front_date_gap_days": 319,
     "forward_front": {
-      "ordinal": 842,
-      "last_complete_ordinal": 842,
-      "original_path": "live/2024-07-02.md",
-      "current_path": "live/2024-07-02.md",
-      "coverage": "L1-L1777 complete",
-      "next_position": "#843 L1 C1",
+      "ordinal": 843,
+      "last_complete_ordinal": 843,
+      "original_path": "live/2024-07-03.md",
+      "current_path": "live/2024-07-03.md",
+      "coverage": "L1-L2847 complete",
+      "next_position": "#844 L1 C1",
       "remaining_coverage": "none",
-      "pre_edit_bytes": 132969,
-      "pre_edit_physical_lines": 1777,
-      "baseline_blob": "1238b4b7fe527923f9b762373fd07aaa02fc5230",
-      "body_commit": "7e5857ca2f787f4d651c83846268775e2bb3ba08",
-      "body_blob": "ae3ebd024c15057420e0a9c37e8093ee14ea466c",
+      "pre_edit_bytes": 189159,
+      "pre_edit_physical_lines": 2847,
+      "baseline_blob": "9b59b0dd314f5af89cc4fa8142cc2e64386b578d",
+      "body_commit": "30d5530b08fc6e94d9297abe65d50c88aff33d74",
+      "body_blob": "28db5fc05fbcaacf52a36ca1c5520a5bbe23513b",
       "related_body_commits": [
-        "7e5857ca2f787f4d651c83846268775e2bb3ba08"
+        "30d5530b08fc6e94d9297abe65d50c88aff33d74"
       ],
-      "coverage_record_commit": "21fb3abedf979fb03b47b7bf7b1962ceae5a711e",
-      "coverage_record_path": "review/2024-07-02.md",
-      "coverage_record_blob": "f80e1d39fa797d01a5984383c4aa47033b500dd0",
-      "remote_head_when_confirmed": "a3e9b3689105ff0c2e8851803aafb66be406f1e7",
+      "coverage_record_commit": "1eff625ac397e138217ade1076e8d9211f40d372",
+      "coverage_record_path": "review/2024-07-03.md",
+      "coverage_record_blob": "2d5d31cdbcba6c8e59854c5f1241689125a7844a",
+      "remote_head_when_confirmed": "0020e98c928d7f78c64a02fdc3c79058083c8e8b",
       "status": "complete_modified",
       "rename_commit": null
     },
     "reverse_front": {
-      "ordinal": 1003,
-      "last_complete_ordinal": 1003,
-      "original_path": "live/2025-05-21-INC.md",
-      "current_path": "live/2025-05-21.md",
-      "coverage": "L1-L1725 complete",
-      "next_position": "#1002 L1 C1",
+      "ordinal": 1002,
+      "last_complete_ordinal": 1002,
+      "original_path": "live/2025-05-20.md",
+      "current_path": "live/2025-05-20.md",
+      "coverage": "L1-L2521 complete",
+      "next_position": "#1001 L1 C1",
       "remaining_coverage": "none",
-      "pre_edit_bytes": 154810,
-      "pre_edit_physical_lines": 1725,
-      "baseline_blob": "abb936ee8b95aeb64ef96940cff4578b96ce8b20",
-      "body_commit": "da15b07f91a5642a6ab440ee27c645510f706c21",
-      "coverage_record_commit": "f825b3a041c0346f5263a2a1b38020a1791fcab3",
-      "coverage_record_path": "review/reverse/1003-live-2025-05-21-INC.md",
-      "coverage_record_blob": "28aeff51706545894d76df221cfd3eb6945c0247",
-      "remote_head_when_confirmed": "f825b3a041c0346f5263a2a1b38020a1791fcab3",
+      "pre_edit_bytes": 152082,
+      "pre_edit_physical_lines": 2521,
+      "baseline_blob": "eae1ca0a89447821d3d362af4314a36645b8dc97",
+      "body_commit": "15f15eba5b09d4fe1a0f8de168b2182ee91bb0a0",
+      "body_blob": "636b9e6222ab1b471cbc72c5051f134c7af66a92",
+      "related_body_commits": [
+        "5a520dd9838022298b1ec1ac7113827583d68abd",
+        "31e4b2565149e44e1252596ac251c9a5aa533acf",
+        "15f15eba5b09d4fe1a0f8de168b2182ee91bb0a0"
+      ],
+      "coverage_record_commit": "3d466a226f3cac74a52b89d2f1000548608fc4e7",
+      "coverage_record_path": "review/reverse/1002-live-2025-05-20.md",
+      "coverage_record_blob": "799e74a82b3d87ea3b7f70067d66e369d1cafd89",
+      "remote_head_when_confirmed": "3d466a226f3cac74a52b89d2f1000548608fc4e7",
       "status": "complete_modified",
-      "rename_commit": "4baa9f951263111c0f2aabfd0c38ee35e0e1a34f"
+      "rename_commit": null,
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/3d466a226f3cac74a52b89d2f1000548608fc4e7/review/reverse/1002-live-2025-05-20.md#L1"
     },
     "current_forward_ref": {
       "branch": "corpus-review",
-      "remote_commit": "8cfd92a303a167aeed6cf53dfa1d89764bc877ae",
-      "remote_head": "8cfd92a303a167aeed6cf53dfa1d89764bc877ae",
+      "remote_commit": "0020e98c928d7f78c64a02fdc3c79058083c8e8b",
+      "remote_head": "0020e98c928d7f78c64a02fdc3c79058083c8e8b",
       "progress_file": "review/PROGRESS.md",
-      "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/8cfd92a303a167aeed6cf53dfa1d89764bc877ae/review/PROGRESS.md",
-      "progress_file_blob_sha": "ad9ec4b92852aba479e6407d3e6624f96f82e667",
-      "confirmed_complete_count": 842,
-      "last_complete_ordinal": 842,
-      "last_complete_original_path": "live/2024-07-02.md",
-      "next_original_ordinal": 843,
-      "next_original_path": "live/2024-07-03.md",
+      "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/0020e98c928d7f78c64a02fdc3c79058083c8e8b/review/PROGRESS.md",
+      "progress_file_blob_sha": "ba4520cd9ac236e52e49b164c25f1b5f90968dc1",
+      "confirmed_complete_count": 843,
+      "last_complete_ordinal": 843,
+      "last_complete_original_path": "live/2024-07-03.md",
+      "next_original_ordinal": 844,
+      "next_original_path": "live/2024-07-04.md",
       "current_partial": {
-        "ordinal": 843,
-        "original_path": "live/2024-07-03.md",
-        "current_path": "live/2024-07-03.md",
-        "baseline_blob": "9b59b0dd314f5af89cc4fa8142cc2e64386b578d",
-        "pre_edit_bytes": 189159,
-        "pre_edit_physical_lines": 2847,
-        "coverage_status": "partial",
-        "confirmed_covered_ranges": [
-          "L1-L2300"
-        ],
-        "confirmed_next_position": "L2301 C1",
-        "coverage_record": "review/2024-07-03.md",
-        "coverage_record_commit": "7fe3018d141acb3e01a115912e0fb0176d8545d7",
-        "coverage_record_blob": "bc19dc1c070803cb2106ff63827b865af70234d8",
-        "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7fe3018d141acb3e01a115912e0fb0176d8545d7/review/2024-07-03.md#L1",
-        "body_blob": "9b59b0dd314f5af89cc4fa8142cc2e64386b578d",
+        "ordinal": 844,
+        "original_path": "live/2024-07-04.md",
+        "current_path": "live/2024-07-04.md",
+        "baseline_blob": "736533cd1c8523791c05bcb83ef1d0e369305e88",
+        "pre_edit_bytes": 115191,
+        "pre_edit_physical_lines": 1563,
+        "coverage_status": "unreviewed",
+        "confirmed_covered_ranges": [],
+        "confirmed_next_position": "L1 C1",
+        "coverage_record": "review/2024-07-04.md",
+        "coverage_record_commit": "e803995a235f60b72676273f98c788d9e50c3edd",
+        "coverage_record_blob": "c8552f90a239fdb6fb34402c777149efc68433ca",
+        "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e803995a235f60b72676273f98c788d9e50c3edd/review/2024-07-04.md#L1",
+        "body_blob": "736533cd1c8523791c05bcb83ef1d0e369305e88",
         "body_commit": null,
-        "note": "PROGRESS.md及逐文件L1201-L2300批次明细确认#843连续覆盖L1-L2300、下一L2301/C1；逐文件记录顶部概览仍显示L1-L200，按连续批次明细和PROGRESS记录确认。"
+        "note": "逐文件记录明确尚未覆盖正文行；下一位置原始L1/C1。"
       },
-      "coverage_record_commit": "7fe3018d141acb3e01a115912e0fb0176d8545d7",
-      "coverage_record_path": "review/2024-07-03.md",
-      "coverage_record_blob_sha": "bc19dc1c070803cb2106ff63827b865af70234d8",
-      "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7fe3018d141acb3e01a115912e0fb0176d8545d7/review/2024-07-03.md#L1",
-      "front_coverage": "#842 complete; #843 L1-L2300 partial",
-      "next_position": "#843 L2301 C1"
+      "coverage_record_commit": "e803995a235f60b72676273f98c788d9e50c3edd",
+      "coverage_record_path": "review/2024-07-04.md",
+      "coverage_record_blob_sha": "c8552f90a239fdb6fb34402c777149efc68433ca",
+      "coverage_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e803995a235f60b72676273f98c788d9e50c3edd/review/2024-07-04.md#L1",
+      "front_coverage": "#843 live/2024-07-03.md complete L1-L2847; #844 live/2024-07-04.md unreviewed, no body lines covered",
+      "next_position": "#844 L1 C1"
     },
-    "current_reverse_partial": {
-      "ordinal": 1002,
-      "original_path": "live/2025-05-20.md",
-      "current_path": "live/2025-05-20.md",
-      "baseline_blob": "eae1ca0a89447821d3d362af4314a36645b8dc97",
-      "pre_edit_bytes": 152082,
-      "pre_edit_physical_lines": 2521,
-      "blank_lines_in_file": 1260,
-      "coverage_status": "partial",
-      "confirmed_covered_ranges": [
-        "L1-L2100"
-      ],
-      "confirmed_next_position": "L2101 C1",
-      "coverage_record": "review/reverse/1002-live-2025-05-20.md",
-      "coverage_record_status": "partial checkpoint updated through L1560; file review incomplete",
-      "note": "倒序#1002 live/2025-05-20.md原始L1-L2100已连续覆盖；下一位置L2101/C1。",
-      "issues": [
-        {
-          "type": "transcription_candidate",
-          "original_line": 65,
-          "quote": "尤其只有一个选项是无线蓝牙耳机吗？",
-          "status": "retained_for_review",
-          "reason": "句内连接不顺，但可能是口语重复或漏字，不能唯一补全。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 105,
-          "quote": "怎么你经口预言呢？",
-          "status": "retained_for_review",
-          "reason": "末尾疑似误识，目标短语不确定。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 115,
-          "quote": "有电卡",
-          "correction": "有点卡",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L111和L113正在讨论网络卡顿，L115答话明确为“有点卡”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 149,
-          "quote": "电影重重",
-          "status": "retained_for_review",
-          "reason": "前后在猜电影名，但具体原词不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 163,
-          "quote": "你能户载你能举出",
-          "status": "retained_for_review",
-          "reason": "可能是口语重复或误识，无法确定具体目标词。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 177,
-          "quote": "你买很像笔记啊",
-          "status": "retained_for_review",
-          "reason": "耳机讨论中的词组不清，无法唯一还原。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 203,
-          "quote": "高层的解决方案",
-          "correction": "高通的解决方案",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前文L195同一术语明确为“高通的解决方案”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 287,
-          "quote": "各频率的删断",
-          "status": "retained_for_review",
-          "reason": "耳机音质术语词组不明，不猜改。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 293,
-          "quote": "什么海森",
-          "status": "retained_for_review",
-          "reason": "可能是耳机品牌简称或倒序误识，目标不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 301,
-          "quote": "发多花等号",
-          "correction": "画等号",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "在比较销量与产品力，固定搭配为“画等号”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 319,
-          "quote": "笃定断切言论",
-          "status": "retained_for_review",
-          "reason": "耳机争论中的表达不清，无法唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 329,
-          "quote": "独内的HiFi耳机",
-          "status": "retained_for_review",
-          "reason": "疑似词语误识，但具体修正不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 331,
-          "quote": "精致监听的不知道啊",
-          "status": "retained_for_review",
-          "reason": "耳机术语表达不清，目标词不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 337,
-          "quote": "软件失败",
-          "correction": "软件适配",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "耳机与iOS的软件适配话题，前一轮L319直接重复该术语。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 361,
-          "quote": "你说纯土就要蛮长户子",
-          "status": "retained_for_review",
-          "reason": "对话中该词组不清，无法唯一恢复。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 383,
-          "quote": "软件适配和建造（2处）",
-          "correction": "软件适配和降噪（2处）",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "耳机技术讨论，紧接L385说通话和隔绝噪音。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 399,
-          "quote": "有点字不清了",
-          "correction": "有点记不清了",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "正在回忆耳机型号。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 423,
-          "quote": "那是能说。明什么的虚高；标语实际售价是见价更快",
-          "status": "retained_for_review",
-          "reason": "长句有多处词语/切分疑点，无法确定具体原话。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            427,
-            429
-          ],
-          "quote": "行号（2处）",
-          "correction": "型号（2处）",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前后在核对Final耳机型号，L439也明确提到品牌与型号。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 461,
-          "quote": "真无限",
-          "correction": "真无线",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "上下文是新一代旗舰真无线蓝牙耳机，该术语在前文已多次出现。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 487,
-          "quote": "咱们就读你是苹果他辞了吗",
-          "status": "retained_for_review",
-          "reason": "读AI对比内容时的句子不清，不能唯一补全。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            491,
-            541,
-            551,
-            553
-          ],
-          "quote": "建造（5处）",
-          "correction": "降噪（5处）",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同段反复比较耳机降噪与生态，L537直接说“降噪模式”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 491,
-          "quote": "转态音",
-          "status": "retained_for_review",
-          "reason": "耳机相关术语可能有误，但目标词不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            525,
-            527
-          ],
-          "quote": "霸卖（3处）",
-          "correction": "霸麦（3处）",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "两位说话人打断争论，指持续占用麦克风。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 525,
-          "quote": "地度感应器",
-          "correction": "力度感应器",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句提到按压操作，传感器词语明确。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 533,
-          "quote": "Fano",
-          "status": "retained_for_review",
-          "reason": "可能是品牌名误识，不能仅凭近邻猜写。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            541,
-            563,
-            565,
-            567
-          ],
-          "quote": "英制（5处）",
-          "correction": "音质（5处）",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "耳机声音品质讨论；L547-L551直接重复“音质”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 563,
-          "quote": "韩国的一个爱立和",
-          "status": "retained_for_review",
-          "reason": "疑似品牌专名，目标名称不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 575,
-          "quote": "友算是因为我的专业方向也是音乐相关的",
-          "status": "retained_for_review",
-          "reason": "短语开头疑似误识，句子切分不清。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 663,
-          "quote": "袁山代",
-          "status": "retained_for_review",
-          "reason": "可能是用户或网名，不能据字面猜改。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 693,
-          "quote": "ZE8000MK22",
-          "correction": "ZE8000 MK2",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前文L443和L447分别确认ZE8000型号与MK2后缀。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 709,
-          "quote": "十副价格1958",
-          "status": "retained_for_review",
-          "reason": "价格短语疑似误识，但可能的目标表达不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 735,
-          "quote": "不同的侧重方位",
-          "status": "retained_for_review",
-          "reason": "耳机特点语境下可能为“侧重点”等误识，也可能是说话人原措辞，目标不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 737,
-          "original_char_ranges": [
-            "C10-C14",
-            "C21-C25"
-          ],
-          "quote": "真实的废话（2处）",
-          "correction": "正确的废话（2处）",
-          "occurrences": 2,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L745在相同争论中用“正确的废话”描述同一观点，确认该固定搭配。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 755,
-          "quote": "你别笃定的评价。了好",
-          "status": "retained_for_review",
-          "reason": "有重复和疑似话轮/句界碎片，无法可靠确定应如何切分。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 787,
-          "quote": "呼应是别人做好去找你来说",
-          "status": "retained_for_review",
-          "reason": "编曲语境中的词句不清，可能有误识或话轮碎片，目标不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 795,
-          "original_char_range": "C19-C22",
-          "quote": "笃定凭借",
-          "correction": "笃定评价",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同一网友在L755说“你别笃定的评价”，明确支持此处词语。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 823,
-          "quote": "路上的烙印下面",
-          "status": "retained_for_review",
-          "reason": "所指环境不明，可能存在转录误识。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 823,
-          "quote": "日降噪非降噪",
-          "status": "retained_for_review",
-          "reason": "谈降噪时的异常感受，可能是口语重复或误识，具体表达不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 829,
-          "original_char_range": "C129-C130",
-          "quote": "推掉",
-          "correction": "退掉",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L825主播刚说“那直接退掉就行了”，同句随后提到14天无理由退货。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 869,
-          "original_char_ranges": [
-            "C335-C335",
-            "C340-C340"
-          ],
-          "quote": "挨（2处）",
-          "correction": "AA（2处）",
-          "occurrences": 2,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "在谈低收入者连外出吃饭的费用都承担不起，语境明确为“AA不起”；保留原话中“你”的重复。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 869,
-          "original_char_range": "C385-C390",
-          "quote": "收入水苹果大",
-          "correction": "收入水平差太大",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句先说相近收入水平才能成为朋友，随后对比收入差距大的人并重复“那根本就不叫朋友”，目标表达明确。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 913,
-          "quote": "直接摆了观点",
-          "status": "retained_for_review",
-          "reason": "可能是“直接表达观点”等，也可能是原话“摆观点”，目标不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 923,
-          "original_char_range": "C5-C6",
-          "quote": "错的",
-          "correction": "对的",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "主播L921先确认“你这个没说错，是这样的”，网友随后是在确认自己买车也享受不到北美版FSD效果。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 967,
-          "original_char_range": "C5-C8",
-          "quote": "做得了吗",
-          "correction": "坐得了吗",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前后正在讨论Model 3后排空间和能否坐进去，动词明确。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 975,
-          "quote": "我看一下你是不是要去吧",
-          "status": "retained_for_review",
-          "reason": "正在要求开视频核实身高，但句尾目标不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 987,
-          "quote": "快怕什么",
-          "status": "retained_for_review",
-          "reason": "可能是“还怕什么”或“害怕什么”，无法唯一确定。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1003,
-          "quote": "不露脸不是露脸",
-          "status": "retained_for_review",
-          "reason": "可能是口语重复或自我修正，句界不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1003,
-          "quote": "把家里面什么都造出来来来达到",
-          "status": "retained_for_review",
-          "reason": "词语和切分疑点，无法唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1035,
-          "quote": "ChinaN",
-          "status": "retained_for_review",
-          "reason": "鞋码标签可能是China、CN或其他写法，未能确认。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1037,
-          "quote": "正常的40和41都可以穿了40.5",
-          "status": "retained_for_review",
-          "reason": "尺码与句界表述不清，不能唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1065,
-          "quote": "北美那边他是买是给自己买",
-          "status": "retained_for_review",
-          "reason": "保险语境大致可理解，但重复处的原句形式不明。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1079,
-          "original_char_range": "C14-C15",
-          "quote": "分析",
-          "correction": "分期",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "网友刚说销售推荐特斯拉分期，随后解释无需一次拿出大笔现金，语境唯一对应分期。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1081,
-          "original_char_range": "C706-C709",
-          "quote": "户载程度",
-          "correction": "户子成都",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句问成都天气并提到穿无袖；“户子”是对主播的称呼。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1081,
-          "quote": "户子看危",
-          "status": "retained_for_review",
-          "reason": "重复短语所指不明，可能涉及“看微”等平台/操作用语。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1081,
-          "quote": "全身灯光汗",
-          "status": "retained_for_review",
-          "reason": "描述热天出门后的出汗情况，但具体原词不唯一。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1083,
-          "original_char_range": "C11-C12",
-          "quote": "柯子",
-          "correction": "户子",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "该网友回应主播刚读到的“户子不仅有高中毕业证”弹幕，指称对象明确。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1083,
-          "quote": "币友",
-          "status": "retained_for_review",
-          "reason": "可能是群体称呼或误识，暂不替换。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1093,
-            1095,
-            1097
-          ],
-          "quote": "low me/漏米",
-          "status": "retained_for_review",
-          "reason": "同一谈话中重复出现，可能是网络用语或同音误识，保留原文。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1113,
-          "quote": "查复古是刀了吗",
-          "status": "retained_for_review",
-          "reason": "句子识别明显不稳，但整句目标无法唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1115,
-          "quote": "回国回国复古行吧",
-          "status": "retained_for_review",
-          "reason": "疑似误识或口语重复，目标词不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1135,
-          "quote": "第一任职完全第一任职",
-          "status": "retained_for_review",
-          "reason": "上下文与词组不清，不能据此猜测具体学历或任职表达。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1145,
-          "quote": "你看似户晨风我告诉你",
-          "status": "retained_for_review",
-          "reason": "可能有句界或误识问题，具体表达不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1227,
-          "quote": "高中学历毕业人",
-          "status": "retained_for_review",
-          "reason": "可能缺助词或是话轮碎片，具体原话不唯一。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1249,
-            1253
-          ],
-          "quote": "我不打醒",
-          "status": "retained_for_review",
-          "reason": "两次重复出现，可能是主播固定说法或转录误识，保留。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1281,
-          "original_char_range": "C27-C28",
-          "quote": "年纪",
-          "correction": "年级",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前面网友明确报的是“全年级排名”，此处指同一学业排名。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1283,
-          "quote": "信万一就是",
-          "status": "retained_for_review",
-          "reason": "回应“运气好有可能”时的句子不完整，目标不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1293,
-          "quote": "赌那你就认输吧；如果说你是你的没毛病",
-          "status": "retained_for_review",
-          "reason": "有漏字或切分疑点，未能唯一恢复。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1297,
-          "quote": "了，我不给你",
-          "status": "retained_for_review",
-          "reason": "行首像承接上句的片段，是否缺字或跨话轮无法确认。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1301,
-          "quote": "如果你的没有毛病",
-          "status": "retained_for_review",
-          "reason": "可能是省略了宾语，也可能是转录错误，保留。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1305,
-          "quote": "联合国儿童",
-          "status": "retained_for_review",
-          "reason": "可能是未说完的“联合国儿童基金会”，但不能据常用名称补写。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1319,
-          "original_char_range": "C5-C5",
-          "quote": "接",
-          "correction": "这",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "L1311网友刚说主播“人设也立上了”，此处是在指代同一人设。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1323,
-          "quote": "我接了一个小时工资，你的一个小时工资",
-          "status": "retained_for_review",
-          "reason": "正在争论工资与捐款，句段重复且目标词不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1347,
-          "quote": "你怎么老我没要钱啊",
-          "status": "retained_for_review",
-          "reason": "可能漏了“说”等字，也可能是叠话。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1385,
-          "quote": "说学斗唱演（2处）",
-          "status": "retained_for_review",
-          "reason": "可能是“说学逗唱演”的转录误识，也可能是谈武术时有意用“斗”作双关。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1389,
-          "quote": "买了480，我能家常懒生吗",
-          "status": "retained_for_review",
-          "reason": "长SC中的金额及后半句不清，不猜写。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1407,
-          "quote": "怎么给谁人跑了",
-          "status": "retained_for_review",
-          "reason": "连麦退出语境可知在找人，但准确词串不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1415,
-          "quote": "捐等",
-          "status": "retained_for_review",
-          "reason": "在等候捐款/转账时的片段，具体原词不明。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1445,
-          "original_char_range": "C81-C84",
-          "quote": "双飞一本",
-          "correction": "双非一本",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同句和SC原话稍早都明确说“双非一本”，此处重复该学历类别。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1449,
-          "quote": "传武传统传武患者",
-          "status": "retained_for_review",
-          "reason": "可能是圈内称呼或口语重复，保留。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1453,
-          "original_char_range": "C25-C30",
-          "quote": "跟我一个余额",
-          "correction": "给我一个余额",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "主播要求看5月15日以前的转账记录，意思是不能只给出余额数字。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1459,
-          "original_char_range": "C9-C17",
-          "quote": "个单的所得税APP",
-          "correction": "个人所得税APP",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "前一句明确让网友登录“个人所得税APP”，此处复述同一个应用名称。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            1463,
-            1467
-          ],
-          "original_char_ranges": [
-            "L1463 C20-C21",
-            "L1467 C7-C8"
-          ],
-          "quote": "公章（2处）",
-          "correction": "公账（2处）",
-          "occurrences": 2,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "讨论工资转账和个人所得税记录；后续主播反复说“走公账”，此处不是公司印章。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1463,
-            1467
-          ],
-          "quote": "实习发实习发工资不通过公账…的是公账",
-          "status": "retained_for_review",
-          "reason": "有叠话和截断，标签与句界不明，除明确的“公账”外保留。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": [
-            1473,
-            1477
-          ],
-          "original_char_ranges": [
-            "L1473 C9-C10",
-            "L1477 C19-C20"
-          ],
-          "quote": "工账（2处）",
-          "correction": "公账（2处）",
-          "occurrences": 2,
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同一工资转账语境，L1473和L1485都明确说“公账”。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1477,
-          "quote": "是没意思",
-          "status": "retained_for_review",
-          "reason": "开头像承接前一轮的片段，无法确认是否完整。"
-        },
-        {
-          "type": "transcription_correction",
-          "original_line": 1485,
-          "original_char_range": "C24-C26",
-          "quote": "漏数字",
-          "correction": "露数字",
-          "confidence": "high",
-          "status": "corrected",
-          "reason": "同一物理行前文两次说“露个数字/露数字”，均指只展示收入金额没有意义。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1501,
-          "quote": "这才是玩不起",
-          "status": "retained_for_review",
-          "reason": "语气与上下文可能是反问或讽刺。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1513,
-            1515
-          ],
-          "quote": "证/明被分到不同说话人行",
-          "status": "retained_for_review",
-          "reason": "可能是网友插话补全，也可能是话轮归属错误，证据不足，不改标签。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1519,
-          "quote": "什么说什。么",
-          "status": "retained_for_review",
-          "reason": "句内疑似重复或分段识别问题，准确原话不明。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": 1525,
-          "quote": "跟时不时期没有关系",
-          "status": "retained_for_review",
-          "reason": "结合实习工资语境可能指“跟实习不实习没关系”，但原话形式不确定。"
-        },
-        {
-          "type": "transcription_candidate",
-          "original_line": [
-            1537,
-            1541
-          ],
-          "quote": "你让我下载一千块；载，下载我",
-          "status": "retained_for_review",
-          "reason": "同在个人所得税APP操作语境，可能涉及下载、转账或捐款，目标不唯一。"
-        }
-      ],
-      "preliminary_scan_candidates_not_read": [],
-      "read_windows": [
-        "L1-L60",
-        "L61-L120",
-        "L121-L180",
-        "L181-L240",
-        "L241-L300",
-        "L301-L360",
-        "L361-L420",
-        "L421-L480",
-        "L481-L540",
-        "L541-L600",
-        "L601-L660",
-        "L661-L720",
-        "L721-L780",
-        "L781-L840",
-        "L841-L900",
-        "L901-L960",
-        "L961-L1020",
-        "L1021-L1080",
-        "L1081-L1140",
-        "L1141-L1200",
-        "L1201-L1260",
-        "L1261-L1320",
-        "L1321-L1380",
-        "L1381-L1440",
-        "L1441-L1500",
-        "L1501-L1560"
-      ],
-      "long_line_windows": [
-        {
-          "line": 13,
-          "length_codepoints": 327,
-          "ranges": [
-            "C1-C200",
-            "C201-C327"
-          ]
-        },
-        {
-          "line": 809,
-          "length_codepoints": 775,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C775"
-          ]
-        },
-        {
-          "line": 817,
-          "length_codepoints": 231,
-          "ranges": [
-            "C1-C200",
-            "C201-C231"
-          ]
-        },
-        {
-          "line": 829,
-          "length_codepoints": 279,
-          "ranges": [
-            "C1-C200",
-            "C201-C279"
-          ]
-        },
-        {
-          "line": 869,
-          "length_codepoints": 420,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C420"
-          ]
-        },
-        {
-          "line": 1081,
-          "length_codepoints": 875,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C600",
-            "C601-C800",
-            "C801-C875"
-          ]
-        },
-        {
-          "line": 1103,
-          "length_codepoints": 512,
-          "ranges": [
-            "C1-C200",
-            "C201-C400",
-            "C401-C512"
-          ]
-        },
-        {
-          "line": 1119,
-          "length_codepoints": 224,
-          "ranges": [
-            "C1-C200",
-            "C201-C224"
-          ]
-        },
-        {
-          "line": 1135,
-          "length_codepoints": 249,
-          "ranges": [
-            "C1-C200",
-            "C201-C249"
-          ]
-        },
-        {
-          "line": 1145,
-          "length_codepoints": 274,
-          "ranges": [
-            "C1-C200",
-            "C201-C274"
-          ]
-        },
-        {
-          "line": 1389,
-          "length_codepoints": 203,
-          "ranges": [
-            "C1-C200",
-            "C201-C203"
-          ]
-        }
-      ],
-      "last_body_commit": "5a520dd9838022298b1ec1ac7113827583d68abd",
-      "body_blob": "7e92ca860d7d14a382f8d9edeefc3831a8c1a40b",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e67275dbc62a9cf35349616180bbccc2069bef99/review/reverse/1002-live-2025-05-20.md#L1",
-      "record_blob": "00a23b3baf2383aeaacf0c0b33027c854aa18bab",
-      "coverage": "L1-L2320 partial",
-      "next_position": "#1002 L2321 C1",
-      "remaining_coverage": "L2321-L2521",
-      "coverage_record_blob": "35d921a09534ebc3ef8c7278c6a281637222c320",
-      "coverage_record_commit": "e67275dbc62a9cf35349616180bbccc2069bef99",
-      "coverage_record_path": "review/reverse/1002-live-2025-05-20.md"
-    },
+    "current_reverse_partial": null,
     "next_frontier_dates": {
-      "forward_current": "2024-07-03",
-      "forward_last_complete": "2024-07-02",
-      "reverse_current": "2025-05-20",
-      "current_gap_days": 321,
-      "forward_next_file": "2024-07-04",
-      "reverse_next_file": "2025-05-19",
-      "next_file_gap_days": 320
+      "forward_current": "2024-07-04",
+      "forward_last_complete": "2024-07-03",
+      "reverse_current": "2025-05-19",
+      "current_gap_days": 319,
+      "forward_next_file": "2024-07-05",
+      "reverse_next_file": "2025-05-18",
+      "next_file_gap_days": 317
     },
-    "uncovered_count": 160,
+    "uncovered_count": 158,
     "uncovered_full_files_count": 158,
-    "uncovered_partial_files_count": 2,
+    "uncovered_partial_files_count": 0,
     "uncovered_original_ordinal_range": [
-      843,
-      1002
+      844,
+      1001
     ],
-    "uncovered_note": "正序#842 live/2024-07-02.md已完整覆盖L1-L1777；#843 live/2024-07-03.md已连续覆盖L1-L2300、下一L2301/C1。倒序#1002 live/2025-05-20.md已连续覆盖L1-L2320、下一L2321/C1。固定清单#844–#1001共158份未开始；#843和#1002各部分审校，尚未完整覆盖共160份。",
-    "coverage_uncertainty": "正序逐文件记录顶部概览仍显示L1-L200，但最新PROGRESS.md及逐文件L1201-L2300批次明细确认#843连续覆盖L1-L2300、下一L2301/C1；据此记录已确认范围。"
+    "uncovered_note": "正序#843 live/2024-07-03.md已完整覆盖L1-L2847；#844 live/2024-07-04.md尚未覆盖正文，下一L1/C1。倒序#1002 live/2025-05-20.md已完整覆盖L1-L2521；下一#1001 live/2025-05-19.md。固定清单#844–#1001共158份尚未完整覆盖，当前没有部分审校文件。",
+    "coverage_uncertainty": "正序PROGRESS.md顶部仍显示旧的#843 L1-L200概览，但同一进度文件的#843完成节、逐文件审校记录及L2301-L2847批次明细确认全篇L1-L2847连续覆盖；#844逐文件记录确认尚无正文覆盖。"
   },
   "state_counts": {
-    "complete_modified": 74,
+    "complete_modified": 75,
     "complete_no_change": 0,
-    "partial": 1,
+    "partial": 0,
     "unread_or_uncertain": 0,
     "unreviewed": 1001
   },
@@ -36887,23 +36316,23 @@
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "8cfd92a303a167aeed6cf53dfa1d89764bc877ae",
-    "basis": "正序#842 live/2024-07-02.md原始L1-L1777完整；#843 live/2024-07-03.md连续覆盖L1-L2300、下一L2301/C1。倒序#1002 live/2025-05-20.md连续覆盖L1-L2320、下一L2321/C1。前沿同在live目录，文件日期差321天；固定清单#843–#1002共160份尚未完整覆盖。",
-    "reason": "日期差321天且尚有160份文件未完整覆盖；两个自动停止条件均未满足。"
+    "checked_forward_commit": "0020e98c928d7f78c64a02fdc3c79058083c8e8b",
+    "basis": "正序#843 live/2024-07-03.md已完整覆盖L1-L2847；#844 live/2024-07-04.md尚未覆盖正文、下一L1/C1。倒序#1002 live/2025-05-20.md已完整覆盖L1-L2521；#1001 live/2025-05-19.md为下一文件。两个前沿均在live目录，日期差319天；固定清单#844–#1001共158份尚未完整覆盖。",
+    "reason": "当前前沿日期差319天，且仍有158份文件尚未完整覆盖；日期差与文件数停止条件均未满足。"
   },
   "inventory_note": "The baseline Markdown path count and byte total match the requested source inventory; no discrepancy detected.",
   "reverse_reviewed_totals": {
-    "files": 74,
-    "pre_edit_bytes": 11247811,
-    "pre_edit_physical_lines": 131488
+    "files": 75,
+    "pre_edit_bytes": 11399893,
+    "pre_edit_physical_lines": 134009
   },
   "reverse_actual_coverage": {
-    "complete_files": 74,
-    "complete_physical_lines": 131488,
-    "partial_files": 1,
-    "partial_physical_lines": 2320,
-    "note": "仅统计逐文件记录证明实际覆盖的基线物理行；74份完整覆盖共131,488行，另有#1002一份L1-L2320部分覆盖；总覆盖133,808行，不含自动扫描或预计范围。"
+    "complete_files": 75,
+    "complete_physical_lines": 134009,
+    "partial_files": 0,
+    "partial_physical_lines": 0,
+    "note": "仅统计逐文件记录证明实际覆盖的基线物理行；75份完整覆盖共134,009行，无部分审校文件，不含自动扫描或预计范围。"
   },
-  "next_position": "#1002 L2321 C1",
-  "coverage_uncertainty": "正序逐文件记录顶部概览仍显示L1-L200，但最新PROGRESS.md及逐文件L1201-L2300批次明细确认#843连续覆盖L1-L2300、下一L2301/C1；据此记录已确认范围。"
+  "next_position": "#1001 L1 C1",
+  "coverage_uncertainty": "正序PROGRESS.md顶部仍显示旧的#843 L1-L200概览，但同一进度文件的#843完成节、逐文件审校记录及L2301-L2847批次明细确认全篇L1-L2847连续覆盖；#844逐文件记录确认尚无正文覆盖。"
 }
