@@ -1586,3 +1586,9 @@
 - 正文提交：[9917973c7d21f8f15addac5fefb0c5d2ae368ede](https://github.com/in-valid-username/hcf-corpus/commit/9917973c7d21f8f15addac5fefb0c5d2ae368ede)，最终blob `c393e1150543efb7bfba406fee5fe3be51c87d62`；逐文件报告最新版：[b60533879ac43c16be5018892e2ba779947444b3](https://github.com/in-valid-username/hcf-corpus/commit/b60533879ac43c16be5018892e2ba779947444b3/review/2025-03-28.md#L1)。
 - 此项尚未计入顶部连续覆盖数；当前最低续接位置仍为第944份 `live/2025-03-08.md`，L1/C1。
 
+## 第945份提前完成（尚未计入连续覆盖；2026-12-14）
+
+- `live/2025-03-09.md` 基线116,345字节、1,665物理行，L1–L1665/EOF连续覆盖；修订后116,408字节、1,671行。应用18组高置信文字修正、拆分L661和L791明确混合话轮，并将L1215改标为主播；未发现需删除的机械重复。
+- 正文提交：[0afd6687d8e9defbade397cab772c53f19003cff](https://github.com/in-valid-username/hcf-corpus/commit/0afd6687d8e9defbade397cab772c53f19003cff)，最终blob `0df819e3225ba0fd2602be2ada867ece57bbe256`；逐文件报告：[ec924ba7176c0382c59c5cbc5603431824bf1d4e](https://github.com/in-valid-username/hcf-corpus/commit/ec924ba7176c0382c59c5cbc5603431824bf1d4e/review/2025-03-09.md#L1)。
+- 此项尚未计入顶部连续覆盖数；当前最低续接位置仍为第944份 `live/2025-03-08.md`，L1/C1。
+
