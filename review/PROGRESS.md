@@ -1505,7 +1505,7 @@
 
 ## 第934份提前完成（尚未计入连续覆盖）
 
-- `live/2025-02-25.md` 已连续审至 L2199/EOF，基线172,777字节、2,199行；已应用44处高置信文字修正、1处整行标签纠正和5条混合话轮拆分。重复扫描无须删除内容，未改 `-INC`。修订后180,268字节、2,209行。
+- `live/2025-02-25.md` 已连续审至 L2199/EOF，基线180,132字节、2,199行；已应用44处高置信文字修正、1处整行标签纠正和5条混合话轮拆分。重复扫描无须删除内容，未改 `-INC`。修订后180,268字节、2,209行。
 - 正文提交：[270d1c154606474dcd9e4b59bb4bd2aa1c62c529](https://github.com/in-valid-username/hcf-corpus/commit/270d1c154606474dcd9e4b59bb4bd2aa1c62c529)；逐文件记录：[6e2ae3f87523efbabf766b811be15f0c8b3bba4b](https://github.com/in-valid-username/hcf-corpus/commit/6e2ae3f87523efbabf766b811be15f0c8b3bba4b/review/2025-02-25.md#L1)。全局最低未覆盖仍为第932份 `live/2025-02-23-INC.md`。
 
 ## 第935份提前完成（尚未计入连续覆盖）
