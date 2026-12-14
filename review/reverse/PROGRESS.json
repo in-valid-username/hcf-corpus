@@ -13,8 +13,8 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_head": "2b55c981fe48c0f90be0d538f771626afe2b364e",
-    "remote_commit": "2b55c981fe48c0f90be0d538f771626afe2b364e",
+    "remote_head": "5f42138c02780efd48e6b81460874111907a7ecd",
+    "remote_commit": "5f42138c02780efd48e6b81460874111907a7ecd",
     "checked_at": "2026-12-14",
     "progress_commit": "2b55c981fe48c0f90be0d538f771626afe2b364e",
     "progress_file": "review/PROGRESS.md",
@@ -43,7 +43,7 @@
     "front_date": "2024-09-13",
     "current_front_date": "2024-09-13",
     "current_path": "live/2024-09-13.md",
-    "next_position": "#881 live/2024-09-13.md：共同基线L1/C1；最新head 2b55c98的文件差异仅为review/PROGRESS.md，确认正文尚未开始。",
+    "next_position": "PROGRESS列#881从L1/C1开始；最新head 5f42138修改正文但无覆盖记录，实际L/C位置未知。",
     "pre_edit_bytes": 180200,
     "pre_edit_physical_lines": 2263,
     "baseline_blob": "8df2efb47b642646e57a4de2cf471b11b97b5e98",
@@ -52,7 +52,7 @@
     "last_complete_record_blob": "d18f434e42b82d22b487833354410d797b13f0fb",
     "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/93cd7139aaab239413f0ee72f72e517c2d329a24/review/2024-09-12.md#L1",
     "next_file_baseline_blob": "8df2efb47b642646e57a4de2cf471b11b97b5e98",
-    "coverage_uncertainty": "远端PROGRESS与#880逐文件记录确认#880 L1-L1877完整，#881为下一个未开始文件。当前head 2b55c98仅更新review/PROGRESS.md，没有修改#881正文或对应审校记录；正序位置确认为#881 L1/C1。倒序#978已完整覆盖，下一份#977。",
+    "coverage_uncertainty": "远端PROGRESS和#880逐文件记录确认#880 L1-L1877完整、下一份#881。最新head 5f42138仅修改live/2024-09-13.md正文，无该文件审校记录或PROGRESS覆盖更新；不据正文差异推断#881实际阅读范围。倒序#978完整，下一份#977。",
     "previously_observed_head": "df364ddd460de82b4cee4358878d6a418e25840c",
     "previously_observed_front": "上一快照正序#879完整、#880实际位置未知；当前记录确认#880 L1-L1877完整，#881未开始。",
     "previously_observed_head_is_ancestor": true,
@@ -60,11 +60,11 @@
     "next_front_record_commit": null,
     "next_front_record_blob": null,
     "next_front_record_url": null,
-    "latest_observed_body_commit": "df364ddd460de82b4cee4358878d6a418e25840c",
-    "latest_observed_body_blob": "8b9d36d54b7444945da7990762e5a33c40f6d6ae",
-    "latest_observed_body_path": "live/2024-09-12.md",
-    "latest_observed_body_note": "#880正文最终blob由其实际覆盖记录确认；head 2b55c98未修改#881正文。",
-    "actual_position_unknown": false
+    "latest_observed_body_commit": "5f42138c02780efd48e6b81460874111907a7ecd",
+    "latest_observed_body_blob": "f61c4a6aa7962f4ba0ae8d1aa2c99266d253bc85",
+    "latest_observed_body_path": "live/2024-09-13.md",
+    "latest_observed_body_note": "head 5f42138仅修改#881正文，无审校覆盖记录或PROGRESS更新；实际阅读位置未知。",
+    "actual_position_unknown": true
   },
   "reverse": {
     "complete_count": 99,
@@ -77975,6 +77975,16 @@
             "checked_at": "2026-12-14",
             "checkpoint_position": "before #977 L1/C1",
             "coverage": "正序#880 live/2024-09-12.md L1-L1877完整；#881 live/2024-09-13.md在最新head中正文未修改、无审校记录，确认从L1/C1开始。倒序#978 L1-L2941完整，#977尚未开始。前沿日期差218天，严格间距95份、含前沿97份，停止条件未触发。"
+          },
+          {
+            "observed_head": "5f42138c02780efd48e6b81460874111907a7ecd",
+            "progress_commit": "2b55c981fe48c0f90be0d538f771626afe2b364e",
+            "progress_blob": "fba5ee4f5e4b41bd4067d4145d9efc49475c62db",
+            "actual_record_commit": "93cd7139aaab239413f0ee72f72e517c2d329a24",
+            "actual_record_blob": "d18f434e42b82d22b487833354410d797b13f0fb",
+            "checked_at": "2026-12-14",
+            "checkpoint_position": "before #977 L1/C1",
+            "coverage": "正序#880 live/2024-09-12.md L1-L1877完整；#881 live/2024-09-13.md在最新head有正文变更、无覆盖记录，实际L/C位置未知。倒序#978 L1-L2941完整，#977尚未开始。前沿日期差218天、严格间距95份、含前沿97份，停止条件未触发。"
           }
         ]
       }
@@ -78001,20 +78011,22 @@
       "path": "live/2024-09-13.md",
       "current_path": "live/2024-09-13.md",
       "date": "2024-09-13",
-      "status": "unstarted",
-      "next_position": "共同基线L1/C1；head 2b55c98仅更新PROGRESS，#881正文未修改，确认尚未开始。",
+      "status": "unconfirmed",
+      "next_position": "PROGRESS列L1/C1开始；head 5f42138修改正文但无覆盖记录，实际位置未知。",
       "last_complete_ordinal": 880,
       "last_complete_original_path": "live/2024-09-12.md",
       "pre_edit_bytes": 180200,
       "pre_edit_physical_lines": 2263,
       "baseline_blob": "8df2efb47b642646e57a4de2cf471b11b97b5e98",
-      "coverage": "#880 L1-L1877连续完整；#881未开始。",
+      "coverage": "最新head 5f42138修改该正文但无审校覆盖记录；实际覆盖范围未知，不据正文推断。",
       "record_path": "review/2024-09-12.md",
       "record_commit": "93cd7139aaab239413f0ee72f72e517c2d329a24",
       "record_blob": "d18f434e42b82d22b487833354410d797b13f0fb",
       "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/93cd7139aaab239413f0ee72f72e517c2d329a24/review/2024-09-12.md#L1",
       "progress_record_commit": "2b55c981fe48c0f90be0d538f771626afe2b364e",
-      "coverage_confirmed": true
+      "coverage_confirmed": false,
+      "latest_body_commit": "5f42138c02780efd48e6b81460874111907a7ecd",
+      "latest_body_blob": "f61c4a6aa7962f4ba0ae8d1aa2c99266d253bc85"
     },
     "reverse_front": {
       "ordinal": 977,
@@ -78037,7 +78049,7 @@
     },
     "current_forward_ref": {
       "branch": "corpus-review",
-      "remote_head": "2b55c981fe48c0f90be0d538f771626afe2b364e",
+      "remote_head": "5f42138c02780efd48e6b81460874111907a7ecd",
       "progress_commit": "2b55c981fe48c0f90be0d538f771626afe2b364e",
       "progress_blob": "fba5ee4f5e4b41bd4067d4145d9efc49475c62db",
       "actual_record_commit": "93cd7139aaab239413f0ee72f72e517c2d329a24",
@@ -78048,11 +78060,13 @@
       "progress_file_content_through_ordinal": 880,
       "next_ordinal": 881,
       "next_original_path": "live/2024-09-13.md",
-      "next_position": "confirmed unstarted L1/C1",
+      "next_position": "unknown; latest head changed body without coverage record",
       "next_file_baseline_blob": "8df2efb47b642646e57a4de2cf471b11b97b5e98",
       "partial_record_commit": null,
       "partial_record_blob": null,
-      "partial_coverage": "not started; latest head has no #881 body change or review record."
+      "partial_coverage": "body changed at 5f42138; no record or PROGRESS update, so exact coverage unknown.",
+      "next_file_body_commit": "5f42138c02780efd48e6b81460874111907a7ecd",
+      "next_file_body_blob": "f61c4a6aa7962f4ba0ae8d1aa2c99266d253bc85"
     },
     "next_frontier_dates": {
       "current_gap_days": 218,
@@ -78072,14 +78086,14 @@
       881,
       977
     ],
-    "uncovered_note": "正序最新完整记录确认#880 L1-L1877；#881正文在最新head中未修改、审校记录不存在，确认从L1/C1开始。倒序#978完整，#977尚未开始。前沿日期差218天；严格位于前沿之间#882–#976共95份，含前沿#881–#977共97份。",
-    "coverage_uncertainty": "正序远端进度和#880覆盖记录一致；最新head没有#881正文变更或审校记录，确认其尚未开始。倒序#978 L1-L2941完整、#977未开始。",
-    "front_coverage": "正序#880 L1-L1877完整；#881 live/2024-09-13.md未开始。倒序#978 L1-L2941完整；#977 live/2025-04-19.md尚未开始。",
-    "forward_pending_finalization_files_count": 0,
+    "uncovered_note": "正序最新可靠记录确认#880 L1-L1877完整，#881为下一份；head 5f42138修改#881正文但无覆盖记录，实际行位置未知。倒序#978已完整覆盖，#977尚未开始。前沿日期差218天；严格位于前沿之间#882–#976共95份，含前沿#881–#977共97份。",
+    "coverage_uncertainty": "正序远端head 5f42138修改live/2024-09-13.md正文，但没有该文件的审校记录或PROGRESS更新；不得从正文变化推断覆盖。最新可确认正序#880 L1-L1877完整、#881为首个未确认位置。倒序#978 L1-L2941完整、#977未开始。",
+    "front_coverage": "正序#880 L1-L1877完整；#881 live/2024-09-13.md正文有变化、覆盖位置未知。倒序#978 L1-L2941完整；#977 live/2025-04-19.md尚未开始。",
+    "forward_pending_finalization_files_count": 1,
     "between_current_fronts_strict_file_count": 95,
     "checked_at": "2026-12-14",
-    "uncovered_unknown_files_count": 0,
-    "uncovered_unconfirmed_front_files_count": 0,
+    "uncovered_unknown_files_count": 1,
+    "uncovered_unconfirmed_front_files_count": 1,
     "stop_condition_met": false,
     "confirmed_overlap": []
   },
@@ -78094,22 +78108,22 @@
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "2b55c981fe48c0f90be0d538f771626afe2b364e",
+    "checked_forward_commit": "5f42138c02780efd48e6b81460874111907a7ecd",
     "basis": {
       "same_original_directory": true,
-      "forward_front": "正序#881 live/2024-09-13.md，正文尚未开始，L1/C1。",
+      "forward_front": "正序#881 live/2024-09-13.md；PROGRESS列其为下一份，但最新head修改正文、无覆盖记录，实际行位置未知。",
       "reverse_front": "倒序#977 live/2025-04-19.md尚未开始；#978 live/2025-04-20.md L1-L2941完整。",
       "date_gap_days": 218,
       "strict_uncovered_full_files": 95,
-      "unconfirmed_forward_candidate": null,
+      "unconfirmed_forward_candidate": "#881 live/2024-09-13.md，head 5f42138正文已改但无覆盖记录，实际L/C位置未知。",
       "uncovered_files_including_frontiers": 97,
       "uncovered_partial_files": 0,
-      "unstarted_forward_front_file": "#881 live/2024-09-13.md",
       "unstarted_reverse_front_file": "#977 live/2025-04-19.md",
+      "unconfirmed_reverse_front_file": null,
       "partial_reverse_front_file": null
     },
-    "reason": "正序#880 L1-L1877完整、下一份#881未开始；倒序#978 L1-L2941完整、下一份#977未开始。前沿同属live目录，日期相差218天，严格间距95份、含前沿97份；两个自动停止条件均未触发。",
-    "position_uncertainty": "正序#881的起始位置可确认是L1/C1，最新head只更新PROGRESS且未修改其正文；没有未确认的正序部分覆盖。"
+    "reason": "正序最近可靠覆盖至#880 L1-L1877，下一份#881；倒序#978 L1-L2941完整，下一份#977。前沿同属live目录，日期相差218天，严格间距95份、含前沿97份；停止条件未触发。正序#881最新正文有变更，但实际覆盖位置未知。",
+    "position_uncertainty": "正序head 5f42138修改live/2024-09-13.md正文但没有对应审校记录或PROGRESS更新，实际阅读位置未知。以#880最近可靠覆盖为参考，不把#881当作未审校，也不从正文改动推断覆盖范围。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
@@ -78125,13 +78139,13 @@
     "note": "99份完整覆盖182,987个基线物理行；目前没有部分审校文件。"
   },
   "next_position": "#977 live/2025-04-19.md，从共同基线L1/C1开始；开读前刷新正序进度并复核自动停止条件。",
-  "coverage_uncertainty": "正序最新可确认至#880 live/2024-09-12.md L1-L1877完整；#881 live/2024-09-13.md尚未开始。倒序#978 live/2025-04-20.md L1-L2941完整；下一份#977 live/2025-04-19.md从L1/C1开始。两个前沿日期差218天、严格间距95份，停止条件未触发。",
+  "coverage_uncertainty": "正序最新可确认至#880 live/2024-09-12.md L1-L1877完整；#881正文在head 5f42138有变更但实际覆盖位置未知。倒序#978 live/2025-04-20.md L1-L2941完整；下一份#977 live/2025-04-19.md从L1/C1开始。前沿日期差218天、严格间距95份，停止条件未触发。",
   "coordination": {
     "forward_reachable_frontier": {
       "ordinal": 881,
       "path": "live/2024-09-13.md",
       "date": "2024-09-13",
-      "coverage": "#880完整；#881尚未开始，从L1/C1开始。"
+      "coverage": "最新可靠进度确认#880完整、下一份#881；head 5f42138有#881正文变化，无覆盖记录，实际位置未知。"
     },
     "forward_previous_observed_frontier": {
       "ordinal": 873,
@@ -78168,7 +78182,7 @@
     "forward_partial_frontier_record": null,
     "checked_at": "2026-12-14",
     "latest_forward_snapshot_before_next_file": {
-      "remote_head": "2b55c981fe48c0f90be0d538f771626afe2b364e",
+      "remote_head": "5f42138c02780efd48e6b81460874111907a7ecd",
       "progress_commit": "2b55c981fe48c0f90be0d538f771626afe2b364e",
       "progress_blob": "fba5ee4f5e4b41bd4067d4145d9efc49475c62db",
       "actual_coverage_record_commit": "93cd7139aaab239413f0ee72f72e517c2d329a24",
@@ -78179,7 +78193,9 @@
       "next_ordinal": 881,
       "next_path": "live/2024-09-13.md",
       "next_baseline_blob": "8df2efb47b642646e57a4de2cf471b11b97b5e98",
-      "next_coverage": "unstarted L1/C1",
+      "latest_body_commit": "5f42138c02780efd48e6b81460874111907a7ecd",
+      "latest_body_blob": "f61c4a6aa7962f4ba0ae8d1aa2c99266d253bc85",
+      "next_coverage": "unknown; body changed without record",
       "checked_at": "2026-12-14",
       "reverse_position": "#978 L1-L2941 complete; #977 unstarted",
       "date_gap_days": 218,
@@ -78320,7 +78336,7 @@
       "stop_condition_met": false
     },
     "latest_forward_snapshot_before_977": {
-      "remote_head": "2b55c981fe48c0f90be0d538f771626afe2b364e",
+      "remote_head": "5f42138c02780efd48e6b81460874111907a7ecd",
       "progress_commit": "2b55c981fe48c0f90be0d538f771626afe2b364e",
       "progress_blob": "fba5ee4f5e4b41bd4067d4145d9efc49475c62db",
       "actual_coverage_record_commit": "93cd7139aaab239413f0ee72f72e517c2d329a24",
@@ -78331,7 +78347,9 @@
       "next_ordinal": 881,
       "next_path": "live/2024-09-13.md",
       "next_baseline_blob": "8df2efb47b642646e57a4de2cf471b11b97b5e98",
-      "next_coverage": "unstarted L1/C1",
+      "latest_body_commit": "5f42138c02780efd48e6b81460874111907a7ecd",
+      "latest_body_blob": "f61c4a6aa7962f4ba0ae8d1aa2c99266d253bc85",
+      "next_coverage": "unknown; body changed without record",
       "checked_at": "2026-12-14",
       "reverse_position": "#978 L1-L2941 complete; #977 unstarted",
       "date_gap_days": 218,
