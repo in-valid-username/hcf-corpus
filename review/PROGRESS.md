@@ -2,9 +2,9 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖916/1,076份：基线原文累计42,975,508字节、519,458个物理行；尚余160份。全量审校仍未完成。
+- 已连续完整逐字覆盖917/1,076份：基线原文累计43,166,050字节、521,685个物理行；尚余159份。全量审校仍未完成。
 - 第887份 live/2024-09-20.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)，最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4。
-- 下一份第917份 `live/2025-01-23.md`：基线blob `40ecc50134291ad444e29905acd04ea13da7c287`，190,542字节、2,227个物理行，从原始L1/C1开始。
+- 下一份第918份 `live/2025-02-06.md`：基线blob `58a8ba83639cc1318d276d598c5d4a9f2f8c8c8d`，132,058字节、1,937个物理行，从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
 
 
@@ -1385,3 +1385,11 @@
 - 已应用118处高置信文字修正；无标签翻转、混合话轮修改、大段机械重复、整轮问答删除或文件名标记变化。所有待核候选保留原文。
 - 长行覆盖、原始短引与C坐标及待核项见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/ddbd9af841fe1c2b9f2e329f92f54edbad999084/review/2025-01-22.md#L1)。
 - 修订正文提交：[2bed4d501afed318d4e9448cbc9ca44897a36f93](https://github.com/in-valid-username/hcf-corpus/commit/2bed4d501afed318d4e9448cbc9ca44897a36f93)，最终blob `d650139ec05247fb8a9a6efd8b3eeebab431e374`。
+
+
+## 第917份完成（2026-12-14）
+
+- 原路径/现路径均为 `live/2025-01-23.md`。基线原文190,542字节、2,227个物理行（1,113空行），L1–L2227连续覆盖；修订后190,537字节、2,227行（1,113空行）、2,226个LF，无末尾LF。
+- 已应用92处高置信文字修正；没有高置信标签翻转或混合行可安全拆分。未发现需删除的机械重复、问答轮次或文件标记；低置信候选与混合边界保留待核。
+- 全文长行窗口、原始短引与C坐标、边界证据及候选见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/78a343cfda7ae4bd3237c5794bfea1ee5104093c/review/2025-01-23.md#L1)。
+- 修订正文提交：[1cc730a4693995288f59448341aa4be71c9601ff](https://github.com/in-valid-username/hcf-corpus/commit/1cc730a4693995288f59448341aa4be71c9601ff)，最终blob `e4045f1fc555b7421ac756416496aa5a3d5c8a40`。
