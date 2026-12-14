@@ -2,10 +2,18 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖876/1,076份：基线原文累计36,213,141字节、431,488个物理行；尚余200份。全量审校仍未完成。
-- 第876份 live/2024-09-04.md 已完整覆盖；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/da8c0433c95144c91ffefcfc5863f6e6099a6c1b/review/2024-09-04.md#L1)。最终正文提交：[53b721f8d87348c8b68165505d5a90b8ed30a731](https://github.com/in-valid-username/hcf-corpus/commit/53b721f8d87348c8b68165505d5a90b8ed30a731)。
-- 下一份第877份 live/2024-09-09.md：基线blob a9182d7833d04b366ea467036923450ef01c6722，190,395字节、1,531个原始物理行；尚未开始，从原始L1/C1开始。
+- 已连续完整逐字覆盖877/1,076份：基线原文累计36,403,536字节、433,019个物理行；尚余199份。全量审校仍未完成。
+- 第877份 live/2024-09-09.md 已完整覆盖；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/9ab270910cbfa3e3467cfb65553b590fe5c6ba30/review/2024-09-09.md#L1)。正文提交：[5b87621af4400aa35c98cd6875f90306cd78fd8b](https://github.com/in-valid-username/hcf-corpus/commit/5b87621af4400aa35c98cd6875f90306cd78fd8b)，最终blob e7d3d7c7dbbd8736bcca2dbfa0d7b9ae58ae1a1c。
+- 下一份第878份 live/2024-09-10.md：基线blob 38445801350ab96568766a26ca8f796d2c27a700，156,180字节、待从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
+
+## 第877份完成（2026-12-14）
+
+- live/2024-09-09.md 原路径与现路径相同，无 -inc/-INC 标记；没有重命名、标记修改或整轮删除。基线blob a9182d7833d04b366ea467036923450ef01c6722；原文190,395字节、1,531个物理行（766行有内容、765空行），无末尾换行；修订后190,381字节、仍为1,531行，无末尾换行。
+- 连续逐字覆盖原始L1–L1531，空行计入，无缺口或不可读取范围。87条超过120字符的行均读至行末；超过500字符的长行字符偏移、L701–L725截断输出的重读范围与机械重复扫描见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/9ab270910cbfa3e3467cfb65553b590fe5c6ba30/review/2024-09-09.md#L1)。
+- 高置信度修正113处，涉及52个原始行；未修改说话人标签。扫描未发现大段机械重复。47项中低置信度或话轮边界候选保留原文，逐行引用及证据见逐文件记录。
+- 正文提交：[5b87621af4400aa35c98cd6875f90306cd78fd8b](https://github.com/in-valid-username/hcf-corpus/commit/5b87621af4400aa35c98cd6875f90306cd78fd8b)；逐文件审校记录提交：[9ab270910cbfa3e3467cfb65553b590fe5c6ba30](https://github.com/in-valid-username/hcf-corpus/commit/9ab270910cbfa3e3467cfb65553b590fe5c6ba30)。
+- 下一份第878份 live/2024-09-10.md：基线blob 38445801350ab96568766a26ca8f796d2c27a700，156,180字节、按排序从原始L1/C1开始。
 
 ## 第876份完成（2026-12-14）
 
