@@ -2,31 +2,44 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖961/1,076份：基线原文累计49,779,960字节、610,231个物理行；尚余115份。全量审校仍未完成。
+- 已连续完整逐字覆盖972/1,076份：基线原文累计51,309,756字节、628,114个物理行；尚余104份。全量审校仍未完成。
 - 第887份 live/2024-09-20.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)，最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4。
-- 下一份第962份 `live/2025-04-02.md`：基线blob `58594f35d2c7376ef8c44cb9aa39584be7ff4f19`，138,531字节、1,789个物理行，从原始L1/C1开始。
+- 下一份第973份 `live/2025-04-15.md`：基线原文119,222字节、1,323个物理行；完整覆盖已完成，当前完成正文与报告并回读核验。
 - 只有1,076份全部连续读完后才报告全量审校完成。
 
 
 
 
 
-## 当前并行审校续接位置（未计入连续完成数）
+## 当前并行审校续接位置（尚未计入连续完成数）
 
+- #973 `live/2025-04-15.md`：基线blob `a9756fb05ffacfa73ea71687c0a549f5cb3cfe84`，119,222字节/1,323物理行，L1–L1323/EOF已连续覆盖；已形成35处高置信文字修正和11条混合行拆分，正在提交正文、回读核验和报告。
+- #974 `live/2025-04-16.md`：基线blob `d76ca44418b4c6b39a5e17eee9b855e36594161a`，55,466字节/567物理行；从L1/C1开始审读。
+- #975 `live/2025-04-17.md`：基线blob `4d05424e4000780e4065bc92e7d047c534a14db6`，99,537字节/1,321物理行；从L1/C1开始审读。
+- #976 `live/2025-04-18.md`：基线blob `d4b3ba29bf2a288217420000ed7c67cc6a9326ac`，已逐字覆盖至L2021/C650 EOF；正在核实并处理重复边界及候选。
+- #977 `live/2025-04-19.md`：基线blob `87b5a9bd22f843a4cb84eb368d870562eabc0dc4`，178,062字节/2,427物理行，已连续覆盖L1–L2280，下一行L2281。
+- #978 `live/2025-04-20.md`：基线blob `6b685920bfcef8266f895b42e1cdab3e0e668ebc`，184,692字节/2,941物理行，已连续覆盖L1–L2200，下一行L2201；L1157复读边界和候选仍待全文核实。
+- 其他尚未连续到达的已完成或进行中工作，只有对应文件逐字审阅及逐文件报告回读完成后才计入全局数量。
 
+## 第962–972份连续完成（2026-12-14）
 
-- #963 `live/2025-04-03.md`（186,459字节/2,595行）：基线blob `0b4c710cf73bbe9d8e30d517a6112c0153922c4b`，已连续覆盖L1–L2595/EOF；先前截断的L2321–L2400已按小窗口完整复读，长行亦逐C窗口读至末字符。当前核定高置信候选并准备推送正文/报告。
-
-
-- #968 `live/2025-04-08.md`（122,905字节/1,279行）：基线blob `636101f68aa9b37282b6178920d9c197dd429efa`；已连续覆盖L1–L700，空行计入；多数长行按180C连续窗口展开。初步确定数处高置信文字候选和混合话轮边界，尚在逐字续读；正文/报告未改。
-- #967 `live/2025-04-07-INC.md`（176,077字节/2,081行）：L1–L1430已连续覆盖，L1051–L1065截断段已重读；下一步L1431。已确认L133主播提问“理科比文科重要？大家都应该去学理科？”、L135来电者答“如果没有这些理工科生，你哪有”后机械重复「哪有」1,592次，致答话残缺；L137/L139转入下一轮。全篇复查后将按规则删除L133+L135问答并保留邻轮；因此保留原 `-INC`。仍在扫描其他异常和候选，正文未改。
-
+- 第962份 `live/2025-04-02.md`：基线138,531字节/1,789行，L1–L1789/EOF覆盖；修后139,007字节/1,857行。应用20处文字修正、18行混合话轮拆分及3处标签修正；未发现机械重复。正文提交[`26b3faeb5835838924a669855a685691c11bdbff`](https://github.com/in-valid-username/hcf-corpus/commit/26b3faeb5835838924a669855a685691c11bdbff)，报告[`6bf8085c0fd8dd11a78c864bd60f03d2420cb6ff`](https://github.com/in-valid-username/hcf-corpus/commit/6bf8085c0fd8dd11a78c864bd60f03d2420cb6ff/review/2025-04-02.md#L1)。
+- 第963份 `live/2025-04-03.md`：基线186,459字节/2,595行，L1–L2595/EOF覆盖；修改后186,610字节/2,613行，应用48处文字替换、6个明确标签边界；L1967的35个“诶”及L2061/L2069/L2071的“ 不”重复因边界不确定保留。正文提交[`44f04953097027c862c56a32e76e7a4e6eed9371`](https://github.com/in-valid-username/hcf-corpus/commit/44f04953097027c862c56a32e76e7a4e6eed9371)，报告[`bf8e1c6ec732cbdbed5cb6395bd8a2ca8dfb8aa6`](https://github.com/in-valid-username/hcf-corpus/commit/bf8e1c6ec732cbdbed5cb6395bd8a2ca8dfb8aa6/review/2025-04-03.md#L1)。
+- 第964份：原路径 `live/2025-04-04-INC.md` 改为 `live/2025-04-04.md`。基线169,933字节/1,371行，L1–L1371/EOF覆盖；删除L561和L845中段机械复读（分别删除200个“来”和1,235个“别急”组），保留前3个“来”和前2个“别急”，接缝仅补标点；无整轮问答删除。正文新路径提交[`bd2ac1e2d1050b439bac435d6c079bae3afb3134`](https://github.com/in-valid-username/hcf-corpus/commit/bd2ac1e2d1050b439bac435d6c079bae3afb3134)，旧路径删除[`35ec0817098883f44e4a626e913a3277016960b5`](https://github.com/in-valid-username/hcf-corpus/commit/35ec0817098883f44e4a626e913a3277016960b5)，报告[`d8b7cdbfd36dd97c7001399346486abb9fa32c2e`](https://github.com/in-valid-username/hcf-corpus/commit/d8b7cdbfd36dd97c7001399346486abb9fa32c2e/review/2025-04-04.md#L1)。
+- 第965份 `live/2025-04-05.md`：基线151,517字节/1,883行，L1–L1883/EOF覆盖；35行有修订，包含错字修正及混合行拆分；L221“我连我女朋友都知道？”×8按原口语保留。正文提交[`e65e37eaa6fa7fcce7a08c82b99d7ccc3ef8984c`](https://github.com/in-valid-username/hcf-corpus/commit/e65e37eaa6fa7fcce7a08c82b99d7ccc3ef8984c)，报告[`74261853dcf6936359c800f7e492a1ac3e6602cf`](https://github.com/in-valid-username/hcf-corpus/commit/74261853dcf6936359c800f7e492a1ac3e6602cf/review/2025-04-05.md#L1)。
+- 第966份 `live/2025-04-06.md`：基线42,465字节/695行，L1–L695/EOF覆盖；修后42,531字节/707行，核改名称与固定表达并切分混合话轮。正文提交[`d74f219c52fbd8c2c22ee5248c31f55cee96fe5a`](https://github.com/in-valid-username/hcf-corpus/commit/d74f219c52fbd8c2c22ee5248c31f55cee96fe5a)，报告[`9946e6e33c49173a53d2b67f39eacca5a60515ee`](https://github.com/in-valid-username/hcf-corpus/commit/9946e6e33c49173a53d2b67f39eacca5a60515ee/review/2025-04-06.md#L1)。
+- 第967份 `live/2025-04-07-INC.md`：基线176,077字节/2,081行，L1–L2081/EOF覆盖；应用40处高置信文字修正、切分3处混合行；L135末尾1,592次“哪有”导致答话残缺，按相邻对话删除L133+L135整轮问答并保留 `-INC`。正文提交[`6f7a940db0deb6dfd5c74dca1308e177952bc3c0`](https://github.com/in-valid-username/hcf-corpus/commit/6f7a940db0deb6dfd5c74dca1308e177952bc3c0)，报告[`14dcae0c3e6714eed5a0bba0953dc3c354686e44`](https://github.com/in-valid-username/hcf-corpus/commit/14dcae0c3e6714eed5a0bba0953dc3c354686e44/review/2025-04-07-INC.md#L1)。
+- 第968份 `live/2025-04-08.md`：基线122,905字节/1,279行，L1–L1279/EOF覆盖；修后123,179字节/1,321行，完成32处高置信文字替换和11条混合话轮拆分。L991 C13–40的28个“网”因删后句意仍残缺、边界不明而保留待核；无整轮问答删除或标记变化。正文提交[`8c6a5ced4c764b86d6815eb414cc8ba6a3afde40`](https://github.com/in-valid-username/hcf-corpus/commit/8c6a5ced4c764b86d6815eb414cc8ba6a3afde40)，报告[`d64e3d475b9447d9fbb86a18fc1c047c16b74b78`](https://github.com/in-valid-username/hcf-corpus/commit/d64e3d475b9447d9fbb86a18fc1c047c16b74b78/review/2025-04-08.md#L1)。
+- 第969份 `live/2025-04-09.md`：基线158,283字节/2,127行，L1–L2127/EOF覆盖；修后157,782字节/2,145行，7处文字修正、两处中段机械复读删除、5处混合话轮拆分。正文提交[`127278d72464745899fab8d4838cd45599e14491`](https://github.com/in-valid-username/hcf-corpus/commit/127278d72464745899fab8d4838cd45599e14491)，报告[`fbb8571657ccd6c5143b155c13741b874026e317`](https://github.com/in-valid-username/hcf-corpus/commit/fbb8571657ccd6c5143b155c13741b874026e317/review/2025-04-09.md#L1)。
+- 第970份 `live/2025-04-12-INC.md`：基线95,017字节/1,053行，L1–L1053/EOF覆盖；修后86,183字节/1,057行，处理L149中段复读并保留 `-INC`，因结尾语句仍残缺；拆分L385、L561两条混合行。正文提交[`fe6f143c07df8994e4dc4c05ab698720d2413313`](https://github.com/in-valid-username/hcf-corpus/commit/fe6f143c07df8994e4dc4c05ab698720d2413313)，报告[`f37a36210acc48699d76837467ffb6f74a80a1c3`](https://github.com/in-valid-username/hcf-corpus/commit/f37a36210acc48699d76837467ffb6f74a80a1c3/review/2025-04-12-INC.md#L1)。
+- 第971份 `live/2025-04-13.md`：基线215,647字节/1,875行，L1–L1875/EOF覆盖；改动23个基线行，含19处文字修正，并在L1291删除50个重复“对”；无改名或 `-INC` 变化。正文提交[`c2710fb8dcd06126fa6dd31059c7fdfa6c66a218`](https://github.com/in-valid-username/hcf-corpus/commit/c2710fb8dcd06126fa6dd31059c7fdfa6c66a218)，报告[`d88b88f18b7da1119b6b1d4f5fa38d02a3380121`](https://github.com/in-valid-username/hcf-corpus/commit/d88b88f18b7da1119b6b1d4f5fa38d02a3380121/review/2025-04-13.md#L1)。
+- 第972份 `live/2025-04-14.md`：基线72,962字节/1,135行，L1–L1135/EOF覆盖；修后73,124字节/1,159行，应用报告逐项列明的高置信文字、标签和混合行边界修正；重复内容均有卡顿/强调语境，保留。正文提交[`21cb31f9bd93ffda7999a3ef4700cbddf348fe0f`](https://github.com/in-valid-username/hcf-corpus/commit/21cb31f9bd93ffda7999a3ef4700cbddf348fe0f)，报告[`dc2f50c1359c67734007617ad81929f4c5c61bf0`](https://github.com/in-valid-username/hcf-corpus/commit/dc2f50c1359c67734007617ad81929f4c5c61bf0/review/2025-04-14.md#L1)。
 
 ## 第956份完成（2026-12-14）
 
 - `live/2025-03-27.md` 基线原文151,333字节、1,989个物理行，L1–L1989/EOF连续逐字覆盖；修订后152,932字节、2,217行。应用41处文字替换、39行混合话轮切分及9个整行标签修正；21条中低置信候选保留待核，无需删除的大段机械重复。
 - 正文提交：[c92bb67ebee396ba3729fc656f0e5e7f54b8c6f2](https://github.com/in-valid-username/hcf-corpus/commit/c92bb67ebee396ba3729fc656f0e5e7f54b8c6f2)，blob `bc8067a0f061709fde9a49c5bb0cf6cad66afa48`；逐文件记录：[218922861efccfdab89c577d8e2e951ba8d87bbe](https://github.com/in-valid-username/hcf-corpus/commit/218922861efccfdab89c577d8e2e951ba8d87bbe/review/2025-03-27.md#L1)。
-- 已连续计入进度；第961份 `live/2025-04-01-INC.md` 亦已完成，当前下一份为第962份 `live/2025-04-02.md`。
+- 第961份完成后，连续审校进入第962份；其后至第972份的逐文件结果与提交见上方。
 
 ## 第906份完成（2026-12-14）
 
