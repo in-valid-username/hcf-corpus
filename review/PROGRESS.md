@@ -1513,6 +1513,16 @@
 - `live/2025-02-25.md` 已连续审至 L2199/EOF，基线180,132字节、2,199行；已应用44处高置信文字修正、1处整行标签纠正和5条混合话轮拆分。重复扫描无须删除内容，未改 `-INC`。修订后180,268字节、2,209行。
 - 正文提交：[270d1c154606474dcd9e4b59bb4bd2aa1c62c529](https://github.com/in-valid-username/hcf-corpus/commit/270d1c154606474dcd9e4b59bb4bd2aa1c62c529)；逐文件记录：[6e2ae3f87523efbabf766b811be15f0c8b3bba4b](https://github.com/in-valid-username/hcf-corpus/commit/6e2ae3f87523efbabf766b811be15f0c8b3bba4b/review/2025-02-25.md#L1)。全局最低未覆盖仍为第932份 `live/2025-02-23-INC.md`。
 
+## 第941份提前完成（尚未计入连续覆盖）
+
+- `live/2025-03-05.md` 已连续覆盖 L1–L917/EOF，基线66,793字节、917行。应用22组高置信文字修正（23个坐标替换/增补点）、14行明确话轮拆分及L343整行改标；L453边界保留待核。修订后67,137字节、967行。
+- 正文提交：[3216f94d0a4d91b2203a79f56e680dc522b51cc3](https://github.com/in-valid-username/hcf-corpus/commit/3216f94d0a4d91b2203a79f56e680dc522b51cc3)，正文blob `5369e9346c56cae64e16fe32685a2fd9531e9b27`；最新逐文件报告：[2b3924255714906f66773f092d6a903daeeb1b33](https://github.com/in-valid-username/hcf-corpus/commit/2b3924255714906f66773f092d6a903daeeb1b33/review/2025-03-05.md#L1)。全局最低未覆盖仍为第932份 `live/2025-02-23-INC.md`。
+
+## 第943份提前完成（尚未计入连续覆盖）
+
+- `live/2025-03-07.md` 已连续覆盖 L1–L1901/EOF，基线147,640字节、1,901行。应用10项高置信文字修正（14个坐标范围）；没有明确标签翻转或混行边界，标签项保留待核；无大段机械重复。
+- 修订后147,646字节、1,901行。正文提交：[9ce52a729199ac99e710c1774326076a19ec48f1](https://github.com/in-valid-username/hcf-corpus/commit/9ce52a729199ac99e710c1774326076a19ec48f1)，blob `c44e76e88dd1bf06f2d47edf2f5ea6aa50bf452c`；最新逐文件报告：[00b9bac02fdcf0228755de33c32f2847eb72b92c](https://github.com/in-valid-username/hcf-corpus/commit/00b9bac02fdcf0228755de33c32f2847eb72b92c/review/2025-03-07.md#L1)。全局最低未覆盖仍为第932份 `live/2025-02-23-INC.md`。
+
 ## 第935份提前完成（尚未计入连续覆盖）
 
 - `live/2025-02-26.md` 已连续审至 L2813/EOF，基线172,037字节、2,813行；已应用41处高置信文字修正、9处整行标签纠正及14条明确混合话轮拆分。疑似重复的L1593/L1595连续“你”因删除边界/问答完整性不能确定而保留待核；无整轮删除、改名或 `-INC` 变化。修订后172,338字节、2,836行。
