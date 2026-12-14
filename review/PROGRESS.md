@@ -1572,3 +1572,11 @@
 
 - `live/2025-03-10.md` 基线81,451字节、1,101物理行，L1–L1101连续覆盖至EOF；应用16个高置信文字C范围、明确调整18个基线行标签，并拆为32个说话段。修后81,860字节、1,165行。保留候选与重复检查见逐文件记录。
 - 正文提交：[a948d361f6895945fc47068dc11e54ba4f8147f9](https://github.com/in-valid-username/hcf-corpus/commit/a948d361f6895945fc47068dc11e54ba4f8147f9)，blob `248fec86c34bd331c283dc5473742585437770d0`；逐文件记录：[bc537a8d620b815c87cfdc724cc93b1d9cfb77d9](https://github.com/in-valid-username/hcf-corpus/commit/bc537a8d620b815c87cfdc724cc93b1d9cfb77d9/review/2025-03-10.md#L1)。当时的全局最低未覆盖位置为第942份 `live/2025-03-06-INC.md`。
+
+## 第970份提前完成（尚未计入连续覆盖；2026-12-14）
+
+- `live/2025-04-12-INC.md` 基线95,017字节、1,053个物理行，已连续覆盖L1–L1053/EOF；修订后86,183字节、1,057行，保留 `-INC`。
+- 基线L149 C5保留首个「对」，把C6逗号改句号，删除机械复读C7–C2965；原话为「户晨风：对，对，对……」，删除前后争论话轮均保留。L561在基线C29处分开网友提问与主播保险答复，依据见基线L557、L559、L563。
+- 正文提交：[fe6f143c07df8994e4dc4c05ab698720d2413313](https://github.com/in-valid-username/hcf-corpus/commit/fe6f143c07df8994e4dc4c05ab698720d2413313)，最终blob `037a2652f29382a5eae73eff9401aabb385b4600`；逐文件报告：[f37a36210acc48699d76837467ffb6f74a80a1c3](https://github.com/in-valid-username/hcf-corpus/commit/f37a36210acc48699d76837467ffb6f74a80a1c3/review/2025-04-12-INC.md#L1)。
+- 此项尚未计入顶部连续覆盖数；当前最低续接位置仍为第944份 `live/2025-03-08.md`，L1/C1。
+
