@@ -13,14 +13,14 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_head": "57a49333cba7b33c08790ad9047fe571263eef3d",
-    "remote_commit": "57a49333cba7b33c08790ad9047fe571263eef3d",
+    "remote_head": "2b8a4c5e932dfc24125f16bd3c4675ddcd0289a2",
+    "remote_commit": "2b8a4c5e932dfc24125f16bd3c4675ddcd0289a2",
     "checked_at": "2026-12-14",
-    "progress_commit": "57a49333cba7b33c08790ad9047fe571263eef3d",
+    "progress_commit": "2b8a4c5e932dfc24125f16bd3c4675ddcd0289a2",
     "progress_file": "review/PROGRESS.md",
     "progress_file_blob_sha": "02ada552abfee62e9c842d3b291319d68ec033d9",
     "progress_blob": "02ada552abfee62e9c842d3b291319d68ec033d9",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/57a49333cba7b33c08790ad9047fe571263eef3d/review/PROGRESS.md#L1",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/2b8a4c5e932dfc24125f16bd3c4675ddcd0289a2/review/PROGRESS.md#L1",
     "coverage_checkpoint_commit": "4479ad9e73551f389c3928071e506170f17ddec2",
     "progress_file_content_through_ordinal": 941,
     "confirmed_complete_count": 941,
@@ -52,22 +52,22 @@
     "last_complete_record_blob": "9c1bb12d9a7edce96d38409a635785c9145f26f6",
     "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/2b3924255714906f66773f092d6a903daeeb1b33/review/2025-03-05.md#L1",
     "next_file_baseline_blob": "997238cb26ae2dfea4991f0219664d5fdb3fe1fa",
-    "coverage_uncertainty": "远程PROGRESS顶部和#941逐文件报告均确认连续到#941；#943报告为前沿外覆盖。正序未推送阅读仍可能领先。",
-    "previously_observed_head": "4479ad9e73551f389c3928071e506170f17ddec2",
-    "previously_observed_front": "#935 live/2025-02-26.md；另有#941/#943报告",
+    "coverage_uncertainty": "远程PROGRESS及#941逐文件报告确认连续前沿#941、下一份#942；远程HEAD对#942正文有修改但没有覆盖报告，不能据此判断阅读范围。#943另有完整前沿外报告。未推送阅读仍可能领先。",
+    "previously_observed_head": "57a49333cba7b33c08790ad9047fe571263eef3d",
+    "previously_observed_front": "#941 live/2025-03-05.md; #943 has complete out-of-order report",
     "previously_observed_head_is_ancestor": true,
     "next_front_record_path": null,
     "next_front_record_commit": null,
     "next_front_record_blob": null,
-    "latest_observed_body_commit": "9ce52a729199ac99e710c1774326076a19ec48f1",
-    "latest_observed_body_blob": "c44e76e88dd1bf06f2d47edf2f5ea6aa50bf452c",
-    "latest_observed_body_path": "live/2025-03-07.md",
-    "latest_observed_body_note": "#943 live/2025-03-07.md 的逐文件报告确认L1–L1901/EOF；这是前沿之外的完整审校，不推进连续前沿。",
+    "latest_observed_body_commit": "2b8a4c5e932dfc24125f16bd3c4675ddcd0289a2",
+    "latest_observed_body_blob": "f15714ee777a5aec4b4ddcbd19987d036e1051eb",
+    "latest_observed_body_path": "live/2025-03-06-INC.md",
+    "latest_observed_body_note": "最新远程提交修改了#942正文，但尚无逐文件覆盖报告；不据此推断完整或部分阅读，不计为已覆盖。",
     "actual_position_unknown": true,
     "last_complete_original_blob": "12feec40612f0a3699b6e7c61174915e220c7c6a",
     "current_head_is_ancestor_of_previously_observed_head": false,
-    "previously_observed_progress_ordinal": 935,
-    "branch_history_note": "本次远程头57a4933在此前已观察到的4479ad9之后；PROGRESS与逐文件报告确认连续前沿#941，另#943已完整审校。",
+    "previously_observed_progress_ordinal": 941,
+    "branch_history_note": "远程头2b8a4c5含#942正文修改，但未见该文件逐字覆盖记录；连续前沿仍按#941逐文件报告与PROGRESS确认。",
     "out_of_order_completed_records": [
       {
         "ordinal": 943,
@@ -104979,6 +104979,49 @@
             "confirmed_overlap": false,
             "stop_conditions_met": false,
             "coverage_uncertainty": "远程PROGRESS与#941逐文件报告均确认连续前沿#941；#943另有完整前沿外报告。正序未推送阅读仍可能领先。"
+          },
+          {
+            "checkpoint_position": "#962报告记录最新正序提交后、开始#961前的协调快照。",
+            "forward_remote_head": "2b8a4c5e932dfc24125f16bd3c4675ddcd0289a2",
+            "forward_progress_blob": "02ada552abfee62e9c842d3b291319d68ec033d9",
+            "forward_confirmed_contiguous_last_complete_ordinal": 941,
+            "forward_confirmed_contiguous_last_complete_path": "live/2025-03-05.md",
+            "forward_actual_record_commit": "2b3924255714906f66773f092d6a903daeeb1b33",
+            "forward_actual_record_blob": "9c1bb12d9a7edce96d38409a635785c9145f26f6",
+            "forward_next_ordinal": 942,
+            "forward_next_path": "live/2025-03-06-INC.md",
+            "forward_latest_unverified_body_commit": "2b8a4c5e932dfc24125f16bd3c4675ddcd0289a2",
+            "forward_latest_unverified_body_blob": "f15714ee777a5aec4b4ddcbd19987d036e1051eb",
+            "reverse_position": "倒序#962 live/2025-04-02.md L1–L1789完整；下一份#961 live/2025-04-01-INC.md。",
+            "reverse_complete_front_ordinal": 962,
+            "reverse_complete_front_path": "live/2025-04-02.md",
+            "out_of_order_confirmed_complete_ordinals": [
+              943
+            ],
+            "complete_front_date_gap_days": 28,
+            "next_candidate_date_gap_days": 26,
+            "ordinal_span_between_fronts": [
+              942,
+              961
+            ],
+            "ordinal_span_count": 20,
+            "out_of_order_completed_in_span": [
+              943
+            ],
+            "uncovered_file_ranges": [
+              [
+                942,
+                942
+              ],
+              [
+                944,
+                961
+              ]
+            ],
+            "uncovered_full_file_count": 19,
+            "confirmed_overlap": false,
+            "stop_conditions_met": false,
+            "coverage_uncertainty": "远程PROGRESS仍确认正序#941并列#942为下一份。HEAD包含#942正文改动但无逐文件覆盖记录，未据此计入审校；#943有完整前沿外报告。未推送阅读仍可能领先。"
           }
         ],
         "current_file_date_gap_from_forward_front": 28,
@@ -105007,9 +105050,9 @@
         "next_line": null,
         "findings_observed_so_far": [],
         "record": "review/reverse/962-live-2025-04-02.md",
-        "record_blob": "6b9a479b4263a49950c3442315582cf14cc9b33",
-        "record_commit": "ff4bc7c8a82703467950ab06b2c1789d94475f3a",
-        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/ff4bc7c8a82703467950ab06b2c1789d94475f3a/review/reverse/962-live-2025-04-02.md#L1",
+        "record_blob": "94a44883b59ddc516ce7a9d6e425018b6558af5c",
+        "record_commit": "9a7b60ed57ba8dd911692d85784e6af3902fec60",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/9a7b60ed57ba8dd911692d85784e6af3902fec60/review/reverse/962-live-2025-04-02.md#L1",
         "body_blob": "6a680a672d9324ae1e0b3af65ee1dc54dd9891fa",
         "body_commit": "44862a0ece98dd935f3c04a33d89bb970f6ec161",
         "body_url": "https://github.com/in-valid-username/hcf-corpus/blob/44862a0ece98dd935f3c04a33d89bb970f6ec161/live/2025-04-02.md#L1"
@@ -105020,9 +105063,9 @@
     "complete_source_physical_lines_cumulative": 205934,
     "current_reverse_partial": null,
     "last_complete_record_path": "review/reverse/962-live-2025-04-02.md",
-    "last_complete_record_commit": "ff4bc7c8a82703467950ab06b2c1789d94475f3a",
-    "last_complete_record_blob": "6b9a479b4263a49950c3442315582cf14cc9b33",
-    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/ff4bc7c8a82703467950ab06b2c1789d94475f3a/review/reverse/962-live-2025-04-02.md#L1",
+    "last_complete_record_commit": "9a7b60ed57ba8dd911692d85784e6af3902fec60",
+    "last_complete_record_blob": "94a44883b59ddc516ce7a9d6e425018b6558af5c",
+    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/9a7b60ed57ba8dd911692d85784e6af3902fec60/review/reverse/962-live-2025-04-02.md#L1",
     "last_complete_body_commit": "44862a0ece98dd935f3c04a33d89bb970f6ec161",
     "last_complete_body_blob": "6a680a672d9324ae1e0b3af65ee1dc54dd9891fa",
     "last_complete_body_url": "https://github.com/in-valid-username/hcf-corpus/blob/44862a0ece98dd935f3c04a33d89bb970f6ec161/live/2025-04-02.md#L1",
@@ -105116,6 +105159,49 @@
         "confirmed_overlap": false,
         "stop_conditions_met": false,
         "coverage_uncertainty": "远程PROGRESS与#941逐文件报告均确认连续前沿#941；#943另有完整前沿外报告。正序未推送阅读仍可能领先。"
+      },
+      {
+        "checkpoint_position": "#962报告记录最新正序提交后、开始#961前的协调快照。",
+        "forward_remote_head": "2b8a4c5e932dfc24125f16bd3c4675ddcd0289a2",
+        "forward_progress_blob": "02ada552abfee62e9c842d3b291319d68ec033d9",
+        "forward_confirmed_contiguous_last_complete_ordinal": 941,
+        "forward_confirmed_contiguous_last_complete_path": "live/2025-03-05.md",
+        "forward_actual_record_commit": "2b3924255714906f66773f092d6a903daeeb1b33",
+        "forward_actual_record_blob": "9c1bb12d9a7edce96d38409a635785c9145f26f6",
+        "forward_next_ordinal": 942,
+        "forward_next_path": "live/2025-03-06-INC.md",
+        "forward_latest_unverified_body_commit": "2b8a4c5e932dfc24125f16bd3c4675ddcd0289a2",
+        "forward_latest_unverified_body_blob": "f15714ee777a5aec4b4ddcbd19987d036e1051eb",
+        "reverse_position": "倒序#962 live/2025-04-02.md L1–L1789完整；下一份#961 live/2025-04-01-INC.md。",
+        "reverse_complete_front_ordinal": 962,
+        "reverse_complete_front_path": "live/2025-04-02.md",
+        "out_of_order_confirmed_complete_ordinals": [
+          943
+        ],
+        "complete_front_date_gap_days": 28,
+        "next_candidate_date_gap_days": 26,
+        "ordinal_span_between_fronts": [
+          942,
+          961
+        ],
+        "ordinal_span_count": 20,
+        "out_of_order_completed_in_span": [
+          943
+        ],
+        "uncovered_file_ranges": [
+          [
+            942,
+            942
+          ],
+          [
+            944,
+            961
+          ]
+        ],
+        "uncovered_full_file_count": 19,
+        "confirmed_overlap": false,
+        "stop_conditions_met": false,
+        "coverage_uncertainty": "远程PROGRESS仍确认正序#941并列#942为下一份。HEAD包含#942正文改动但无逐文件覆盖记录，未据此计入审校；#943有完整前沿外报告。未推送阅读仍可能领先。"
       }
     ]
   },
