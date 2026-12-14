@@ -2,9 +2,9 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖930/1,076份：基线原文累计45,185,986字节、549,170个物理行；尚余146份。全量审校仍未完成。
+- 已连续完整逐字覆盖931/1,076份：基线原文累计45,358,648字节、551,717个物理行；尚余145份。全量审校仍未完成。
 - 第887份 live/2024-09-20.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)，最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4。
-- 下一份第931份 `live/2025-02-19.md`：基线blob `55fdee0cb66776e32fdfabe767f254a274dc80f7`，172,662字节、2,547个物理行，从原始L1/C1开始。
+- 下一份第932份 `live/2025-02-23-INC.md`：基线blob `f0551889484b42ff154b40cf94ca234ffa072c09`，235,550字节、2,469个物理行，从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
 
 
@@ -1494,3 +1494,11 @@
 - 已应用157处高置信文字修正；依据相邻问答拆分4行中明确的混合话轮。未发现需删除的机械重复、问答轮次或 -INC 标记；中低置信项与EOF残句保留待核。
 - 长行窗口、原始C偏移、短引、说话人证据与待核项见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/commit/7580962775d528cee45f8abab228846c884cd062/review/2025-02-18.md#L1)。
 - 正文提交：[bdee4ae01dc89bc0d81806ce85a7c3fa866baf99](https://github.com/in-valid-username/hcf-corpus/commit/bdee4ae01dc89bc0d81806ce85a7c3fa866baf99)，最终blob `9f21ff80eab7b82e2e29451f471e92b8d559fb9a`；报告提交：[7580962775d528cee45f8abab228846c884cd062](https://github.com/in-valid-username/hcf-corpus/commit/7580962775d528cee45f8abab228846c884cd062)。
+
+## 第931份完成（2026-12-14）
+
+- 原路径/现路径均为 `live/2025-02-19.md`。基线原文172,662字节、2,547个物理行，L1–L2547连续逐字覆盖至EOF；修订后173,286字节、2,637行（1,318空行），无末尾LF。
+- 已应用47处高置信文字修正；按相邻原话拆分45个明确话轮边界并纠正明确错标。没有删除机械重复或问答轮次，也未改变 `-INC` 标记。L1041的“让我讲完”11次和L2309的剪辑质问5次均作为有语境的原话保留；中低置信候选留待核。
+- 原文短引、逐字C坐标、相邻说话人证据、长行分段和待核项见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/commit/ba53d44ccaceb82e67e138d9a626e0e0044b8bce/review/2025-02-19.md#L1)。
+- 修订正文提交：[d74d39ce0bfd8b5b685a3cc2c8898cf82fa3b535](https://github.com/in-valid-username/hcf-corpus/commit/d74d39ce0bfd8b5b685a3cc2c8898cf82fa3b535)，最终blob `0b56245be6ffaea7503bf7cf7d0e5024384cfdbb`；逐文件报告提交：[ba53d44ccaceb82e67e138d9a626e0e0044b8bce](https://github.com/in-valid-username/hcf-corpus/commit/ba53d44ccaceb82e67e138d9a626e0e0044b8bce)。
+- 累计完成931/1,076份：基线原文累计45,358,648字节、551,717个物理行；尚余145份。下一份第932份 `live/2025-02-23-INC.md` 从基线原始L1/C1开始，原blob `f0551889484b42ff154b40cf94ca234ffa072c09`。
