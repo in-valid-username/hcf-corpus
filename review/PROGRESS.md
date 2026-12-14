@@ -2,10 +2,19 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖873/1,076份：基线原文累计35,899,385字节、428,801个物理行；尚余203份。全量审校仍未完成。
-- 第873份 `live/2024-08-12.md` 已完整覆盖；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/corpus-review/review/2024-08-12.md#L1)。最终正文提交：[3fb2be8764e0b0d41eb26e8bfc72c8356560fb12](https://github.com/in-valid-username/hcf-corpus/commit/3fb2be8764e0b0d41eb26e8bfc72c8356560fb12)。
-- 下一份第874份 `live/2024-08-29.md`：基线blob `807da72f17633159618604d64642e644b3f6d427`，163,006字节、1,267个原始物理行；从原始L1/C1开始。
+- 已连续完整逐字覆盖874/1,076份：基线原文累计36,062,391字节、430,068个物理行；尚余202份。全量审校仍未完成。
+- 第874份 `live/2024-08-29.md` 已完整覆盖；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/307d91a1ce2c27aed2cd989645aef3d1d559ad85/review/2024-08-29.md#L1)。最终正文提交：[6aeb40206ad61fcb8bb1df88d7336c21c4ce87ea](https://github.com/in-valid-username/hcf-corpus/commit/6aeb40206ad61fcb8bb1df88d7336c21c4ce87ea)。
+- 下一份第875份 `live/2024-08-31.md`：基线blob `8881f9d04e3602f7adc40c1bb3efcae1096e78e1`，123,198字节、1,395个原始物理行；从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
+## 第874份完成（2026-12-14）
+
+- `live/2024-08-29.md` 原路径与现路径相同，未带 `-inc/-INC` 标记。原文163,006字节、1,267个原始物理行；最终正文163,070字节、1,273行。没有删除问答轮次或重命名。
+- 连续覆盖原始L1–L1267，无缺口；分段行范围和长行字符偏移见逐文件记录。长行偏移：L3 C1–C8193、L163 C1–C2167、L1263 C1–C1645、L1267 C1–C2644，均已完整分段复核。
+- 高置信度替换56处；3处说话人/边界标注修正。无文件读取失败。
+- 机械重复扫描未发现大段异常输出；中低置信度及说话人边界候选已记入报告并保留原文。
+- [逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/307d91a1ce2c27aed2cd989645aef3d1d559ad85/review/2024-08-29.md#L1)；最终正文提交：[6aeb40206ad61fcb8bb1df88d7336c21c4ce87ea](https://github.com/in-valid-username/hcf-corpus/commit/6aeb40206ad61fcb8bb1df88d7336c21c4ce87ea)（blob `fa68f3e9e773e417b299fc117dd62dd33b9205d6`）。
+- 下一份第875份 `live/2024-08-31.md`：基线blob `8881f9d04e3602f7adc40c1bb3efcae1096e78e1`，123,198字节、1,395个原始物理行；从原始L1/C1开始。
+
 ## 第873份完成（2026-12-13）
 
 - `live/2024-08-12.md` 原路径与现路径相同；无 `-inc/-INC` 标记。基线blob `6e53a2e689e194bb48c0d6539545c98d6c877cad`。原文168,917字节、2,307个原始物理行（1,154行有内容、1,153空行），无末尾换行。最终正文168,914字节、2,311行（1,156行有内容、1,155空行），无末尾换行。
