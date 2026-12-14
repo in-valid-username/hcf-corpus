@@ -80432,9 +80432,9 @@
         "terminal_lf_after_edit": false,
         "next_position": "#975 live/2025-04-17.md L1/C1",
         "record": "review/reverse/976-live-2025-04-18.md",
-        "record_commit": "1c8afbeb2c74b604e0bfc8fab05d7152d98ff1f3",
-        "record_blob": "9264442afd5d7b5f9a6e5a805b44ac31666f0d3a",
-        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/1c8afbeb2c74b604e0bfc8fab05d7152d98ff1f3/review/reverse/976-live-2025-04-18.md#L1",
+        "record_commit": "3cdc769e2990cd10106ceabdae9c0feca61be5c3",
+        "record_blob": "21481d8403807b711cc4457c5df3708a2ec0b04c",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/3cdc769e2990cd10106ceabdae9c0feca61be5c3/review/reverse/976-live-2025-04-18.md#L1",
         "body_blob": "d4b3ba29bf2a288217420000ed7c67cc6a9326ac",
         "body_commit": null,
         "body_url": null,
@@ -80456,7 +80456,8 @@
         "mechanical_repeat_deleted_source_lines": [
           1259
         ],
-        "post_edit_terminal_lf": false
+        "post_edit_terminal_lf": false,
+        "record_path": "review/reverse/976-live-2025-04-18.md"
       }
     ],
     "next_position": "#975 live/2025-04-17.md L1/C1；开始前刷新正序分支并重新判断停止条件。",
@@ -80638,9 +80639,9 @@
       "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/1c8afbeb2c74b604e0bfc8fab05d7152d98ff1f3/review/reverse/976-live-2025-04-18.md#L1"
     },
     "last_complete_record_path": "review/reverse/976-live-2025-04-18.md",
-    "last_complete_record_commit": "0fa2ca1565d42dd30665459532b0952acd2c9256",
-    "last_complete_record_blob": "277d374cfe7dae82fb713fe855d80ecad78902dd",
-    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/0fa2ca1565d42dd30665459532b0952acd2c9256/review/reverse/976-live-2025-04-18.md#L1",
+    "last_complete_record_commit": "3cdc769e2990cd10106ceabdae9c0feca61be5c3",
+    "last_complete_record_blob": "21481d8403807b711cc4457c5df3708a2ec0b04c",
+    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/3cdc769e2990cd10106ceabdae9c0feca61be5c3/review/reverse/976-live-2025-04-18.md#L1",
     "last_complete_body_commit": "0fa2ca1565d42dd30665459532b0952acd2c9256",
     "last_complete_body_blob": "7627c39c721308779ac328454323420ed41c6f95",
     "last_complete_body_url": "https://github.com/in-valid-username/hcf-corpus/blob/0fa2ca1565d42dd30665459532b0952acd2c9256/live/2025-04-18.md#L461"
@@ -80688,9 +80689,9 @@
       "baseline_blob": "d4b3ba29bf2a288217420000ed7c67cc6a9326ac",
       "coverage": "L1-L2021 continuous complete; no unread ranges.",
       "record_path": "review/reverse/976-live-2025-04-18.md",
-      "record_commit": "0fa2ca1565d42dd30665459532b0952acd2c9256",
-      "record_blob": "277d374cfe7dae82fb713fe855d80ecad78902dd",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/0fa2ca1565d42dd30665459532b0952acd2c9256/review/reverse/976-live-2025-04-18.md#L1",
+      "record_commit": "3cdc769e2990cd10106ceabdae9c0feca61be5c3",
+      "record_blob": "21481d8403807b711cc4457c5df3708a2ec0b04c",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/3cdc769e2990cd10106ceabdae9c0feca61be5c3/review/reverse/976-live-2025-04-18.md#L1",
       "coverage_confirmed": true,
       "body_commit": "0fa2ca1565d42dd30665459532b0952acd2c9256",
       "body_blob": "7627c39c721308779ac328454323420ed41c6f95"
@@ -80828,7 +80829,9 @@
       "ordinal": 975,
       "path": "live/2025-04-17.md",
       "date": "2025-04-17",
-      "coverage": "unreviewed; next file after complete #976."
+      "coverage": "unreviewed; next file after complete #976.",
+      "last_complete_record_commit": "3cdc769e2990cd10106ceabdae9c0feca61be5c3",
+      "last_complete_record_blob": "21481d8403807b711cc4457c5df3708a2ec0b04c"
     },
     "same_directory": true,
     "date_gap_days_current_reachable": 212,
@@ -81094,7 +81097,8 @@
       "next_baseline_blob": "15cf828e13f95a10c7b9f2ab02b8043549bb0be8",
       "checked_at": "2026-12-14",
       "checkpoint_position": "after #976 L1-L2021 complete, before #975",
-      "coverage": "正序#884 live/2024-09-16.md L1-L2615完整，PROGRESS及逐文件记录一致；下一份#885。远端最新头5ce61ea只回改#883正文。倒序#976 live/2025-04-18.md L1-L2021完整；下一份#975。完整前沿日期差214天，下一文件日期差212天，#885–#975共有91个未覆盖位置，停止条件未触发。"
+      "coverage": "正序#884 live/2024-09-16.md L1-L2615完整，PROGRESS及逐文件记录一致；下一份#885。远端最新头5ce61ea只回改#883正文。倒序#976 live/2025-04-18.md L1-L2021完整；下一份#975。完整前沿日期差214天，下一文件日期差212天，#885–#975共有91个未覆盖位置，停止条件未触发。",
+      "reverse_record_commit": "3cdc769e2990cd10106ceabdae9c0feca61be5c3"
     }
   }
 }
