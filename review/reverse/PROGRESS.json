@@ -100766,7 +100766,7 @@
         ]
       }
     ],
-    "next_position": "#963 live/2025-04-03.md 原始L2001/C1；L1–L2000连续完整覆盖。",
+    "next_position": "#963 live/2025-04-03.md 原始L2148/C1；L1–L2147连续完整覆盖。",
     "complete_source_bytes_cumulative": 17014080,
     "complete_source_physical_lines_cumulative": 204145,
     "current_reverse_partial": {
@@ -100781,10 +100781,10 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 2000,
+        "last_line": 2147,
         "unread_ranges": [
           [
-            2001,
+            2148,
             2595
           ]
         ],
@@ -100816,6 +100816,34 @@
           [
             1961,
             2000
+          ],
+          [
+            2001,
+            2074
+          ],
+          [
+            2075,
+            2075
+          ],
+          [
+            2076,
+            2114
+          ],
+          [
+            2115,
+            2115
+          ],
+          [
+            2116,
+            2122
+          ],
+          [
+            2123,
+            2146
+          ],
+          [
+            2147,
+            2147
           ]
         ],
         "long_lines": [
@@ -101424,10 +101452,84 @@
                 525
               ]
             ]
+          },
+          {
+            "line": 2053,
+            "codepoints": 183,
+            "read_chunks": [
+              [
+                1,
+                183
+              ]
+            ]
+          },
+          {
+            "line": 2075,
+            "codepoints": 323,
+            "read_chunks": [
+              [
+                1,
+                170
+              ],
+              [
+                171,
+                323
+              ]
+            ]
+          },
+          {
+            "line": 2115,
+            "codepoints": 132,
+            "read_chunks": [
+              [
+                1,
+                132
+              ]
+            ]
+          },
+          {
+            "line": 2123,
+            "codepoints": 156,
+            "read_chunks": [
+              [
+                1,
+                156
+              ]
+            ]
+          },
+          {
+            "line": 2147,
+            "codepoints": 1093,
+            "read_chunks": [
+              [
+                1,
+                200
+              ],
+              [
+                201,
+                400
+              ],
+              [
+                401,
+                600
+              ],
+              [
+                601,
+                800
+              ],
+              [
+                801,
+                1000
+              ],
+              [
+                1001,
+                1093
+              ]
+            ]
           }
         ],
-        "long_line_count_over_120": 55,
-        "long_line_count_over_600": 2,
+        "long_line_count_over_120": 60,
+        "long_line_count_over_600": 3,
         "truncated_output_reread": [
           [
             1901,
@@ -101537,7 +101639,7 @@
       "body_modified": false,
       "post_edit_bytes": null,
       "post_edit_physical_lines": null,
-      "next_position": "#963 live/2025-04-03.md 原始L2001/C1；L1–L2000连续完整覆盖。",
+      "next_position": "#963 live/2025-04-03.md 原始L2148/C1；L1–L2147连续完整覆盖。",
       "parallel_checkpoints": [
         {
           "observed_head": "0a76c16790c977bd54076e76e01b8e5bbaad1965",
@@ -101572,53 +101674,125 @@
       ],
       "uncovered_file_count": 41,
       "stop_conditions_met": false,
-      "completed_lines": 2000,
-      "next_line": 2001,
+      "completed_lines": 2147,
+      "next_line": 2148,
       "findings_observed_so_far": [
         {
-          "line": 1949,
-          "type": "speaker_label",
-          "quote": "你好你好，稍等啊稍等，我读SC啊",
-          "proposed": "整行标签“某网友”改为“户晨风”",
-          "reason": "紧接主播的排队/读SC话语；本行全程读SC、感谢礼物并自称小布，属于主播。",
-          "confidence": "high",
-          "status": "pending_full_file_review"
-        },
-        {
-          "line": 1954,
+          "line": 1955,
           "type": "transcription",
           "quote": "以经营茶叶和茶具文明",
           "proposed": "文明→闻名",
-          "reason": "“以经营……闻名”为稳定搭配，且上下文在介绍茶庄。",
+          "reason": "固定搭配且语境在介绍老字号茶庄。",
           "confidence": "high",
           "status": "pending_full_file_review"
         },
         {
-          "line": 1977,
+          "line": 1973,
           "type": "transcription",
           "quote": "山东资博",
           "proposed": "资博→淄博",
-          "reason": "上下文明确为山东地名，常用地名为淄博。",
+          "reason": "山东地名，省份与城市语境明确。",
           "confidence": "high",
           "status": "pending_full_file_review"
         },
         {
-          "line": 1981,
+          "line": 1975,
           "type": "transcription",
           "quote": "文言文这款",
           "proposed": "这款→这块",
-          "reason": "上下文是讨论某方面，口语搭配为“文言文这块”。",
+          "reason": "上下文讨论文言文这一方面，口语搭配为“这块”。",
           "confidence": "high",
           "status": "pending_full_file_review"
         },
         {
-          "line": 1991,
+          "line": 1989,
           "type": "speaker_boundary",
           "quote": "我现在是做设计，一个月挣多少？一个月20K左右。",
-          "proposed": "在“一个月挣多少？”前拆分并改由户晨风发问；“一个月20K左右”保留某网友",
-          "reason": "主播相邻提问询问职业、工资、所在地点、年龄和婚姻，来宾回答工资。",
+          "proposed": "“一个月挣多少？”前拆分并改由户晨风发问；“一个月20K左右”保留某网友",
+          "reason": "前后主播连续询问职业、收入、地点、年龄，来宾回答收入。",
           "confidence": "high",
           "status": "pending_full_file_review"
+        },
+        {
+          "line": 2023,
+          "type": "transcription_candidate",
+          "quote": "对，45年吧，45年左右吧。那你剩下这156年你怎么过啊？",
+          "proposed": "数字听辨待核；暂不改",
+          "reason": "口语数字可能是“四五年/十五六年”等表达，无法唯一确定。",
+          "confidence": "low",
+          "status": "retain"
+        },
+        {
+          "line": 2045,
+          "type": "transcription",
+          "quote": "不不不文雅，就是就是摸时间吧",
+          "proposed": "摸→磨",
+          "reason": "前后是在说闲暇时看历史、找事做，“磨时间”搭配自然。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2053,
+          "type": "speaker_boundary_candidate",
+          "quote": "好，可以。你好，你还有什么想讲？",
+          "proposed": "可能为主播插话；保留原标签待核",
+          "reason": "像主播接入队列管理，但同一来宾随后继续文言文话题，边界无法唯一确认。",
+          "confidence": "low",
+          "status": "retain"
+        },
+        {
+          "line": 2075,
+          "type": "transcription",
+          "quote": "刚才刷极速车跑你没有看到",
+          "proposed": "极速车跑→极速超跑",
+          "reason": "语境为直播礼物名称，发音与名称高度吻合。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2093,
+          "type": "transcription",
+          "quote": "高中物理老师吗？说他想转化做自媒体，你直接就破冷水吗？",
+          "proposed": "转化→转行；破→泼",
+          "reason": "语境明确为讨论职业转做自媒体及主播泼冷水。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2105,
+          "type": "speaker_boundary",
+          "quote": "做四个月吧，去年11月开始了一个月，现在挣多少？平均下来的话一个月就一千多左右吧。",
+          "proposed": "主播在“现在挣多少？”处插入提问；来宾从“平均下来的话”继续",
+          "reason": "相邻L2107主播复述“一千多左右”，支持问答边界。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2115,
+          "type": "transcription_candidate",
+          "quote": "我告诉你金融社会直接饿死",
+          "proposed": "可能是“进入社会/进社会”；暂不改",
+          "reason": "紧接“还没有进入社会”，但原词边界与具体说法不唯一。",
+          "confidence": "low",
+          "status": "retain"
+        },
+        {
+          "line": 2135,
+          "type": "transcription",
+          "quote": "交完房租就没了，还是付的",
+          "proposed": "付→负",
+          "reason": "谈收入扣除房租后为负数，语义明确。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2135,
+          "type": "transcription_candidate",
+          "quote": "你现在这个收入金融社会直接饿死",
+          "proposed": "可能是“进入社会/进社会”；暂不改",
+          "reason": "同一段多次出现，但原词边界与具体说法不唯一。",
+          "confidence": "low",
+          "status": "retain"
         }
       ]
     },
@@ -101713,9 +101887,9 @@
       "path": "live/2025-04-03.md",
       "covered_lines": [
         1,
-        2000
+        2147
       ],
-      "next_line": 2001,
+      "next_line": 2148,
       "status": "partial"
     },
     "current_workfront_date_gap_days": 76,
@@ -101737,19 +101911,19 @@
     "basis": {
       "same_original_directory": true,
       "forward_front": "正序当前远程可确认#911 live/2025-01-17.md L1–L1697完整；下一份#912 live/2025-01-18.md。",
-      "reverse_front": "倒序完整前沿#964 live/2025-04-04-INC.md L1–L1371；当前#963 live/2025-04-03.md已覆盖L1–L2000。",
+      "reverse_front": "倒序完整前沿#964 live/2025-04-04-INC.md L1–L1371；当前#963 live/2025-04-03.md已覆盖L1–L2147。",
       "date_gap_days": 77,
       "current_workfront_date_gap_days": 76,
       "next_candidate_date_gap_days": 75,
       "strict_uncovered_full_files": 51,
       "uncovered_files_including_frontiers": 52,
       "uncovered_partial_files": 1,
-      "unstarted_reverse_front_file": "#963 live/2025-04-03.md L2001–L2595尚未读。",
+      "unstarted_reverse_front_file": "#963 live/2025-04-03.md L2148–L2595尚未读。",
       "unconfirmed_forward_candidate": "#912 live/2025-01-18.md（远程未见完成记录；正序未推送阅读可能使实际位置领先）",
       "unconfirmed_forward_front_file": "#912 live/2025-01-18.md",
-      "partial_reverse_front_file": "#963 live/2025-04-03.md L1–L2000已覆盖。"
+      "partial_reverse_front_file": "#963 live/2025-04-03.md L1–L2147已覆盖。"
     },
-    "reason": "正序当前远程可确认#911与倒序完整前沿#964相差77天；当前#963部分覆盖与#911相差76天，下一候选日期相差75天；#912–#962仍有51份完整文件未覆盖，另有#963未读L2001–L2595，自动停止条件未触发。",
+    "reason": "正序当前远程可确认#911与倒序完整前沿#964相差77天；当前#963部分覆盖与#911相差76天，下一候选日期相差75天；#912–#962仍有51份完整文件未覆盖，另有#963未读L2148–L2595，自动停止条件未触发。",
     "position_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
@@ -101762,10 +101936,10 @@
     "complete_files": 113,
     "complete_physical_lines": 204145,
     "partial_files": 1,
-    "partial_physical_lines": 2000,
-    "note": "113份完整覆盖204,145个基线物理行；另有#963部分覆盖L1–L2000。"
+    "partial_physical_lines": 2147,
+    "note": "113份完整覆盖204,145个基线物理行；另有#963部分覆盖L1–L2147。"
   },
-  "next_position": "#963 live/2025-04-03.md 原始L2001/C1；L1–L2000连续完整覆盖。",
+  "next_position": "#963 live/2025-04-03.md 原始L2148/C1；L1–L2147连续完整覆盖。",
   "coverage_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。",
   "coordination": {
     "forward_reachable_frontier": {
@@ -102140,10 +102314,10 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 2000,
+        "last_line": 2147,
         "unread_ranges": [
           [
-            2001,
+            2148,
             2595
           ]
         ],
@@ -102175,6 +102349,34 @@
           [
             1961,
             2000
+          ],
+          [
+            2001,
+            2074
+          ],
+          [
+            2075,
+            2075
+          ],
+          [
+            2076,
+            2114
+          ],
+          [
+            2115,
+            2115
+          ],
+          [
+            2116,
+            2122
+          ],
+          [
+            2123,
+            2146
+          ],
+          [
+            2147,
+            2147
           ]
         ],
         "long_lines": [
@@ -102783,10 +102985,84 @@
                 525
               ]
             ]
+          },
+          {
+            "line": 2053,
+            "codepoints": 183,
+            "read_chunks": [
+              [
+                1,
+                183
+              ]
+            ]
+          },
+          {
+            "line": 2075,
+            "codepoints": 323,
+            "read_chunks": [
+              [
+                1,
+                170
+              ],
+              [
+                171,
+                323
+              ]
+            ]
+          },
+          {
+            "line": 2115,
+            "codepoints": 132,
+            "read_chunks": [
+              [
+                1,
+                132
+              ]
+            ]
+          },
+          {
+            "line": 2123,
+            "codepoints": 156,
+            "read_chunks": [
+              [
+                1,
+                156
+              ]
+            ]
+          },
+          {
+            "line": 2147,
+            "codepoints": 1093,
+            "read_chunks": [
+              [
+                1,
+                200
+              ],
+              [
+                201,
+                400
+              ],
+              [
+                401,
+                600
+              ],
+              [
+                601,
+                800
+              ],
+              [
+                801,
+                1000
+              ],
+              [
+                1001,
+                1093
+              ]
+            ]
           }
         ],
-        "long_line_count_over_120": 55,
-        "long_line_count_over_600": 2,
+        "long_line_count_over_120": 60,
+        "long_line_count_over_600": 3,
         "truncated_output_reread": [
           [
             1901,
@@ -102892,16 +103168,28 @@
           1507,
           1949,
           1954,
+          1955,
+          1973,
+          1975,
           1977,
           1981,
-          1991
+          1989,
+          1991,
+          2023,
+          2045,
+          2053,
+          2075,
+          2093,
+          2105,
+          2115,
+          2135
         ],
-        "note": "复核至L2000；待完整读完本文件后再定候选置信度和修改。L1–L700只读交叉核验补充了若干话轮/文字候选；L1949起的候选仍待全篇复核；当前正文尚未修改。"
+        "note": "复核至L2147；待完整读完本文件后再定候选置信度和修改。L1–L700有只读交叉核验；L1949起的候选逐项记录于当前部分进度；当前正文尚未修改。"
       },
       "body_modified": false,
       "post_edit_bytes": null,
       "post_edit_physical_lines": null,
-      "next_position": "#963 live/2025-04-03.md 原始L2001/C1；L1–L2000连续完整覆盖。",
+      "next_position": "#963 live/2025-04-03.md 原始L2148/C1；L1–L2147连续完整覆盖。",
       "parallel_checkpoints": [
         {
           "observed_head": "0a76c16790c977bd54076e76e01b8e5bbaad1965",
@@ -102926,6 +103214,31 @@
           "confirmed_overlap": false,
           "stop_conditions_met": false,
           "coverage_uncertainty": "正序远程PROGRESS及实际逐文件报告确认#922完整；未推送阅读可能使实际前沿更靠近，因此只记录可确认位置。"
+        },
+        {
+          "observed_head": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+          "progress_commit": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+          "progress_blob": "1dd0e973bb2c0c2f2332d1c2f52aa25fa02b3f35",
+          "actual_record_commit": "e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab",
+          "actual_record_blob": "568d76633c582b9056c1c3c16eefb13acf045c31",
+          "actual_body_commit": "182e1fd56d430d9217386a52e3a5c22127ed8c7e",
+          "actual_body_blob": "8946d9d81350e307eee682e1904bfba0a5f2d43a",
+          "checked_at": "2026-12-14",
+          "checkpoint_position": "倒序#963 L1–L2000连续完整覆盖后刷新正序分支；下一步继续L2001。",
+          "forward_position": "正序当前远程仅确认#911 live/2025-01-17.md L1–L1697完整；#912 live/2025-01-18.md是下一份。此前#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍存在但不在当前远程分支上。",
+          "reverse_position": "倒序#963 live/2025-04-03.md L1–L2000连续完整覆盖；下一步L2001/C1。",
+          "complete_front_date_gap_days": 77,
+          "current_workfront_date_gap_days": 76,
+          "next_front_date_gap_days": 75,
+          "uncovered_file_range": [
+            912,
+            963
+          ],
+          "uncovered_full_file_count": 51,
+          "uncovered_including_partial_front_count": 52,
+          "confirmed_overlap": false,
+          "stop_conditions_met": false,
+          "coverage_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。"
         },
         {
           "observed_head": "85328415307000e72a1ab468f0b3faa6daa01d5c",
@@ -103021,6 +103334,31 @@
       "checkpoint_position": "倒序#963 L1–L2000连续完整覆盖后刷新正序分支；下一步继续L2001。",
       "forward_position": "正序当前远程仅确认#911 live/2025-01-17.md L1–L1697完整；#912 live/2025-01-18.md是下一份。此前#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍存在但不在当前远程分支上。",
       "reverse_position": "倒序#963 live/2025-04-03.md L1–L2000连续完整覆盖；下一步L2001/C1。",
+      "complete_front_date_gap_days": 77,
+      "current_workfront_date_gap_days": 76,
+      "next_front_date_gap_days": 75,
+      "uncovered_file_range": [
+        912,
+        963
+      ],
+      "uncovered_full_file_count": 51,
+      "uncovered_including_partial_front_count": 52,
+      "confirmed_overlap": false,
+      "stop_conditions_met": false,
+      "coverage_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。"
+    },
+    "latest_forward_snapshot_after_963_L2147": {
+      "observed_head": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+      "progress_commit": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+      "progress_blob": "1dd0e973bb2c0c2f2332d1c2f52aa25fa02b3f35",
+      "actual_record_commit": "e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab",
+      "actual_record_blob": "568d76633c582b9056c1c3c16eefb13acf045c31",
+      "actual_body_commit": "182e1fd56d430d9217386a52e3a5c22127ed8c7e",
+      "actual_body_blob": "8946d9d81350e307eee682e1904bfba0a5f2d43a",
+      "checked_at": "2026-12-14",
+      "checkpoint_position": "倒序#963 L1–L2147连续完整覆盖后刷新正序分支；下一步继续L2148。",
+      "forward_position": "正序当前远程仅确认#911 live/2025-01-17.md L1–L1697完整；#912 live/2025-01-18.md是下一份。此前#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍存在但不在当前远程分支上。",
+      "reverse_position": "倒序#963 live/2025-04-03.md L1–L2147连续完整覆盖；下一步L2148/C1。",
       "complete_front_date_gap_days": 77,
       "current_workfront_date_gap_days": 76,
       "next_front_date_gap_days": 75,
