@@ -1560,7 +1560,7 @@
 
 - 原路径 `live/2025-03-06-INC.md`，现路径 `live/2025-03-06.md`。基线正文210,961字节、2,781个物理行，L1–L2781连续逐字覆盖；修订后201,864字节、2,823行。
 - L67保留首个「嗯」，删除中段机械重复的C6–C3138（3,133个「嗯」），在首个语气词后补逗号并保留后续完整发言；L157 C83–97按相邻主播话轮证据拆为主播发言。无整轮问答删除；全文未发现其他需保留的残缺问题，因此去掉 `-INC` 后缀。
-- 删除前原文：[基线L67](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-03-06-INC.md#L67)；修订正文提交：[163c13cae9fb8ec132834d3a9c04eb5e54a34273](https://github.com/in-valid-username/hcf-corpus/commit/163c13cae9fb8ec132834d3a9c04eb5e54a34273)，现路径正文blob `7afc92dffb64748f67fb30fb1120099c9398b8ac`；逐文件报告：[f0b2c0538fe9ca7351749766b496fb2a96311606](https://github.com/in-valid-username/hcf-corpus/commit/f0b2c0538fe9ca7351749766b496fb2a96311606/review/2025-03-06-INC.md#L1)。
+- 删除前原文：[基线L67](https://github.com/in-valid-username/hcf-corpus/blob/645ab97e60547474e4fad1a4e1f0067f96e28022/live/2025-03-06-INC.md#L67)；修订正文提交：[163c13cae9fb8ec132834d3a9c04eb5e54a34273](https://github.com/in-valid-username/hcf-corpus/commit/163c13cae9fb8ec132834d3a9c04eb5e54a34273)，现路径正文blob `7afc92dffb64748f67fb30fb1120099c9398b8ac`；逐文件报告：[f0b2c0538fe9ca7351749766b496fb2a96311606](https://github.com/in-valid-username/hcf-corpus/commit/5674fcb3a252c20f0b41271fcf926afa305b903a/review/2025-03-06-INC.md#L1)。
 - 累计连续完成943/1,076份：基线原文累计47,151,997字节、575,273个物理行；尚余133份。下一份第944份 `live/2025-03-08.md` 从基线L1/C1开始，原blob `96f364cf72cdec456f12a6b7c3ab03a186cd856f`。
 
 ## 第943份完成（2026-12-14）
