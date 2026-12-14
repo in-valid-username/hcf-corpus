@@ -13,57 +13,57 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_head": "de283aeb8201e205cdae4b4e343796137867d945",
-    "remote_commit": "de283aeb8201e205cdae4b4e343796137867d945",
+    "remote_head": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+    "remote_commit": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
     "checked_at": "2026-12-14",
     "progress_commit": "de283aeb8201e205cdae4b4e343796137867d945",
     "progress_file": "review/PROGRESS.md",
     "progress_file_blob_sha": "274e6a1213f5c903737ac40be4e622b1b8121e87",
     "progress_blob": "274e6a1213f5c903737ac40be4e622b1b8121e87",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/f44c14ffce17d4b08286742e703b551683e33294/review/PROGRESS.md#L1",
-    "coverage_checkpoint_commit": "f44c14ffce17d4b08286742e703b551683e33294",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/de283aeb8201e205cdae4b4e343796137867d945/review/PROGRESS.md#L1",
+    "coverage_checkpoint_commit": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
     "progress_file_content_through_ordinal": 885,
-    "confirmed_complete_count": 885,
-    "actual_record_confirmed_complete_count": 885,
-    "last_complete_ordinal": 885,
-    "actual_record_confirmed_last_complete": "live/2024-09-17.md",
-    "last_complete_original_path": "live/2024-09-17.md",
-    "last_complete_baseline_blob": "15cf828e13f95a10c7b9f2ab02b8043549bb0be8",
-    "actual_record_commit": "1db0098dc7583f03e22d4c7285cd6555f5c31b46",
-    "completion_record_commit": "de283aeb8201e205cdae4b4e343796137867d945",
-    "actual_record_blob": "d0ea9423451e10a9b5529eed82c88cc3066a2019",
-    "actual_record_path": "review/2024-09-17.md",
-    "actual_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/1db0098dc7583f03e22d4c7285cd6555f5c31b46/review/2024-09-17.md#L1",
-    "actual_record_coverage": "#885 live/2024-09-17.md原始L1-L3025连续完整覆盖；PROGRESS和逐文件记录确认。",
-    "next_original_ordinal": 886,
-    "next_original_path": "live/2024-09-19.md",
-    "front_ordinal": 885,
-    "front_path": "live/2024-09-17.md",
-    "front_current_path": "live/2024-09-17.md",
-    "front_date": "2024-09-17",
-    "current_front_date": "2024-09-17",
-    "current_path": "live/2024-09-17.md",
-    "next_position": "#885 L1-L3025完整；下一份#886 live/2024-09-19.md，从L1/C1开始。",
-    "pre_edit_bytes": 264961,
-    "pre_edit_physical_lines": 3025,
-    "baseline_blob": "92f01cde2edb917785b53bae3fd58bacade15381",
-    "last_complete_record_path": "review/2024-09-17.md",
-    "last_complete_record_commit": "1db0098dc7583f03e22d4c7285cd6555f5c31b46",
-    "last_complete_record_blob": "d0ea9423451e10a9b5529eed82c88cc3066a2019",
-    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/1db0098dc7583f03e22d4c7285cd6555f5c31b46/review/2024-09-17.md#L1",
-    "next_file_baseline_blob": "301feebecc547bc1869a575fd64edaa7c6119dad",
-    "coverage_uncertainty": "最新远端PROGRESS及实际逐文件记录确认#885 L1-L3025完整，下一份#886；未发现#886部分覆盖记录。远端记录只代表已确认进度，可能滞后于未推送工作。",
+    "confirmed_complete_count": 886,
+    "actual_record_confirmed_complete_count": 886,
+    "last_complete_ordinal": 886,
+    "actual_record_confirmed_last_complete": "live/2024-09-19.md",
+    "last_complete_original_path": "live/2024-09-19.md",
+    "last_complete_baseline_blob": "301feebecc547bc1869a575fd64edaa7c6119dad",
+    "actual_record_commit": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+    "completion_record_commit": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+    "actual_record_blob": "4b5e6be5c8bd136f5e4f7a62552e48d35f23b4d4",
+    "actual_record_path": "review/2024-09-19.md",
+    "actual_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7d58ef7bb315ab23cf7f7da28a00c85fcec3056f/review/2024-09-19.md#L1",
+    "actual_record_coverage": "#886 live/2024-09-19.md L1-L1387连续完整覆盖；最新实际逐文件记录确认。",
+    "next_original_ordinal": 887,
+    "next_original_path": "live/2024-09-20.md",
+    "front_ordinal": 886,
+    "front_path": "live/2024-09-19.md",
+    "front_current_path": "live/2024-09-19.md",
+    "front_date": "2024-09-19",
+    "current_front_date": "2024-09-19",
+    "current_path": "live/2024-09-19.md",
+    "next_position": "#886 L1-L1387完整；下一候选#887 live/2024-09-20.md L1/C1。",
+    "pre_edit_bytes": 122856,
+    "pre_edit_physical_lines": 1387,
+    "baseline_blob": "301feebecc547bc1869a575fd64edaa7c6119dad",
+    "last_complete_record_path": "review/2024-09-19.md",
+    "last_complete_record_commit": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+    "last_complete_record_blob": "4b5e6be5c8bd136f5e4f7a62552e48d35f23b4d4",
+    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7d58ef7bb315ab23cf7f7da28a00c85fcec3056f/review/2024-09-19.md#L1",
+    "next_file_baseline_blob": "70b2d515e3380b33aeadbe61e2d78e86c4498495",
+    "coverage_uncertainty": "review/PROGRESS.md远端内容仍停在#885，但实际逐文件记录确认#886 L1-L1387完整。固定清单下一项为#887 live/2024-09-20.md；远端review树未发现#887记录，但远端记录可能滞后于未推送阅读。",
     "previously_observed_head": "5ce61eae85e24863166328e075056a58b6285f6e",
-    "previously_observed_front": "上一可靠快照确认#884 L1-L2615；本次远端新增#885完整记录。",
+    "previously_observed_front": "上一可靠快照确认#885 L1-L3025；本次远端实际记录新增#886完整覆盖。",
     "previously_observed_head_is_ancestor": true,
     "next_front_record_path": null,
     "next_front_record_commit": null,
     "next_front_record_blob": null,
     "next_front_record_url": null,
-    "latest_observed_body_commit": "5ce61eae85e24863166328e075056a58b6285f6e",
-    "latest_observed_body_blob": "87b59f955dcd1acb87712c63c6a39d5a4b9ff0cf",
-    "latest_observed_body_path": "live/2024-09-15.md",
-    "latest_observed_body_note": "远端最新头de283ae包含#885完成记录；其此前最近正文修正5ce61ea只修改已完整覆盖的#883。#885正文提交dbc6a4e、记录1db0098、PROGRESS de283ae确认L1-L3025完整。",
+    "latest_observed_body_commit": "fa44b7994c0ad69d7be4da94fa387319edffb868",
+    "latest_observed_body_blob": "86b1307db8a775003237aba5df0cbb3fd5e798f4",
+    "latest_observed_body_path": "live/2024-09-19.md",
+    "latest_observed_body_note": "远端头7d58ef7新增#886逐文件记录；正文提交fa44b79，修订blob86b1307。PROGRESS.md仍停在#885；未发现#887的推送记录，未推送工作仍无法确认。",
     "actual_position_unknown": false
   },
   "reverse": {
@@ -80460,7 +80460,7 @@
         "record_path": "review/reverse/976-live-2025-04-18.md"
       }
     ],
-    "next_position": "#975 live/2025-04-17.md L434/C1；续接前刷新正序并重新判断停止条件。",
+    "next_position": "#975 live/2025-04-17.md L834/C1；续接前刷新正序并重新判断停止条件。",
     "complete_source_bytes_cumulative": 15535049,
     "complete_source_physical_lines_cumulative": 187435,
     "current_reverse_partial": {
@@ -80473,10 +80473,10 @@
       "pre_edit_physical_lines": 1321,
       "coverage": {
         "first_line": 1,
-        "last_line": 433,
+        "last_line": 833,
         "unread_ranges": [
           [
-            434,
+            834,
             1321
           ]
         ],
@@ -80520,6 +80520,54 @@
           [
             384,
             433
+          ],
+          [
+            434,
+            483
+          ],
+          [
+            484,
+            533
+          ],
+          [
+            534,
+            552
+          ],
+          [
+            553,
+            553
+          ],
+          [
+            554,
+            583
+          ],
+          [
+            584,
+            633
+          ],
+          [
+            634,
+            683
+          ],
+          [
+            684,
+            733
+          ],
+          [
+            734,
+            783
+          ],
+          [
+            784,
+            804
+          ],
+          [
+            805,
+            805
+          ],
+          [
+            806,
+            833
           ]
         ],
         "long_lines": [
@@ -80714,9 +80762,167 @@
                 233
               ]
             ]
+          },
+          {
+            "line": 461,
+            "codepoints": 276,
+            "read_chunks": [
+              [
+                1,
+                276
+              ]
+            ]
+          },
+          {
+            "line": 477,
+            "codepoints": 247,
+            "read_chunks": [
+              [
+                1,
+                247
+              ]
+            ]
+          },
+          {
+            "line": 485,
+            "codepoints": 208,
+            "read_chunks": [
+              [
+                1,
+                208
+              ]
+            ]
+          },
+          {
+            "line": 489,
+            "codepoints": 216,
+            "read_chunks": [
+              [
+                1,
+                216
+              ]
+            ]
+          },
+          {
+            "line": 537,
+            "codepoints": 239,
+            "read_chunks": [
+              [
+                1,
+                239
+              ]
+            ]
+          },
+          {
+            "line": 541,
+            "codepoints": 189,
+            "read_chunks": [
+              [
+                1,
+                189
+              ]
+            ]
+          },
+          {
+            "line": 553,
+            "codepoints": 520,
+            "read_chunks": [
+              [
+                1,
+                300
+              ],
+              [
+                301,
+                520
+              ]
+            ]
+          },
+          {
+            "line": 627,
+            "codepoints": 213,
+            "read_chunks": [
+              [
+                1,
+                213
+              ]
+            ]
+          },
+          {
+            "line": 635,
+            "codepoints": 134,
+            "read_chunks": [
+              [
+                1,
+                134
+              ]
+            ]
+          },
+          {
+            "line": 643,
+            "codepoints": 201,
+            "read_chunks": [
+              [
+                1,
+                201
+              ]
+            ]
+          },
+          {
+            "line": 659,
+            "codepoints": 170,
+            "read_chunks": [
+              [
+                1,
+                170
+              ]
+            ]
+          },
+          {
+            "line": 667,
+            "codepoints": 373,
+            "read_chunks": [
+              [
+                1,
+                373
+              ]
+            ]
+          },
+          {
+            "line": 675,
+            "codepoints": 139,
+            "read_chunks": [
+              [
+                1,
+                139
+              ]
+            ]
+          },
+          {
+            "line": 697,
+            "codepoints": 171,
+            "read_chunks": [
+              [
+                1,
+                171
+              ]
+            ]
+          },
+          {
+            "line": 805,
+            "codepoints": 531,
+            "read_chunks": [
+              [
+                1,
+                300
+              ],
+              [
+                301,
+                531
+              ]
+            ]
           }
         ],
-        "long_line_count_over_120": 10,
+        "long_line_count_over_120": 25,
         "long_line_count_over_600": 1,
         "truncated_output_reread": [
           {
@@ -80803,9 +81009,9 @@
       "post_edit_physical_lines": 1321,
       "post_edit_blank_lines": 660,
       "terminal_lf_after_edit": false,
-      "next_position": "L434/C1",
+      "next_position": "L834/C1",
       "record": "review/reverse/975-live-2025-04-17.md",
-      "coverage_note": "L1-L433连续完整覆盖，空行计入；L33分段重读后C1-C7285完整。4处高置信度更正已实施，未改说话人标签。未读L434-L1321；机械重复检查待全文件完成。"
+      "coverage_note": "L1-L833连续完整覆盖，空行计入；L33、L553、L805按完整字符窗口分段覆盖。4处高置信度更正已实施，未改说话人标签。未读L834-L1321；机械重复检查待全文件完成。"
     },
     "last_complete_record_path": "review/reverse/976-live-2025-04-18.md",
     "last_complete_record_commit": "e00291d60e0eb81e4c5c1ed663b5caac9414f3f6",
@@ -80817,32 +81023,32 @@
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 213,
-    "completed_front_date_gap_days": 213,
-    "current_front_date_gap_days": 210,
+    "date_gap_days": 211,
+    "completed_front_date_gap_days": 211,
+    "current_front_date_gap_days": 209,
     "forward_front": {
-      "ordinal": 885,
-      "path": "live/2024-09-17.md",
-      "current_path": "live/2024-09-17.md",
-      "date": "2024-09-17",
+      "ordinal": 886,
+      "path": "live/2024-09-19.md",
+      "current_path": "live/2024-09-19.md",
+      "date": "2024-09-19",
       "status": "complete",
-      "next_position": "#886 live/2024-09-19.md L1/C1",
-      "last_complete_ordinal": 885,
-      "last_complete_original_path": "live/2024-09-17.md",
-      "pre_edit_bytes": 264961,
-      "pre_edit_physical_lines": 3025,
-      "baseline_blob": "15cf828e13f95a10c7b9f2ab02b8043549bb0be8",
-      "coverage": "PROGRESS与逐文件记录确认L1-L3025连续完整覆盖。",
-      "record_path": "review/2024-09-17.md",
-      "record_commit": "1db0098dc7583f03e22d4c7285cd6555f5c31b46",
-      "record_blob": "d0ea9423451e10a9b5529eed82c88cc3066a2019",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/1db0098dc7583f03e22d4c7285cd6555f5c31b46/review/2024-09-17.md#L1",
+      "next_position": "#887 live/2024-09-20.md L1/C1 (manifest; no pushed #887 record found)",
+      "last_complete_ordinal": 886,
+      "last_complete_original_path": "live/2024-09-19.md",
+      "pre_edit_bytes": 122856,
+      "pre_edit_physical_lines": 1387,
+      "baseline_blob": "301feebecc547bc1869a575fd64edaa7c6119dad",
+      "coverage": "PROGRESS.md仍停#885；实际逐文件记录确认#886 L1-L1387连续完整覆盖。",
+      "record_path": "review/2024-09-19.md",
+      "record_commit": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+      "record_blob": "4b5e6be5c8bd136f5e4f7a62552e48d35f23b4d4",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7d58ef7bb315ab23cf7f7da28a00c85fcec3056f/review/2024-09-19.md#L1",
       "progress_record_commit": "de283aeb8201e205cdae4b4e343796137867d945",
       "coverage_confirmed": true,
-      "latest_body_commit": "dbc6a4e329a0ce85ad3ceab9d1996adb959e185c",
-      "latest_body_blob": "951d696ddb8b520b957ec134f68fd8c26cd4c457",
-      "latest_remote_head": "de283aeb8201e205cdae4b4e343796137867d945",
-      "latest_remote_change_note": "前一提交5ce61ea只修改已完整覆盖的#883正文；当前#885完整记录在de283ae。"
+      "latest_body_commit": "fa44b7994c0ad69d7be4da94fa387319edffb868",
+      "latest_body_blob": "86b1307db8a775003237aba5df0cbb3fd5e798f4",
+      "latest_remote_head": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+      "latest_remote_change_note": "最新逐文件记录#886确认L1-L1387完整；PROGRESS.md仍停#885。"
     },
     "reverse_front": {
       "ordinal": 975,
@@ -80862,48 +81068,48 @@
     },
     "current_forward_ref": {
       "branch": "corpus-review",
-      "remote_head": "de283aeb8201e205cdae4b4e343796137867d945",
+      "remote_head": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
       "progress_commit": "de283aeb8201e205cdae4b4e343796137867d945",
       "progress_blob": "274e6a1213f5c903737ac40be4e622b1b8121e87",
-      "actual_record_commit": "1db0098dc7583f03e22d4c7285cd6555f5c31b46",
-      "actual_record_blob": "d0ea9423451e10a9b5529eed82c88cc3066a2019",
-      "last_complete_ordinal": 885,
-      "last_complete_original_path": "live/2024-09-17.md",
-      "last_complete_coverage": "L1-L3025 complete",
+      "actual_record_commit": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+      "actual_record_blob": "4b5e6be5c8bd136f5e4f7a62552e48d35f23b4d4",
+      "last_complete_ordinal": 886,
+      "last_complete_original_path": "live/2024-09-19.md",
+      "last_complete_coverage": "L1-L1387 complete",
       "progress_file_content_through_ordinal": 885,
-      "next_ordinal": 886,
-      "next_original_path": "live/2024-09-19.md",
-      "next_position": "L1/C1; next per PROGRESS and actual record",
-      "next_file_baseline_blob": "301feebecc547bc1869a575fd64edaa7c6119dad",
+      "next_ordinal": 887,
+      "next_original_path": "live/2024-09-20.md",
+      "next_position": "L1/C1 per fixed manifest; no pushed #887 coverage record found",
+      "next_file_baseline_blob": "70b2d515e3380b33aeadbe61e2d78e86c4498495",
       "partial_record_commit": null,
       "partial_record_blob": null,
-      "partial_coverage": "no partial front file recorded; latest remote confirms #885 complete. Remote progress may lag unpushed work.",
-      "next_file_body_commit": "pending #886 body not reviewed",
+      "partial_coverage": "未在远端review树发现#887记录；远端阅读可能尚未推送，不能据此推断完全未开始。",
+      "next_file_body_commit": "not confirmed for #887",
       "next_file_body_blob": null
     },
     "next_frontier_dates": {
-      "current_gap_days": 210,
-      "forward_current": "2024-09-19",
-      "forward_last_complete": "2024-09-17",
-      "forward_next_file": "2024-09-19 (#886 L1/C1; next)",
-      "next_file_gap_days": 210,
+      "current_gap_days": 209,
+      "forward_current": "2024-09-20",
+      "forward_last_complete": "2024-09-19",
+      "forward_next_file": "2024-09-20 (#887 L1/C1; manifest; no pushed coverage record found)",
+      "next_file_gap_days": 209,
       "reverse_current": "2025-04-17",
       "reverse_last_complete": "2025-04-18",
-      "reverse_next_file": "live/2025-04-17.md (#975 L1/C1; next)"
+      "reverse_next_file": "live/2025-04-17.md (#975 partial; currently covered through L833)"
     },
-    "uncovered_count": 90,
-    "uncovered_full_files_count": 89,
+    "uncovered_count": 89,
+    "uncovered_full_files_count": 88,
     "uncovered_partial_files_count": 1,
     "uncovered_unreviewed_front_files_count": 1,
     "uncovered_original_ordinal_range": [
-      886,
+      887,
       975
     ],
-    "uncovered_note": "正序#885 live/2024-09-17.md L1-L3025完整、下一份#886；倒序#975 live/2025-04-17.md已覆盖L1-L433、未读L434-L1321。完全未读文件#886–#974共89份，另有#975部分覆盖。当前工作前沿日期差210天；停止条件未触发。正序远端记录可能滞后于未推送工作。",
-    "coverage_uncertainty": "正序最近可靠记录确认#885完整、下一份#886；倒序#976完整、下一份#975。远端记录可能滞后于未推送阅读。",
-    "front_coverage": "正序#885 L1-L3025完整、#886下一份；倒序#975 L1-L433部分覆盖、续L434/C1。",
+    "uncovered_note": "正序#886 live/2024-09-19.md L1-L1387由实际逐文件记录确认完整；正序PROGRESS仍滞后至#885。倒序#975 live/2025-04-17.md已覆盖L1-L833，续L834。完全未覆盖文件#887–#974共88份，另有#975部分覆盖。已确认覆盖前沿日期差210天；下一候选工作前沿日期差209天；停止条件未触发。远端记录可能滞后于未推送阅读。",
+    "coverage_uncertainty": "正序实际记录确认#886完整；PROGRESS仍停#885；无#887记录，但未推送阅读无法排除。倒序#975 L1-L833连续覆盖。",
+    "front_coverage": "正序#886 L1-L1387完整，固定清单下一项#887；倒序#975 L1-L833部分覆盖、续L834/C1。",
     "forward_pending_finalization_files_count": 0,
-    "between_current_fronts_strict_file_count": 89,
+    "between_current_fronts_strict_file_count": 88,
     "checked_at": "2026-12-14",
     "uncovered_unknown_files_count": 0,
     "uncovered_unconfirmed_front_files_count": 0,
@@ -80912,11 +81118,11 @@
     "current_reverse_partial": {
       "ordinal": 975,
       "path": "live/2025-04-17.md",
-      "covered_through": "L433",
-      "next_position": "L434/C1",
+      "covered_through": "L833",
+      "next_position": "L834/C1",
       "unread_ranges": [
         [
-          434,
+          834,
           1321
         ]
       ]
@@ -80933,23 +81139,24 @@
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "de283aeb8201e205cdae4b4e343796137867d945",
+    "checked_forward_commit": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
     "basis": {
       "same_original_directory": true,
-      "forward_front": "正序#885 live/2024-09-17.md L1-L3025完整；下一份#886。",
-      "reverse_front": "倒序#975 live/2025-04-17.md L1-L433完整，L434-L1321未读。",
-      "date_gap_days": 213,
-      "current_workfront_date_gap_days": 210,
-      "strict_uncovered_full_files": 89,
-      "uncovered_files_including_frontiers": 90,
+      "forward_front": "正序实际逐文件记录确认#886 live/2024-09-19.md L1-L1387完整；下一候选#887 live/2024-09-20.md。",
+      "reverse_front": "倒序#975 live/2025-04-17.md L1-L833完整，L834-L1321未读。",
+      "date_gap_days": 210,
+      "current_workfront_date_gap_days": 209,
+      "next_candidate_date_gap_days": 209,
+      "strict_uncovered_full_files": 88,
+      "uncovered_files_including_frontiers": 89,
       "uncovered_partial_files": 1,
       "unstarted_reverse_front_file": null,
-      "unconfirmed_forward_candidate": null,
-      "unconfirmed_forward_front_file": "#886 live/2024-09-19.md",
-      "partial_reverse_front_file": "#975 live/2025-04-17.md L1-L433; next L434/C1"
+      "unconfirmed_forward_candidate": "#887 live/2024-09-20.md (no pushed coverage record; remote may lag)",
+      "unconfirmed_forward_front_file": "#887 live/2024-09-20.md",
+      "partial_reverse_front_file": "#975 live/2025-04-17.md L1-L833; next L834/C1"
     },
-    "reason": "正序PROGRESS及实际记录确认#885完整、下一份#886；倒序#975已覆盖L1-L433、未读L434-L1321。两端当前工作前沿同属live、日期差210天；完全未读位置#886–#974共89份，另有#975部分文件，停止条件均未触发。",
-    "position_uncertainty": "正序PROGRESS和逐文件记录确认#885，远端进度可能滞后于未推送工作；倒序#976已完整覆盖。"
+    "reason": "正序最新实际记录确认#886 live/2024-09-19.md L1-L1387完整，固定清单下一项#887；PROGRESS.md仍停在#885。倒序#975已覆盖L1-L833、未读L834-L1321。两端已确认覆盖前沿同属live、日期差210天，下一候选工作前沿差209天；完全未覆盖文件#887–#974共88份，另有#975部分覆盖，停止条件均未触发。",
+    "position_uncertainty": "正序远端实际记录确认#886完整，PROGRESS页落后；无#887远端覆盖记录，但远端可能滞后于未推送阅读。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
@@ -80961,60 +81168,60 @@
     "complete_files": 101,
     "complete_physical_lines": 187435,
     "partial_files": 1,
-    "partial_physical_lines": 433,
-    "note": "101份完整覆盖187,435个基线物理行；另有#975部分覆盖L1-L433，共433个物理行。"
+    "partial_physical_lines": 833,
+    "note": "101份完整覆盖187,435个基线物理行；另有#975部分覆盖L1-L833，共833个物理行。"
   },
-  "next_position": "#975 live/2025-04-17.md L434/C1；续接前刷新正序并重新判断停止条件。",
-  "coverage_uncertainty": "正序最近远端记录确认#885 live/2024-09-17.md L1-L3025完整、下一份#886；远端记录可能滞后于未推送阅读。倒序#975 live/2025-04-17.md已连续覆盖L1-L433，L434-L1321未读。",
+  "next_position": "#975 live/2025-04-17.md L834/C1；续接前刷新正序并重新判断停止条件。",
+  "coverage_uncertainty": "正序远端PROGRESS仍停在#885，但最新实际逐文件记录于#886确认L1-L1387完整；未发现#887部分记录，远端记录可能滞后。倒序#975 live/2025-04-17.md已连续覆盖L1-L833，L834-L1321未读。",
   "coordination": {
     "forward_reachable_frontier": {
-      "ordinal": 885,
-      "path": "live/2024-09-17.md",
-      "current_path": "live/2024-09-17.md",
-      "date": "2024-09-17",
+      "ordinal": 886,
+      "path": "live/2024-09-19.md",
+      "current_path": "live/2024-09-19.md",
+      "date": "2024-09-19",
       "status": "complete",
-      "next_position": "#886 live/2024-09-19.md L1/C1",
-      "last_complete_ordinal": 885,
-      "last_complete_original_path": "live/2024-09-17.md",
-      "pre_edit_bytes": 264961,
-      "pre_edit_physical_lines": 3025,
-      "baseline_blob": "15cf828e13f95a10c7b9f2ab02b8043549bb0be8",
-      "coverage": "PROGRESS与逐文件记录确认L1-L3025连续完整覆盖。",
-      "record_path": "review/2024-09-17.md",
-      "record_commit": "1db0098dc7583f03e22d4c7285cd6555f5c31b46",
-      "record_blob": "d0ea9423451e10a9b5529eed82c88cc3066a2019",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/1db0098dc7583f03e22d4c7285cd6555f5c31b46/review/2024-09-17.md#L1",
+      "next_position": "#887 live/2024-09-20.md L1/C1 (manifest; no pushed #887 record found)",
+      "last_complete_ordinal": 886,
+      "last_complete_original_path": "live/2024-09-19.md",
+      "pre_edit_bytes": 122856,
+      "pre_edit_physical_lines": 1387,
+      "baseline_blob": "301feebecc547bc1869a575fd64edaa7c6119dad",
+      "coverage": "PROGRESS.md仍停#885；实际逐文件记录确认#886 L1-L1387连续完整覆盖。",
+      "record_path": "review/2024-09-19.md",
+      "record_commit": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+      "record_blob": "4b5e6be5c8bd136f5e4f7a62552e48d35f23b4d4",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7d58ef7bb315ab23cf7f7da28a00c85fcec3056f/review/2024-09-19.md#L1",
       "progress_record_commit": "de283aeb8201e205cdae4b4e343796137867d945",
       "coverage_confirmed": true,
-      "latest_body_commit": "dbc6a4e329a0ce85ad3ceab9d1996adb959e185c",
-      "latest_body_blob": "951d696ddb8b520b957ec134f68fd8c26cd4c457",
-      "latest_remote_head": "de283aeb8201e205cdae4b4e343796137867d945",
-      "latest_remote_change_note": "前一提交5ce61ea只修改已完整覆盖的#883正文；当前#885完整记录在de283ae。"
+      "latest_body_commit": "fa44b7994c0ad69d7be4da94fa387319edffb868",
+      "latest_body_blob": "86b1307db8a775003237aba5df0cbb3fd5e798f4",
+      "latest_remote_head": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+      "latest_remote_change_note": "最新逐文件记录#886确认L1-L1387完整；PROGRESS.md仍停#885。"
     },
     "forward_previous_observed_frontier": {
-      "ordinal": 882,
-      "path": "live/2024-09-14.md",
-      "date": "2024-09-14",
-      "coverage": "L1-L2423 complete",
-      "remote_head": "ca83b0ee3711a768b2b8984ffb85432c5e9cfaef",
-      "record_commit": "8354533de7039bb9022d5e5de9e31d3c19ee675a",
-      "record_blob": "cef17c25f9c5007f38d072410d77a57df3a1c51e",
-      "progress_commit": "ca83b0ee3711a768b2b8984ffb85432c5e9cfaef"
+      "ordinal": 885,
+      "path": "live/2024-09-17.md",
+      "date": "2024-09-17",
+      "coverage": "L1-L3025 complete",
+      "remote_head": "de283aeb8201e205cdae4b4e343796137867d945",
+      "record_commit": "1db0098dc7583f03e22d4c7285cd6555f5c31b46",
+      "record_blob": "d0ea9423451e10a9b5529eed82c88cc3066a2019",
+      "progress_commit": "de283aeb8201e205cdae4b4e343796137867d945"
     },
     "reverse_frontier": {
       "ordinal": 975,
       "path": "live/2025-04-17.md",
       "date": "2025-04-17",
-      "coverage": "partial; L1-L433 complete; unread L434-L1321; 4 high-confidence corrections applied.",
+      "coverage": "partial; L1-L833 complete; unread L834-L1321; 4 high-confidence corrections applied.",
       "last_complete_ordinal": 976,
       "last_complete_path": "live/2025-04-18.md",
       "last_complete_record_commit": "e00291d60e0eb81e4c5c1ed663b5caac9414f3f6",
       "last_complete_record_blob": "7b1b7d83928c19ab3ed5ab09130c55c47f5a12ce"
     },
     "same_directory": true,
-    "date_gap_days_current_reachable": 210,
-    "whole_files_between_current_reachable_frontiers": 89,
-    "unreviewed_files_inclusive_fronts": 90,
+    "date_gap_days_current_reachable": 209,
+    "whole_files_between_current_reachable_frontiers": 88,
+    "unreviewed_files_inclusive_fronts": 89,
     "stop_condition_met": false,
     "confirmed_overlap": [],
     "reverse_previous_observed_frontier": {
@@ -81324,6 +81531,22 @@
       "checked_at": "2026-12-14",
       "checkpoint_position": "after reverse #975 L1-L433 complete",
       "coverage": "刷新后远端头仍为de283ae；正序#885 L1-L3025完整、下一份#886。倒序#975 L1-L433完整，续L434。正序记录只确认已推送阅读；完整前沿差213天，当前工作前沿日期差210天，#886–#974完全未读89份，停止条件未触发。"
+    },
+    "latest_forward_snapshot_after_975_L833": {
+      "remote_head": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+      "progress_commit": "de283aeb8201e205cdae4b4e343796137867d945",
+      "progress_blob": "274e6a1213f5c903737ac40be4e622b1b8121e87",
+      "actual_coverage_record_commit": "7d58ef7bb315ab23cf7f7da28a00c85fcec3056f",
+      "actual_coverage_record_blob": "4b5e6be5c8bd136f5e4f7a62552e48d35f23b4d4",
+      "last_complete_ordinal": 886,
+      "last_complete_path": "live/2024-09-19.md",
+      "last_complete_coverage": "L1-L1387 complete",
+      "next_ordinal": 887,
+      "next_path": "live/2024-09-20.md",
+      "next_baseline_blob": "70b2d515e3380b33aeadbe61e2d78e86c4498495",
+      "checked_at": "2026-12-14",
+      "checkpoint_position": "after reverse #975 L1-L833 complete",
+      "coverage": "刷新后远端头7d58ef7，实际记录确认正序#886 L1-L1387完整；PROGRESS.md仍停#885。固定清单下一项#887，未见#887记录，远端可能滞后。倒序#975 L1-L833完整，续L834。已确认前沿日期差210天，下一候选工作前沿差209天，#887–#974完全未覆盖88份，停止条件未触发。"
     }
   }
 }
