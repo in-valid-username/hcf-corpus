@@ -2,10 +2,18 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖875/1,076份：基线原文累计36,185,589字节、431,463个物理行；尚余201份。全量审校仍未完成。
-- 第875份 live/2024-08-31.md 已完整覆盖；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/2e9feecd92887bb72fd6bc35f9d937950a51eb7e/review/2024-08-31.md#L1)。最终正文提交：[7f78127a10386ebc2d3845a4337d5fdbbe9e9cdd](https://github.com/in-valid-username/hcf-corpus/commit/7f78127a10386ebc2d3845a4337d5fdbbe9e9cdd)。
-- 下一份第876份 live/2024-09-04.md：基线blob 0075de977fb49f27dfb956f55c07842437f3acb1，27,552字节、25个原始物理行；尚未开始，从原始L1/C1开始。
+- 已连续完整逐字覆盖876/1,076份：基线原文累计36,213,141字节、431,488个物理行；尚余200份。全量审校仍未完成。
+- 第876份 live/2024-09-04.md 已完整覆盖；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/da8c0433c95144c91ffefcfc5863f6e6099a6c1b/review/2024-09-04.md#L1)。最终正文提交：[53b721f8d87348c8b68165505d5a90b8ed30a731](https://github.com/in-valid-username/hcf-corpus/commit/53b721f8d87348c8b68165505d5a90b8ed30a731)。
+- 下一份第877份 live/2024-09-09.md：基线blob a9182d7833d04b366ea467036923450ef01c6722，190,395字节、1,531个原始物理行；尚未开始，从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
+
+## 第876份完成（2026-12-14）
+
+- live/2024-09-04.md 原路径与现路径相同，无 -inc/-INC 标记；无重命名、标记修改或轮次删除。基线blob 0075de977fb49f27dfb956f55c07842437f3acb1，原文27,552字节、25个原始物理行（13行有内容、12空行），无末尾换行；最终正文27,552字节、25行，无末尾换行。
+- 连续逐字覆盖原始L1–L25，无缺口，空行计入。长行字符偏移、机械重复检查及中低置信度候选见逐文件记录。
+- 高置信度替换9处，涉及原始L5、L9、L23。未更改任何说话人标签；疑问词、双关及边界候选保留原文。
+- [逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/da8c0433c95144c91ffefcfc5863f6e6099a6c1b/review/2024-09-04.md#L1)；最终正文提交：[53b721f8d87348c8b68165505d5a90b8ed30a731](https://github.com/in-valid-username/hcf-corpus/commit/53b721f8d87348c8b68165505d5a90b8ed30a731)（最终blob a502b96e4e730bc093d0b60a314bcc0e8e83b2fb）。
+- 下一份第877份 live/2024-09-09.md：基线blob a9182d7833d04b366ea467036923450ef01c6722，190,395字节、1,531个原始物理行；从原始L1/C1开始。
 
 ## 第875份完成（2026-12-14）
 
