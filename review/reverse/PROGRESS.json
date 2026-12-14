@@ -13,65 +13,65 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_head": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
-    "remote_commit": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
+    "remote_head": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+    "remote_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
     "checked_at": "2026-12-14",
-    "progress_commit": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
+    "progress_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
     "progress_file": "review/PROGRESS.md",
-    "progress_file_blob_sha": "4df95e8b97e59fa74f7f2fee70b2d54298548530",
-    "progress_blob": "4df95e8b97e59fa74f7f2fee70b2d54298548530",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/f7dcb6c3f2d7f7cbf51f83042a07a907c3076580/review/PROGRESS.md#L1",
-    "coverage_checkpoint_commit": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
-    "progress_file_content_through_ordinal": 897,
-    "confirmed_complete_count": 897,
-    "actual_record_confirmed_complete_count": 897,
-    "last_complete_ordinal": 897,
-    "actual_record_confirmed_last_complete": "live/2024-10-01.md",
-    "last_complete_original_path": "live/2024-10-01.md",
-    "last_complete_baseline_blob": "ae908e49730851c89fba3310e900ef3219034302",
-    "actual_record_commit": "6a9567759ba54e949c680c2306de002d5f07f36d",
-    "completion_record_commit": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
-    "actual_record_blob": "7f97857bf5b5df7f3f56c39d41d1026942337ee5",
-    "actual_record_path": "review/2024-10-01.md",
-    "actual_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/6a9567759ba54e949c680c2306de002d5f07f36d/review/2024-10-01.md#L1",
-    "actual_record_coverage": "#897 live/2024-10-01.md L1–L2257连续完整覆盖；PROGRESS及逐文件记录确认覆盖完整。",
-    "next_original_ordinal": 898,
-    "next_original_path": "live/2024-10-02.md",
-    "front_ordinal": 897,
-    "front_path": "live/2024-10-01.md",
-    "front_current_path": "live/2024-10-01.md",
-    "front_date": "2024-10-01",
-    "current_front_date": "2024-10-01",
-    "current_path": "live/2024-10-01.md",
-    "next_position": "#897 L1–L2257完整；下一份#898 live/2024-10-02.md L1/C1。",
-    "pre_edit_bytes": 179069,
-    "pre_edit_physical_lines": 2257,
-    "baseline_blob": "ae908e49730851c89fba3310e900ef3219034302",
-    "last_complete_record_path": "review/2024-10-01.md",
-    "last_complete_record_commit": "6a9567759ba54e949c680c2306de002d5f07f36d",
-    "last_complete_record_blob": "7f97857bf5b5df7f3f56c39d41d1026942337ee5",
-    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/6a9567759ba54e949c680c2306de002d5f07f36d/review/2024-10-01.md#L1",
-    "next_file_baseline_blob": "293844de0d03bba1dddaa419c5345d496a7b90fc",
-    "coverage_uncertainty": "正序review/PROGRESS.md及实际逐文件报告确认#897完整；未推送阅读可能使实际前沿更靠近。",
-    "previously_observed_head": "889abe16be9f58fb732c768cf3fb48a764f97709",
-    "previously_observed_front": "正序#889 live/2024-09-22.md L1-L2639完整；#890为下一份。",
+    "progress_file_blob_sha": "f84999882dba7cba947295d3b6aa97cd02581281",
+    "progress_blob": "f84999882dba7cba947295d3b6aa97cd02581281",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3/review/PROGRESS.md#L1",
+    "coverage_checkpoint_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+    "progress_file_content_through_ordinal": 900,
+    "confirmed_complete_count": 900,
+    "actual_record_confirmed_complete_count": 900,
+    "last_complete_ordinal": 900,
+    "actual_record_confirmed_last_complete": "live/2024-10-04.md",
+    "last_complete_original_path": "live/2024-10-04.md",
+    "last_complete_baseline_blob": "d7af2eaac20a1db2c0967da2d89de53d1389921f",
+    "actual_record_commit": "7a143a8f68982c6228a86e62cd3e6bab7607fe2e",
+    "completion_record_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+    "actual_record_blob": "5bc659ae0a4eeda64471dc8d67398dd18f989fc5",
+    "actual_record_path": "review/2024-10-04.md",
+    "actual_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7a143a8f68982c6228a86e62cd3e6bab7607fe2e/review/2024-10-04.md#L1",
+    "actual_record_coverage": "#900 live/2024-10-04.md L1–L2049连续完整覆盖；PROGRESS及逐文件记录确认覆盖完整。",
+    "next_original_ordinal": 901,
+    "next_original_path": "live/2024-10-05.md",
+    "front_ordinal": 900,
+    "front_path": "live/2024-10-04.md",
+    "front_current_path": "live/2024-10-04.md",
+    "front_date": "2024-10-04",
+    "current_front_date": "2024-10-04",
+    "current_path": "live/2024-10-04.md",
+    "next_position": "#900 L1–L2049完整；下一份#901 live/2024-10-05.md L1/C1。",
+    "pre_edit_bytes": 170035,
+    "pre_edit_physical_lines": 2049,
+    "baseline_blob": "d7af2eaac20a1db2c0967da2d89de53d1389921f",
+    "last_complete_record_path": "review/2024-10-04.md",
+    "last_complete_record_commit": "7a143a8f68982c6228a86e62cd3e6bab7607fe2e",
+    "last_complete_record_blob": "5bc659ae0a4eeda64471dc8d67398dd18f989fc5",
+    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7a143a8f68982c6228a86e62cd3e6bab7607fe2e/review/2024-10-04.md#L1",
+    "next_file_baseline_blob": "538c20d7e4ac681aa526c1ab4449aaf30c00d0c7",
+    "coverage_uncertainty": "正序review/PROGRESS.md及实际逐文件报告确认#900完整；未推送阅读可能使实际前沿更靠近。",
+    "previously_observed_head": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
+    "previously_observed_front": "此前远端确认#897 live/2024-10-01.md L1–L2257完整；#898为下一份。",
     "previously_observed_head_is_ancestor": true,
     "next_front_record_path": null,
     "next_front_record_commit": null,
     "next_front_record_blob": null,
-    "latest_observed_body_commit": "cfdbc35432a798bde3abe4e3f8cc1bf791892b95",
-    "latest_observed_body_blob": "11df43b7b0c121c8c9656e160b3f42f91e4f16a6",
-    "latest_observed_body_path": "live/2024-10-01.md",
-    "latest_observed_body_note": "正序远端确认#897完整；正文blob 11df43b7，逐文件记录blob 7f97857b。",
-    "actual_position_unknown": false,
-    "last_complete_original_blob": "ae908e49730851c89fba3310e900ef3219034302"
+    "latest_observed_body_commit": "8eeb706d06b460c97588ee9a02a53e0e037530d0",
+    "latest_observed_body_blob": "529ddd02087e552f64db9238f5fdd728bb83f1e0",
+    "latest_observed_body_path": "live/2024-10-04.md",
+    "latest_observed_body_note": "#900 正文最终blob。",
+    "actual_position_unknown": true,
+    "last_complete_original_blob": "d7af2eaac20a1db2c0967da2d89de53d1389921f"
   },
   "reverse": {
-    "complete_count": 108,
-    "last_complete_original_ordinal": 969,
-    "last_complete_original_path": "live/2025-04-09.md",
-    "next_original_ordinal": 968,
-    "next_original_path": "live/2025-04-08.md",
+    "complete_count": 109,
+    "last_complete_original_ordinal": 968,
+    "last_complete_original_path": "live/2025-04-08.md",
+    "next_original_ordinal": 967,
+    "next_original_path": "live/2025-04-07-INC.md",
     "reviewed_files": [
       {
         "ordinal": 981,
@@ -92722,100 +92722,2288 @@
             "coverage_uncertainty": "远端正序进度及实际逐文件记录确认#897完整；未推送阅读可能使实际位置更靠近。"
           }
         ]
+      },
+      {
+        "ordinal": 968,
+        "original_path": "live/2025-04-08.md",
+        "current_path": "live/2025-04-08.md",
+        "baseline_blob": "b9a6a3e7afde85e669df0eea7f9205f98a63719e",
+        "pre_edit_bytes": 122905,
+        "pre_edit_physical_lines": 1279,
+        "blank_lines_in_file": 639,
+        "terminal_lf_before_edit": false,
+        "status": "complete_modified",
+        "coverage": {
+          "first_line": 1,
+          "last_line": 1279,
+          "unread_ranges": [],
+          "read_windows": [
+            [
+              1,
+              1279
+            ]
+          ],
+          "long_lines": [
+            {
+              "line": 3,
+              "codepoints": 456,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  456
+                ]
+              ]
+            },
+            {
+              "line": 7,
+              "codepoints": 242,
+              "read_chunks": [
+                [
+                  1,
+                  242
+                ]
+              ]
+            },
+            {
+              "line": 11,
+              "codepoints": 2535,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  600
+                ],
+                [
+                  601,
+                  900
+                ],
+                [
+                  901,
+                  1200
+                ],
+                [
+                  1201,
+                  1500
+                ],
+                [
+                  1501,
+                  1800
+                ],
+                [
+                  1801,
+                  2100
+                ],
+                [
+                  2101,
+                  2400
+                ],
+                [
+                  2401,
+                  2535
+                ]
+              ]
+            },
+            {
+              "line": 71,
+              "codepoints": 2150,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  600
+                ],
+                [
+                  601,
+                  900
+                ],
+                [
+                  901,
+                  1200
+                ],
+                [
+                  1201,
+                  1500
+                ],
+                [
+                  1501,
+                  1800
+                ],
+                [
+                  1801,
+                  2100
+                ],
+                [
+                  2101,
+                  2150
+                ]
+              ]
+            },
+            {
+              "line": 75,
+              "codepoints": 369,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  369
+                ]
+              ]
+            },
+            {
+              "line": 83,
+              "codepoints": 273,
+              "read_chunks": [
+                [
+                  1,
+                  273
+                ]
+              ]
+            },
+            {
+              "line": 95,
+              "codepoints": 277,
+              "read_chunks": [
+                [
+                  1,
+                  277
+                ]
+              ]
+            },
+            {
+              "line": 99,
+              "codepoints": 340,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  340
+                ]
+              ]
+            },
+            {
+              "line": 109,
+              "codepoints": 178,
+              "read_chunks": [
+                [
+                  1,
+                  178
+                ]
+              ]
+            },
+            {
+              "line": 119,
+              "codepoints": 141,
+              "read_chunks": [
+                [
+                  1,
+                  141
+                ]
+              ]
+            },
+            {
+              "line": 123,
+              "codepoints": 125,
+              "read_chunks": [
+                [
+                  1,
+                  125
+                ]
+              ]
+            },
+            {
+              "line": 127,
+              "codepoints": 334,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  334
+                ]
+              ]
+            },
+            {
+              "line": 143,
+              "codepoints": 689,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  600
+                ],
+                [
+                  601,
+                  689
+                ]
+              ]
+            },
+            {
+              "line": 147,
+              "codepoints": 334,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  334
+                ]
+              ]
+            },
+            {
+              "line": 273,
+              "codepoints": 170,
+              "read_chunks": [
+                [
+                  1,
+                  170
+                ]
+              ]
+            },
+            {
+              "line": 275,
+              "codepoints": 150,
+              "read_chunks": [
+                [
+                  1,
+                  150
+                ]
+              ]
+            },
+            {
+              "line": 305,
+              "codepoints": 180,
+              "read_chunks": [
+                [
+                  1,
+                  180
+                ]
+              ]
+            },
+            {
+              "line": 307,
+              "codepoints": 203,
+              "read_chunks": [
+                [
+                  1,
+                  203
+                ]
+              ]
+            },
+            {
+              "line": 311,
+              "codepoints": 142,
+              "read_chunks": [
+                [
+                  1,
+                  142
+                ]
+              ]
+            },
+            {
+              "line": 315,
+              "codepoints": 126,
+              "read_chunks": [
+                [
+                  1,
+                  126
+                ]
+              ]
+            },
+            {
+              "line": 355,
+              "codepoints": 183,
+              "read_chunks": [
+                [
+                  1,
+                  183
+                ]
+              ]
+            },
+            {
+              "line": 363,
+              "codepoints": 259,
+              "read_chunks": [
+                [
+                  1,
+                  259
+                ]
+              ]
+            },
+            {
+              "line": 367,
+              "codepoints": 135,
+              "read_chunks": [
+                [
+                  1,
+                  135
+                ]
+              ]
+            },
+            {
+              "line": 371,
+              "codepoints": 379,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  379
+                ]
+              ]
+            },
+            {
+              "line": 401,
+              "codepoints": 135,
+              "read_chunks": [
+                [
+                  1,
+                  135
+                ]
+              ]
+            },
+            {
+              "line": 519,
+              "codepoints": 278,
+              "read_chunks": [
+                [
+                  1,
+                  278
+                ]
+              ]
+            },
+            {
+              "line": 529,
+              "codepoints": 165,
+              "read_chunks": [
+                [
+                  1,
+                  165
+                ]
+              ]
+            },
+            {
+              "line": 531,
+              "codepoints": 206,
+              "read_chunks": [
+                [
+                  1,
+                  206
+                ]
+              ]
+            },
+            {
+              "line": 541,
+              "codepoints": 129,
+              "read_chunks": [
+                [
+                  1,
+                  129
+                ]
+              ]
+            },
+            {
+              "line": 565,
+              "codepoints": 192,
+              "read_chunks": [
+                [
+                  1,
+                  192
+                ]
+              ]
+            },
+            {
+              "line": 567,
+              "codepoints": 240,
+              "read_chunks": [
+                [
+                  1,
+                  240
+                ]
+              ]
+            },
+            {
+              "line": 581,
+              "codepoints": 136,
+              "read_chunks": [
+                [
+                  1,
+                  136
+                ]
+              ]
+            },
+            {
+              "line": 607,
+              "codepoints": 262,
+              "read_chunks": [
+                [
+                  1,
+                  262
+                ]
+              ]
+            },
+            {
+              "line": 611,
+              "codepoints": 320,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  320
+                ]
+              ]
+            },
+            {
+              "line": 613,
+              "codepoints": 187,
+              "read_chunks": [
+                [
+                  1,
+                  187
+                ]
+              ]
+            },
+            {
+              "line": 619,
+              "codepoints": 432,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  432
+                ]
+              ]
+            },
+            {
+              "line": 627,
+              "codepoints": 122,
+              "read_chunks": [
+                [
+                  1,
+                  122
+                ]
+              ]
+            },
+            {
+              "line": 639,
+              "codepoints": 130,
+              "read_chunks": [
+                [
+                  1,
+                  130
+                ]
+              ]
+            },
+            {
+              "line": 643,
+              "codepoints": 146,
+              "read_chunks": [
+                [
+                  1,
+                  146
+                ]
+              ]
+            },
+            {
+              "line": 649,
+              "codepoints": 177,
+              "read_chunks": [
+                [
+                  1,
+                  177
+                ]
+              ]
+            },
+            {
+              "line": 651,
+              "codepoints": 381,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  381
+                ]
+              ]
+            },
+            {
+              "line": 683,
+              "codepoints": 453,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  453
+                ]
+              ]
+            },
+            {
+              "line": 687,
+              "codepoints": 133,
+              "read_chunks": [
+                [
+                  1,
+                  133
+                ]
+              ]
+            },
+            {
+              "line": 689,
+              "codepoints": 128,
+              "read_chunks": [
+                [
+                  1,
+                  128
+                ]
+              ]
+            },
+            {
+              "line": 703,
+              "codepoints": 1879,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  600
+                ],
+                [
+                  601,
+                  900
+                ],
+                [
+                  901,
+                  1200
+                ],
+                [
+                  1201,
+                  1500
+                ],
+                [
+                  1501,
+                  1800
+                ],
+                [
+                  1801,
+                  1879
+                ]
+              ]
+            },
+            {
+              "line": 705,
+              "codepoints": 287,
+              "read_chunks": [
+                [
+                  1,
+                  287
+                ]
+              ]
+            },
+            {
+              "line": 723,
+              "codepoints": 381,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  381
+                ]
+              ]
+            },
+            {
+              "line": 725,
+              "codepoints": 155,
+              "read_chunks": [
+                [
+                  1,
+                  155
+                ]
+              ]
+            },
+            {
+              "line": 727,
+              "codepoints": 262,
+              "read_chunks": [
+                [
+                  1,
+                  262
+                ]
+              ]
+            },
+            {
+              "line": 729,
+              "codepoints": 129,
+              "read_chunks": [
+                [
+                  1,
+                  129
+                ]
+              ]
+            },
+            {
+              "line": 731,
+              "codepoints": 286,
+              "read_chunks": [
+                [
+                  1,
+                  286
+                ]
+              ]
+            },
+            {
+              "line": 739,
+              "codepoints": 256,
+              "read_chunks": [
+                [
+                  1,
+                  256
+                ]
+              ]
+            },
+            {
+              "line": 745,
+              "codepoints": 184,
+              "read_chunks": [
+                [
+                  1,
+                  184
+                ]
+              ]
+            },
+            {
+              "line": 747,
+              "codepoints": 349,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  349
+                ]
+              ]
+            },
+            {
+              "line": 755,
+              "codepoints": 352,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  352
+                ]
+              ]
+            },
+            {
+              "line": 775,
+              "codepoints": 274,
+              "read_chunks": [
+                [
+                  1,
+                  274
+                ]
+              ]
+            },
+            {
+              "line": 781,
+              "codepoints": 216,
+              "read_chunks": [
+                [
+                  1,
+                  216
+                ]
+              ]
+            },
+            {
+              "line": 791,
+              "codepoints": 217,
+              "read_chunks": [
+                [
+                  1,
+                  217
+                ]
+              ]
+            },
+            {
+              "line": 831,
+              "codepoints": 138,
+              "read_chunks": [
+                [
+                  1,
+                  138
+                ]
+              ]
+            },
+            {
+              "line": 907,
+              "codepoints": 122,
+              "read_chunks": [
+                [
+                  1,
+                  122
+                ]
+              ]
+            },
+            {
+              "line": 911,
+              "codepoints": 187,
+              "read_chunks": [
+                [
+                  1,
+                  187
+                ]
+              ]
+            },
+            {
+              "line": 935,
+              "codepoints": 540,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  540
+                ]
+              ]
+            },
+            {
+              "line": 983,
+              "codepoints": 252,
+              "read_chunks": [
+                [
+                  1,
+                  252
+                ]
+              ]
+            },
+            {
+              "line": 993,
+              "codepoints": 203,
+              "read_chunks": [
+                [
+                  1,
+                  203
+                ]
+              ]
+            },
+            {
+              "line": 1009,
+              "codepoints": 163,
+              "read_chunks": [
+                [
+                  1,
+                  163
+                ]
+              ]
+            },
+            {
+              "line": 1031,
+              "codepoints": 936,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  600
+                ],
+                [
+                  601,
+                  900
+                ],
+                [
+                  901,
+                  936
+                ]
+              ]
+            },
+            {
+              "line": 1055,
+              "codepoints": 538,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  538
+                ]
+              ]
+            },
+            {
+              "line": 1083,
+              "codepoints": 144,
+              "read_chunks": [
+                [
+                  1,
+                  144
+                ]
+              ]
+            },
+            {
+              "line": 1099,
+              "codepoints": 151,
+              "read_chunks": [
+                [
+                  1,
+                  151
+                ]
+              ]
+            },
+            {
+              "line": 1123,
+              "codepoints": 123,
+              "read_chunks": [
+                [
+                  1,
+                  123
+                ]
+              ]
+            },
+            {
+              "line": 1171,
+              "codepoints": 245,
+              "read_chunks": [
+                [
+                  1,
+                  245
+                ]
+              ]
+            },
+            {
+              "line": 1175,
+              "codepoints": 204,
+              "read_chunks": [
+                [
+                  1,
+                  204
+                ]
+              ]
+            },
+            {
+              "line": 1279,
+              "codepoints": 416,
+              "read_chunks": [
+                [
+                  1,
+                  300
+                ],
+                [
+                  301,
+                  416
+                ]
+              ]
+            }
+          ]
+        },
+        "findings": {
+          "high_confidence_corrections": [
+            {
+              "line": 3,
+              "char_range": [
+                266,
+                278
+              ],
+              "quote": "要感谢礼物，要跟谁送的礼物",
+              "correction": "要感谢礼物，要看谁送的礼物",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文在说无法查看弹幕和礼物信息，语义为查看礼物发送者。"
+            },
+            {
+              "line": 11,
+              "char_range": [
+                327,
+                328
+              ],
+              "quote": "麦夏",
+              "correction": "麦上",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "“接着连”后接一位上麦网友发言。"
+            },
+            {
+              "line": 11,
+              "char_range": [
+                1331,
+                1332
+              ],
+              "quote": "伊林",
+              "correction": "逸林",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "酒店语境指希尔顿逸林品牌。"
+            },
+            {
+              "line": 11,
+              "char_range": [
+                1337,
+                1341
+              ],
+              "quote": "希尔顿欢鹏",
+              "correction": "希尔顿欢朋",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "希尔顿酒店品牌名称。"
+            },
+            {
+              "line": 11,
+              "char_range": [
+                1418,
+                1422
+              ],
+              "quote": "我给伦敦住",
+              "correction": "我去伦敦住",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同句在说本人前往伦敦住宿。"
+            },
+            {
+              "line": 11,
+              "char_range": [
+                1423,
+                1427
+              ],
+              "quote": "希尔顿一邻",
+              "correction": "希尔顿逸林",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "与本行前文希尔顿逸林品牌一致。"
+            },
+            {
+              "line": 11,
+              "char_range": [
+                1966,
+                1970
+              ],
+              "quote": "人体工学仪",
+              "correction": "人体工学椅",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "后文明确指人体工学椅。"
+            },
+            {
+              "line": 95,
+              "char_range": [
+                248,
+                253
+              ],
+              "quote": "老鼠得你一口",
+              "correction": "老鼠咬你一口",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文在说被老鼠咬伤及打针。"
+            },
+            {
+              "line": 127,
+              "char_range": [
+                35,
+                36
+              ],
+              "quote": "卖下",
+              "correction": "麦上",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文“愿意上麦”及网友发言。"
+            },
+            {
+              "line": 127,
+              "char_range": [
+                81,
+                84
+              ],
+              "quote": "愿意上卖",
+              "correction": "愿意上麦",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文是邀请网友连麦。"
+            },
+            {
+              "line": 133,
+              "char_range": [
+                13,
+                15
+              ],
+              "quote": "必养地",
+              "correction": "比亚迪",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "与特斯拉并列讨论汽车品牌。"
+            },
+            {
+              "line": 143,
+              "char_range": [
+                622,
+                627
+              ],
+              "quote": "至安全于不顾",
+              "correction": "置安全于不顾",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "固定说法“置安全于不顾”。"
+            },
+            {
+              "line": 159,
+              "char_range": [
+                5,
+                9
+              ],
+              "quote": "上麦变一变",
+              "correction": "上麦辩一辩",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文讨论不同观点和打破信息茧房。"
+            },
+            {
+              "line": 273,
+              "char_range": [
+                66,
+                71
+              ],
+              "quote": "乌克兰站的呢",
+              "correction": "乌克兰占的呢",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同句在争论乌克兰是否占地。"
+            },
+            {
+              "line": 353,
+              "char_range": [
+                7,
+                12
+              ],
+              "quote": "boss执行",
+              "correction": "BOSS直聘",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文在讨论找工作及招聘平台。"
+            },
+            {
+              "line": 389,
+              "char_range": [
+                16,
+                21
+              ],
+              "quote": "俄乌这样来简",
+              "correction": "俄乌这样来简称",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "下一句立即说“简称俄乌冲突”。"
+            },
+            {
+              "line": 529,
+              "char_range": [
+                145,
+                147
+              ],
+              "quote": "当赔完",
+              "correction": "当陪玩",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同一段谈游戏赚钱，L537也明确说“游戏陪玩”。"
+            },
+            {
+              "line": 71,
+              "char_range": [
+                285,
+                286
+              ],
+              "quote": "见长",
+              "correction": "舰长",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文正在感谢B站舰长礼物。"
+            },
+            {
+              "line": 75,
+              "char_range": [
+                24,
+                25
+              ],
+              "quote": "见长",
+              "correction": "舰长",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文正在感谢舰长礼物。"
+            },
+            {
+              "line": 75,
+              "char_range": [
+                294,
+                295
+              ],
+              "quote": "见长",
+              "correction": "舰长",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文正在感谢舰长礼物。"
+            },
+            {
+              "line": 75,
+              "char_range": [
+                331,
+                332
+              ],
+              "quote": "见长",
+              "correction": "舰长",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文正在感谢舰长礼物。"
+            },
+            {
+              "line": 983,
+              "char_range": [
+                12,
+                13
+              ],
+              "quote": "见长",
+              "correction": "舰长",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同段明确在感谢舰长礼物。"
+            },
+            {
+              "line": 983,
+              "char_range": [
+                42,
+                43
+              ],
+              "quote": "见长",
+              "correction": "舰长",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同段明确在感谢舰长礼物。"
+            },
+            {
+              "line": 983,
+              "char_range": [
+                70,
+                71
+              ],
+              "quote": "见长",
+              "correction": "舰长",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同段明确在感谢舰长礼物。"
+            },
+            {
+              "line": 591,
+              "char_range": [
+                44,
+                46
+              ],
+              "quote": "听诊器",
+              "correction": "助听器",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "整段在谈父亲听力障碍及佩戴辅助听力设备。"
+            },
+            {
+              "line": 591,
+              "char_range": [
+                80,
+                82
+              ],
+              "quote": "听诊器",
+              "correction": "助听器",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "整段在谈父亲听力障碍及佩戴辅助听力设备。"
+            },
+            {
+              "line": 607,
+              "char_range": [
+                98,
+                109
+              ],
+              "quote": "AirPod Pro 2",
+              "correction": "AirPods Pro 2",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同段指苹果耳机，后文多次明确为AirPods Pro 2。"
+            },
+            {
+              "line": 607,
+              "char_range": [
+                144,
+                153
+              ],
+              "quote": "iPod Pro 2",
+              "correction": "AirPods Pro 2",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同段指苹果耳机，后文多次明确为AirPods Pro 2。"
+            },
+            {
+              "line": 611,
+              "char_range": [
+                263,
+                270
+              ],
+              "quote": "Pod Pro2",
+              "correction": "AirPods Pro 2",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "承接同段明确说出的AirPods Pro 2。"
+            },
+            {
+              "line": 727,
+              "char_range": [
+                208,
+                213
+              ],
+              "quote": "占用学生经历",
+              "correction": "占用学生精力",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文在说学生时间和精力分配。"
+            },
+            {
+              "line": 747,
+              "char_range": [
+                104,
+                107
+              ],
+              "quote": "太心情了",
+              "correction": "太性情了",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "感谢礼物语境下使用主播口语“太性情了”。"
+            },
+            {
+              "line": 781,
+              "char_range": [
+                21,
+                25
+              ],
+              "quote": "不用去考验",
+              "correction": "不用去考研",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文在劝说不必考研究生、直接学修车。"
+            },
+            {
+              "line": 785,
+              "char_range": [
+                75,
+                83
+              ],
+              "quote": "这个行没有大家想象",
+              "correction": "这个行业没有大家想象",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文在讨论快递员这个行业。"
+            },
+            {
+              "line": 797,
+              "char_range": [
+                23,
+                27
+              ],
+              "quote": "来一下学期",
+              "correction": "下学期",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文回答大专学年，标准说法为“大二下学期”。"
+            },
+            {
+              "line": 865,
+              "char_range": [
+                26,
+                29
+              ],
+              "quote": "我多少钱",
+              "correction": "我付的钱",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "紧接主持人连续问谁付咖啡钱，来宾回答金额。"
+            },
+            {
+              "line": 867,
+              "char_range": [
+                5,
+                11
+              ],
+              "quote": "两个人没咖啡吗",
+              "correction": "两个人没喝咖啡吗",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文问两人咖啡馆见面时是否喝咖啡。"
+            },
+            {
+              "line": 871,
+              "char_range": [
+                5,
+                8
+              ],
+              "quote": "的直接说",
+              "correction": "你直接说",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "主持人催来宾直接复述对方说的话。"
+            },
+            {
+              "line": 989,
+              "char_range": [
+                19,
+                23
+              ],
+              "quote": "校园网报了",
+              "correction": "校园网暴了",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "后文讲述被同学骂汉奸和教导主任联系，语境是网络暴力。"
+            },
+            {
+              "line": 1003,
+              "char_range": [
+                19,
+                20
+              ],
+              "quote": "命名",
+              "correction": "匿名",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文反复谈校园墙发言及匿名。"
+            },
+            {
+              "line": 1003,
+              "char_range": [
+                34,
+                35
+              ],
+              "quote": "命名",
+              "correction": "匿名",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "上下文反复谈校园墙发言及匿名。"
+            },
+            {
+              "line": 1027,
+              "char_range": [
+                11,
+                12
+              ],
+              "quote": "立水",
+              "correction": "丽水",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同句紧接着正确说出浙江丽水。"
+            },
+            {
+              "line": 1027,
+              "char_range": [
+                21,
+                22
+              ],
+              "quote": "立水",
+              "correction": "丽水",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同句紧接着正确说出浙江丽水。"
+            },
+            {
+              "line": 1071,
+              "char_range": [
+                64,
+                66
+              ],
+              "quote": "网爆了",
+              "correction": "网暴了",
+              "confidence": "high",
+              "status": "corrected",
+              "reason": "同一段前一句已说“被网暴”，下文为同一网络霸凌话题。"
+            }
+          ],
+          "speaker_label_changes": {
+            "whole_line": 0,
+            "whole_line_source_lines": [],
+            "mixed_lines_split": 14,
+            "mixed_line_source_lines": [
+              205,
+              315,
+              321,
+              349,
+              417,
+              725,
+              817,
+              845,
+              865,
+              901,
+              909,
+              1083,
+              1165,
+              1171
+            ],
+            "new_turn_labels": 41,
+            "initial_label_changes": 0,
+            "initial_label_change_source_lines": []
+          },
+          "speaker_boundary_change_group_count": 14,
+          "speaker_boundary_source_lines": [
+            205,
+            315,
+            321,
+            349,
+            417,
+            725,
+            817,
+            845,
+            865,
+            901,
+            909,
+            1083,
+            1165,
+            1171
+          ],
+          "speaker_boundary_changes": [
+            {
+              "line": 205,
+              "segments": [
+                [
+                  5,
+                  19,
+                  "某网友"
+                ],
+                [
+                  20,
+                  52,
+                  "户晨风"
+                ],
+                [
+                  53,
+                  59,
+                  "某网友"
+                ],
+                [
+                  60,
+                  70,
+                  "户晨风"
+                ],
+                [
+                  71,
+                  86,
+                  "某网友"
+                ],
+                [
+                  87,
+                  97,
+                  "户晨风"
+                ]
+              ],
+              "reason": "L203主播询问皮肤异常；本行来宾回应后，主播说明颜色并要求就诊，双方再交替询问病程。"
+            },
+            {
+              "line": 315,
+              "segments": [
+                [
+                  5,
+                  81,
+                  "某网友"
+                ],
+                [
+                  82,
+                  126,
+                  "户晨风"
+                ]
+              ],
+              "reason": "来宾先介绍小学学历；“你是小学学历”“你父母应该坐牢”等是主播追问和评论，L317来宾继续解释退学经历。"
+            },
+            {
+              "line": 321,
+              "segments": [
+                [
+                  5,
+                  7,
+                  "某网友"
+                ],
+                [
+                  8,
+                  15,
+                  "户晨风"
+                ],
+                [
+                  16,
+                  49,
+                  "某网友"
+                ]
+              ],
+              "reason": "来宾说出“灯光”，主播追问“灯光是干什么的？”，来宾接着解释工作内容。"
+            },
+            {
+              "line": 349,
+              "segments": [
+                [
+                  5,
+                  23,
+                  "某网友"
+                ],
+                [
+                  24,
+                  37,
+                  "户晨风"
+                ],
+                [
+                  38,
+                  102,
+                  "某网友"
+                ]
+              ],
+              "reason": "来宾询问如何证明工资；主播插话“你说你的事”，来宾随即继续说明找工作的困难。"
+            },
+            {
+              "line": 417,
+              "segments": [
+                [
+                  5,
+                  10,
+                  "户晨风"
+                ],
+                [
+                  15,
+                  19,
+                  "某网友"
+                ]
+              ],
+              "reason": "原行内有明确的“某网友：”说话人标记。"
+            },
+            {
+              "line": 725,
+              "segments": [
+                [
+                  5,
+                  16,
+                  "某网友"
+                ],
+                [
+                  21,
+                  24,
+                  "户晨风"
+                ],
+                [
+                  29,
+                  155,
+                  "某网友"
+                ]
+              ],
+              "reason": "原行内明确交替写有“户晨风：”和“某网友：”标签。"
+            },
+            {
+              "line": 817,
+              "segments": [
+                [
+                  5,
+                  9,
+                  "某网友"
+                ],
+                [
+                  10,
+                  17,
+                  "户晨风"
+                ],
+                [
+                  18,
+                  28,
+                  "某网友"
+                ]
+              ],
+              "reason": "L815主播刚说完“说完了”；C10–17的“还有什么想讲的？”是主播接话，来宾从C18继续。"
+            },
+            {
+              "line": 845,
+              "segments": [
+                [
+                  5,
+                  10,
+                  "某网友"
+                ],
+                [
+                  11,
+                  18,
+                  "户晨风"
+                ]
+              ],
+              "reason": "来宾问是否去相亲，主播回答“我去了”。"
+            },
+            {
+              "line": 865,
+              "segments": [
+                [
+                  5,
+                  10,
+                  "某网友"
+                ],
+                [
+                  11,
+                  25,
+                  "户晨风"
+                ],
+                [
+                  26,
+                  34,
+                  "某网友"
+                ]
+              ],
+              "reason": "来宾先答咖啡馆；主播连续追问谁付钱，来宾回答金额。"
+            },
+            {
+              "line": 901,
+              "segments": [
+                [
+                  5,
+                  67,
+                  "户晨风"
+                ],
+                [
+                  68,
+                  102,
+                  "某网友"
+                ]
+              ],
+              "reason": "C5–67为主播追问约会细节，来宾从C68起说明对方问了哪些问题。"
+            },
+            {
+              "line": 909,
+              "segments": [
+                [
+                  5,
+                  31,
+                  "某网友"
+                ],
+                [
+                  32,
+                  65,
+                  "户晨风"
+                ]
+              ],
+              "reason": "来宾先复述相亲时间；C32起主播评价状态并催促继续说。"
+            },
+            {
+              "line": 1083,
+              "segments": [
+                [
+                  5,
+                  34,
+                  "某网友"
+                ],
+                [
+                  35,
+                  97,
+                  "户晨风"
+                ],
+                [
+                  98,
+                  114,
+                  "某网友"
+                ],
+                [
+                  115,
+                  123,
+                  "户晨风"
+                ],
+                [
+                  124,
+                  144,
+                  "某网友"
+                ]
+              ],
+              "reason": "来宾介绍自己才大一并表达不想读研；主播随后分析医生职业路径，双方交替讨论留学计划。"
+            },
+            {
+              "line": 1165,
+              "segments": [
+                [
+                  5,
+                  6,
+                  "某网友"
+                ],
+                [
+                  7,
+                  30,
+                  "户晨风"
+                ],
+                [
+                  31,
+                  47,
+                  "某网友"
+                ],
+                [
+                  48,
+                  67,
+                  "户晨风"
+                ]
+              ],
+              "reason": "来宾接完“五十音图”；主播要求自我介绍，来宾询问不会说的词，主播让其跳过。"
+            },
+            {
+              "line": 1171,
+              "segments": [
+                [
+                  5,
+                  62,
+                  "户晨风"
+                ],
+                [
+                  63,
+                  94,
+                  "某网友"
+                ],
+                [
+                  95,
+                  100,
+                  "户晨风"
+                ],
+                [
+                  101,
+                  107,
+                  "某网友"
+                ],
+                [
+                  108,
+                  117,
+                  "户晨风"
+                ],
+                [
+                  118,
+                  119,
+                  "某网友"
+                ],
+                [
+                  120,
+                  133,
+                  "户晨风"
+                ],
+                [
+                  134,
+                  141,
+                  "某网友"
+                ],
+                [
+                  142,
+                  148,
+                  "户晨风"
+                ],
+                [
+                  149,
+                  153,
+                  "某网友"
+                ],
+                [
+                  154,
+                  173,
+                  "户晨风"
+                ],
+                [
+                  174,
+                  180,
+                  "某网友"
+                ],
+                [
+                  181,
+                  221,
+                  "户晨风"
+                ],
+                [
+                  222,
+                  224,
+                  "某网友"
+                ],
+                [
+                  225,
+                  245,
+                  "户晨风"
+                ]
+              ],
+              "reason": "主播介绍日语测试后，来宾说明只会一句并回答学习时间和目标学校；后续鲁迅话题也有明确问答交替。"
+            }
+          ],
+          "initial_label_changes": [],
+          "speaker_lines_changed": [
+            205,
+            315,
+            321,
+            349,
+            417,
+            725,
+            817,
+            845,
+            865,
+            901,
+            909,
+            1083,
+            1165,
+            1171
+          ],
+          "low_confidence_candidates": [
+            {
+              "line": 215,
+              "type": "transcription_uncertain",
+              "quote": "显之类的",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "可能指皮肤术语，但无法唯一判定。"
+            },
+            {
+              "line": 397,
+              "type": "possible_wordplay_or_transcription_uncertain",
+              "quote": "麦炫风",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "可能是有意玩笑用语，未唯一确认。"
+            },
+            {
+              "line": 399,
+              "type": "possible_wordplay_or_transcription_uncertain",
+              "quote": "麦炫风",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "可能是有意玩笑用语，未唯一确认。"
+            },
+            {
+              "line": 401,
+              "type": "possible_wordplay_or_transcription_uncertain",
+              "quote": "麦炫风",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "可能是有意玩笑用语，未唯一确认。"
+            },
+            {
+              "line": 437,
+              "type": "speaker_boundary_uncertain",
+              "quote": "填表时交错的问答",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "无法仅凭文字确定全部说话人边界。"
+            },
+            {
+              "line": 459,
+              "type": "transcription_uncertain",
+              "quote": "家属还有个妹妹",
+              "candidate": "家里还有个妹妹",
+              "confidence": "low",
+              "status": "retained",
+              "reason": "候选不够确定，保留原文。"
+            },
+            {
+              "line": 469,
+              "type": "transcription_uncertain",
+              "quote": "关于“辍”字构成的口述",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "难以逐字确定原话。"
+            },
+            {
+              "line": 613,
+              "type": "transcription_uncertain",
+              "quote": "居住地点与就医路程",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "该段多处转写不清，无法唯一还原。"
+            },
+            {
+              "line": 737,
+              "type": "transcription_uncertain",
+              "quote": "独毛心独心术",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "无法唯一还原。"
+            },
+            {
+              "line": 781,
+              "type": "transcription_uncertain",
+              "quote": "全是大学",
+              "candidate": "全日制大学",
+              "confidence": "low",
+              "status": "retained",
+              "reason": "无法仅凭本句确认具体说法。"
+            },
+            {
+              "line": 881,
+              "type": "speaker_boundary_uncertain",
+              "quote": "同一行中的追问与回答",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "可能交错，但未贸然拆分。"
+            },
+            {
+              "line": 949,
+              "type": "transcription_uncertain",
+              "quote": "当时指出三千元",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "可能有转写错误，无法唯一确认。"
+            },
+            {
+              "line": 991,
+              "type": "possible_mechanical_repeat",
+              "positions": [
+                {
+                  "line": 991,
+                  "char_range": [
+                    13,
+                    40
+                  ]
+                }
+              ],
+              "quote": "连续28个“网”",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained_for_audio_review",
+              "reason": "无法仅凭文本确认重复边界和删除后句意。"
+            },
+            {
+              "line": 993,
+              "type": "transcription_uncertain",
+              "quote": "行者的五十万",
+              "candidate": "行走的五十万",
+              "confidence": "low",
+              "status": "retained",
+              "reason": "可能涉及该说法，但保留原文。"
+            },
+            {
+              "line": 997,
+              "type": "speaker_boundary_uncertain",
+              "quote": "来宾回答及疑似主播插话",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "具体话轮边界不够确定。"
+            },
+            {
+              "line": 1245,
+              "type": "transcription_uncertain",
+              "quote": "这责任不是状日",
+              "candidate": null,
+              "confidence": "low",
+              "status": "retained",
+              "reason": "难以唯一还原。"
+            },
+            {
+              "line": 1279,
+              "type": "transcription_uncertain",
+              "quote": "五迷三窍",
+              "candidate": "迷得五迷三道",
+              "confidence": "low",
+              "status": "retained",
+              "reason": "用词不确定，保留原文；句末多次“晚安/拜拜”作为正常直播收尾保留。"
+            }
+          ],
+          "mechanical_repeat_deletion": false,
+          "mechanical_repeat_deletion_count": 0,
+          "mechanical_repeat_deleted_characters": 0,
+          "mechanical_repeat_deletion_detail": "L991连续28个“网”无法仅凭文本确认边界及删除后句意，保留待听音；L1279重复“晚安/拜拜”属于直播收尾，保留。",
+          "removed_qa_turns": 0,
+          "other_findings": "无文件改名或-inc/-INC标记变化；未删除问答轮次。",
+          "text_correction_count": 43,
+          "text_correction_groups": 29,
+          "text_correction_source_lines": [
+            3,
+            11,
+            71,
+            75,
+            95,
+            127,
+            133,
+            143,
+            159,
+            273,
+            353,
+            389,
+            529,
+            591,
+            607,
+            611,
+            727,
+            747,
+            781,
+            785,
+            797,
+            865,
+            867,
+            871,
+            983,
+            989,
+            1003,
+            1027,
+            1071
+          ],
+          "pending_candidate_group_count": 17,
+          "candidate_source_lines": [
+            215,
+            397,
+            399,
+            401,
+            437,
+            459,
+            469,
+            613,
+            737,
+            781,
+            881,
+            949,
+            991,
+            993,
+            997,
+            1245,
+            1279
+          ],
+          "repeat_scan": {
+            "threshold_consecutive_identical_characters": 20,
+            "threshold_repeated_phrase_occurrences": 10,
+            "reviewed_through_line": 1279,
+            "confirmed_mechanical_repeat_findings": 0,
+            "deleted_runs": [],
+            "retained_runs": [
+              {
+                "line": 991,
+                "char_range": [
+                  13,
+                  40
+                ],
+                "pattern": "网",
+                "repetitions": 28,
+                "status": "retained_for_audio_review",
+                "reason": "连续重复明显，但仅凭文本无法确认词界和删除后句意；保留待听音确认。"
+              }
+            ]
+          }
+        },
+        "mechanical_repeat_deletion": false,
+        "removed_qa_turns": 0,
+        "rename": {
+          "from": "live/2025-04-08.md",
+          "to": "live/2025-04-08.md",
+          "status": "unchanged",
+          "reason": "未改名，保留原文件名。"
+        },
+        "body_modified": true,
+        "post_edit_bytes": 123414,
+        "post_edit_physical_lines": 1320,
+        "post_edit_blank_lines": 639,
+        "terminal_lf_after_edit": false,
+        "next_position": "#967 live/2025-04-07-INC.md L1/C1，开始前刷新正序进度并重算停止条件。",
+        "record": "review/reverse/968-live-2025-04-08.md",
+        "record_blob": "b1da2603955d2ddc148d27638fb1af40eba1081b",
+        "record_commit": "8820f9eac579f341e66f06c7524682bac727b844",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8820f9eac579f341e66f06c7524682bac727b844/review/reverse/968-live-2025-04-08.md#L1",
+        "body_blob": "15e099d6ebc80a624aba722355baf583d622bd9b",
+        "body_commit": "8820f9eac579f341e66f06c7524682bac727b844",
+        "body_url": "https://github.com/in-valid-username/hcf-corpus/blob/8820f9eac579f341e66f06c7524682bac727b844/live/2025-04-08.md#L1",
+        "coverage_note": "原始L1–L1279连续完整逐字覆盖；43处高置信度文字修正分布在29个原始行；14处混合话轮拆分，新增41个说话人标签；L991连续28个“网”保留待听音确认；无未读范围。",
+        "parallel_checkpoints": [
+          {
+            "observed_head": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+            "progress_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+            "progress_blob": "f84999882dba7cba947295d3b6aa97cd02581281",
+            "actual_record_commit": "7a143a8f68982c6228a86e62cd3e6bab7607fe2e",
+            "actual_record_blob": "5bc659ae0a4eeda64471dc8d67398dd18f989fc5",
+            "checked_at": "2026-12-14",
+            "checkpoint_position": "倒序#968完整审校并推送后、开始#967前刷新正序分支",
+            "forward_position": "正序远端进度记录确认#900 live/2024-10-04.md L1–L2049完整；#901 live/2024-10-05.md为下一份。",
+            "reverse_position": "倒序#968 live/2025-04-08.md L1–L1279完整；#967 live/2025-04-07-INC.md为下一份。",
+            "complete_front_date_gap_days": 186,
+            "next_front_date_gap_days": 184,
+            "uncovered_file_range": [
+              901,
+              967
+            ],
+            "uncovered_file_count": 67,
+            "confirmed_overlap": false,
+            "stop_conditions_met": false,
+            "coverage_uncertainty": "正序远端PROGRESS及逐文件记录确认#900完整；正序未推送的阅读可能使实际前沿更靠近。"
+          }
+        ]
       }
     ],
-    "next_position": "#969 live/2025-04-09.md L1–L2127连续完整；下一份#968 live/2025-04-08.md L1/C1。开始前刷新正序进度并重算停止条件。",
-    "complete_source_bytes_cumulative": 16351183,
-    "complete_source_physical_lines_cumulative": 196836,
+    "next_position": "#967 live/2025-04-07-INC.md L1/C1，开始前刷新正序进度并重算停止条件。",
+    "complete_source_bytes_cumulative": 16474088,
+    "complete_source_physical_lines_cumulative": 198115,
     "current_reverse_partial": null,
-    "last_complete_record_path": "review/reverse/969-live-2025-04-09.md",
-    "last_complete_record_commit": "aa2e6b08ba3e6fedf852067609691550d25247a7",
-    "last_complete_record_blob": "312c370e10839aa70f066c21277ef0c93151dea8",
-    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/aa2e6b08ba3e6fedf852067609691550d25247a7/review/reverse/969-live-2025-04-09.md#L1",
-    "last_complete_body_commit": "aa2e6b08ba3e6fedf852067609691550d25247a7",
-    "last_complete_body_blob": "3e8a85b77d91128ee718c7817d2b9db3989d955b",
-    "last_complete_body_url": "https://github.com/in-valid-username/hcf-corpus/blob/aa2e6b08ba3e6fedf852067609691550d25247a7/live/2025-04-09.md#L1"
+    "last_complete_record_path": "review/reverse/968-live-2025-04-08.md",
+    "last_complete_record_commit": "8820f9eac579f341e66f06c7524682bac727b844",
+    "last_complete_record_blob": "b1da2603955d2ddc148d27638fb1af40eba1081b",
+    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8820f9eac579f341e66f06c7524682bac727b844/review/reverse/968-live-2025-04-08.md#L1",
+    "last_complete_body_commit": "8820f9eac579f341e66f06c7524682bac727b844",
+    "last_complete_body_blob": "15e099d6ebc80a624aba722355baf583d622bd9b",
+    "last_complete_body_url": "https://github.com/in-valid-username/hcf-corpus/blob/8820f9eac579f341e66f06c7524682bac727b844/live/2025-04-08.md#L1"
   },
   "between_fronts": {
     "same_original_directory": true,
-    "date_gap_days": 190,
-    "completed_front_date_gap_days": 190,
-    "current_front_date_gap_days": 190,
+    "date_gap_days": 186,
+    "completed_front_date_gap_days": 186,
+    "current_front_date_gap_days": 186,
     "forward_front": {
-      "ordinal": 897,
-      "path": "live/2024-10-01.md",
-      "current_path": "live/2024-10-01.md",
-      "date": "2024-10-01",
+      "ordinal": 900,
+      "path": "live/2024-10-04.md",
+      "current_path": "live/2024-10-04.md",
+      "date": "2024-10-04",
       "status": "complete",
-      "last_complete_ordinal": 897,
-      "last_complete_original_path": "live/2024-10-01.md",
-      "pre_edit_bytes": 179069,
-      "pre_edit_physical_lines": 2257,
-      "baseline_blob": "ae908e49730851c89fba3310e900ef3219034302",
-      "coverage": "正序review/PROGRESS.md及逐文件记录确认#897 L1–L2257连续完整覆盖。",
-      "record_path": "review/2024-10-01.md",
-      "record_commit": "6a9567759ba54e949c680c2306de002d5f07f36d",
-      "record_blob": "7f97857bf5b5df7f3f56c39d41d1026942337ee5",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/6a9567759ba54e949c680c2306de002d5f07f36d/review/2024-10-01.md#L1",
-      "body_commit": "cfdbc35432a798bde3abe4e3f8cc1bf791892b95",
-      "body_blob": "11df43b7b0c121c8c9656e160b3f42f91e4f16a6",
-      "next_position": "#898 live/2024-10-02.md L1/C1；正序远端未推送阅读可能领先。"
+      "last_complete_ordinal": 900,
+      "last_complete_original_path": "live/2024-10-04.md",
+      "pre_edit_bytes": 170035,
+      "pre_edit_physical_lines": 2049,
+      "baseline_blob": "d7af2eaac20a1db2c0967da2d89de53d1389921f",
+      "coverage": "正序review/PROGRESS.md及逐文件记录确认#900 L1–L2049连续完整覆盖。",
+      "record_path": "review/2024-10-04.md",
+      "record_commit": "7a143a8f68982c6228a86e62cd3e6bab7607fe2e",
+      "record_blob": "5bc659ae0a4eeda64471dc8d67398dd18f989fc5",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7a143a8f68982c6228a86e62cd3e6bab7607fe2e/review/2024-10-04.md#L1",
+      "body_commit": "8eeb706d06b460c97588ee9a02a53e0e037530d0",
+      "body_blob": "529ddd02087e552f64db9238f5fdd728bb83f1e0",
+      "next_position": "#901 live/2024-10-05.md L1/C1。"
     },
     "reverse_front": {
-      "ordinal": 969,
-      "path": "live/2025-04-09.md",
-      "date": "2025-04-09",
+      "ordinal": 968,
+      "path": "live/2025-04-08.md",
+      "date": "2025-04-08",
       "status": "complete_modified",
-      "last_complete_ordinal": 969,
-      "coverage": "#969 L1–L2127连续完整；39处高置信文字修正、8处混合话轮拆分；无删除整轮或改名。",
-      "next_position": "#968 live/2025-04-08.md L1/C1",
-      "record_path": "review/reverse/969-live-2025-04-09.md",
-      "record_commit": "aa2e6b08ba3e6fedf852067609691550d25247a7",
-      "record_blob": "312c370e10839aa70f066c21277ef0c93151dea8",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/aa2e6b08ba3e6fedf852067609691550d25247a7/review/reverse/969-live-2025-04-09.md#L1",
-      "body_commit": "aa2e6b08ba3e6fedf852067609691550d25247a7",
-      "body_blob": "3e8a85b77d91128ee718c7817d2b9db3989d955b"
+      "last_complete_ordinal": 968,
+      "coverage": "#968 L1–L1279连续完整；43处高置信度文字修正、14处混合话轮拆分；无删除问答或改名。",
+      "next_position": "#967 live/2025-04-07-INC.md L1/C1",
+      "record_path": "review/reverse/968-live-2025-04-08.md",
+      "record_commit": "8820f9eac579f341e66f06c7524682bac727b844",
+      "record_blob": "b1da2603955d2ddc148d27638fb1af40eba1081b",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8820f9eac579f341e66f06c7524682bac727b844/review/reverse/968-live-2025-04-08.md#L1",
+      "body_commit": "8820f9eac579f341e66f06c7524682bac727b844",
+      "body_blob": "15e099d6ebc80a624aba722355baf583d622bd9b"
     },
     "current_forward_ref": {
       "branch": "corpus-review",
-      "remote_head": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
-      "progress_commit": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
-      "progress_blob": "4df95e8b97e59fa74f7f2fee70b2d54298548530",
-      "actual_record_commit": "6a9567759ba54e949c680c2306de002d5f07f36d",
-      "actual_record_blob": "7f97857bf5b5df7f3f56c39d41d1026942337ee5",
-      "last_complete_ordinal": 897,
-      "last_complete_original_path": "live/2024-10-01.md",
-      "last_complete_coverage": "L1–L2257 complete",
-      "next_ordinal": 898,
-      "next_original_path": "live/2024-10-02.md",
-      "next_file_baseline_blob": "293844de0d03bba1dddaa419c5345d496a7b90fc",
-      "coverage_of_next_file": "unknown; no pushed coverage record; remote may lag.",
-      "checked_at": "2026-12-14"
+      "remote_head": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+      "remote_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+      "checked_at": "2026-12-14",
+      "progress_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+      "progress_file": "review/PROGRESS.md",
+      "progress_file_blob_sha": "f84999882dba7cba947295d3b6aa97cd02581281",
+      "progress_blob": "f84999882dba7cba947295d3b6aa97cd02581281",
+      "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3/review/PROGRESS.md#L1",
+      "coverage_checkpoint_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+      "progress_file_content_through_ordinal": 900,
+      "confirmed_complete_count": 900,
+      "actual_record_confirmed_complete_count": 900,
+      "last_complete_ordinal": 900,
+      "actual_record_confirmed_last_complete": "live/2024-10-04.md",
+      "last_complete_original_path": "live/2024-10-04.md",
+      "last_complete_baseline_blob": "d7af2eaac20a1db2c0967da2d89de53d1389921f",
+      "actual_record_commit": "7a143a8f68982c6228a86e62cd3e6bab7607fe2e",
+      "completion_record_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+      "actual_record_blob": "5bc659ae0a4eeda64471dc8d67398dd18f989fc5",
+      "actual_record_path": "review/2024-10-04.md",
+      "actual_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7a143a8f68982c6228a86e62cd3e6bab7607fe2e/review/2024-10-04.md#L1",
+      "actual_record_coverage": "#900 live/2024-10-04.md L1–L2049连续完整覆盖；PROGRESS及逐文件记录确认覆盖完整。",
+      "next_original_ordinal": 901,
+      "next_original_path": "live/2024-10-05.md",
+      "front_ordinal": 900,
+      "front_path": "live/2024-10-04.md",
+      "front_current_path": "live/2024-10-04.md",
+      "front_date": "2024-10-04",
+      "current_front_date": "2024-10-04",
+      "current_path": "live/2024-10-04.md",
+      "next_position": "#900 L1–L2049完整；下一份#901 live/2024-10-05.md L1/C1。",
+      "pre_edit_bytes": 170035,
+      "pre_edit_physical_lines": 2049,
+      "baseline_blob": "d7af2eaac20a1db2c0967da2d89de53d1389921f",
+      "last_complete_record_path": "review/2024-10-04.md",
+      "last_complete_record_commit": "7a143a8f68982c6228a86e62cd3e6bab7607fe2e",
+      "last_complete_record_blob": "5bc659ae0a4eeda64471dc8d67398dd18f989fc5",
+      "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7a143a8f68982c6228a86e62cd3e6bab7607fe2e/review/2024-10-04.md#L1",
+      "next_file_baseline_blob": "538c20d7e4ac681aa526c1ab4449aaf30c00d0c7",
+      "coverage_uncertainty": "正序review/PROGRESS.md及实际逐文件报告确认#900完整；未推送阅读可能使实际前沿更靠近。",
+      "previously_observed_head": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
+      "previously_observed_front": "此前远端确认#897 live/2024-10-01.md L1–L2257完整；#898为下一份。",
+      "previously_observed_head_is_ancestor": true,
+      "next_front_record_path": null,
+      "next_front_record_commit": null,
+      "next_front_record_blob": null,
+      "latest_observed_body_commit": "8eeb706d06b460c97588ee9a02a53e0e037530d0",
+      "latest_observed_body_blob": "529ddd02087e552f64db9238f5fdd728bb83f1e0",
+      "latest_observed_body_path": "live/2024-10-04.md",
+      "latest_observed_body_note": "#900 正文最终blob。",
+      "actual_position_unknown": true,
+      "last_complete_original_blob": "d7af2eaac20a1db2c0967da2d89de53d1389921f"
     },
     "next_frontier_dates": {
-      "current_gap_days": 190,
-      "forward_current": "2024-10-01",
-      "forward_last_complete": "2024-10-01",
-      "forward_next_file": "2024-10-02 (#898)",
-      "reverse_current": "2025-04-09",
-      "reverse_last_complete": "2025-04-09",
-      "reverse_next_file": "2025-04-08 (#968)",
-      "next_file_gap_days": 188
+      "current_gap_days": 186,
+      "forward_current": "2024-10-04",
+      "forward_last_complete": "2024-10-04",
+      "forward_next_file": "2024-10-05 (#901)",
+      "reverse_current": "2025-04-08",
+      "reverse_last_complete": "2025-04-08",
+      "reverse_next_file": "2025-04-07 (#967)",
+      "next_file_gap_days": 184
     },
-    "uncovered_count": 71,
-    "uncovered_full_files_count": 71,
+    "uncovered_count": 67,
+    "uncovered_full_files_count": 67,
     "uncovered_partial_files_count": 0,
     "uncovered_unreviewed_front_files_count": 2,
     "uncovered_original_ordinal_range": [
-      898,
-      968
+      901,
+      967
     ],
-    "uncovered_note": "正序#897 live/2024-10-01.md与倒序#969 live/2025-04-09.md均已连续完整覆盖；下一候选分别为#898 live/2024-10-02.md及#968 live/2025-04-08.md。#898–#968共71份未覆盖；当前前沿日期差190天，下一候选前沿差188天，未发现重叠，自动停止条件未触发。",
-    "coverage_uncertainty": "正序远端进度确认#897完整；未推送阅读可能使真实位置更靠近。",
-    "front_coverage": "正序#897 L1–L2257完整、下一项#898；倒序#969 L1–L2127完整、下一项#968。",
+    "uncovered_note": "正序#900 live/2024-10-04.md与倒序#968 live/2025-04-08.md均已连续完整覆盖；下一候选分别为#901 live/2024-10-05.md及#967 live/2025-04-07-INC.md。#901–#967共67份未覆盖；当前前沿日期差186天，下一候选前沿日期差184天，未发现重叠，自动停止条件未触发。",
+    "coverage_uncertainty": "正序远端PROGRESS及逐文件报告确认#900；未推送阅读可能使实际位置更靠近。",
+    "front_coverage": "正序#900 L1–L2049完整、下一项#901；倒序#968 L1–L1279完整、下一项#967。",
     "forward_pending_finalization_files_count": 0,
-    "between_current_fronts_strict_file_count": 71,
-    "inclusive_uncovered_files": 71,
+    "between_current_fronts_strict_file_count": 67,
+    "inclusive_uncovered_files": 67,
     "checked_at": "2026-12-14",
     "uncovered_unknown_files_count": 0,
     "uncovered_unconfirmed_front_files_count": 0,
@@ -92824,90 +95012,90 @@
     "current_reverse_partial": null
   },
   "state_counts": {
-    "complete_modified": 108,
+    "complete_modified": 109,
     "complete_no_change": 0,
     "partial": 0,
     "unread_or_uncertain": 0,
-    "unreviewed": 968
+    "unreviewed": 967
   },
   "stop": {
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
+    "checked_forward_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
     "basis": {
       "same_original_directory": true,
-      "forward_front": "正序远端PROGRESS及实际记录确认#897 live/2024-10-01.md L1–L2257完整；下一份#898 live/2024-10-02.md。",
-      "reverse_front": "倒序#969 live/2025-04-09.md L1–L2127完整；下一份#968 live/2025-04-08.md。",
-      "date_gap_days": 190,
-      "current_workfront_date_gap_days": 190,
-      "next_candidate_date_gap_days": 188,
-      "strict_uncovered_full_files": 71,
-      "uncovered_files_including_frontiers": 71,
+      "forward_front": "正序远端PROGRESS及实际记录确认#900 live/2024-10-04.md L1–L2049完整；下一份#901 live/2024-10-05.md。",
+      "reverse_front": "倒序#968 live/2025-04-08.md L1–L1279完整；#967 live/2025-04-07-INC.md为下一份。",
+      "date_gap_days": 186,
+      "current_workfront_date_gap_days": 186,
+      "next_candidate_date_gap_days": 184,
+      "strict_uncovered_full_files": 67,
+      "uncovered_files_including_frontiers": 67,
       "uncovered_partial_files": 0,
-      "unstarted_reverse_front_file": "#968 live/2025-04-08.md",
-      "unconfirmed_forward_candidate": "#898 live/2024-10-02.md（远端可能滞后）",
-      "unconfirmed_forward_front_file": "#898 live/2024-10-02.md",
+      "unstarted_reverse_front_file": "#967 live/2025-04-07-INC.md",
+      "unconfirmed_forward_candidate": "#901 live/2024-10-05.md（远端可能滞后）",
+      "unconfirmed_forward_front_file": "#901 live/2024-10-05.md",
       "partial_reverse_front_file": null
     },
-    "reason": "正序#897与倒序#969均完整覆盖，当前同目录前沿日期相差190天；下一候选日期相差188天，#898–#968共71份未覆盖文件，自动停止条件未触发。",
-    "position_uncertainty": "正序最新可确认远端记录为#897；未推送阅读可能使实际前沿更靠近。"
+    "reason": "正序#900与倒序#968均完整覆盖，当前同目录前沿日期相差186天；下一候选日期相差184天，#901–#967共67份未覆盖文件，自动停止条件未触发。",
+    "position_uncertainty": "正序最新可确认远端记录为#900；未推送阅读可能使实际前沿更靠近。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
-    "files": 108,
-    "pre_edit_bytes": 16351183,
-    "pre_edit_physical_lines": 196836
+    "files": 109,
+    "pre_edit_bytes": 16474088,
+    "pre_edit_physical_lines": 198115
   },
   "reverse_actual_coverage": {
-    "complete_files": 108,
-    "complete_physical_lines": 196836,
+    "complete_files": 109,
+    "complete_physical_lines": 198115,
     "partial_files": 0,
     "partial_physical_lines": 0,
-    "note": "108份完整覆盖196,836个基线物理行；当前无部分覆盖文件。"
+    "note": "109份完整覆盖198,115个基线物理行；当前无部分覆盖文件。"
   },
-  "next_position": "#969 live/2025-04-09.md L1–L2127连续完整；下一份#968 live/2025-04-08.md L1/C1。开始前刷新正序进度并重算停止条件。",
-  "coverage_uncertainty": "正序分支远端实际记录确认#897完整，倒序已连续覆盖至#969；正序尚未推送的阅读可能使两端更接近。",
+  "next_position": "#967 live/2025-04-07-INC.md L1/C1，开始前刷新正序进度并重算停止条件。",
+  "coverage_uncertainty": "正序远端记录确认#900完整，倒序已连续覆盖至#968；正序尚未推送的阅读可能使两端更接近。",
   "coordination": {
     "forward_reachable_frontier": {
-      "ordinal": 897,
-      "path": "live/2024-10-01.md",
-      "current_path": "live/2024-10-01.md",
-      "date": "2024-10-01",
+      "ordinal": 900,
+      "path": "live/2024-10-04.md",
+      "current_path": "live/2024-10-04.md",
+      "date": "2024-10-04",
       "status": "complete",
-      "last_complete_ordinal": 897,
-      "last_complete_original_path": "live/2024-10-01.md",
-      "pre_edit_bytes": 179069,
-      "pre_edit_physical_lines": 2257,
-      "baseline_blob": "ae908e49730851c89fba3310e900ef3219034302",
-      "coverage": "正序review/PROGRESS.md及逐文件记录确认#897 L1–L2257连续完整覆盖。",
-      "record_path": "review/2024-10-01.md",
-      "record_commit": "6a9567759ba54e949c680c2306de002d5f07f36d",
-      "record_blob": "7f97857bf5b5df7f3f56c39d41d1026942337ee5",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/6a9567759ba54e949c680c2306de002d5f07f36d/review/2024-10-01.md#L1",
-      "body_commit": "cfdbc35432a798bde3abe4e3f8cc1bf791892b95",
-      "body_blob": "11df43b7b0c121c8c9656e160b3f42f91e4f16a6",
-      "next_position": "#898 live/2024-10-02.md L1/C1；正序远端未推送阅读可能领先。"
+      "last_complete_ordinal": 900,
+      "last_complete_original_path": "live/2024-10-04.md",
+      "pre_edit_bytes": 170035,
+      "pre_edit_physical_lines": 2049,
+      "baseline_blob": "d7af2eaac20a1db2c0967da2d89de53d1389921f",
+      "coverage": "正序review/PROGRESS.md及逐文件记录确认#900 L1–L2049连续完整覆盖。",
+      "record_path": "review/2024-10-04.md",
+      "record_commit": "7a143a8f68982c6228a86e62cd3e6bab7607fe2e",
+      "record_blob": "5bc659ae0a4eeda64471dc8d67398dd18f989fc5",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/7a143a8f68982c6228a86e62cd3e6bab7607fe2e/review/2024-10-04.md#L1",
+      "body_commit": "8eeb706d06b460c97588ee9a02a53e0e037530d0",
+      "body_blob": "529ddd02087e552f64db9238f5fdd728bb83f1e0",
+      "next_position": "#901 live/2024-10-05.md L1/C1。"
     },
     "reverse_frontier": {
-      "ordinal": 969,
-      "path": "live/2025-04-09.md",
-      "date": "2025-04-09",
+      "ordinal": 968,
+      "path": "live/2025-04-08.md",
+      "date": "2025-04-08",
       "status": "complete_modified",
-      "last_complete_ordinal": 969,
-      "coverage": "#969 L1–L2127连续完整；39处高置信文字修正、8处混合话轮拆分；无删除整轮或改名。",
-      "next_position": "#968 live/2025-04-08.md L1/C1",
-      "record_path": "review/reverse/969-live-2025-04-09.md",
-      "record_commit": "aa2e6b08ba3e6fedf852067609691550d25247a7",
-      "record_blob": "312c370e10839aa70f066c21277ef0c93151dea8",
-      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/aa2e6b08ba3e6fedf852067609691550d25247a7/review/reverse/969-live-2025-04-09.md#L1",
-      "body_commit": "aa2e6b08ba3e6fedf852067609691550d25247a7",
-      "body_blob": "3e8a85b77d91128ee718c7817d2b9db3989d955b"
+      "last_complete_ordinal": 968,
+      "coverage": "#968 L1–L1279连续完整；43处高置信度文字修正、14处混合话轮拆分；无删除问答或改名。",
+      "next_position": "#967 live/2025-04-07-INC.md L1/C1",
+      "record_path": "review/reverse/968-live-2025-04-08.md",
+      "record_commit": "8820f9eac579f341e66f06c7524682bac727b844",
+      "record_blob": "b1da2603955d2ddc148d27638fb1af40eba1081b",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/8820f9eac579f341e66f06c7524682bac727b844/review/reverse/968-live-2025-04-08.md#L1",
+      "body_commit": "8820f9eac579f341e66f06c7524682bac727b844",
+      "body_blob": "15e099d6ebc80a624aba722355baf583d622bd9b"
     },
     "same_directory": true,
-    "date_gap_days_current_reachable": 190,
-    "whole_files_between_current_reachable_frontiers": 71,
-    "unreviewed_files_inclusive_fronts": 71,
+    "date_gap_days_current_reachable": 186,
+    "whole_files_between_current_reachable_frontiers": 67,
+    "unreviewed_files_inclusive_fronts": 67,
     "stop_condition_met": false,
     "confirmed_overlap": [],
     "checked_at": "2026-12-14",
@@ -92933,25 +95121,25 @@
       "coverage": "远端PROGRESS确认#888；下一份#889，未推送阅读可能领先。"
     },
     "latest_forward_snapshot_before_next_file": {
-      "observed_head": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
-      "progress_commit": "f7dcb6c3f2d7f7cbf51f83042a07a907c3076580",
-      "progress_blob": "4df95e8b97e59fa74f7f2fee70b2d54298548530",
-      "actual_record_commit": "6a9567759ba54e949c680c2306de002d5f07f36d",
-      "actual_record_blob": "7f97857bf5b5df7f3f56c39d41d1026942337ee5",
+      "observed_head": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+      "progress_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+      "progress_blob": "f84999882dba7cba947295d3b6aa97cd02581281",
+      "actual_record_commit": "7a143a8f68982c6228a86e62cd3e6bab7607fe2e",
+      "actual_record_blob": "5bc659ae0a4eeda64471dc8d67398dd18f989fc5",
       "checked_at": "2026-12-14",
-      "checkpoint_position": "#969完整审校后、启动#968前刷新正序分支",
-      "forward_position": "正序#897 live/2024-10-01.md L1–L2257完整；#898 live/2024-10-02.md为下一份。",
-      "reverse_position": "倒序#969 live/2025-04-09.md L1–L2127完整；#968 live/2025-04-08.md为下一份。",
-      "complete_front_date_gap_days": 190,
-      "next_front_date_gap_days": 188,
+      "checkpoint_position": "倒序#968完整审校并推送后，准备开始#967前刷新正序分支",
+      "forward_position": "正序#900 live/2024-10-04.md L1–L2049完整；#901 live/2024-10-05.md为下一份。",
+      "reverse_position": "倒序#968 live/2025-04-08.md L1–L1279完整；#967 live/2025-04-07-INC.md为下一份。",
+      "complete_front_date_gap_days": 186,
+      "next_front_date_gap_days": 184,
       "uncovered_file_range": [
-        898,
-        968
+        901,
+        967
       ],
-      "uncovered_file_count": 71,
+      "uncovered_file_count": 67,
       "confirmed_overlap": false,
       "stop_conditions_met": false,
-      "coverage_uncertainty": "远端正序进度及实际逐文件记录确认#897完整；未推送阅读可能使实际位置更靠近。"
+      "coverage_uncertainty": "正序远端进度及实际逐文件记录确认#900完整；未推送阅读可能使实际位置更靠近。"
     },
     "latest_forward_snapshot_after_972_complete": {
       "remote_head": "a217bf2b44430a2e737414f3b61c938995d46dbc",
@@ -93039,6 +95227,29 @@
       "confirmed_overlap": false,
       "stop_conditions_met": false,
       "coverage_uncertainty": "远端正序进度及实际逐文件记录确认#897完整；未推送阅读可能使实际位置更靠近。"
+    },
+    "date_gap_days_next_candidates": 184,
+    "latest_forward_snapshot_after_968_complete": {
+      "remote_head": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+      "progress_commit": "cdfca5ed6d9530b604ff02673bbe7c3cedf5d3b3",
+      "progress_blob": "f84999882dba7cba947295d3b6aa97cd02581281",
+      "actual_coverage_record_commit": "7a143a8f68982c6228a86e62cd3e6bab7607fe2e",
+      "actual_coverage_record_blob": "5bc659ae0a4eeda64471dc8d67398dd18f989fc5",
+      "last_complete_ordinal": 900,
+      "last_complete_path": "live/2024-10-04.md",
+      "last_complete_coverage": "L1–L2049 complete",
+      "next_ordinal": 901,
+      "next_path": "live/2024-10-05.md",
+      "next_baseline_blob": "538c20d7e4ac681aa526c1ab4449aaf30c00d0c7",
+      "checked_at": "2026-12-14",
+      "checkpoint_position": "after reverse #968 complete; before #967",
+      "reverse_position": "#968 L1–L1279 complete; #967 unstarted",
+      "date_gap_days": 186,
+      "next_file_date_gap_days": 184,
+      "strict_files_between_frontiers": 67,
+      "inclusive_uncovered_files": 67,
+      "stop_condition_met": false,
+      "coverage": "远端PROGRESS及逐文件记录确认#900；未推送阅读可能领先。"
     }
   }
 }
