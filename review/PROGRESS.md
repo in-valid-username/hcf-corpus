@@ -22,9 +22,9 @@
 
 ## 第895份完成（2026-12-14）
 
-- 原路径、现路径均为 live/2024-09-29.md，无 -inc/-INC 标记；基线原文179,900字节、2,695个物理行（1,347空行），无末尾LF；修订正文179,532字节、2,705行（1,352空行），无末尾LF。原始L1–L2695连续逐字覆盖，93条长行均读至末字符。
-- 91处高置信文字修正已改；8处有相邻连麦队列证据的整行标签纠正，另将5条含来宾/主持人话语的混合行按边界拆分。确认L1335中段机械重复并只删除146个连续“一”，保留同一话轮其余内容及相邻轮次。低置信候选保留，详情见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/56be38e5872ef550a71af1ecb75ee3df031b6d30/review/2024-09-29.md#L1)。
-- 正文提交：[a66efa2a9b8b76143102fd105c9ae792b8954e05](https://github.com/in-valid-username/hcf-corpus/commit/a66efa2a9b8b76143102fd105c9ae792b8954e05)，最终blob ce819e62211e90a20bc08bfe00f2916af5e8777c；逐文件记录提交：[56be38e5872ef550a71af1ecb75ee3df031b6d30](https://github.com/in-valid-username/hcf-corpus/commit/56be38e5872ef550a71af1ecb75ee3df031b6d30)。
+- 原路径、现路径均为 live/2024-09-29.md，无 -inc/-INC 标记；基线原文179,900字节、2,695个物理行（1,347空行），无末尾LF；修订正文179,546字节、2,707行（1,353空行），无末尾LF。原始L1–L2695连续逐字覆盖，93条长行均读至末字符。
+- 91处高置信文字修正已改；7处整行标签纠正，另将6条含来宾/主持人话语的混合行按边界拆分。确认L1335中段机械重复并只删除146个连续“一”，保留同一话轮其余内容及相邻轮次。低置信候选保留，详情见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/c828e955ef920fbcc3631147cf8ab89f1119470e/review/2024-09-29.md#L1)。
+- 正文文字修订提交：[a66efa2a9b8b76143102fd105c9ae792b8954e05](https://github.com/in-valid-username/hcf-corpus/commit/a66efa2a9b8b76143102fd105c9ae792b8954e05)，随后修正L625说话人边界提交：[0f07098512af0a2ca611a6f4ae23184e1d937aba](https://github.com/in-valid-username/hcf-corpus/commit/0f07098512af0a2ca611a6f4ae23184e1d937aba)，最终blob 628bc59c039e501361f8197a02fcc3d18ecbf9c6；逐文件记录提交：[56be38e5872ef550a71af1ecb75ee3df031b6d30](https://github.com/in-valid-username/hcf-corpus/commit/56be38e5872ef550a71af1ecb75ee3df031b6d30)。
 
 ## 第894份完成（2026-12-14）
 
