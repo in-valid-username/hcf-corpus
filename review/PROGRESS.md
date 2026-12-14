@@ -1626,3 +1626,9 @@
 - `live/2025-03-16.md` 基线109,429字节、1,263物理行，L1–L1263/EOF连续覆盖；修订后109,469字节、1,267行。应用43处高置信文字修正，并依相邻话轮在L785拆出一段户晨风发言；未发现需删除的机械重复。
 - 正文提交：[d01a29fe72fe69503fd3ef4f9fc4cecde12e676b](https://github.com/in-valid-username/hcf-corpus/commit/d01a29fe72fe69503fd3ef4f9fc4cecde12e676b)，最终blob `2e6ee190ef026c9fd0dbee6f9abbbffa49f0fd3d`；逐文件报告：[b98f4ba08d5665078f06aa6174e4cdc9396205e7](https://github.com/in-valid-username/hcf-corpus/commit/b98f4ba08d5665078f06aa6174e4cdc9396205e7/review/2025-03-16.md#L1)。
 
+## 第952份提前完成（尚未计入连续覆盖；2026-12-14）
+
+- `live/2025-03-22.md` 基线161,678字节、2,049物理行，L1–L2049/EOF连续覆盖；修订后162,022字节、2,099行。应用12个原始C范围文字修正、11处分段话轮修正；机械重复扫描未发现需要删除项。
+- 正文提交：[35470f65563282583f8952a00517c5ca1a8ff84a](https://github.com/in-valid-username/hcf-corpus/commit/35470f65563282583f8952a00517c5ca1a8ff84a)，最终blob `25d25f170f8cd1e568aaffae5aee0e1931194af0`；逐文件报告：[220695271990224971a323553cb62e85da0290c7](https://github.com/in-valid-username/hcf-corpus/commit/220695271990224971a323553cb62e85da0290c7/review/2025-03-22.md#L1)。
+- 此项尚未计入顶部连续覆盖数；当前最低续接位置为第950份 `live/2025-03-20.md`，L1/C1。
+
