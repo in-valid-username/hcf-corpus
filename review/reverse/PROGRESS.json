@@ -100766,7 +100766,7 @@
         ]
       }
     ],
-    "next_position": "#963 live/2025-04-03.md 原始L2148/C1；L1–L2147连续完整覆盖。",
+    "next_position": "#963 live/2025-04-03.md 原始L2458/C1；L1–L2457连续完整覆盖。",
     "complete_source_bytes_cumulative": 17014080,
     "complete_source_physical_lines_cumulative": 204145,
     "current_reverse_partial": {
@@ -100781,10 +100781,10 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 2147,
+        "last_line": 2457,
         "unread_ranges": [
           [
-            2148,
+            2458,
             2595
           ]
         ],
@@ -100844,6 +100844,94 @@
           [
             2147,
             2147
+          ],
+          [
+            2148,
+            2200
+          ],
+          [
+            2201,
+            2258
+          ],
+          [
+            2259,
+            2259
+          ],
+          [
+            2260,
+            2266
+          ],
+          [
+            2267,
+            2267
+          ],
+          [
+            2268,
+            2272
+          ],
+          [
+            2273,
+            2273
+          ],
+          [
+            2274,
+            2278
+          ],
+          [
+            2279,
+            2279
+          ],
+          [
+            2280,
+            2302
+          ],
+          [
+            2303,
+            2306
+          ],
+          [
+            2307,
+            2307
+          ],
+          [
+            2308,
+            2340
+          ],
+          [
+            2341,
+            2380
+          ],
+          [
+            2381,
+            2381
+          ],
+          [
+            2382,
+            2386
+          ],
+          [
+            2387,
+            2387
+          ],
+          [
+            2388,
+            2392
+          ],
+          [
+            2393,
+            2434
+          ],
+          [
+            2435,
+            2435
+          ],
+          [
+            2436,
+            2456
+          ],
+          [
+            2457,
+            2457
           ]
         ],
         "long_lines": [
@@ -101526,9 +101614,159 @@
                 1093
               ]
             ]
+          },
+          {
+            "line": 2259,
+            "codepoints": 179,
+            "read_chunks": [
+              [
+                1,
+                179
+              ]
+            ]
+          },
+          {
+            "line": 2267,
+            "codepoints": 215,
+            "read_chunks": [
+              [
+                1,
+                180
+              ],
+              [
+                181,
+                215
+              ]
+            ]
+          },
+          {
+            "line": 2273,
+            "codepoints": 447,
+            "read_chunks": [
+              [
+                1,
+                180
+              ],
+              [
+                181,
+                360
+              ],
+              [
+                361,
+                447
+              ]
+            ]
+          },
+          {
+            "line": 2279,
+            "codepoints": 269,
+            "read_chunks": [
+              [
+                1,
+                180
+              ],
+              [
+                181,
+                269
+              ]
+            ]
+          },
+          {
+            "line": 2303,
+            "codepoints": 155,
+            "read_chunks": [
+              [
+                1,
+                155
+              ]
+            ]
+          },
+          {
+            "line": 2307,
+            "codepoints": 431,
+            "read_chunks": [
+              [
+                1,
+                200
+              ],
+              [
+                201,
+                400
+              ],
+              [
+                401,
+                431
+              ]
+            ]
+          },
+          {
+            "line": 2341,
+            "codepoints": 122,
+            "read_chunks": [
+              [
+                1,
+                122
+              ]
+            ]
+          },
+          {
+            "line": 2381,
+            "codepoints": 229,
+            "read_chunks": [
+              [
+                1,
+                160
+              ],
+              [
+                161,
+                229
+              ]
+            ]
+          },
+          {
+            "line": 2387,
+            "codepoints": 223,
+            "read_chunks": [
+              [
+                1,
+                110
+              ],
+              [
+                111,
+                223
+              ]
+            ]
+          },
+          {
+            "line": 2435,
+            "codepoints": 290,
+            "read_chunks": [
+              [
+                1,
+                180
+              ],
+              [
+                181,
+                290
+              ]
+            ]
+          },
+          {
+            "line": 2457,
+            "codepoints": 263,
+            "read_chunks": [
+              [
+                1,
+                180
+              ],
+              [
+                181,
+                263
+              ]
+            ]
           }
         ],
-        "long_line_count_over_120": 60,
+        "long_line_count_over_120": 71,
         "long_line_count_over_600": 3,
         "truncated_output_reread": [
           [
@@ -101639,7 +101877,7 @@
       "body_modified": false,
       "post_edit_bytes": null,
       "post_edit_physical_lines": null,
-      "next_position": "#963 live/2025-04-03.md 原始L2148/C1；L1–L2147连续完整覆盖。",
+      "next_position": "#963 live/2025-04-03.md 原始L2458/C1；L1–L2457连续完整覆盖。",
       "parallel_checkpoints": [
         {
           "observed_head": "0a76c16790c977bd54076e76e01b8e5bbaad1965",
@@ -101674,8 +101912,8 @@
       ],
       "uncovered_file_count": 41,
       "stop_conditions_met": false,
-      "completed_lines": 2147,
-      "next_line": 2148,
+      "completed_lines": 2457,
+      "next_line": 2458,
       "findings_observed_so_far": [
         {
           "line": 1955,
@@ -101793,6 +102031,123 @@
           "reason": "同一段多次出现，但原词边界与具体说法不唯一。",
           "confidence": "low",
           "status": "retain"
+        },
+        {
+          "line": 2167,
+          "type": "transcription",
+          "quote": "张嘴不闭嘴大部分人",
+          "proposed": "删去“张嘴”后的“不”，保留“张嘴闭嘴”",
+          "reason": "固定口语表达与同句前半句“张嘴闭嘴大部分人”一致。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2193,
+          "type": "speaker_boundary_candidate",
+          "quote": "L2191“我。”／L2193“饿。”／L2195“不死”",
+          "proposed": "可能是跨行接话，暂不改标",
+          "reason": "内容像“我饿不死”的接续，但当前标注也可能反映重叠发言，无法唯一确定。",
+          "confidence": "low",
+          "status": "retain"
+        },
+        {
+          "line": 2197,
+          "type": "transcription",
+          "quote": "你这辈子不就碌无为就渡过去了吗",
+          "proposed": "“碌无为”→“碌碌无为”",
+          "reason": "固定成语“碌碌无为”，语境在描述人生状态。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2207,
+          "type": "transcription",
+          "quote": "我当时都在找好了",
+          "proposed": "删除“在”",
+          "reason": "同一主播L2175说“我当时我都找好了”，且语法与上下文吻合。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2273,
+          "type": "speaker_boundary",
+          "quote": "听我讲，是你的问题……这是非常幼稚气的。我努力了。",
+          "proposed": "前段从“某网友”改标为“户晨风”；“我努力了”改标回“某网友”",
+          "reason": "整段以“比小户优秀”自称主播；L2275主播紧接回应“你努没努力……不用搁这说自己努力了”，证明结尾“我努力了”是来宾插话。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2335,
+          "type": "transcription",
+          "quote": "就越等于没有学，约等于是没有学",
+          "proposed": "越→就",
+          "reason": "后半句“约等于是没有学”紧接同义复述，前句应为“就等于没有学”。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2343,
+          "type": "transcription",
+          "quote": "那你连我的目的是什么呢？……这是你连我的第一句话",
+          "proposed": "两处“连我”按语境改为“连麦”",
+          "reason": "主播询问来宾连麦的目的，并回指来宾连麦时提出的第一句话。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2381,
+          "type": "speaker_boundary_candidate",
+          "quote": "你良心让狗吃了。我感觉做这些对……先去干日结，先养活自己",
+          "proposed": "边界可能混有主客双方插话，暂不改标",
+          "reason": "C166之后像来宾自述，末尾又像主播建议；仅凭文字无法唯一判断。",
+          "confidence": "low",
+          "status": "retain"
+        },
+        {
+          "line": 2383,
+          "type": "transcription",
+          "quote": "来，来，直播机",
+          "proposed": "机→间",
+          "reason": "话语面向直播间观众，后续在对直播间解释。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2387,
+          "type": "transcription",
+          "quote": "孔义级；小弟做题家",
+          "proposed": "三处“孔义级”改“孔乙己”；“小弟做题家”改“小镇做题家”",
+          "reason": "同句明确以孔乙己作比喻；前后多次出现“小镇做题家”。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2389,
+          "type": "transcription",
+          "quote": "你连小镇做题都不如",
+          "proposed": "在“小镇做题”后补“家”",
+          "reason": "前一行反复说“小镇做题家”，此处固定词语缺末字。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2393,
+          "type": "speaker_boundary",
+          "quote": "考公考研考雅思，还有什么出路吗？你多大岁数了？我25，躺几年了？躺快一年了。",
+          "proposed": "来宾C5–20；主播C21–27；来宾C28–30；主播C32–36；来宾C37–41",
+          "reason": "L2395主播立即追问“快一年了？”，与该问答次序吻合。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
+        },
+        {
+          "line": 2447,
+          "type": "transcription",
+          "quote": "上班正那仨瓜俩早的",
+          "proposed": "正→挣；早→枣",
+          "reason": "固定表达“挣那仨瓜俩枣的”。",
+          "confidence": "high",
+          "status": "pending_full_file_review"
         }
       ]
     },
@@ -101887,9 +102242,9 @@
       "path": "live/2025-04-03.md",
       "covered_lines": [
         1,
-        2147
+        2457
       ],
-      "next_line": 2148,
+      "next_line": 2458,
       "status": "partial"
     },
     "current_workfront_date_gap_days": 76,
@@ -101911,19 +102266,19 @@
     "basis": {
       "same_original_directory": true,
       "forward_front": "正序当前远程可确认#911 live/2025-01-17.md L1–L1697完整；下一份#912 live/2025-01-18.md。",
-      "reverse_front": "倒序完整前沿#964 live/2025-04-04-INC.md L1–L1371；当前#963 live/2025-04-03.md已覆盖L1–L2147。",
+      "reverse_front": "倒序完整前沿#964 live/2025-04-04-INC.md L1–L1371；当前#963 live/2025-04-03.md已覆盖L1–L2457。",
       "date_gap_days": 77,
       "current_workfront_date_gap_days": 76,
       "next_candidate_date_gap_days": 75,
       "strict_uncovered_full_files": 51,
       "uncovered_files_including_frontiers": 52,
       "uncovered_partial_files": 1,
-      "unstarted_reverse_front_file": "#963 live/2025-04-03.md L2148–L2595尚未读。",
+      "unstarted_reverse_front_file": "#963 live/2025-04-03.md L2458–L2595尚未读。",
       "unconfirmed_forward_candidate": "#912 live/2025-01-18.md（远程未见完成记录；正序未推送阅读可能使实际位置领先）",
       "unconfirmed_forward_front_file": "#912 live/2025-01-18.md",
-      "partial_reverse_front_file": "#963 live/2025-04-03.md L1–L2147已覆盖。"
+      "partial_reverse_front_file": "#963 live/2025-04-03.md L1–L2457已覆盖。"
     },
-    "reason": "正序当前远程可确认#911与倒序完整前沿#964相差77天；当前#963部分覆盖与#911相差76天，下一候选日期相差75天；#912–#962仍有51份完整文件未覆盖，另有#963未读L2148–L2595，自动停止条件未触发。",
+    "reason": "正序当前远程可确认#911与倒序完整前沿#964相差77天；当前#963部分覆盖与#911相差76天，下一候选日期相差75天；#912–#962仍有51份完整文件未覆盖，另有#963未读L2458–L2595，自动停止条件未触发。",
     "position_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
@@ -101936,10 +102291,10 @@
     "complete_files": 113,
     "complete_physical_lines": 204145,
     "partial_files": 1,
-    "partial_physical_lines": 2147,
-    "note": "113份完整覆盖204,145个基线物理行；另有#963部分覆盖L1–L2147。"
+    "partial_physical_lines": 2457,
+    "note": "113份完整覆盖204,145个基线物理行；另有#963部分覆盖L1–L2457。"
   },
-  "next_position": "#963 live/2025-04-03.md 原始L2148/C1；L1–L2147连续完整覆盖。",
+  "next_position": "#963 live/2025-04-03.md 原始L2458/C1；L1–L2457连续完整覆盖。",
   "coverage_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。",
   "coordination": {
     "forward_reachable_frontier": {
@@ -102314,10 +102669,10 @@
       "status": "partial",
       "coverage": {
         "first_line": 1,
-        "last_line": 2147,
+        "last_line": 2457,
         "unread_ranges": [
           [
-            2148,
+            2458,
             2595
           ]
         ],
@@ -102377,6 +102732,94 @@
           [
             2147,
             2147
+          ],
+          [
+            2148,
+            2200
+          ],
+          [
+            2201,
+            2258
+          ],
+          [
+            2259,
+            2259
+          ],
+          [
+            2260,
+            2266
+          ],
+          [
+            2267,
+            2267
+          ],
+          [
+            2268,
+            2272
+          ],
+          [
+            2273,
+            2273
+          ],
+          [
+            2274,
+            2278
+          ],
+          [
+            2279,
+            2279
+          ],
+          [
+            2280,
+            2302
+          ],
+          [
+            2303,
+            2306
+          ],
+          [
+            2307,
+            2307
+          ],
+          [
+            2308,
+            2340
+          ],
+          [
+            2341,
+            2380
+          ],
+          [
+            2381,
+            2381
+          ],
+          [
+            2382,
+            2386
+          ],
+          [
+            2387,
+            2387
+          ],
+          [
+            2388,
+            2392
+          ],
+          [
+            2393,
+            2434
+          ],
+          [
+            2435,
+            2435
+          ],
+          [
+            2436,
+            2456
+          ],
+          [
+            2457,
+            2457
           ]
         ],
         "long_lines": [
@@ -103059,9 +103502,159 @@
                 1093
               ]
             ]
+          },
+          {
+            "line": 2259,
+            "codepoints": 179,
+            "read_chunks": [
+              [
+                1,
+                179
+              ]
+            ]
+          },
+          {
+            "line": 2267,
+            "codepoints": 215,
+            "read_chunks": [
+              [
+                1,
+                180
+              ],
+              [
+                181,
+                215
+              ]
+            ]
+          },
+          {
+            "line": 2273,
+            "codepoints": 447,
+            "read_chunks": [
+              [
+                1,
+                180
+              ],
+              [
+                181,
+                360
+              ],
+              [
+                361,
+                447
+              ]
+            ]
+          },
+          {
+            "line": 2279,
+            "codepoints": 269,
+            "read_chunks": [
+              [
+                1,
+                180
+              ],
+              [
+                181,
+                269
+              ]
+            ]
+          },
+          {
+            "line": 2303,
+            "codepoints": 155,
+            "read_chunks": [
+              [
+                1,
+                155
+              ]
+            ]
+          },
+          {
+            "line": 2307,
+            "codepoints": 431,
+            "read_chunks": [
+              [
+                1,
+                200
+              ],
+              [
+                201,
+                400
+              ],
+              [
+                401,
+                431
+              ]
+            ]
+          },
+          {
+            "line": 2341,
+            "codepoints": 122,
+            "read_chunks": [
+              [
+                1,
+                122
+              ]
+            ]
+          },
+          {
+            "line": 2381,
+            "codepoints": 229,
+            "read_chunks": [
+              [
+                1,
+                160
+              ],
+              [
+                161,
+                229
+              ]
+            ]
+          },
+          {
+            "line": 2387,
+            "codepoints": 223,
+            "read_chunks": [
+              [
+                1,
+                110
+              ],
+              [
+                111,
+                223
+              ]
+            ]
+          },
+          {
+            "line": 2435,
+            "codepoints": 290,
+            "read_chunks": [
+              [
+                1,
+                180
+              ],
+              [
+                181,
+                290
+              ]
+            ]
+          },
+          {
+            "line": 2457,
+            "codepoints": 263,
+            "read_chunks": [
+              [
+                1,
+                180
+              ],
+              [
+                181,
+                263
+              ]
+            ]
           }
         ],
-        "long_line_count_over_120": 60,
+        "long_line_count_over_120": 71,
         "long_line_count_over_600": 3,
         "truncated_output_reread": [
           [
@@ -103182,14 +103775,27 @@
           2093,
           2105,
           2115,
-          2135
+          2135,
+          2167,
+          2193,
+          2197,
+          2207,
+          2273,
+          2335,
+          2343,
+          2381,
+          2383,
+          2387,
+          2389,
+          2393,
+          2447
         ],
-        "note": "复核至L2147；待完整读完本文件后再定候选置信度和修改。L1–L700有只读交叉核验；L1949起的候选逐项记录于当前部分进度；当前正文尚未修改。"
+        "note": "复核至L2457；待完整读完本文件后再定候选置信度和修改。L1–L700有只读交叉核验；当前候选和保留疑点已记入部分进度；正文尚未修改。"
       },
       "body_modified": false,
       "post_edit_bytes": null,
       "post_edit_physical_lines": null,
-      "next_position": "#963 live/2025-04-03.md 原始L2148/C1；L1–L2147连续完整覆盖。",
+      "next_position": "#963 live/2025-04-03.md 原始L2458/C1；L1–L2457连续完整覆盖。",
       "parallel_checkpoints": [
         {
           "observed_head": "0a76c16790c977bd54076e76e01b8e5bbaad1965",
@@ -103252,6 +103858,56 @@
           "checkpoint_position": "倒序#963 L1–L2000连续完整覆盖后刷新正序分支；下一步继续L2001。",
           "forward_position": "正序当前远程仅确认#911 live/2025-01-17.md L1–L1697完整；#912 live/2025-01-18.md是下一份。此前#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍存在但不在当前远程分支上。",
           "reverse_position": "倒序#963 live/2025-04-03.md L1–L2000连续完整覆盖；下一步L2001/C1。",
+          "complete_front_date_gap_days": 77,
+          "current_workfront_date_gap_days": 76,
+          "next_front_date_gap_days": 75,
+          "uncovered_file_range": [
+            912,
+            963
+          ],
+          "uncovered_full_file_count": 51,
+          "uncovered_including_partial_front_count": 52,
+          "confirmed_overlap": false,
+          "stop_conditions_met": false,
+          "coverage_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。"
+        },
+        {
+          "observed_head": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+          "progress_commit": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+          "progress_blob": "1dd0e973bb2c0c2f2332d1c2f52aa25fa02b3f35",
+          "actual_record_commit": "e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab",
+          "actual_record_blob": "568d76633c582b9056c1c3c16eefb13acf045c31",
+          "actual_body_commit": "182e1fd56d430d9217386a52e3a5c22127ed8c7e",
+          "actual_body_blob": "8946d9d81350e307eee682e1904bfba0a5f2d43a",
+          "checked_at": "2026-12-14",
+          "checkpoint_position": "倒序#963 L1–L2147连续完整覆盖后刷新正序分支；下一步继续L2148。",
+          "forward_position": "正序当前远程仅确认#911 live/2025-01-17.md L1–L1697完整；#912 live/2025-01-18.md是下一份。此前#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍存在但不在当前远程分支上。",
+          "reverse_position": "倒序#963 live/2025-04-03.md L1–L2147连续完整覆盖；下一步L2148/C1。",
+          "complete_front_date_gap_days": 77,
+          "current_workfront_date_gap_days": 76,
+          "next_front_date_gap_days": 75,
+          "uncovered_file_range": [
+            912,
+            963
+          ],
+          "uncovered_full_file_count": 51,
+          "uncovered_including_partial_front_count": 52,
+          "confirmed_overlap": false,
+          "stop_conditions_met": false,
+          "coverage_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。"
+        },
+        {
+          "observed_head": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+          "progress_commit": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+          "progress_blob": "1dd0e973bb2c0c2f2332d1c2f52aa25fa02b3f35",
+          "actual_record_commit": "e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab",
+          "actual_record_blob": "568d76633c582b9056c1c3c16eefb13acf045c31",
+          "actual_body_commit": "182e1fd56d430d9217386a52e3a5c22127ed8c7e",
+          "actual_body_blob": "8946d9d81350e307eee682e1904bfba0a5f2d43a",
+          "checked_at": "2026-12-14",
+          "checkpoint_position": "倒序#963 L1–L2340连续完整覆盖后刷新正序分支；下一步继续L2341。",
+          "forward_position": "正序当前远程仅确认#911 live/2025-01-17.md L1–L1697完整；#912 live/2025-01-18.md是下一份。此前#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍存在但不在当前远程分支上。",
+          "reverse_position": "倒序#963 live/2025-04-03.md L1–L2340连续完整覆盖；下一步L2341/C1。",
           "complete_front_date_gap_days": 77,
           "current_workfront_date_gap_days": 76,
           "next_front_date_gap_days": 75,
@@ -103359,6 +104015,56 @@
       "checkpoint_position": "倒序#963 L1–L2147连续完整覆盖后刷新正序分支；下一步继续L2148。",
       "forward_position": "正序当前远程仅确认#911 live/2025-01-17.md L1–L1697完整；#912 live/2025-01-18.md是下一份。此前#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍存在但不在当前远程分支上。",
       "reverse_position": "倒序#963 live/2025-04-03.md L1–L2147连续完整覆盖；下一步L2148/C1。",
+      "complete_front_date_gap_days": 77,
+      "current_workfront_date_gap_days": 76,
+      "next_front_date_gap_days": 75,
+      "uncovered_file_range": [
+        912,
+        963
+      ],
+      "uncovered_full_file_count": 51,
+      "uncovered_including_partial_front_count": 52,
+      "confirmed_overlap": false,
+      "stop_conditions_met": false,
+      "coverage_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。"
+    },
+    "latest_forward_snapshot_after_963_L2340": {
+      "observed_head": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+      "progress_commit": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+      "progress_blob": "1dd0e973bb2c0c2f2332d1c2f52aa25fa02b3f35",
+      "actual_record_commit": "e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab",
+      "actual_record_blob": "568d76633c582b9056c1c3c16eefb13acf045c31",
+      "actual_body_commit": "182e1fd56d430d9217386a52e3a5c22127ed8c7e",
+      "actual_body_blob": "8946d9d81350e307eee682e1904bfba0a5f2d43a",
+      "checked_at": "2026-12-14",
+      "checkpoint_position": "倒序#963 L1–L2340连续完整覆盖后刷新正序分支；下一步继续L2341。",
+      "forward_position": "正序当前远程仅确认#911 live/2025-01-17.md L1–L1697完整；#912 live/2025-01-18.md是下一份。此前#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍存在但不在当前远程分支上。",
+      "reverse_position": "倒序#963 live/2025-04-03.md L1–L2340连续完整覆盖；下一步L2341/C1。",
+      "complete_front_date_gap_days": 77,
+      "current_workfront_date_gap_days": 76,
+      "next_front_date_gap_days": 75,
+      "uncovered_file_range": [
+        912,
+        963
+      ],
+      "uncovered_full_file_count": 51,
+      "uncovered_including_partial_front_count": 52,
+      "confirmed_overlap": false,
+      "stop_conditions_met": false,
+      "coverage_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。"
+    },
+    "latest_forward_snapshot_after_963_L2457": {
+      "observed_head": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+      "progress_commit": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+      "progress_blob": "1dd0e973bb2c0c2f2332d1c2f52aa25fa02b3f35",
+      "actual_record_commit": "e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab",
+      "actual_record_blob": "568d76633c582b9056c1c3c16eefb13acf045c31",
+      "actual_body_commit": "182e1fd56d430d9217386a52e3a5c22127ed8c7e",
+      "actual_body_blob": "8946d9d81350e307eee682e1904bfba0a5f2d43a",
+      "checked_at": "2026-12-14",
+      "checkpoint_position": "倒序#963 L1–L2457连续完整覆盖后刷新正序分支；下一步继续L2458。",
+      "forward_position": "正序当前远程仅确认#911 live/2025-01-17.md L1–L1697完整；#912 live/2025-01-18.md是下一份。此前#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍存在但不在当前远程分支上。",
+      "reverse_position": "倒序#963 live/2025-04-03.md L1–L2457连续完整覆盖；下一步L2458/C1。",
       "complete_front_date_gap_days": 77,
       "current_workfront_date_gap_days": 76,
       "next_front_date_gap_days": 75,
