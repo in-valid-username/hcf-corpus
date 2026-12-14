@@ -85182,7 +85182,7 @@
         "terminal_lf_after_edit": false,
         "next_position": "#972 live/2025-04-14.md L1/C1；开始前再次刷新正序进度并重算停止条件。",
         "record": "review/reverse/973-live-2025-04-15.md",
-        "coverage_note": "共同基线原始L1–L1323连续完整覆盖；33处高置信文字替换；23行混合话轮拆分并按相邻对话纠正标签，另改2行整句标签；无未读范围。",
+        "coverage_note": "原始L1-L1323连续完整覆盖；33处高置信文字替换；23行混合话轮拆分、新增41个说话人标签，另2行整句标签互换；无未读范围。",
         "parallel_checkpoints": [
           {
             "observed_head": "ebd581d2d0470f715e61eb4ab9861095075fc712",
@@ -85205,20 +85205,26 @@
             "stop_conditions_met": false,
             "coverage_uncertainty": "正序可确认位置来自远端PROGRESS及实际逐文件记录；未推送阅读可能使真实前沿更靠近。"
           }
-        ]
+        ],
+        "record_blob": "9f8ef30323cfb5cfef4e1ad3bb3d793d01d6848c",
+        "record_commit": "287961d3cb09f24cab3de629bd16dfdba56405ff",
+        "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/287961d3cb09f24cab3de629bd16dfdba56405ff/review/reverse/973-live-2025-04-15.md#L1",
+        "body_blob": "3f394960c76787d3039df73c7b4e34d1609d52af",
+        "body_commit": "287961d3cb09f24cab3de629bd16dfdba56405ff",
+        "body_url": "https://github.com/in-valid-username/hcf-corpus/blob/287961d3cb09f24cab3de629bd16dfdba56405ff/live/2025-04-15.md#L7"
       }
     ],
     "next_position": "#972 live/2025-04-14.md L1/C1；开始前再次刷新正序进度并重算停止条件。",
     "complete_source_bytes_cumulative": 15809274,
     "complete_source_physical_lines_cumulative": 190646,
     "current_reverse_partial": null,
-    "last_complete_record_path": "review/reverse/974-live-2025-04-16.md",
-    "last_complete_record_commit": "280b138d4e71ab8c7ea787e778514801d734db1a",
-    "last_complete_record_blob": "ad041e8ccb816f72616a04239b77b3442a4ac2ae",
-    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/280b138d4e71ab8c7ea787e778514801d734db1a/review/reverse/974-live-2025-04-16.md#L1",
-    "last_complete_body_commit": "280b138d4e71ab8c7ea787e778514801d734db1a",
-    "last_complete_body_blob": "58032c2330485faccf0066bcb25870da766bf866",
-    "last_complete_body_url": "https://github.com/in-valid-username/hcf-corpus/blob/280b138d4e71ab8c7ea787e778514801d734db1a/live/2025-04-16.md#L159"
+    "last_complete_record_path": "review/reverse/973-live-2025-04-15.md",
+    "last_complete_record_commit": "287961d3cb09f24cab3de629bd16dfdba56405ff",
+    "last_complete_record_blob": "9f8ef30323cfb5cfef4e1ad3bb3d793d01d6848c",
+    "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/287961d3cb09f24cab3de629bd16dfdba56405ff/review/reverse/973-live-2025-04-15.md#L1",
+    "last_complete_body_commit": "287961d3cb09f24cab3de629bd16dfdba56405ff",
+    "last_complete_body_blob": "3f394960c76787d3039df73c7b4e34d1609d52af",
+    "last_complete_body_url": "https://github.com/in-valid-username/hcf-corpus/blob/287961d3cb09f24cab3de629bd16dfdba56405ff/live/2025-04-15.md#L7"
   },
   "between_fronts": {
     "same_original_directory": true,
@@ -85252,7 +85258,12 @@
       "last_complete_ordinal": 973,
       "coverage": "#973 L1-L1323连续完整；33处高置信文字修正及23行混合话轮拆分，另2行整句标签互换。",
       "next_position": "#972 live/2025-04-14.md L1/C1",
-      "record_path": "review/reverse/973-live-2025-04-15.md"
+      "record_path": "review/reverse/973-live-2025-04-15.md",
+      "record_commit": "287961d3cb09f24cab3de629bd16dfdba56405ff",
+      "record_blob": "9f8ef30323cfb5cfef4e1ad3bb3d793d01d6848c",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/287961d3cb09f24cab3de629bd16dfdba56405ff/review/reverse/973-live-2025-04-15.md#L1",
+      "body_commit": "287961d3cb09f24cab3de629bd16dfdba56405ff",
+      "body_blob": "3f394960c76787d3039df73c7b4e34d1609d52af"
     },
     "current_forward_ref": {
       "branch": "corpus-review",
@@ -85373,7 +85384,12 @@
       "last_complete_ordinal": 973,
       "coverage": "#973 L1-L1323连续完整；33处高置信文字修正及23行混合话轮拆分，另2行整句标签互换。",
       "next_position": "#972 live/2025-04-14.md L1/C1",
-      "record_path": "review/reverse/973-live-2025-04-15.md"
+      "record_path": "review/reverse/973-live-2025-04-15.md",
+      "record_commit": "287961d3cb09f24cab3de629bd16dfdba56405ff",
+      "record_blob": "9f8ef30323cfb5cfef4e1ad3bb3d793d01d6848c",
+      "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/287961d3cb09f24cab3de629bd16dfdba56405ff/review/reverse/973-live-2025-04-15.md#L1",
+      "body_commit": "287961d3cb09f24cab3de629bd16dfdba56405ff",
+      "body_blob": "3f394960c76787d3039df73c7b4e34d1609d52af"
     },
     "same_directory": true,
     "date_gap_days_current_reachable": 206,
