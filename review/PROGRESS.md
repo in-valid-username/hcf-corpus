@@ -2,10 +2,16 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖886/1,076份：基线原文累计37,932,636字节、453,560个物理行；尚余190份。全量审校仍未完成。
-- 第886份 live/2024-09-19.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/7d58ef7bb315ab23cf7f7da28a00c85fcec3056f/review/2024-09-19.md#L1)。正文提交：[fa44b7994c0ad69d7be4da94fa387319edffb868](https://github.com/in-valid-username/hcf-corpus/commit/fa44b7994c0ad69d7be4da94fa387319edffb868)，最终blob 86b1307db8a775003237aba5df0cbb3fd5e798f4。
-- 下一份第887份 live/2024-09-20.md：基线blob 70b2d515e3380b33aeadbe61e2d78e86c4498495，135,135字节、1,837个物理行，从原始L1/C1开始。
+- 已连续完整逐字覆盖887/1,076份：基线原文累计38,067,771字节、455,397个物理行；尚余189份。全量审校仍未完成。
+- 第887份 live/2024-09-20.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)，最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4。
+- 下一份第888份 live/2024-09-21.md：基线blob 25b1d4b40b12ab445aea4c2be428da693fb913f7，219,138字节、3,351个物理行，从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
+
+## 第887份完成（2026-12-14）
+
+- 原路径、现路径均为 live/2024-09-20.md，无 -inc/-INC 标记。基线原文135,135字节、1,837个物理行（918空行），无末尾LF；正文修订后134,648字节、1,839个物理行。连续覆盖原始L1–L1837；完整二遍独立复核，无缺口。
+- 高置信文字修正38处、涉及32个原始行位置；另按相邻告别和主播下播话语将 L1833 拆为访客与主播两行，并在 L1435 中间删除连续167个机械重复“哎”。没有删整轮问答或改变文件名/-inc标记。L1521 的四个“闹”和 L1699 的两处“闹下去”因可能是原话保留待核；其余中低置信候选也均保留。完整行号、字符偏移、长行覆盖和证据见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。
+- 正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)（最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4）；逐文件记录提交：[74903922f773c15fe6b79b3c27b9058e85b9fdb1](https://github.com/in-valid-username/hcf-corpus/commit/74903922f773c15fe6b79b3c27b9058e85b9fdb1)。
 
 ## 第886份完成（2026-12-14）
 
