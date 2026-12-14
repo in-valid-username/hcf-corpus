@@ -15,9 +15,9 @@
 
 ## 第883份完成（2026-12-14）
 
-- 原路径、现路径均为 `live/2024-09-15.md`，无 `-inc/-INC` 标记；基线blob 92f01cde2edb917785b53bae3fd58bacade15381。基线正文151,895字节、2,399个原始物理行（1,200行有内容、1,199空行），无末尾LF；修订后字节数及行数不变。连续逐字覆盖原始L1–L2399，无缺口或不可读部分。
-- 高置信度文字修正47处，涉及34行；另有相邻对话证据明确支持的标签互换（L1647/L1649）。L291的41个连续“呃”边界不清，保留待听音；L1913、L1915、L1917争论中的重复和L2399感谢词也保留。未删问答轮次、未改名或标记。
-- 正文提交：[0398ef2668fbd5d98ba359546c5379e8e140cfab](https://github.com/in-valid-username/hcf-corpus/commit/0398ef2668fbd5d98ba359546c5379e8e140cfab)（最终blob a1ddef02b277e0feadd6d456903e9b25ccbac97b）；审校记录提交：[cc15e3dd714129cfce7b7d02e40a67a5cba0f5bc](https://github.com/in-valid-username/hcf-corpus/commit/cc15e3dd714129cfce7b7d02e40a67a5cba0f5bc)。
+- 原路径、现路径均为 `live/2024-09-15.md`，无 `-inc/-INC` 标记；基线blob 92f01cde2edb917785b53bae3fd58bacade15381。基线正文151,895字节、2,399个原始物理行（1,200行有内容、1,199空行），无末尾LF；补充修订后151,898字节、2,399行。连续逐字覆盖原始L1–L2399，无缺口或不可读部分。
+- 高置信度文字修正最终为59处、涉及44个原始行；其中独立复核补入12处、10行，包括麦克风回音、EJU/早稻田专名、收益词、连麦句和连贯话轮中的专名。L1647/L1649按相邻对话互换标签。L291的41个连续“呃”及 L315、L603、L1159/L1165、L1461、L1523、L1569、L1849、L2053、L2123 等中低置信候选保留待核；争论中的重复与L2399感谢词保留。无问答删除、改名或标记变化。
+- 首轮正文提交：[0398ef2668fbd5d98ba359546c5379e8e140cfab](https://github.com/in-valid-username/hcf-corpus/commit/0398ef2668fbd5d98ba359546c5379e8e140cfab)；补充正文提交：[5ce61eae85e24863166328e075056a58b6285f6e](https://github.com/in-valid-username/hcf-corpus/commit/5ce61eae85e24863166328e075056a58b6285f6e)（最终blob 87b59f955dcd1acb87712c63c6a39d5a4b9ff0cf）。最新逐文件记录提交：[9d4ee370e0f0d926952a0afcfd26e80cecb5dcd5](https://github.com/in-valid-username/hcf-corpus/commit/9d4ee370e0f0d926952a0afcfd26e80cecb5dcd5)。
 
 ## 第882份完成（2026-12-14）
 
