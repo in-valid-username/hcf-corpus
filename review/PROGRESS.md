@@ -10,10 +10,10 @@
 
 ## 第890份完成（2026-12-14）
 
-- 原路径、现路径均为 live/2024-09-24.md，无 -inc/-INC 标记；基线原文78,573字节、1,435个物理行（717空行），无末尾LF；修订后78,027字节、行数与末尾格式不变。原始L1–L1435连续完整逐字覆盖；34条超过120码点长行读至各自末字符。
-- 高置信度文字修正60项，3个整行说话人标签按相邻问答证据纠正；在中段L305删除逗号及连续92个“荣耀”的错误输出，只保留前后原话，未删除整轮问答。没有其他机械重复需处理，没有改名或标记变化。
-- 中低置信候选保留，证据、逐项C偏移、长行覆盖及待核引文见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/06bf87577d96c05db805c89f82262fe6807ff979/review/2024-09-24.md#L1)。
-- 正文blob：6ed4db15e5fff848b22b01c013584bd46d6c5bb4；正文与逐文件记录提交：[06bf87577d96c05db805c89f82262fe6807ff979](https://github.com/in-valid-username/hcf-corpus/commit/06bf87577d96c05db805c89f82262fe6807ff979)。
+- 原路径、现路径均为 live/2024-09-24.md，无 -inc/-INC 标记；基线原文78,573字节、1,435个物理行（717空行），无末尾LF；修订后78,024字节、行数与末尾格式不变。原始L1–L1435连续完整逐字覆盖；35条超过120码点长行读至各自末字符。
+- 高置信度文字修正60项，2个整行说话人标签按相邻问答证据纠正；在中段L305删除逗号及连续92个“荣耀”的错误输出，只保留前后原话，未删除整轮问答。没有其他机械重复需处理，没有改名或标记变化。
+- 中低置信候选保留，证据、逐项C偏移、长行覆盖及待核引文见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/06b2a7db5ba1a5c72f850c99ee3e36c3d759c836/review/2024-09-24.md#L1)。
+- 正文blob：fa6210cecd2bd237723155da4b0511ef28beacf0；正文提交：[7862c11d721f5add8d849c9451c6d39261f00bc1](https://github.com/in-valid-username/hcf-corpus/commit/7862c11d721f5add8d849c9451c6d39261f00bc1)，最终逐文件记录提交：[06b2a7db5ba1a5c72f850c99ee3e36c3d759c836](https://github.com/in-valid-username/hcf-corpus/commit/06b2a7db5ba1a5c72f850c99ee3e36c3d759c836)。
 
 ## 第889份完成（2026-12-14）
 
