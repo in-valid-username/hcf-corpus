@@ -2,9 +2,9 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖919/1,076份：基线原文累计43,477,594字节、526,103个物理行；尚余157份。全量审校仍未完成。
+- 已连续完整逐字覆盖922/1,076份：基线原文累计43,907,769字节、532,206个物理行；尚余154份。全量审校仍未完成。
 - 第887份 live/2024-09-20.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)，最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4。
-- 下一份第920份 `live/2025-02-08.md`：基线blob `6982a7584663e0266b548c2b9a61f750e5085f0d`，91,585字节、1,437个物理行，从原始L1/C1开始。
+- 下一份第923份 `live/2025-02-11.md`：基线blob `fec49b0c64f9d6580fdd336c445c831820ed0aa3`，128,421字节、1,405个物理行，从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
 
 
@@ -1408,3 +1408,25 @@
 - 已应用35处高置信文字修正；依据相邻原话翻转L829标签，并将L75、L87、L221、L1231四条混合行按11处分界拆分。L611的99个连续“您好”及尾部“您”虽确认异常，但删除边界和话轮归属不清，按规则3保留待主审。
 - 长行窗口、原始C偏移、相邻标签证据和中低置信候选见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/bf8c2322db5c6b68b4d2e09190d41b7c9a7a8431/review/2025-02-07.md#L1)。
 - 修订正文提交：[d87e7d58941cd7829ae66f692b95e239752a5c55](https://github.com/in-valid-username/hcf-corpus/commit/d87e7d58941cd7829ae66f692b95e239752a5c55)，最终blob `59c080437a36b3de9a2a48dd404e0bb285c65a5f`。
+
+
+## 第920份完成（2026-12-14）
+
+- 原路径/现路径均为 `live/2025-02-08.md`。基线原文91,585字节、1,437个物理行，L1–L1437连续覆盖；修订后91,574字节，行数和LF不变。
+- 已应用35处高置信文字修正；无可确认整行标签翻转或机械重复。混合发言和中低置信候选保留待核。
+- 逐项原文、字符偏移、长行窗口和标签证据见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/commit/593771c645589c00aae2ecac26b86800a95f328a/review/2025-02-08.md#L1)。
+- 正文提交：[6904b65973ca3c08ea7a93a9875ab481186a9ad8](https://github.com/in-valid-username/hcf-corpus/commit/6904b65973ca3c08ea7a93a9875ab481186a9ad8)，最终blob `b66a8aa78535a6a5e14d42528257a7fba8f2cef9`；报告提交：[593771c645589c00aae2ecac26b86800a95f328a](https://github.com/in-valid-username/hcf-corpus/commit/593771c645589c00aae2ecac26b86800a95f328a)。
+
+## 第921份完成（2026-12-14）
+
+- 原路径/现路径均为 `live/2025-02-09.md`。基线原文183,963字节、2,733个物理行，L1–L2733连续覆盖；修订后183,971字节，行数和LF不变。
+- 已应用37组高置信文字修正（50处坐标），并依据相邻问答将L277、L337两处整行标签改为“某网友”。L909的24个“诶”和L921的65个“听”因删除后完整性/话轮边界不明而保留。
+- 逐项原文、字符偏移、长行窗口、相邻标签证据和待核项见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/commit/6d381571139b01b388f10190a0f3e54d8057aa8b/review/2025-02-09.md#L1)。
+- 正文提交：[b96d34f3a9f610aba0552b2b7d9e208d73fb177b](https://github.com/in-valid-username/hcf-corpus/commit/b96d34f3a9f610aba0552b2b7d9e208d73fb177b)，最终blob `8b20e72088147dc5e6419a2a131351ea84242aeb`；报告提交：[6d381571139b01b388f10190a0f3e54d8057aa8b](https://github.com/in-valid-username/hcf-corpus/commit/6d381571139b01b388f10190a0f3e54d8057aa8b)。
+
+## 第922份完成（2026-12-14）
+
+- 原路径/现路径均为 `live/2025-02-10.md`。基线原文154,627字节、1,933个物理行，L1–L1933连续覆盖；修订后143,165字节，行数和LF不变。
+- 已应用71处高置信文字修正；L739保留首个“你听我讲完”，删除637个重复副本（3,822字符），并将接缝标点改为句号。L453“让我讲完”由相邻对话支持为口语梗，保留。
+- 逐项原文、字符偏移、机械重复边界、长行窗口、标签候选和待核项见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/commit/a4b432b1264cd2cbc343328bbb5417f3375f7654/review/2025-02-10.md#L1)。
+- 正文提交：[a5ca4027cf9bb4c784656a7c5185a19340308e62](https://github.com/in-valid-username/hcf-corpus/commit/a5ca4027cf9bb4c784656a7c5185a19340308e62)，最终blob `a8147c2b05af16f827aebca9fd11273ef86115b7`；报告提交：[a4b432b1264cd2cbc343328bbb5417f3375f7654](https://github.com/in-valid-username/hcf-corpus/commit/a4b432b1264cd2cbc343328bbb5417f3375f7654)。
