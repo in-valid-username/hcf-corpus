@@ -13,7 +13,7 @@
 - 原路径/现路径均为 `live/2025-01-09.md`。基线原文194,642字节、2,013个物理行（1,006空行），L1–L2013连续逐字覆盖，无末尾LF；修订后194,771字节、2,031行（1,015空行），仍无末尾LF。
 - 已应用78处高置信文字修正；按相邻问答证据拆分L899、L915、L1305、L1347四个混合行。L805、L807、L809、L811、L813角色边界无法唯一确定，保留原标签待核。L935连续152个“我”可能是口吃，也保留待核；未删除问答轮次、未改名或更改-inc标记。
 - 原文短引文、精确C偏移、标签相邻证据和长行覆盖见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/45b442d85523962c2afaa6e8e2937ade0250c18d/review/2025-01-09.md#L1)。
-- 正文提交：[ac6701b2d50424347e5bd8f3fd9d18364c48b9d6](https://github.com/in-valid-username/hcf-corpus/commit/ac6701b2d50424347e5bd8f3fd9d18364c48b9d6)，最终blob `2cc7a0cbc0860faf36b9a5ed807b35dcd6a28b8d`；逐文件记录blob `9ed99f2294bb732d6d2cf170ae87379e0145981e`。
+- 正文提交：[aed30851e8bfd68ed9a56e70f43bb456a67756f5](https://github.com/in-valid-username/hcf-corpus/commit/aed30851e8bfd68ed9a56e70f43bb456a67756f5)，最终blob `755ded91b569443726842e5cff924c06777e6b34`；逐文件记录blob `b5327a76cb5642c2fda8af6c192070a9991ec942`。
 
 ## 第902份完成（2026-12-14）
 
