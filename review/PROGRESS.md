@@ -2,9 +2,9 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖926/1,076份：基线原文累计44,532,267字节、540,402个物理行；尚余150份。全量审校仍未完成。
+- 已连续完整逐字覆盖927/1,076份：基线原文累计44,712,307字节、543,193个物理行；尚余149份。全量审校仍未完成。
 - 第887份 live/2024-09-20.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)，最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4。
-- 下一份第927份 `live/2025-02-15.md`：基线blob `3b42e2fa641dd0b678398d604b23001e6da2c976`，180,040字节、2,791个物理行，从原始L1/C1开始。
+- 下一份第928份 `live/2025-02-16.md`：基线blob `69c580d4f405bf5dd96f1e381c260fdf8129f414`，160,739字节、2,065个物理行，从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
 
 
@@ -1462,3 +1462,11 @@
 - 已应用39处高置信文字修正；整行改标3处、拆分3处明确混合话轮，并把L827 C5–8「谢x总。」接回L825。L665的3,824个「练」因句意和删除轮次不明确而原样保留待核。
 - 长行覆盖、基线C偏移、相邻标签证据和待核项见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/commit/6ba8d1e161faaf462fb8ab4d38f01f92254fb2e6/review/2025-02-14.md#L1)。
 - 正文提交：[d2dbc0fe95a17e51b5267b70bc708ffcee7a2822](https://github.com/in-valid-username/hcf-corpus/commit/d2dbc0fe95a17e51b5267b70bc708ffcee7a2822)，最终blob `8bb0b33e21c1a2e8d48170e9e86fd260137ac021`；报告提交：[6ba8d1e161faaf462fb8ab4d38f01f92254fb2e6](https://github.com/in-valid-username/hcf-corpus/commit/6ba8d1e161faaf462fb8ab4d38f01f92254fb2e6)。
+
+
+## 第927份完成（2026-12-14）
+
+- 原路径/现路径均为 `live/2025-02-15.md`。基线原文180,040字节、2,791个物理行，L1–L2791连续覆盖；修订后180,040字节、2,791行、2,790个LF，无末尾LF。
+- 已应用13处高置信文字修正、3条整行说话人标签修正及1处跨行边界修正。笑声长串经语境核实保留；无需删问答轮次，不改名或标记 -INC。
+- 长行覆盖、相邻话轮证据和中低置信候选见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/commit/413e266c4a3170bf8a8e8576937fe9225a3f5003/review/2025-02-15.md#L1)。
+- 正文提交：[5c921cffd20f1683a3e1909ffdadc5b0f84b50f2](https://github.com/in-valid-username/hcf-corpus/commit/5c921cffd20f1683a3e1909ffdadc5b0f84b50f2)，最终blob `a35041a4da10e5c7c5766799d61e8153bd8d8911`；报告提交：[413e266c4a3170bf8a8e8576937fe9225a3f5003](https://github.com/in-valid-username/hcf-corpus/commit/413e266c4a3170bf8a8e8576937fe9225a3f5003)。
