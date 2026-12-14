@@ -2,9 +2,9 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖914/1,076份：基线原文累计42,569,712字节、514,944个物理行；尚余162份。全量审校仍未完成。
+- 已连续完整逐字覆盖915/1,076份：基线原文累计42,798,316字节、517,657个物理行；尚余161份。全量审校仍未完成。
 - 第887份 live/2024-09-20.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)，最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4。
-- 下一份第915份 `live/2025-01-21.md`：基线blob `c3e6b6b1e9a2a8f8f768bf308c3d12fa3d0553ef`，228,604字节、2,713个物理行，从原始L1/C1开始。
+- 下一份第916份 `live/2025-01-22.md`：基线blob `78ee00aa6ad1f7cf55c34bab145c2e317b8a9e40`，177,192字节、1,801个物理行，从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
 
 
@@ -1369,3 +1369,11 @@
 - 已应用61处高置信文字修正，包括L431补“不”；L717保留首个“对”并删除C6–117的112个重复字符。按相邻话轮拆分L1707、L1769并调整标签。没有整轮问答删除、文件名或-inc标记变化；低置信候选保留。
 - 长行覆盖、原文C坐标和待核项见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/26ad713b7b6aa456c018c562e003102ccf45a653/review/2025-01-20.md#L1)。
 - 修订正文提交：[7873f78ce0ac9cc6df286bc7b3a7f3fe5c3be7b4](https://github.com/in-valid-username/hcf-corpus/commit/7873f78ce0ac9cc6df286bc7b3a7f3fe5c3be7b4)，最终blob `90d3ba99bd2e91e00afc1045f461c6e3ce72f088`。
+
+
+## 第915份完成（2026-12-14）
+
+- 原路径/现路径均为 `live/2025-01-21.md`。基线原文228,604字节、2,713个物理行（1,356空行），L1–L2713连续覆盖；修订后210,904字节，行数与换行格式不变。
+- 已应用100处高置信坐标修正，另补“展”及两处逗号、删一处误句点；L429中段保留首个“对”并删除后续1,181个连续重复“对”（共删除5,905码点）。依据相邻对话更正L1891、L1895两处整行标签；未删整轮问答或改名/标记。
+- 逐项原文、坐标、标签证据、长行窗口和待核项见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/0fb53ab67b9fddf468917633e8ffe8e7274300f1/review/2025-01-21.md#L1)。
+- 修订正文提交：[55e54974185c717a3503dac18a4b899e6171f768](https://github.com/in-valid-username/hcf-corpus/commit/55e54974185c717a3503dac18a4b899e6171f768)，最终blob `c96110a24327a3527b9f3f0eb52bd5ce460df632`。
