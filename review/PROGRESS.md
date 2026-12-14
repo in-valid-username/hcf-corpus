@@ -2,9 +2,9 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖910/1,076份：基线原文累计41,957,575字节、507,380个物理行；尚余166份。全量审校仍未完成。
+- 已连续完整逐字覆盖911/1,076份：基线原文累计42,095,127字节、509,077个物理行；尚余165份。全量审校仍未完成。
 - 第887份 live/2024-09-20.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)，最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4。
-- 下一份第911份 `live/2025-01-17.md`：基线blob `b5fc052553925e111c6df88fc8641df2318ab702`，137,552字节、1,697个物理行，从原始L1/C1开始。
+- 下一份第912份 `live/2025-01-18.md`：基线blob `8a0f88daf05dfd46cf6c0add39a41aa6eee21a85`，159,658字节、1,791个物理行，从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
 
 
@@ -27,6 +27,14 @@
 - 长行窗口、基线原文和字符偏移、标签相邻证据及待核项见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/9313f1da0eabdaf497ed2c886d1e30da973a0103/review/2025-01-15.md#L1)。
 - 修订正文提交：[811f6d03f068aac27dc838cd53e72dd2313845b8](https://github.com/in-valid-username/hcf-corpus/commit/811f6d03f068aac27dc838cd53e72dd2313845b8)，最终blob `fdce7cd020773bbecf70022a63c26802c70a1a32`；逐文件记录提交：[9313f1da0eabdaf497ed2c886d1e30da973a0103](https://github.com/in-valid-username/hcf-corpus/commit/9313f1da0eabdaf497ed2c886d1e30da973a0103)。
 
+
+
+## 第911份完成（2026-12-14）
+
+- 原路径/现路径均为 `live/2025-01-17.md`。基线原文137,552字节、1,697个物理行（848空行），L1–L1697连续逐字覆盖；修订后137,543字节、1,697行（848空行）、1,696个LF，无末尾LF。
+- 已应用91处高置信文字修正，并将9处有相邻话轮证据的整行标签从“某网友”改为“户晨风”。没有需删除的大段机械重复；L273的重复句有相邻原话明确表明是有意重复，保留。L1697以未完成的“我认为。”结束，按原文保留并列为待核。
+- 原始引文、C偏移、长行窗口、标签相邻证据及保留候选见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab/review/2025-01-17.md#L1)。
+- 修订正文提交：[182e1fd56d430d9217386a52e3a5c22127ed8c7e](https://github.com/in-valid-username/hcf-corpus/commit/182e1fd56d430d9217386a52e3a5c22127ed8c7e)，最终blob `8946d9d81350e307eee682e1904bfba0a5f2d43a`；逐文件记录提交：[e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab](https://github.com/in-valid-username/hcf-corpus/commit/e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab)。
 
 
 ## 第910份完成（2026-12-14）
