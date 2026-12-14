@@ -34,7 +34,7 @@
     "actual_record_blob": "568d76633c582b9056c1c3c16eefb13acf045c31",
     "actual_record_path": "review/2025-01-17.md",
     "actual_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab/review/2025-01-17.md#L1",
-    "actual_record_coverage": "#911 live/2025-01-17.md L1–L1697连续完整覆盖；远程逐文件报告及当前PROGRESS确认。",
+    "actual_record_coverage": "#911 live/2025-01-17.md L1–L1697连续完整覆盖；当前远程PROGRESS及实际逐文件报告确认。",
     "next_original_ordinal": 912,
     "next_original_path": "live/2025-01-18.md",
     "front_ordinal": 911,
@@ -52,7 +52,7 @@
     "last_complete_record_blob": "568d76633c582b9056c1c3c16eefb13acf045c31",
     "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab/review/2025-01-17.md#L1",
     "next_file_baseline_blob": "8a0f88daf05dfd46cf6c0add39a41aa6eee21a85",
-    "coverage_uncertainty": "当前远程分支确认到#911；此前确认的#922提交0a76c16790c977bd54076e76e01b8e5bbaad1965仍可读取，但不再位于当前远程分支上（当前头是该提交祖先）。无法据此确认正序任务未推送的实际覆盖位置。",
+    "coverage_uncertainty": "当前远程分支确认到#911；此前读取的#922提交不在当前远程分支上，正序未推送阅读可能领先。",
     "previously_observed_head": "0a76c16790c977bd54076e76e01b8e5bbaad1965",
     "previously_observed_front": "此前远程确认#922 live/2025-02-10.md L1–L1933完整；#923为下一份。该提交目前不在远程corpus-review分支上。",
     "previously_observed_head_is_ancestor": false,
@@ -102685,6 +102685,26 @@
             "uncovered_full_file_count": 51,
             "stop_conditions_met": false,
             "coverage_uncertainty": "远程PROGRESS及逐文件记录确认到#911；未推送阅读可能领先。"
+          },
+          {
+            "checkpoint_position": "倒序#963完成推送后、开始#962前刷新正序分支。",
+            "forward_remote_head": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+            "forward_confirmed_last_complete_ordinal": 911,
+            "forward_confirmed_last_complete_path": "live/2025-01-17.md",
+            "forward_actual_record_commit": "e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab",
+            "forward_actual_record_blob": "568d76633c582b9056c1c3c16eefb13acf045c31",
+            "forward_next_ordinal": 912,
+            "forward_next_path": "live/2025-01-18.md",
+            "reverse_position": "倒序#963 live/2025-04-03.md L1–L2595完整；下一份#962。",
+            "date_gap_days": 76,
+            "next_candidate_date_gap_days": 74,
+            "uncovered_full_files": [
+              912,
+              962
+            ],
+            "uncovered_full_file_count": 51,
+            "stop_conditions_met": false,
+            "coverage_uncertainty": "远程PROGRESS及实际报告确认正序#911完整；未推送阅读可能领先。"
           }
         ],
         "current_file_date_gap_from_forward_front": 76,
@@ -103385,6 +103405,28 @@
       "inclusive_uncovered_files": 51,
       "stop_condition_met": false,
       "coverage_uncertainty": "远程PROGRESS及实际逐文件记录确认正序#911完整、#912下一份；正序未推送阅读可能使实际位置领先。"
+    },
+    "latest_forward_snapshot_before_962": {
+      "remote_head": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+      "progress_commit": "85328415307000e72a1ab468f0b3faa6daa01d5c",
+      "progress_blob": "1dd0e973bb2c0c2f2332d1c2f52aa25fa02b3f35",
+      "actual_coverage_record_commit": "e2cb0cec05eeb58137fbc5dcf41768aa9cf611ab",
+      "actual_coverage_record_blob": "568d76633c582b9056c1c3c16eefb13acf045c31",
+      "last_complete_ordinal": 911,
+      "last_complete_path": "live/2025-01-17.md",
+      "last_complete_coverage": "L1–L1697 complete",
+      "next_ordinal": 912,
+      "next_path": "live/2025-01-18.md",
+      "next_baseline_blob": "8a0f88daf05dfd46cf6c0add39a41aa6eee21a85",
+      "checked_at": "2026-12-14",
+      "checkpoint_position": "倒序#963完成并推送后、开始#962前再次刷新正序分支。",
+      "reverse_position": "倒序#963 live/2025-04-03.md L1–L2595完整；准备开始#962 live/2025-04-02.md。",
+      "date_gap_days": 76,
+      "next_file_date_gap_days": 74,
+      "strict_files_between_frontiers": 51,
+      "inclusive_uncovered_files": 51,
+      "stop_condition_met": false,
+      "coverage_uncertainty": "当前远程PROGRESS及逐文件报告确认#911完整、#912为下一份；正序未推送阅读可能领先。"
     }
   }
 }
