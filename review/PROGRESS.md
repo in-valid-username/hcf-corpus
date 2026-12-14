@@ -2,11 +2,17 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖895/1,076份：基线原文累计39,314,312字节、473,927个物理行；尚余181份。全量审校仍未完成。
+- 已连续完整逐字覆盖896/1,076份：基线原文累计39,484,619字节、476,314个物理行；尚余180份。全量审校仍未完成。
 - 第887份 live/2024-09-20.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)，最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4。
-- 下一份第896份 live/2024-09-30.md：基线blob 5be6e4971fce1f079fb0b5da43cd9ef27bd182ca，170,307字节、2,387个物理行，从原始L1/C1开始。
+- 下一份第897份 live/2024-10-01.md：基线blob ae908e49730851c89fba3310e900ef3219034302，179,069字节、2,257个物理行，从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
 
+
+## 第896份完成（2026-12-14）
+
+- 原路径、现路径均为 live/2024-09-30.md，无 -INC 后缀；基线原文170,307字节、2,387个物理行（1,193空行），无末尾LF；修订正文170,306字节，物理行与换行格式不变。原始L1–L2387连续逐字覆盖，所有列明长行均分段读至行末。
+- 43处高置信文字修正已改。没有高置信整行标签翻转或确认的机械重复；混合话轮边界和中低置信候选保留待核。详情见[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/3b36dde907e9bb35362f912ef3730c84ec102c19/review/2024-09-30.md#L1)。
+- 正文提交：[366200229797c28fc986e5d36816b926f6d39737](https://github.com/in-valid-username/hcf-corpus/commit/366200229797c28fc986e5d36816b926f6d39737)，最终blob ce304f1e0111f43fa528f9fff4afe455d218415a；逐文件记录提交：[3b36dde907e9bb35362f912ef3730c84ec102c19](https://github.com/in-valid-username/hcf-corpus/commit/3b36dde907e9bb35362f912ef3730c84ec102c19)。
 
 ## 第895份完成（2026-12-14）
 
