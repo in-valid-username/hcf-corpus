@@ -2,10 +2,18 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖877/1,076份：基线原文累计36,403,536字节、433,019个物理行；尚余199份。全量审校仍未完成。
-- 第877份 live/2024-09-09.md 已完整覆盖；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/9ab270910cbfa3e3467cfb65553b590fe5c6ba30/review/2024-09-09.md#L1)。正文提交：[5b87621af4400aa35c98cd6875f90306cd78fd8b](https://github.com/in-valid-username/hcf-corpus/commit/5b87621af4400aa35c98cd6875f90306cd78fd8b)，最终blob e7d3d7c7dbbd8736bcca2dbfa0d7b9ae58ae1a1c。
-- 下一份第878份 live/2024-09-10.md：基线blob 38445801350ab96568766a26ca8f796d2c27a700，156,180字节、待从原始L1/C1开始。
+- 已连续完整逐字覆盖878/1,076份：基线原文累计36,559,716字节、435,060个物理行；尚余198份。全量审校仍未完成。
+- 第878份 live/2024-09-10.md 已完整覆盖；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/cd31000685ef558d2e31d3e8f32d3186b9bc32a0/review/2024-09-10.md#L1)。正文提交：[fbafe1d29f84fe67593a8e3d567e7627e5e570d0](https://github.com/in-valid-username/hcf-corpus/commit/fbafe1d29f84fe67593a8e3d567e7627e5e570d0)，最终blob a7385dfc2d4dff63a4ee1b782495cc87f2641970。
+- 下一份第879份 live/2024-09-11.md：基线blob d1a46bdac657789ec2eba510d05a2236a0d172f0，178,175字节、从原始L1/C1开始。
 - 只有1,076份全部连续读完后才报告全量审校完成。
+
+## 第878份完成（2026-12-14）
+
+- live/2024-09-10.md原路径与现路径相同，无`-inc/-INC`标记；未改名、未更改标记、未删除内容或问答轮次。基线blob 38445801350ab96568766a26ca8f796d2c27a700；原文156,180字节、2,041个物理行（1,021行有内容、1,020空行），无末尾换行；修订后156,194字节、仍为2,041行，无末尾换行。
+- 连续逐字覆盖原始L1–L2041；83条超过120 Unicode字符的长行均读至行末；13条分段长行的偏移及输出截断后的重读范围、异常重复扫描见[逐文件记录](https://github.com/in-valid-username/hcf-corpus/blob/cd31000685ef558d2e31d3e8f32d3186b9bc32a0/review/2024-09-10.md#L1)。
+- 高置信度修正69处、涉及51个原始行；没有改动说话人标签或-inc标记。38项中低置信度候选保留原文，逐条引用和证据见逐文件记录。未发现大段机械重复或需删除的整轮问答。
+- 正文提交：[fbafe1d29f84fe67593a8e3d567e7627e5e570d0](https://github.com/in-valid-username/hcf-corpus/commit/fbafe1d29f84fe67593a8e3d567e7627e5e570d0)；逐文件审校记录提交：[cd31000685ef558d2e31d3e8f32d3186b9bc32a0](https://github.com/in-valid-username/hcf-corpus/commit/cd31000685ef558d2e31d3e8f32d3186b9bc32a0)。
+- 下一份第879份 live/2024-09-11.md：基线blob d1a46bdac657789ec2eba510d05a2236a0d172f0，178,175字节；从原始L1/C1开始。
 
 ## 第877份完成（2026-12-14）
 
