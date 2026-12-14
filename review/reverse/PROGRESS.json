@@ -13,16 +13,16 @@
   "sort_rule": "Baseline repository-relative paths sorted by UTF-8 byte order; reverse ordinals 1076 down to 1.",
   "forward_reference": {
     "branch": "corpus-review",
-    "remote_head": "307d91a1ce2c27aed2cd989645aef3d1d559ad85",
-    "remote_commit": "307d91a1ce2c27aed2cd989645aef3d1d559ad85",
+    "remote_head": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
+    "remote_commit": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
     "checked_at": "2026-12-14",
-    "progress_commit": "5c4f0859d286bd01259ab19aa352aae96831e8b0",
+    "progress_commit": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
     "progress_file": "review/PROGRESS.md",
-    "progress_file_blob_sha": "37cb9ebc4943fbc53c54b368b75065d16285217d",
-    "progress_blob": "37cb9ebc4943fbc53c54b368b75065d16285217d",
-    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/307d91a1ce2c27aed2cd989645aef3d1d559ad85/review/PROGRESS.md#L1",
+    "progress_file_blob_sha": "e0b83620804eda91d361aeecbb03eea70fe180d8",
+    "progress_blob": "e0b83620804eda91d361aeecbb03eea70fe180d8",
+    "progress_url": "https://github.com/in-valid-username/hcf-corpus/blob/0b30712b89f4f265fe880a5f287b6d945853a1a1/review/PROGRESS.md#L1",
     "coverage_checkpoint_commit": "35abfe0a79eec7ffcd3493c5d7116ea25d95e632",
-    "progress_file_content_through_ordinal": 873,
+    "progress_file_content_through_ordinal": 874,
     "confirmed_complete_count": 874,
     "actual_record_confirmed_complete_count": 874,
     "last_complete_ordinal": 874,
@@ -30,11 +30,11 @@
     "last_complete_original_path": "live/2024-08-29.md",
     "last_complete_baseline_blob": "807da72f17633159618604d64642e644b3f6d427",
     "actual_record_commit": "307d91a1ce2c27aed2cd989645aef3d1d559ad85",
-    "completion_record_commit": "307d91a1ce2c27aed2cd989645aef3d1d559ad85",
+    "completion_record_commit": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
     "actual_record_blob": "d238995dfbb2ee5d047bfe226fe165f41ca554f7",
     "actual_record_path": "review/2024-08-29.md",
     "actual_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/307d91a1ce2c27aed2cd989645aef3d1d559ad85/review/2024-08-29.md#L1",
-    "actual_record_coverage": "#874 live/2024-08-29.md基线L1-L1267连续完整覆盖，无缺口；#875为下一份。",
+    "actual_record_coverage": "#874 live/2024-08-29.md原始L1-L1267连续完整覆盖，无缺口；#875为下一份。",
     "next_original_ordinal": 875,
     "next_original_path": "live/2024-08-31.md",
     "front_ordinal": 875,
@@ -52,7 +52,7 @@
     "last_complete_record_blob": "d238995dfbb2ee5d047bfe226fe165f41ca554f7",
     "last_complete_record_url": "https://github.com/in-valid-username/hcf-corpus/blob/307d91a1ce2c27aed2cd989645aef3d1d559ad85/review/2024-08-29.md#L1",
     "next_file_baseline_blob": "8881f9d04e3602f7adc40c1bb3efcae1096e78e1",
-    "coverage_uncertainty": "最新远端head 307d91a1新增逐文件记录，确认#874 live/2024-08-29.md原始L1-L1267完整；正序review/PROGRESS.md仍只汇总到#873，故以逐文件记录为准。正序云端工作位置可能领先远端记录。",
+    "coverage_uncertainty": "最新远端head 0b30712及PROGRESS.md确认#874 live/2024-08-29.md L1-L1267完整、#875 live/2024-08-31.md L1/C1待开始；正序云端实际位置仍可能领先已推送记录。",
     "previously_observed_head": "5c4f0859d286bd01259ab19aa352aae96831e8b0",
     "previously_observed_front": "上次可见head 5c4f085时确认#873完整、下一份#874；本次#874记录已完整，下一份#875。",
     "previously_observed_head_is_ancestor": true,
@@ -76042,6 +76042,15 @@
             "actual_record_blob": "d238995dfbb2ee5d047bfe226fe165f41ca554f7",
             "checked_at": "2026-12-14",
             "coverage": "L1259处刷新：正序#874 live/2024-08-29.md基线L1-L1267连续完整；正序#875 live/2024-08-31.md为下一份。倒序#980 live/2025-04-22.md已从L1至L1259完整覆盖；#979为下一份。"
+          },
+          {
+            "observed_head": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
+            "progress_commit": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
+            "actual_record_commit": "307d91a1ce2c27aed2cd989645aef3d1d559ad85",
+            "actual_record_blob": "d238995dfbb2ee5d047bfe226fe165f41ca554f7",
+            "checked_at": "2026-12-14",
+            "checkpoint_position": "before starting #979 live/2025-04-21.md L1/C1",
+            "coverage": "正序最新PROGRESS.md确认#874 live/2024-08-29.md L1-L1267完整，#875 live/2024-08-31.md下一份；距倒序#979仍233天，前沿间103份，停止条件未触发。"
           }
         ]
       }
@@ -76081,7 +76090,7 @@
       "record_blob": "d238995dfbb2ee5d047bfe226fe165f41ca554f7",
       "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/307d91a1ce2c27aed2cd989645aef3d1d559ad85/review/2024-08-29.md#L1",
       "coverage_confirmed": true,
-      "progress_record_commit": "307d91a1ce2c27aed2cd989645aef3d1d559ad85"
+      "progress_record_commit": "0b30712b89f4f265fe880a5f287b6d945853a1a1"
     },
     "reverse_front": {
       "ordinal": 979,
@@ -76104,9 +76113,9 @@
     },
     "current_forward_ref": {
       "branch": "corpus-review",
-      "remote_head": "307d91a1ce2c27aed2cd989645aef3d1d559ad85",
-      "progress_commit": "5c4f0859d286bd01259ab19aa352aae96831e8b0",
-      "progress_blob": "37cb9ebc4943fbc53c54b368b75065d16285217d",
+      "remote_head": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
+      "progress_commit": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
+      "progress_blob": "e0b83620804eda91d361aeecbb03eea70fe180d8",
       "actual_record_commit": "307d91a1ce2c27aed2cd989645aef3d1d559ad85",
       "actual_record_blob": "d238995dfbb2ee5d047bfe226fe165f41ca554f7",
       "last_complete_ordinal": 874,
@@ -76160,10 +76169,10 @@
     "triggered": false,
     "date_condition_met": false,
     "file_gap_condition_met": false,
-    "checked_forward_commit": "307d91a1ce2c27aed2cd989645aef3d1d559ad85",
+    "checked_forward_commit": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
     "basis": {
       "same_original_directory": true,
-      "forward_front": "#875 live/2024-08-31.md L1/C1未开始；#874基线L1-L1267完整。",
+      "forward_front": "#875 live/2024-08-31.md L1/C1未开始；#874基线L1-L1267完整，PROGRESS.md提交0b30712确认。",
       "reverse_front": "#979 live/2025-04-21.md L1/C1未开始；#980基线L1-L1259完整。",
       "date_gap_days": 233,
       "strict_uncovered_full_files": 103,
@@ -76174,7 +76183,7 @@
       "unconfirmed_forward_front_file": null,
       "partial_forward_front_file": null
     },
-    "reason": "最新正序逐文件记录确认#874完整，下一份#875；倒序#980刚完整，下一份#979。两前沿同属live目录，待审前沿日期差233天，严格位于前沿之间有103份文件；日期和文件间距停止条件均未触发。"
+    "reason": "0b30712上的正序进度记录确认#874完整，下一份#875；倒序#980完整，下一份#979。两前沿同属live目录，待审前沿日期差233天，严格位于前沿之间有103份文件；停止条件均未触发。"
   },
   "inventory_note": "共同基线清单与原始请求相符：1,076份、67,130,744字节；未发现差异。",
   "reverse_reviewed_totals": {
@@ -76190,7 +76199,7 @@
     "note": "97份完整覆盖178,771个基线物理行；当前没有部分审校文件。"
   },
   "next_position": "#979 live/2025-04-21.md，共同基线L1/C1；开始前刷新正序进度并复核停止条件。",
-  "coverage_uncertainty": "正序远端最新head 307d91a1上的逐文件审校记录确认#874 live/2024-08-29.md L1-L1267完整、#875 live/2024-08-31.md为下一份；review/PROGRESS.md汇总仍停留在#873。正序云端实际位置可能领先已推送记录。倒序#980 live/2025-04-22.md已从L1-L1259完整覆盖；下一份#979 live/2025-04-21.md。",
+  "coverage_uncertainty": "最新正序远端head 0b30712的PROGRESS.md及逐文件记录确认#874 live/2024-08-29.md原始L1-L1267完整，#875 live/2024-08-31.md是下一份；正序云端实际位置可能领先已推送记录。倒序#980 live/2025-04-22.md L1-L1259完整，下一份#979 live/2025-04-21.md。",
   "coordination": {
     "forward_reachable_frontier": {
       "ordinal": 875,
@@ -76210,7 +76219,7 @@
       "record_blob": "d238995dfbb2ee5d047bfe226fe165f41ca554f7",
       "record_url": "https://github.com/in-valid-username/hcf-corpus/blob/307d91a1ce2c27aed2cd989645aef3d1d559ad85/review/2024-08-29.md#L1",
       "coverage_confirmed": true,
-      "progress_record_commit": "307d91a1ce2c27aed2cd989645aef3d1d559ad85"
+      "progress_record_commit": "0b30712b89f4f265fe880a5f287b6d945853a1a1"
     },
     "forward_previous_observed_frontier": {
       "ordinal": 873,
@@ -76258,6 +76267,18 @@
       "body_blob": "232ba9912bf1bad796db19b8cc2d2ad9fad9fdee"
     },
     "forward_partial_frontier_record": null,
-    "checked_at": "2026-12-14"
+    "checked_at": "2026-12-14",
+    "latest_forward_snapshot_before_next_file": {
+      "remote_head": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
+      "progress_commit": "0b30712b89f4f265fe880a5f287b6d945853a1a1",
+      "progress_blob": "e0b83620804eda91d361aeecbb03eea70fe180d8",
+      "actual_coverage_record_commit": "307d91a1ce2c27aed2cd989645aef3d1d559ad85",
+      "actual_coverage_record_blob": "d238995dfbb2ee5d047bfe226fe165f41ca554f7",
+      "last_complete_ordinal": 874,
+      "next_ordinal": 875,
+      "next_path": "live/2024-08-31.md",
+      "checked_at": "2026-12-14",
+      "stop_condition_met": false
+    }
   }
 }
