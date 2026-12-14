@@ -2,9 +2,9 @@
 
 - 分支：corpus-review；导入基线 645ab97e60547474e4fad1a4e1f0067f96e28022。
 - 基线清单核对无差异：1,076份、67,130,744字节。
-- 已连续完整逐字覆盖984/1,076份：基线原文累计53,079,031字节、648,854个物理行；尚余92份。全量审校仍未完成。
+- 已连续完整逐字覆盖986/1,076份：基线原文累计53,372,834字节、652,526个物理行；尚余90份。全量审校仍未完成。
 - 第887份 live/2024-09-20.md 已完成；[逐文件审校记录](https://github.com/in-valid-username/hcf-corpus/blob/74903922f773c15fe6b79b3c27b9058e85b9fdb1/review/2024-09-20.md#L1)。正文提交：[2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19](https://github.com/in-valid-username/hcf-corpus/commit/2e0c588b84096a9c0e4eb5f2f4c25865e36a5e19)，最终blob 795c05ad6d853cb1fbc4201425f3e99874ed0ee4。
-- 下一份第985份 `live/2025-04-27-INC.md`：基线原文189,597字节、2,263个物理行；L1–L2263/EOF已逐字覆盖，正文及逐文件报告正在完成，暂无未读行。
+- 下一份第987份 `live/2025-04-29.md`：基线原文135,135字节、2,313个物理行，L1–L2313/EOF已逐字覆盖；正文追加修正、报告和回读核验正在完成，无未读行。
 - 只有1,076份全部连续读完后才报告全量审校完成。
 
 
@@ -31,7 +31,7 @@
 
 ## 当前并行审校续接位置（截至2026-12-14）
 
-- #985 `live/2025-04-27-INC.md`：基线189,597字节/2,263行，现已从L1连续读至L2263/EOF；54条长行完整分窗读完，最长L1265为4,587字符。L1265 C34–C4371约2,169次“你好”确认是中段机械复读，仅保留一声招呼；另有新增明确文字和话轮修正正在落地，正文与报告待提交回读。
+- #985 原路径 `live/2025-04-27-INC.md` 已完成并改为 `live/2025-04-27.md`：基线189,597字节/2,263行，L1–L2263/EOF及54条长行完整覆盖；修后176,845字节/2,299行。应用41处文字修正、11处混合话轮拆分；L1265保留C32–C33一声招呼，删除C34–C4371的2,169个重复“你好”，故按规则去掉 `-INC`。正文[5283cf04c6eda72e2f206a0edcc8c466248afa44](https://github.com/in-valid-username/hcf-corpus/commit/5283cf04c6eda72e2f206a0edcc8c466248afa44)，报告[af1495654f77311b5f07bffdbaa888fcad9ccef3](https://github.com/in-valid-username/hcf-corpus/commit/af1495654f77311b5f07bffdbaa888fcad9ccef3/review/2025-04-27-INC.md#L1)，均已回读核验。
 - #986 `live/2025-04-28.md`：基线104,206字节/1,409行，L1–L1409/EOF及30条长行已覆盖。正文[6b3fda20b482185a5cf02d0c6843d0557c8ffac7](https://github.com/in-valid-username/hcf-corpus/commit/6b3fda20b482185a5cf02d0c6843d0557c8ffac7)，报告[e3a7b9c9b03bc168d88a86d53876bb5a7dc1fd73](https://github.com/in-valid-username/hcf-corpus/commit/e3a7b9c9b03bc168d88a86d53876bb5a7dc1fd73/review/2025-04-28.md#L1)，均已回读核验；排名段“十三”重复和两个可能混合标签行保留待核。
 - #987 `live/2025-04-29.md`：基线135,135字节/2,313行，L1–L2313/EOF及18条长行已覆盖；正文已提交并读回，追加核实L887“令人折舌”→“令人咋舌”后正在更新，逐文件报告待提交。L1121重复约30次“哎呦”保留待核。
 - #988 `live/2025-04-30.md`：基线166,085字节/58,031码点/2,021行，L1–L2021/EOF及58条长行均逐字覆盖；修后165,042字节/57,686码点/2,021行。应用21处文字修正、两行整行标签修正及三处混合话轮修正；删除L919中段机械重复，保留低置信候选。正文[f088e7a00c7000959905a5cace389cc0a7163640](https://github.com/in-valid-username/hcf-corpus/commit/f088e7a00c7000959905a5cace389cc0a7163640)，报告[91d5b379cb1534fd65394d006ceee886fcd2b03d](https://github.com/in-valid-username/hcf-corpus/commit/91d5b379cb1534fd65394d006ceee886fcd2b03d/review/2025-04-30.md#L1)，均已回读核验；此项暂未纳入连续覆盖数。
