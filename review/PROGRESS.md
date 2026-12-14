@@ -1561,3 +1561,7 @@
 - `live/2025-03-07.md` 已连续覆盖 L1–L1901/EOF，基线147,640字节、1,901行。应用10项高置信文字修正（14个坐标范围）；没有明确标签翻转或混行边界，标签项保留待核；无大段机械重复。
 - 修订后147,646字节、1,901行。正文提交：[9ce52a729199ac99e710c1774326076a19ec48f1](https://github.com/in-valid-username/hcf-corpus/commit/9ce52a729199ac99e710c1774326076a19ec48f1)，blob `c44e76e88dd1bf06f2d47edf2f5ea6aa50bf452c`；最新逐文件报告：[00b9bac02fdcf0228755de33c32f2847eb72b92c](https://github.com/in-valid-username/hcf-corpus/commit/00b9bac02fdcf0228755de33c32f2847eb72b92c/review/2025-03-07.md#L1)。当时全局最低未覆盖为第932份 `live/2025-02-23-INC.md`。
 
+## 第946份提前完成（尚未计入连续覆盖）
+
+- `live/2025-03-10.md` 基线81,451字节、1,101物理行，L1–L1101连续覆盖至EOF；应用16个高置信文字C范围、明确调整18个基线行标签，并拆为32个说话段。修后81,860字节、1,165行。保留候选与重复检查见逐文件记录。
+- 正文提交：[a948d361f6895945fc47068dc11e54ba4f8147f9](https://github.com/in-valid-username/hcf-corpus/commit/a948d361f6895945fc47068dc11e54ba4f8147f9)，blob `248fec86c34bd331c283dc5473742585437770d0`；逐文件记录：[bc537a8d620b815c87cfdc724cc93b1d9cfb77d9](https://github.com/in-valid-username/hcf-corpus/commit/bc537a8d620b815c87cfdc724cc93b1d9cfb77d9/review/2025-03-10.md#L1)。当时的全局最低未覆盖位置为第942份 `live/2025-03-06-INC.md`。
