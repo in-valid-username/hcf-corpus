@@ -8,8 +8,9 @@ import subprocess
 import sys
 import time
 
-from corpus import OWNERS, RESULT, ROOT, must
+from corpus import BRANCH, OWNERS, RESULT, ROOT, must, require_branch
 from review import data, records, verify
+import ready
 
 REMOTE = re.compile(r"(?:https://github\.com/|git@github\.com:|ssh://git@github\.com/)in-valid-username/hcf-corpus(?:\.git)?/?",re.I)
 
@@ -31,6 +32,7 @@ def paths(*args):
 
 
 def guard():
+    require_branch(ROOT)
     for opts in [[],["--push"]]:
         urls=git("remote","get-url",*opts,"--all","origin").splitlines()
         must(len(urls)==1 and REMOTE.fullmatch(urls[0]),"origin 与指定的 GitHub 私库不符或使用了未知代理，停止推送")
@@ -41,7 +43,7 @@ def guard():
 
 
 def fetch():
-    git("fetch","--no-tags","origin","refs/heads/main")
+    git("fetch","--no-tags","origin","refs/heads/"+BRANCH)
     return git("rev-parse","FETCH_HEAD")
 
 
@@ -69,6 +71,7 @@ def publish(owner,sync=False):
         return
     files,queue=data([owner])
     allowed={prefix+job+".jsonl" for job in files}
+    allowed.update(prefix+ready.relative(f).as_posix() for group in files.values() for f in group)
     must(not git("diff","--cached","--name-only"),"暂存区非空，先检查")
     dirty=paths("diff","--name-only","--no-renames","-z") | paths("ls-files","--others","--exclude-standard","-z")
     must(dirty<=allowed and all((ROOT/p).is_file() and not (ROOT/p).is_symlink() for p in dirty),
@@ -82,7 +85,7 @@ def publish(owner,sync=False):
         must(all(p.startswith("curation/v2/results/") for p in newer),"规则、原稿或其他文件已经变化，先人工核对版本")
         seen=records(files,queue,[owner])
         verify(files,queue,seen,[owner])
-        for name in allowed:
+        for name in (prefix+job+".jsonl" for job in files):
             if (ROOT/name).exists() and not run("cat-file","-e",remote+":"+name,check=False).returncode:
                 import json
                 previous={json.loads(s)["id"] for s in git("show",remote+":"+name).splitlines()}
@@ -104,11 +107,12 @@ def publish(owner,sync=False):
         allowed_commits(remote,allowed)
         must(clean(),"推送前工作区异常")
         head=git("rev-parse","HEAD")
-        sent=run("push","--porcelain","origin","HEAD:refs/heads/main",check=False)
+        require_branch(ROOT)
+        sent=run("push","--porcelain","origin","HEAD:refs/heads/"+BRANCH,check=False)
         if not sent.returncode:
             after=fetch()
             must(run("merge-base","--is-ancestor",head,after,check=False).returncode==0,"推送返回成功，尚未在远端复核")
-            print("已核实 main 包含",head,"分片",owner,"已存页",len(seen))
+            print("已核实",BRANCH,"包含",head,"分片",owner,"已存页",len(seen))
             return
         detail=(sent.stdout+sent.stderr).lower()
         must(any(m in detail for m in ("non-fast-forward","fetch first","is at","stale info")),

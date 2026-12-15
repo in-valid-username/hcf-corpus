@@ -9,7 +9,8 @@ import sys
 import tempfile
 
 from corpus import (BASE, HOME, OWNERS, PLAN, RESULT, ROOT, STAGES, compile_part, digest,
-                    encode, keyhash, must, pages, read_source, tsv, validate)
+                    encode, keyhash, must, pages, read_source, tsv, validate, require_branch, BOUNDED)
+import ready
 
 
 def render(job, n, blocks, hints):
@@ -65,6 +66,7 @@ def records(files,queue,owners):
     for job,rows in files.items():
         f=path_for(rows[0]["agent"],job)
         allowed.add(f)
+        allowed.update(ready.output_path(RESULT,row) for row in rows)
         if not f.exists():
             continue
         for line in f.read_text(encoding="utf8").splitlines():
@@ -89,6 +91,12 @@ def eligible(p,stage):
 
 
 def first(queue,seen,stage):
+    if stage in ("train","all"):
+        # A complete run proceeds in physical page order within each source.
+        rank={"train":0,"validation":1,"test":2,"quarantine":3}
+        return min((q for q,p in queue.items() if eligible(p,stage) and q not in seen),
+                   key=lambda q:(rank[queue[q]["split"]],queue[q]["job"].split("/")[0]!="live",
+                                 queue[q]["job"],int(queue[q]["page"])),default=None)
     return next((q for q,p in queue.items() if eligible(p,stage) and q not in seen),None)
 
 
@@ -121,7 +129,7 @@ def continuity(q, queue, seen, blocks):
                 continue
             decisions=validate(dict(check=record["check"],ops=record["ops"]),b)
             for k,pos,kind,why,extra in sorted(decisions,key=lambda a:a[1]):
-                if k==page[0].key and kind!="fix":
+                if k==page[0].key and kind!="fix" and kind not in BOUNDED:
                     mode=kind
         notes.append("同原段前页 "+same[n-1]+"，上次已标状态 "+mode+("，仍有未审前文" if unknown else ""))
     if n<len(blocks) and blocks[n][0].offset:
@@ -142,6 +150,8 @@ def atomic(path,rows):
 
 
 def save(ticket,owner,stage,files,queue,seen,revise=False):
+    require_branch(ROOT)
+    locks()
     q,short=ticket.rsplit(".",1)
     must(q in queue and q.startswith(owner+"-"),"禁止操作其他分片")
     if revise:
@@ -155,7 +165,15 @@ def save(ticket,owner,stage,files,queue,seen,revise=False):
     seen[q]=dict(id=q,sha256=sha,**obj)
     job=p["job"]
     rows=[seen[i] for i in queue if i in seen and queue[i]["job"]==job]
+    group=ready.group_pages(queue,job)
+    generated=[]
+    if len(rows)==len(group):
+        generated=list(ready.compile_job(files[job],group,seen,ready.old_exclusions()))
     atomic(path_for(owner,job),sorted(rows,key=lambda r:int(queue[r["id"]]["page"])))
+    for file,samples in generated:
+        atomic(ready.output_path(RESULT,file),samples)
+    if generated:
+        print("已生成 JSONL",len(generated),"份，样本",sum(len(items) for _,items in generated))
     print("已存",q,"动作",len(obj["ops"]),"本阶段下一页",first(queue,seen,stage) or "已完成")
 
 
@@ -197,6 +215,7 @@ def verify(files,queue,seen,owners,fp=None,subset="all"):
                     actions[action[0]].append(action)
                     totals["op_"+action[2]]+=1
         must(count==len(group),"分页覆盖异常 "+job)
+        totals["ready_files"]+=ready.verify_generated(RESULT,rows,group,seen,old)
         totals["files"]+=len(rows)
         totals["pages"]+=count
         if fp is None:
@@ -221,7 +240,7 @@ def audit(queue,seen):
         if q not in seen:
             continue
         ops=seen[q]["ops"]
-        high=any(op[1] in ("user","host","fix","hold") for op in ops)
+        high=any(op[1] in ("user","host","fix","hold","gift","keep") for op in ops)
         if p["stage"]=="pilot" or high or len(ops)>=10 or int(p["sha256"][:8],16)%100<5:
             why="pilot" if p["stage"]=="pilot" else "risk" if high else "dense" if len(ops)>=10 else "sample"
             print(q,why,p["job"],p["page"],len(ops),sep="\t")
@@ -243,7 +262,7 @@ def main():
         if cmd=="check":
             sp.add_argument("--complete",action="store_true")
     sub.add_parser("show").add_argument("id")
-    exp=sub.add_parser("export")
+    exp=sub.add_parser("trace",help="仅供逐段溯源，含隔离文本，禁止用于训练")
     exp.add_argument("output",type=Path)
     exp.add_argument("--stage",choices=STAGES,default="train")
     args=ap.parse_args()
@@ -267,6 +286,8 @@ def main():
             return
         p,blocks,n,sha=view(q,files,queue)
         print(q,p["stage"],p["split"])
+        neighbors=ready.group_pages(queue,p["job"])
+        print("同稿前页",neighbors.get(n-1,"无"),"同稿后页",neighbors.get(n+1,"无"))
         for note in continuity(q,queue,seen,blocks):
             print(note)
         print(render(p["job"],n,blocks,get_hints()))
@@ -281,7 +302,7 @@ def main():
         print(encode(verify(files,queue,seen,owners)))
         if args.complete:
             must(first(queue,seen,stage) is None,"阶段未完成，下一页 "+str(first(queue,seen,stage)))
-    elif args.cmd=="export":
+    elif args.cmd=="trace":
         must(first(queue,seen,stage) is None,"当前阶段尚未全部完成")
         out=args.output.resolve()
         must(not out.is_relative_to(ROOT) and not out.exists(),"输出应在仓库外，禁止覆盖")
