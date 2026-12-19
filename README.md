@@ -1,19 +1,19 @@
-基于[Olcmyk/HuChenFeng](https://github.com/Olcmyk/HuChenFeng)进一步清洗和勘误户晨风语料，目标用于LLM微调
+# 户晨风语料库
 
-使用了gpt6.1terra, gpt6luna, gemini4hydrogen, gemini3.8flash, minimax m4
+为了微调 Qwen3-1.7B，我在 [Olcmyk/HuChenFeng](https://github.com/Olcmyk/HuChenFeng) 的基础上，重新校对了户晨风的直播转写和微博。这里收录的内容从 2023 年 3 月到 2025 年 9 月。
 
-未完工...
+- [直播转写](live/) 按日期存放，例如 [2023 年 8 月 29 日](live/2023-08-29.md)。
+- [微博存档](blog/) 按发布时间存放，例如 [2023 年 4 月 8 日 11:58](blog/2023-04-08_11-58.md)。
+- [incompleted/](incompleted/) 里是几份残缺的直播稿。
 
-## 语料许可与来源
+## 微调数据
 
-本项目基于 [Olcmyk/HuChenFeng](https://github.com/Olcmyk/HuChenFeng) 整理户晨风的直播转录和微博文本。上游采用 MIT 许可，原有授权继续有效。完整的版权与许可声明见 [Olcmyk 的 MIT 原文](LICENSES/Olcmyk-MIT.txt)。
+主分支的文本已经过两轮校对，仍有听写错误和说话人错标。我正在 [V4 分支](https://github.com/in-valid-username/hcf-corpus/tree/curation/v4-live-weibo-sft) 把不同网友的连麦拆开，逐段核对谁在说话。整理好的对话以 JSONL 格式保存。
 
-本项目对语料的选择、编排、勘误、对话切分和说话人标注等新增成果，在享有并有权许可的范围内，采用 [知识共享署名—相同方式共享 4.0 国际许可协议（CC BY-SA 4.0）](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans)。[协议全文](LICENSE)随仓库提供。
+比如，聊到一半有人送礼，户晨风常常停下来道谢，再接着回答。我把这段插话单独存下来，让前后的问答连得上。如果送礼的就是正在连麦的网友，答谢会留在对话里。口头禅、反问和连着说好几遍的感谢也尽量保留。
 
-- 可以复制、分发、修改及用于商业用途。
-- 公开分享时，请按协议合理署名，附上来源和许可链接，标明改动并保留适用的版权、许可及免责声明。
-- 公开分享受本协议约束的改编成果时，请对新增贡献采用 CC BY-SA 4.0、具有相同许可要素的后续版本或官方认可的兼容许可。
+校对和整理用到了 GPT-6 Luna、GPT-6.1 Terra、Gemini 4 Hydrogen、Gemini 3.8 Flash 和 MiniMax M4 等模型。
 
-建议署名为「[hcf-corpus](https://github.com/in-valid-username/hcf-corpus) 项目贡献者整理，基于 Olcmyk/HuChenFeng（MIT），新增整理成果采用 CC BY-SA 4.0」。如有二次处理，请补充具体改动。
+## 许可
 
-直播、微博、连麦发言及所引第三方内容的相关权利归各自权利人。此许可不授予项目方无权授予的著作权、姓名权、肖像权或隐私等权利。
+本项目新增的整理与标注采用 [CC BY-SA 4.0](LICENSE)。
