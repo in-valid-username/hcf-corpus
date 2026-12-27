@@ -6,8 +6,6 @@
 
 连麦（chat）用 messages 保存对话，独白（monologue）、场外谢礼（gift_event）和微博（blog）用 text 保存正文。
 
-按 V4 留存的清洗记录估算，覆盖全部 461 场直播和 585 篇微博中的 277 篇。
-
 | 模型 | 占比 |
 | --- | ---: |
 | Gemini 3.8 Flash | 9.985% |
