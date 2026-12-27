@@ -2,8 +2,8 @@
 
 使用了gemini3.8flash, gemini4hydrogen, gemini helium, gpt6.1terra, gpt6luna, minimax m4
 
-按日期查看[直播](txt/live)和[微博](txt/weibo)，每段旁边都标了对应的 JSONL 文件和行号。
+按日期查看 [直播](txt/live) 和 [微博](txt/weibo)。
 
-[连麦对话](sft) 采用 `messages` 格式，每行一段，可以直接用于对话微调。[独白](text/monologue)、[场外谢礼](text/gift)和[微博正文](text/weibo)单独存为 `text`。
+[直播 JSONL](jsonl/live) 和 [微博 JSONL](jsonl/weibo) 与阅读稿同名。阅读稿里的 # 编号对应同一份 JSONL 的行号。
 
-`train.jsonl` 用于训练，`validation.jsonl` 用于验证，`test.jsonl` 留作测试。
+连麦（chat）用 messages 保存对话，独白（monologue）、场外谢礼（gift_event）和微博（blog）用 text 保存正文。
