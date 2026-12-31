@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 75,
-  "reviewed_messages": 4156,
+  "reviewed_calls": 89,
+  "reviewed_messages": 4992,
   "corrected_messages": 1,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -534,11 +534,109 @@
       "changed": [],
       "decision": "retain",
       "note": "完整阅读，连麦双方的直播间职责、自述及问答对得上；不改角色。"
+    },
+    "2023-04-15__call_0010": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 102,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0011": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 176,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0012": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 82,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0013": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 36,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0014": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 36,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0015": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 114,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0016": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 20,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0017": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 30,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0018": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 54,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0019": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 50,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0020": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 78,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0021": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 30,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0022": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 24,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对双方的提问、自述及主持人与观众互动。身份一致，保留原标记。"
+    },
+    "2023-04-15__call_0023": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 4,
+      "changed": [],
+      "decision": "uncertain_no_change",
+      "note": "只有称呼与回应，身份无法单独确认，保留。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-04-15.jsonl",
-    "call": 10
+    "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+    "call": 1
   },
   "flags": [],
   "screening": {
