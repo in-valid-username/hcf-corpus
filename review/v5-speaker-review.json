@@ -1,0 +1,299 @@
+{
+  "baseline": "bc30794dd7452f438103c526135f1b891ad3520c",
+  "tag": "v4.0.0",
+  "scope": "live/chat speaker labels only",
+  "total_calls": 9650,
+  "total_messages": 454012,
+  "reviewed_calls": 40,
+  "reviewed_messages": 2172,
+  "corrected_messages": 1,
+  "reviewed": {
+    "2023-03-10-INC__call_0001": {
+      "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
+      "messages": 30,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整阅读，主持/连麦对象的问答和自述整体一致，未见可确认反标。"
+    },
+    "2023-03-10-INC__call_0002": {
+      "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
+      "messages": 116,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整阅读，主持/连麦对象的问答和自述整体一致，未见可确认反标。"
+    },
+    "2023-03-10-INC__call_0003": {
+      "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
+      "messages": 2,
+      "changed": [],
+      "decision": "uncertain_no_change",
+      "note": "仅两句问候与卡顿，不能独立辨认；衔接无反标证据，暂保留。"
+    },
+    "2023-03-10-INC__call_0004": {
+      "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
+      "messages": 88,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整阅读，主持/连麦对象的问答和自述整体一致，未见可确认反标。"
+    },
+    "2023-03-10-INC__call_0005": {
+      "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
+      "messages": 80,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整阅读，主持/连麦对象的问答和自述整体一致，未见可确认反标。"
+    },
+    "2023-03-10-INC__call_0006": {
+      "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
+      "messages": 190,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整阅读，主持/连麦对象的问答和自述整体一致，未见可确认反标。"
+    },
+    "2023-03-10-INC__call_0007": {
+      "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
+      "messages": 20,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整阅读，主持/连麦对象的问答和自述整体一致，未见可确认反标。"
+    },
+    "2025-08-23__call_0018": {
+      "file": "jsonl/live/2025/2025-08-23.jsonl",
+      "messages": 12,
+      "changed": [],
+      "decision": "retain",
+      "note": "夫妻店观点与餐饮从业者反驳，主持人读SC称呼"
+    },
+    "2025-07-15-INC__call_0021": {
+      "file": "jsonl/live/2025/2025-07-15-INC.jsonl",
+      "messages": 12,
+      "changed": [],
+      "decision": "retain",
+      "note": "同一主持人讲本人收入及雇员；户子称呼来自读述批评"
+    },
+    "2025-04-08__call_0005": {
+      "file": "jsonl/live/2025/2025-04-08.jsonl",
+      "messages": 8,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友询问上麦策略，主持人回应"
+    },
+    "2025-05-18__call_0034__part004": {
+      "file": "jsonl/live/2025/2025-05-18.jsonl",
+      "messages": 68,
+      "changed": [],
+      "decision": "retain",
+      "note": "主持人读SC，现场对话身份稳定"
+    },
+    "2023-08-11__call_0003": {
+      "file": "jsonl/live/2023/2023-08-11.jsonl",
+      "messages": 24,
+      "changed": [],
+      "decision": "retain",
+      "note": "对面电台主播收到主持方关注，感谢x总合理"
+    },
+    "2023-07-11-INC__call_0027": {
+      "file": "jsonl/live/2023/2023-07-11-INC.jsonl",
+      "messages": 92,
+      "changed": [],
+      "decision": "retain",
+      "note": "双方均开播，网友感谢本方礼物；身份稳定"
+    },
+    "2023-08-xx-UNK__call_0002__part001": {
+      "file": "jsonl/live/2023/2023-08-xx-UNK.jsonl",
+      "messages": 28,
+      "changed": [],
+      "decision": "retain",
+      "note": "双方PK角色及票数关系明确"
+    },
+    "2023-08-xx-UNK__call_0002__part002": {
+      "file": "jsonl/live/2023/2023-08-xx-UNK.jsonl",
+      "messages": 30,
+      "changed": [],
+      "decision": "retain",
+      "note": "PK 对面网友感谢本方支持，角色明确"
+    },
+    "2023-08-xx-UNK__call_0002__part003": {
+      "file": "jsonl/live/2023/2023-08-xx-UNK.jsonl",
+      "messages": 4,
+      "changed": [],
+      "decision": "retain",
+      "note": "对面提出蹲起惩罚，主持人回应"
+    },
+    "2023-08-xx-UNK__call_0002__part004": {
+      "file": "jsonl/live/2023/2023-08-xx-UNK.jsonl",
+      "messages": 2,
+      "changed": [],
+      "decision": "retain",
+      "note": "同一PK主持人被罚蹲起，网友督促"
+    },
+    "2023-08-xx-UNK__call_0002__part005": {
+      "file": "jsonl/live/2023/2023-08-xx-UNK.jsonl",
+      "messages": 2,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称呼陈锋并督促，主持人描述运动量"
+    },
+    "2023-08-05__call_0002": {
+      "file": "jsonl/live/2023/2023-08-05.jsonl",
+      "messages": 40,
+      "changed": [],
+      "decision": "retain",
+      "note": "虚拟主播本方感谢礼物，主持人问问题及请求挂麦"
+    },
+    "2024-01-24__call_0012": {
+      "file": "jsonl/live/2024/2024-01-24.jsonl",
+      "messages": 20,
+      "changed": [],
+      "decision": "retain",
+      "note": "主持人复读SC的户子称呼，角色正确"
+    },
+    "2024-09-30__call_0009": {
+      "file": "jsonl/live/2024/2024-09-30.jsonl",
+      "messages": 2,
+      "changed": [],
+      "decision": "retain",
+      "note": "前后连麦确系网友邀请母亲上麦，与主持人手机家长模式建议连续"
+    },
+    "2024-01-21__call_0028": {
+      "file": "jsonl/live/2024/2024-01-21.jsonl",
+      "messages": 56,
+      "changed": [],
+      "decision": "retain",
+      "note": "中医观点相对明确，主持人读SC与网友读AI回答，不倒置"
+    },
+    "2024-09-26__call_0027__part004": {
+      "file": "jsonl/live/2024/2024-09-26.jsonl",
+      "messages": 72,
+      "changed": [],
+      "decision": "retain",
+      "note": "主持人读两处SC，质证与对方自述连续"
+    },
+    "2024-03-15-INC__call_0016": {
+      "file": "jsonl/live/2024/2024-03-15-INC.jsonl",
+      "messages": 14,
+      "changed": [],
+      "decision": "retain",
+      "note": "“户子我想上麦”是主持人举例引述"
+    },
+    "2024-03-29__call_0015": {
+      "file": "jsonl/live/2024/2024-03-29.jsonl",
+      "messages": 8,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友转述主持人的感谢礼物句，不是本人感谢"
+    },
+    "2024-04-07__call_0016": {
+      "file": "jsonl/live/2024/2024-04-07.jsonl",
+      "messages": 20,
+      "changed": [],
+      "decision": "retain",
+      "note": "首句称呼疑为识别错误；后续新粉自述及主持人要求直述观点明确"
+    },
+    "2025-03-17__call_0041": {
+      "file": "jsonl/live/2025/2025-03-17.jsonl",
+      "messages": 22,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友提议下一个话题，主持人结束连麦。"
+    },
+    "2023-07-13__call_0002__part001": {
+      "file": "jsonl/live/2023/2023-07-13.jsonl",
+      "messages": 60,
+      "changed": [],
+      "decision": "retain",
+      "note": "双方PK；对方主动闭麦，主持人劝重新打开。"
+    },
+    "2023-08-15__call_0003": {
+      "file": "jsonl/live/2023/2023-08-15.jsonl",
+      "messages": 116,
+      "changed": [],
+      "decision": "retain",
+      "note": "双方PK；网友担心自己浪费一把PK，主持人请求对方挂麦。"
+    },
+    "2023-06-11__call_0010__part002": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 60,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友反问常识题，“下一个”指题目，不是更换连麦。"
+    },
+    "2023-03-11-INC__call_0001": {
+      "file": "jsonl/live/2023/2023-03-11-INC.jsonl",
+      "messages": 106,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明连麦PK、问答双方与自述；无确认反标。"
+    },
+    "2023-03-11-INC__call_0002": {
+      "file": "jsonl/live/2023/2023-03-11-INC.jsonl",
+      "messages": 88,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明连麦PK、问答双方与自述；无确认反标。"
+    },
+    "2023-03-11-INC__call_0003": {
+      "file": "jsonl/live/2023/2023-03-11-INC.jsonl",
+      "messages": 48,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明连麦PK、问答双方与自述；无确认反标。"
+    },
+    "2023-03-11-INC__call_0004": {
+      "file": "jsonl/live/2023/2023-03-11-INC.jsonl",
+      "messages": 78,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明连麦PK、问答双方与自述；无确认反标。"
+    },
+    "2023-03-11-INC__call_0005": {
+      "file": "jsonl/live/2023/2023-03-11-INC.jsonl",
+      "messages": 122,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明连麦PK、问答双方与自述；无确认反标。"
+    },
+    "2023-03-11-INC__call_0006": {
+      "file": "jsonl/live/2023/2023-03-11-INC.jsonl",
+      "messages": 64,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明连麦PK、问答双方与自述；无确认反标。"
+    },
+    "2023-03-11-INC__call_0007": {
+      "file": "jsonl/live/2023/2023-03-11-INC.jsonl",
+      "messages": 114,
+      "changed": [
+        41
+      ],
+      "decision": "corrected",
+      "note": "第41轮发言系主持人针对自己连续连到多人撒谎的抱怨，与同场第92轮自述对前几个连麦的比较及第40轮问话一致。第42轮单词无法单独辨认，保留；只改第41轮角色标签，不改原文与顺序。"
+    },
+    "2023-03-11-INC__call_0008": {
+      "file": "jsonl/live/2023/2023-03-11-INC.jsonl",
+      "messages": 90,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明连麦PK、问答双方与自述；无确认反标。"
+    },
+    "2023-03-11-INC__call_0009": {
+      "file": "jsonl/live/2023/2023-03-11-INC.jsonl",
+      "messages": 104,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明连麦PK、问答双方与自述；无确认反标。"
+    },
+    "2023-03-11-INC__call_0010": {
+      "file": "jsonl/live/2023/2023-03-11-INC.jsonl",
+      "messages": 60,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明连麦PK、问答双方与自述；无确认反标。"
+    }
+  },
+  "cursor": {
+    "file": "jsonl/live/2023/2023-03-13.jsonl",
+    "call": 1
+  },
+  "flags": []
+}
