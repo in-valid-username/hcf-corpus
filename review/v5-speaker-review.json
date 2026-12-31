@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 458,
-  "reviewed_messages": 28728,
+  "reviewed_calls": 486,
+  "reviewed_messages": 29984,
   "corrected_messages": 31,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -4717,11 +4717,319 @@
       "changed": [],
       "decision": "retain",
       "note": "女主播把对方学历、籍贯重复为自己的并承认开玩笑，结合公司场景和展示动作，保留标签。"
+    },
+    "2023-05-24-INC__call_0003": {
+      "file": "jsonl/live/2023/2023-05-24-INC.jsonl",
+      "messages": 184,
+      "reviewed_range": [
+        1,
+        184
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "重庆专升本计算机网友回顾此前冒泡排序，户方问C语言及学业、主动互关，完整身份清晰。"
+    },
+    "2023-05-24-INC__call_0004": {
+      "file": "jsonl/live/2023/2023-05-24-INC.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "不露脸情感主播闭麦后读弹幕攻击户方，户方评论露脸与倒计时；双方各自房间话语不反标。"
+    },
+    "2023-05-24-INC__call_0005": {
+      "file": "jsonl/live/2023/2023-05-24-INC.jsonl",
+      "messages": 158,
+      "reviewed_range": [
+        1,
+        158
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "前日果盘女主播再连，户方回顾42人及小号、镇江，网友说杭州及求礼物，身份一致。"
+    },
+    "2023-05-24-INC__call_0006": {
+      "file": "jsonl/live/2023/2023-05-24-INC.jsonl",
+      "messages": 118,
+      "reviewed_range": [
+        1,
+        118
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "女方练舞，双方商议50深蹲后争执是否成立，户方提20秒与本机录屏，身份在来回重复中仍稳定。"
+    },
+    "2023-05-24-INC__call_0007": {
+      "file": "jsonl/live/2023/2023-05-24-INC.jsonl",
+      "messages": 90,
+      "reviewed_range": [
+        1,
+        90
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "漳州酒店管理主播争论过去输赢，本场户方输后完成深蹲并准备下播；无反标。"
+    },
+    "2023-05-25__call_0001": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友咨询账号封禁，户方回应及结束连麦，角色明确。"
+    },
+    "2023-05-25__call_0002": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友问白象带货及同学职业选择，户方作答并提醒表达，原标一致。"
+    },
+    "2023-05-25__call_0003": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "银行业务网友咨询同事客户归属，后提及给户方打赏并开玩笑；户方讨论直播及户外盈利，身份稳定。"
+    },
+    "2023-05-25__call_0004": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "同日第2场网友重连补充音乐同学体检，户方作答收尾，身份一致。"
+    },
+    "2023-05-25__call_0005": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友建议转型户外、谈男女资源；户方自报抖音账号、拍片与直播困境，双方立场相近处保留原标。"
+    },
+    "2023-05-25__call_0006": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友问候风哥，主播询问还有何事，无反标。"
+    },
+    "2023-05-25__call_0007": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友反驳上一场性别观点并自述金融本科，户方以公司前台为例答复、主动换麦，标签正确。"
+    },
+    "2023-05-25__call_0008": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友接上场并建议购买力视频转型，户方回应原系列设想，网友祝福风哥；原标一致。"
+    },
+    "2023-05-25__call_0009": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "鞍山设计院网友谈消费、网约车及城镇化，户方以镇江成都洗鞋和城市规模论证；双方各自经历与结尾明确。"
+    },
+    "2023-05-25__call_0010": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "双方皆为视频创作者，网友模仿送钱挑战后计划放弃并转向送物，户方此前拍四期且坚持、讨论竖屏和带货；整场明确各自经历，非反标。"
+    },
+    "2023-05-25__call_0011": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友承接送物建议并谈信息茧房和稿件，户方谈平台营收及视频激励、主动换麦；身份一致。"
+    },
+    "2023-05-25__call_0012": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "盐城仓管网友将入职销售并回应城镇化和视频商业化，户方带货后答复多项问题，角色一致。"
+    },
+    "2023-05-25__call_0013": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友请教辩证思考及户方三观，户方讲独立判断和直播弹幕，网友多次称户哥；无反标。"
+    },
+    "2023-05-25__call_0014": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友误连并问前一人昵称，户方答复，原标正确。"
+    },
+    "2023-05-25__call_0015": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友报告该直播间弹幕发不出，主播回应；无反标。"
+    },
+    "2023-05-25__call_0016": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "另一网友同样报告弹幕故障，户方自述已找客服，身份明确。"
+    },
+    "2023-05-25__call_0017": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友说自己阴阳怪气并建议平台变更，户方拒绝；原标正确。"
+    },
+    "2023-05-25__call_0018": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 74,
+      "reviewed_range": [
+        1,
+        74
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称户哥或晨风老师，讨论弹幕限制、PK和直播困境；双方讽刺均有明确指向，未反标。"
+    },
+    "2023-05-25__call_0019": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称女粉丝并被质疑变声器，户方提问；即使反串也不影响身份。"
+    },
+    "2023-05-25__call_0020": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友问切片是否删除，户方感谢录屏并结束；标签一致。"
+    },
+    "2023-05-25__call_0021": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自称未成年，主播结束连麦；标签一致。"
+    },
+    "2023-05-25__call_0022": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 38,
+      "reviewed_range": [
+        1,
+        38
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "大四计算机网友谈主播运营及论文，户方带货、问SC及直播前景，角色一致。"
+    },
+    "2023-05-25__call_0023": {
+      "file": "jsonl/live/2023/2023-05-25.jsonl",
+      "messages": 130,
+      "reviewed_range": [
+        1,
+        130
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "女主播互访对话，户方拟杭州拍送钱视频并询问接待及学业；网友反问、互相模仿和开玩笑，主播最后主动挂麦，原标正确。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-05-24-INC.jsonl",
-    "call": 3,
+    "file": "jsonl/live/2023/2023-05-26.jsonl",
+    "call": 1,
     "message": 1
   },
   "flags": [
