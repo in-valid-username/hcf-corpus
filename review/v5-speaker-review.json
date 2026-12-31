@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 184,
-  "reviewed_messages": 12040,
-  "corrected_messages": 30,
+  "reviewed_calls": 198,
+  "reviewed_messages": 12518,
+  "corrected_messages": 31,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -1697,11 +1697,171 @@
       "changed": [],
       "decision": "retain",
       "note": "完整复核；主持人的视频创作、经济独立与职业观点，网友经历及提问明确。"
+    },
+    "2023-04-30__call_0022": {
+      "file": "jsonl/live/2023/2023-04-30.jsonl",
+      "messages": 56,
+      "reviewed_range": [
+        1,
+        56
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；职业、个人经历、拍摄及收入观点与主持问答分别对应。"
+    },
+    "2023-04-30__call_0023": {
+      "file": "jsonl/live/2023/2023-04-30.jsonl",
+      "messages": 40,
+      "reviewed_range": [
+        1,
+        40
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；职业、个人经历、拍摄及收入观点与主持问答分别对应。"
+    },
+    "2023-04-30__call_0024": {
+      "file": "jsonl/live/2023/2023-04-30.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；职业、个人经历、拍摄及收入观点与主持问答分别对应。"
+    },
+    "2023-04-30__call_0025": {
+      "file": "jsonl/live/2023/2023-04-30.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；职业、个人经历、拍摄及收入观点与主持问答分别对应。"
+    },
+    "2023-04-30__call_0026": {
+      "file": "jsonl/live/2023/2023-04-30.jsonl",
+      "messages": 42,
+      "reviewed_range": [
+        1,
+        42
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；家庭教育、工作经历及主持带货与商业观点的问答关系清晰。"
+    },
+    "2023-04-30__call_0027": {
+      "file": "jsonl/live/2023/2023-04-30.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [
+        {
+          "message": 23,
+          "from": "user",
+          "to": "assistant"
+        }
+      ],
+      "decision": "correct",
+      "note": "第23条是主持对网友敏感话题感到紧张并劝其简述，承接22条主持的打断及24条挂断，修正。"
+    },
+    "2023-04-30__call_0028": {
+      "file": "jsonl/live/2023/2023-04-30.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；家庭教育、工作经历及主持带货与商业观点的问答关系清晰。"
+    },
+    "2023-04-30__call_0029": {
+      "file": "jsonl/live/2023/2023-04-30.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；家庭教育、工作经历及主持带货与商业观点的问答关系清晰。"
+    },
+    "2023-04-30__call_0030": {
+      "file": "jsonl/live/2023/2023-04-30.jsonl",
+      "messages": 54,
+      "reviewed_range": [
+        1,
+        54
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持自述、网友学业及留学讨论和问答对应。网友模仿带货及双方反讽不作为反标。"
+    },
+    "2023-05-01__call_0001": {
+      "file": "jsonl/live/2023/2023-05-01.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持自述、网友学业及留学讨论和问答对应。网友模仿带货及双方反讽不作为反标。"
+    },
+    "2023-05-01__call_0002": {
+      "file": "jsonl/live/2023/2023-05-01.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持自述、网友学业及留学讨论和问答对应。网友模仿带货及双方反讽不作为反标。"
+    },
+    "2023-05-01__call_0003": {
+      "file": "jsonl/live/2023/2023-05-01.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持自述、网友学业及留学讨论和问答对应。网友模仿带货及双方反讽不作为反标。"
+    },
+    "2023-05-01__call_0004": {
+      "file": "jsonl/live/2023/2023-05-01.jsonl",
+      "messages": 62,
+      "reviewed_range": [
+        1,
+        62
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持自述、网友学业及留学讨论和问答对应。网友模仿带货及双方反讽不作为反标。"
+    },
+    "2023-05-01__call_0005": {
+      "file": "jsonl/live/2023/2023-05-01.jsonl",
+      "messages": 60,
+      "reviewed_range": [
+        1,
+        60
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持自述、网友学业及留学讨论和问答对应。网友模仿带货及双方反讽不作为反标。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-04-30.jsonl",
-    "call": 22,
+    "file": "jsonl/live/2023/2023-05-01.jsonl",
+    "call": 6,
     "message": 1
   },
   "flags": [
