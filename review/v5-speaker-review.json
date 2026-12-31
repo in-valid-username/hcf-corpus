@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 107,
-  "reviewed_messages": 6634,
-  "corrected_messages": 1,
+  "reviewed_calls": 122,
+  "reviewed_messages": 7886,
+  "corrected_messages": 11,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -758,11 +758,169 @@
       "changed": [],
       "decision": "retain",
       "note": "完整复核；整体角色对应。第110条疑含双方发言的转录合并，不能整句翻转，保留原文角色。"
+    },
+    "2023-04-17-INC__call_0001": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 2,
+      "changed": [],
+      "decision": "retain",
+      "note": "开场问候与下一段衔接，保留。"
+    },
+    "2023-04-17-INC__call_0002": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 112,
+      "changed": [
+        {
+          "message": 58,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 59,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 60,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 61,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 62,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 63,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 64,
+          "from": "assistant",
+          "to": "user"
+        }
+      ],
+      "decision": "correct",
+      "note": "第51条网友要求主持停止播放笑声，第52条主持答应；58–64条同一承诺的后续争执双方反标。按承诺主体及应答修正。"
+    },
+    "2023-04-17-INC__call_0003": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 26,
+      "changed": [
+        {
+          "message": 25,
+          "from": "user",
+          "to": "assistant"
+        }
+      ],
+      "decision": "correct",
+      "note": "第25条延续主持人第24条对沉默连麦对象的抱怨，与第26条衔接，修正为主持。"
+    },
+    "2023-04-17-INC__call_0004": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 92,
+      "changed": [
+        {
+          "message": 46,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 47,
+          "from": "user",
+          "to": "assistant"
+        }
+      ],
+      "decision": "correct",
+      "note": "第46条网友追问主持为何选主播，第47条主持解释有观众才直播并反问对方，48条主持继续追问毕业，修正46–47。"
+    },
+    "2023-04-17-INC__call_0005": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 108,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；幼师、直播收入及个人问答身份稳定。"
+    },
+    "2023-04-17-INC__call_0006": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 112,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人自述、问题和网友回应及直播间事件一致。"
+    },
+    "2023-04-17-INC__call_0007": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 18,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人自述、问题和网友回应及直播间事件一致。"
+    },
+    "2023-04-17-INC__call_0008": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 124,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人自述、问题和网友回应及直播间事件一致。"
+    },
+    "2023-04-17-INC__call_0009": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 100,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；工作经历、自述和问答连贯，主持劝阻读弹幕及带货均与身份对应。"
+    },
+    "2023-04-17-INC__call_0010": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 164,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；工作经历、自述和问答连贯，主持劝阻读弹幕及带货均与身份对应。"
+    },
+    "2023-04-17-INC__call_0011": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 18,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；连麦对象自述与主持人提问、再次连麦内容、视频制作经历和观点一致。"
+    },
+    "2023-04-17-INC__call_0012": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 118,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；连麦对象自述与主持人提问、再次连麦内容、视频制作经历和观点一致。"
+    },
+    "2023-04-17-INC__call_0013": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 70,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；与前一天大数据专业连麦对象相符。第9条重复第8条短句可能为复述或转录重复，证据不足不翻转。"
+    },
+    "2023-04-17-INC__call_0014": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 46,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；连麦对象自述与主持人提问、再次连麦内容、视频制作经历和观点一致。"
+    },
+    "2023-04-17-INC__call_0015": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 142,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；连麦对象自述与主持人提问、再次连麦内容、视频制作经历和观点一致。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
-    "call": 19
+    "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+    "call": 16
   },
   "flags": [],
   "screening": {
