@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 686,
-  "reviewed_messages": 44060,
+  "reviewed_calls": 709,
+  "reviewed_messages": 45252,
   "corrected_messages": 32,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -7231,11 +7231,264 @@
       "changed": [],
       "decision": "retain",
       "note": "网友承认编话追求直播效果，主持人讨论语言艺术和拉黑，角色未反。"
+    },
+    "2023-06-11__call_0002": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 90,
+      "reviewed_range": [
+        1,
+        90
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "吉林小学教育主播向主持人请教直播，后者多次自述高中毕业，标签稳定。"
+    },
+    "2023-06-11__call_0003": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 70,
+      "reviewed_range": [
+        1,
+        70
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友拒绝透露资料及反复读弹幕，主持人谈直播规范、内容，角色明确。"
+    },
+    "2023-06-11__call_0004": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短连麦中一方攻击另一方反对人身攻击，未见足够反标证据。"
+    },
+    "2023-06-11__call_0005__part001": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与part002完整合读，长沙计算机专业主播谈工作经历、家庭。"
+    },
+    "2023-06-11__call_0005__part002": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "同一网友讲养母及收入，主持人追问并互关，标签连续。"
+    },
+    "2023-06-11__call_0006__part001": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分合读，对方在公司，主持人提醒读弹幕问题。"
+    },
+    "2023-06-11__call_0006__part002": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 132,
+      "reviewed_range": [
+        1,
+        132
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "长沙财务主播与主持人互问工作，后者自述修车基金及98年出生，对方年龄反复不改标。"
+    },
+    "2023-06-11__call_0007__part001": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "三部分合读，郑州主播称大主播并邀互相问答。"
+    },
+    "2023-06-11__call_0007__part002": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友反问博士称号及出颜色分类题，主持人回应。"
+    },
+    "2023-06-11__call_0007__part003": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "讨论颜色与奖励，对方调侃年龄，主持人要求再连。"
+    },
+    "2023-06-11__call_0008__part001": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分合读，承前互相逗趣，无充分反标证据。"
+    },
+    "2023-06-11__call_0008__part002": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自称学体育并希望休息，主持人继续问学历，身份稳定。"
+    },
+    "2023-06-11__call_0009": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 88,
+      "reviewed_range": [
+        1,
+        88
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "游戏转唱跳主播谈收入和设备、PK积分，主持人自述收入五千，角色稳定。"
+    },
+    "2023-06-11__call_0010__part001": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "part001–003完整重读，确认同一研究生，与此前6月8、9日连麦互证。part002已有台账不重复计数。"
+    },
+    "2023-06-11__call_0010__part003": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "接续part002考试问答，网友出题、主持人答车牌和地理，保持原标。"
+    },
+    "2023-06-11__call_0011__part001": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 54,
+      "reviewed_range": [
+        1,
+        54
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分完整合读，网友开关智能音箱并与主持人互怼，主持人明确高中毕业。"
+    },
+    "2023-06-11__call_0011__part002": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "互问年龄，主持人自称98年属虎，网友故意讽刺。"
+    },
+    "2023-06-11__call_0012__part001": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 106,
+      "reviewed_range": [
+        1,
+        106
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分完整合读，英语专业网友和主持人互相问英语能力，网友承认玩笑，标签稳定。"
+    },
+    "2023-06-11__call_0012__part002": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "后续跳舞邀约与结束连麦，主持人自称1200人。"
+    },
+    "2023-06-11__call_0013": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "模特主播谎称76年并拒答，主持人自报98年，谈同一标准，角色稳定。"
+    },
+    "2023-06-11__call_0014": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 86,
+      "reviewed_range": [
+        1,
+        86
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "熟悉主播调侃反复连麦、讨论穿搭及工作，主持人自述成都户外直播，角色稳定。"
+    },
+    "2023-06-11__call_0015__part001": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 110,
+      "reviewed_range": [
+        1,
+        110
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分合读，东华模特主播自述学历与工作，主持人邀上海见面并谈户外直播收入。"
+    },
+    "2023-06-11__call_0015__part002": {
+      "file": "jsonl/live/2023/2023-06-11.jsonl",
+      "messages": 88,
+      "reviewed_range": [
+        1,
+        88
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "同一连麦互问职业、英语学习，主持人讲高中及私募经历、学习投入，标签明确。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-06-11.jsonl",
-    "call": 2,
+    "file": "jsonl/live/2023/2023-06-12.jsonl",
+    "call": 1,
     "message": 1
   },
   "flags": [
