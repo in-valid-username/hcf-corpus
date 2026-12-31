@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 1053,
-  "reviewed_messages": 63786,
-  "corrected_messages": 48,
+  "reviewed_calls": 1093,
+  "reviewed_messages": 65142,
+  "corrected_messages": 58,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -11350,11 +11350,502 @@
       "changed": [],
       "decision": "retain",
       "note": "电台主播解释语音惩罚，户要求视觉玩法并请挂断，角色一致。"
+    },
+    "2023-08-20-INC__call_0003": {
+      "file": "jsonl/live/2023/2023-08-20-INC.jsonl",
+      "messages": 116,
+      "reviewed_range": [
+        1,
+        116
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接昨日广东学生舞蹈，网友反过来要求俯卧撑补偿，户自述179.65及115斤，问答明确。"
+    },
+    "2023-08-20-INC__call_0004": {
+      "file": "jsonl/live/2023/2023-08-20-INC.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "户请网友发表不同意见，短连麦保留。"
+    },
+    "2023-08-20-INC__call_0005": {
+      "file": "jsonl/live/2023/2023-08-20-INC.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "聊天主播不会跳舞，户告别。"
+    },
+    "2023-08-20-INC__call_0006": {
+      "file": "jsonl/live/2023/2023-08-20-INC.jsonl",
+      "messages": 62,
+      "reviewed_range": [
+        1,
+        62
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "大二新闻专业主播与户谈昨日PK和各自榜一，网友明确称户晨风哥，稳定。"
+    },
+    "2023-08-20-INC__call_0007": {
+      "file": "jsonl/live/2023/2023-08-20-INC.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友说空间小，户请挂断并解释操作。"
+    },
+    "2023-08-20-INC__call_0008": {
+      "file": "jsonl/live/2023/2023-08-20-INC.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "双方要求挂断，户评论头像动作，短对话无确认反标。"
+    },
+    "2023-08-20-INC__call_0009": {
+      "file": "jsonl/live/2023/2023-08-20-INC.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "23岁虚拟主播与户讨论语音惩罚，网友模仿跟我聊但身份不变。"
+    },
+    "2023-08-20-INC__call_0010": {
+      "file": "jsonl/live/2023/2023-08-20-INC.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友向户建议友善对待虚拟主播及转发视频，户感谢。"
+    },
+    "2023-08-20-INC__call_0011": {
+      "file": "jsonl/live/2023/2023-08-20-INC.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称户哥并祝七夕快乐，身份明确。"
+    },
+    "2023-08-21__call_0001": {
+      "file": "jsonl/live/2023/2023-08-21.jsonl",
+      "messages": 42,
+      "reviewed_range": [
+        1,
+        42
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "湖南聊天主播拒绝跳舞，户商议惩罚，双方读弹幕但身份一致。"
+    },
+    "2023-08-21__call_0004": {
+      "file": "jsonl/live/2023/2023-08-21.jsonl",
+      "messages": 84,
+      "reviewed_range": [
+        1,
+        84
+      ],
+      "changed": [
+        {
+          "message": 19,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 20,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 21,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 22,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 23,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 24,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 25,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 26,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 27,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 28,
+          "from": "assistant",
+          "to": "user"
+        }
+      ],
+      "decision": "correct",
+      "note": "小乐与户续PK。#13至16小乐人数200、户400；#19至28发生连续反标：#19户接受自己也跳舞，#20小乐说升级电脑可学跳舞，#21户回应设备升级并给对面一分钟摇人，#22/24小乐答应喊人，#23/25/27户催对方并问自己直播间x总介绍的妹妹是否认识，#28小乐结束本轮。#17至18在轮流说惩罚处可能混有双方问答，保留。#29混合户向自己B友说稍后再连及小乐感谢众筹，#30恢复户侧；#49也疑混合回应与拉票，均不改整句。#59小乐明确称风哥，#76户提昨日俯卧撑；与8月20日第3场互证。"
+    },
+    "2023-08-21__call_0002": {
+      "file": "jsonl/live/2023/2023-08-21.jsonl",
+      "messages": 46,
+      "reviewed_range": [
+        1,
+        46
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接湖南聊天主播，双方辩论不会与不想，户催惩罚，网友解释拒绝逻辑，角色稳定。"
+    },
+    "2023-08-21__call_0003": {
+      "file": "jsonl/live/2023/2023-08-21.jsonl",
+      "messages": 98,
+      "reviewed_range": [
+        1,
+        98
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "东北女主播故意反讽自述轮椅及不会唱，户也承认学对方撒谎；眼镜、PK区狠人及称呼印证，非反标。"
+    },
+    "2023-08-21__call_0005": {
+      "file": "jsonl/live/2023/2023-08-21.jsonl",
+      "messages": 72,
+      "reviewed_range": [
+        1,
+        72
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "山西唱见向随机抽取的B友表白，户主持截图，后续称赞反差，身份稳定。"
+    },
+    "2023-08-21__call_0006": {
+      "file": "jsonl/live/2023/2023-08-21.jsonl",
+      "messages": 112,
+      "reviewed_range": [
+        1,
+        112
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "合肥幼师唱见自称整容与地下室，明确称户晨风；围绕学狗叫及切片争论，身份稳定。"
+    },
+    "2023-08-23-INC__call_0001": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "男主播与户协商挂断，户自称不到十万为玩笑，保留。"
+    },
+    "2023-08-23-INC__call_0002": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "双料舰长向英雄致敬自报身份，批评户私信回应及观点，角色明确。"
+    },
+    "2023-08-23-INC__call_0003": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "误点连麦讨论挂断，网友复述规则，户称次数用完，稳定。"
+    },
+    "2023-08-23-INC__call_0004": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友承接平台审核建议，户反馈听不清，稳定。"
+    },
+    "2023-08-23-INC__call_0005": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 68,
+      "reviewed_range": [
+        1,
+        68
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "涛涛练舞伤膝，坚持唱歌，户向B友确认延迟及惩罚，前后稳定。"
+    },
+    "2023-08-23-INC__call_0006": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "聊天主播拒挂，户欲换女主播，稳定。"
+    },
+    "2023-08-23-INC__call_0007": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自称农民耕地且拒挂，户教挂断及改唱见，身份稳定。"
+    },
+    "2023-08-23-INC__call_0008": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 72,
+      "reviewed_range": [
+        1,
+        72
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "大阪秋雨自述55平及贷款，户问日本置业与规划，双方都反对长期职业规划，不能因立场相同翻标。"
+    },
+    "2023-08-23-INC__call_0009": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "唱歌主播拒透露提督，户要求关音乐并说明只有一个手机，身份稳定。"
+    },
+    "2023-08-23-INC__call_0010": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "聊天主播称当赖子并重复respect，户谈小主播引流，稳定。"
+    },
+    "2023-08-23-INC__call_0011": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "双方同意输者挂断，户确定规则，稳定。"
+    },
+    "2023-08-23-INC__call_0012": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "半满月主播准备下播，户问榜一及要求继续PK，角色一致。"
+    },
+    "2023-08-23-INC__call_0013": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 76,
+      "reviewed_range": [
+        1,
+        76
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "兔兔与户最后PK，户输做体能惩罚，#49复述户不懂波比跳并读解释，前后身份明确。"
+    },
+    "2023-08-23-INC__call_0014": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "向英雄致敬延续政治和车辆观点批评，称户哥，户解释对车企价值判断，身份稳定。"
+    },
+    "2023-08-23-INC__call_0015": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称户哥并评论另一位连麦者，户回应，身份稳定。"
+    },
+    "2023-08-23-INC__call_0016": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友提出房管及直播效果批评，户接受批评并鞠躬，稳定。"
+    },
+    "2023-08-23-INC__call_0017": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "向英雄致敬继续讨论车企测评，反驳户的价值观点，户回答并提下一位连麦，稳定。"
+    },
+    "2023-08-23-INC__call_0018": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友要求解决房管问题，户征求T总建议，稳定。"
+    },
+    "2023-08-23-INC__call_0019": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友复述并认同户的独立个体理念，户吸收意见，不能仅因观点相似而翻标。"
+    },
+    "2023-08-23-INC__call_0020": {
+      "file": "jsonl/live/2023/2023-08-23-INC.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友问女主播运营及传媒实习，户自述不与公会合作，身份稳定。"
+    },
+    "2023-08-24-INC__call_0001": {
+      "file": "jsonl/live/2023/2023-08-24-INC.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称户哥并反映知乎最新评论问题，户回应，稳定。"
+    },
+    "2023-08-24-INC__call_0002": {
+      "file": "jsonl/live/2023/2023-08-24-INC.jsonl",
+      "messages": 106,
+      "reviewed_range": [
+        1,
+        106
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友切图、拒继续第二把，户谈蹲起和B友出资；#78至79双方争论态度，后续明确网友做惩罚，无确认反标。"
+    },
+    "2023-08-24-INC__call_0003": {
+      "file": "jsonl/live/2023/2023-08-24-INC.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "小主播回答舰长数量，户问榜一后换人，稳定。"
+    },
+    "2023-08-24-INC__call_0004": {
+      "file": "jsonl/live/2023/2023-08-24-INC.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "极短对话，户要求关歌，保留。"
+    },
+    "2023-08-24-INC__call_0005": {
+      "file": "jsonl/live/2023/2023-08-24-INC.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "安徽亳州30岁电台主播自述家庭、银行经历及保底收入，户作为访谈者回应直播心得，身份稳定。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-08-20-INC.jsonl",
-    "call": 3,
+    "file": "jsonl/live/2023/2023-08-24-INC.jsonl",
+    "call": 6,
     "message": 1
   },
   "flags": [
