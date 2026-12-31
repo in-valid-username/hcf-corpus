@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 134,
-  "reviewed_messages": 9108,
-  "corrected_messages": 17,
+  "reviewed_calls": 143,
+  "reviewed_messages": 10150,
+  "corrected_messages": 30,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -1080,11 +1080,177 @@
       ],
       "decision": "correct",
       "note": "完整复核；第248–252条问户晨风直播间人数，主持回答600多观众，对方表示没见过、紧张。前后身份明确，连续五条反标。"
+    },
+    "2023-04-18__call_0004": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 86,
+      "reviewed_range": [
+        1,
+        86
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持问答、直播反馈和受访者的回应与自述对应。短句复述及转录粘连未凭空更改。"
+    },
+    "2023-04-18__call_0005": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 118,
+      "reviewed_range": [
+        1,
+        118
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持问答、直播反馈和受访者的回应与自述对应。短句复述及转录粘连未凭空更改。"
+    },
+    "2023-04-18__call_0006": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 94,
+      "reviewed_range": [
+        1,
+        94
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持问答、直播反馈和受访者的回应与自述对应。短句复述及转录粘连未凭空更改。"
+    },
+    "2023-04-18__call_0007": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 76,
+      "reviewed_range": [
+        1,
+        76
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持问答、直播反馈和受访者的回应与自述对应。短句复述及转录粘连未凭空更改。"
+    },
+    "2023-04-18__call_0008": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 96,
+      "reviewed_range": [
+        1,
+        96
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；PK规则及数学题问答、对方工作与恋爱经历对应，主持复述观点不另行翻转。"
+    },
+    "2023-04-18__call_0009": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 274,
+      "reviewed_range": [
+        1,
+        274
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；PK规则及数学题问答、对方工作与恋爱经历对应，主持复述观点不另行翻转。"
+    },
+    "2023-04-18__call_0010": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 98,
+      "reviewed_range": [
+        1,
+        98
+      ],
+      "changed": [
+        {
+          "message": 60,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 61,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 62,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 63,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 64,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 65,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 68,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 69,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 70,
+          "from": "assistant",
+          "to": "user"
+        }
+      ],
+      "decision": "correct",
+      "note": "完整复核；主持前文已有七八百观众，60–65、68–70条把低观众数与难以负担生活者的自述及主持反问反标。59、66、67条有疑似双方转录合并，保留原标记。"
+    },
+    "2023-04-18__call_0011": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 124,
+      "reviewed_range": [
+        1,
+        124
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；幼师学历及毕业年限、主持提问及直播间互动对应。"
+    },
+    "2023-04-18__call_0012": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 76,
+      "reviewed_range": [
+        1,
+        76
+      ],
+      "changed": [
+        {
+          "message": 50,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 51,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 52,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 53,
+          "from": "user",
+          "to": "assistant"
+        }
+      ],
+      "decision": "correct",
+      "note": "完整复核；50–53条学历问题及高中毕业、粉丝较多的自述属于相反说话人，54条主持继续解释粉丝，修正。"
     }
   },
   "cursor": {
     "file": "jsonl/live/2023/2023-04-18.jsonl",
-    "call": 4,
+    "call": 13,
     "message": 1
   },
   "flags": [],
