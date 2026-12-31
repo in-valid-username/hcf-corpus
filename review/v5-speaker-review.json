@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 89,
-  "reviewed_messages": 4992,
+  "reviewed_calls": 94,
+  "reviewed_messages": 5314,
   "corrected_messages": 1,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -632,11 +632,46 @@
       "changed": [],
       "decision": "uncertain_no_change",
       "note": "只有称呼与回应，身份无法单独确认，保留。"
+    },
+    "2023-04-16-INC__call_0001": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 80,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整逐句复核连麦身份；双方职业和自述、主持人对话与现场结构一致，保留。"
+    },
+    "2023-04-16-INC__call_0002": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 88,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整逐句复核连麦身份；双方职业和自述、主持人对话与现场结构一致，保留。"
+    },
+    "2023-04-16-INC__call_0003": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 114,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整逐句复核连麦身份；双方职业和自述、主持人对话与现场结构一致，保留。"
+    },
+    "2023-04-16-INC__call_0004": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 28,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整逐句复核连麦身份；双方职业和自述、主持人对话与现场结构一致，保留。"
+    },
+    "2023-04-16-INC__call_0005": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 12,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整逐句复核连麦身份；双方职业和自述、主持人对话与现场结构一致，保留。"
     }
   },
   "cursor": {
     "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
-    "call": 1
+    "call": 6
   },
   "flags": [],
   "screening": {
