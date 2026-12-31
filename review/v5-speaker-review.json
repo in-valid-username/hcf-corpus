@@ -2210,5 +2210,12 @@
     "candidate_turns": 9066,
     "adjacent_pairs": 255,
     "note": "Manual review includes false positives; do not label based on classifier score alone."
+  },
+  "review_policy": "完整连麦为判断单位，逐条检查；人物自称、前后问答、直播行为、原对话事实优先于价值观关键词。双方均可能反讽、反串、引用、假设、刻意模仿；不依据孤立句子、交替标签或观点翻转。存疑不改，记入待核。",
+  "recheck": {
+    "date": "2026-12-31",
+    "reviewed_calls": 9,
+    "reviewed_changed_messages": 31,
+    "result": "对截至15:15的9场已修改连麦重新通读v4整场上下文，包括前一日美术老师连麦；31条修改均有上下文身份证据，保留。个别疑似混合转录不另拆改，不计入新审查发言。"
   }
 }
