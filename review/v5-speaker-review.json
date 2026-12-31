@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 40,
-  "reviewed_messages": 2172,
+  "reviewed_calls": 75,
+  "reviewed_messages": 4156,
   "corrected_messages": 1,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -289,11 +289,263 @@
       "changed": [],
       "decision": "retain",
       "note": "逐句查明连麦PK、问答双方与自述；无确认反标。"
+    },
+    "2025-08-16__call_0022": {
+      "file": "jsonl/live/2025/2025-08-16.jsonl",
+      "messages": 130,
+      "changed": [],
+      "decision": "retain",
+      "note": "高分候选，网友本身直播且收到巨额礼物，主持人第106轮明确说对方收到礼物，第111轮网友确认本人直播间特效；感谢不构成反标。"
+    },
+    "2023-03-13__call_0001": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 8,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明双方自述与PK问答，未见可确认身份互换。"
+    },
+    "2023-03-13__call_0002": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 64,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明双方自述与PK问答，未见可确认身份互换。"
+    },
+    "2023-03-13__call_0003": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 246,
+      "changed": [],
+      "decision": "retain",
+      "note": "同一记录中可能有不同连麦对象，但主持人的调查与网友回应身份方向始终一致；不改分组。"
+    },
+    "2023-03-13__call_0004": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 54,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明双方自述与PK问答，未见可确认身份互换。"
+    },
+    "2023-03-13__call_0005": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 4,
+      "changed": [],
+      "decision": "uncertain_no_change",
+      "note": "只有问候、卡顿和短句，缺乏独立身份依据，保留。"
+    },
+    "2023-03-13__call_0006": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 14,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明双方自述与PK问答，未见可确认身份互换。"
+    },
+    "2023-03-13__call_0007": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 124,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明双方自述与PK问答，未见可确认身份互换。"
+    },
+    "2023-03-13__call_0008": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 40,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明双方自述与PK问答，未见可确认身份互换。"
+    },
+    "2023-03-13__call_0009": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 150,
+      "changed": [],
+      "decision": "retain",
+      "note": "PK惩罚中主持人故意顺着弹幕重复考公口号，与本人观点不同不构成反标；保留。"
+    },
+    "2023-03-13__call_0010": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 68,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明双方自述与PK问答，未见可确认身份互换。"
+    },
+    "2023-03-13__call_0011": {
+      "file": "jsonl/live/2023/2023-03-13.jsonl",
+      "messages": 56,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句查明双方自述与PK问答，未见可确认身份互换。"
+    },
+    "2025-04-25__call_0001": {
+      "file": "jsonl/live/2025/2025-04-25.jsonl",
+      "messages": 6,
+      "changed": [],
+      "decision": "uncertain_no_change",
+      "note": "两人争论回音，主持人结束，短句辨认有限；不改。"
+    },
+    "2025-01-15__call_0026": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 12,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友本人读林学且不信中医，主持人提问；不倒置。"
+    },
+    "2025-02-15__call_0036": {
+      "file": "jsonl/live/2025/2025-02-15.jsonl",
+      "messages": 20,
+      "changed": [],
+      "decision": "retain",
+      "note": "主持人讲炒股经历及自媒体成长，网友追问；模型高分是反问交互造成。"
+    },
+    "2025-06-29__call_0036": {
+      "file": "jsonl/live/2025/2025-06-29.jsonl",
+      "messages": 8,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称呼户子及回答学历；标记正确。"
+    },
+    "2025-07-20__call_0007": {
+      "file": "jsonl/live/2025/2025-07-20.jsonl",
+      "messages": 26,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自述高中毕业，主持人回应版权辩论；无反标。"
+    },
+    "2025-08-14-INC__call_0001": {
+      "file": "jsonl/live/2025/2025-08-14-INC.jsonl",
+      "messages": 34,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友讨论主持人的价值观，主持人说明苹果、特斯拉、山姆偏好；身份一致。"
+    },
+    "2023-04-15__call_0001": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 42,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对直播PK、双方自述与问答，保留角色标记。"
+    },
+    "2023-04-15__call_0002": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 36,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对直播PK、双方自述与问答，保留角色标记。"
+    },
+    "2023-04-15__call_0003": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 48,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对直播PK、双方自述与问答，保留角色标记。"
+    },
+    "2023-04-15__call_0004": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 84,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对直播PK、双方自述与问答，保留角色标记。"
+    },
+    "2023-04-15__call_0005": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 90,
+      "changed": [],
+      "decision": "retain",
+      "note": "逐句核对直播PK、双方自述与问答，保留角色标记。"
+    },
+    "2023-05-13__call_0009": {
+      "file": "jsonl/live/2023/2023-05-13.jsonl",
+      "messages": 32,
+      "changed": [],
+      "decision": "uncertain_no_change",
+      "note": "开头道别可能串场，整段后续称呼风哥、问答及主持人自述无反标，保留。"
+    },
+    "2023-11-06__call_0010": {
+      "file": "jsonl/live/2023/2023-11-06.jsonl",
+      "messages": 48,
+      "changed": [],
+      "decision": "retain",
+      "note": "主持人说支持中医但后续坚守证据标准且多次指明不能聊，语境明确，无反标。"
+    },
+    "2023-05-17__call_0001": {
+      "file": "jsonl/live/2023/2023-05-17.jsonl",
+      "messages": 22,
+      "changed": [],
+      "decision": "retain",
+      "note": "主持人叙述公会和MCN，网友提出建议；未反标。"
+    },
+    "2023-05-05-INC__call_0006": {
+      "file": "jsonl/live/2023/2023-05-05-INC.jsonl",
+      "messages": 14,
+      "changed": [],
+      "decision": "retain",
+      "note": "主持人谈学技术后回国建设及直播间敏感话题，网友提问；不能因表态内容而反标。"
+    },
+    "2024-06-21-INC__call_0018": {
+      "file": "jsonl/live/2024/2024-06-21-INC.jsonl",
+      "messages": 42,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友赞同主持人并说明自己不认可中医，两人同立场并不等于反标。"
+    },
+    "2024-07-26__call_0019": {
+      "file": "jsonl/live/2024/2024-07-26.jsonl",
+      "messages": 12,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自述高中毕业，继续考大学，主持人提问。"
+    },
+    "2024-09-26__call_0026": {
+      "file": "jsonl/live/2024/2024-09-26.jsonl",
+      "messages": 40,
+      "changed": [],
+      "decision": "retain",
+      "note": "主持人反复拒绝连麦及最终挂断，对方质疑；身份一致。"
+    },
+    "2024-07-12__call_0006": {
+      "file": "jsonl/live/2024/2024-07-12.jsonl",
+      "messages": 20,
+      "changed": [],
+      "decision": "retain",
+      "note": "网友高中学历及本人工作自述；并非主持人。"
+    },
+    "2023-04-15__call_0006": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 108,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整阅读，连麦双方的直播间职责、自述及问答对得上；不改角色。"
+    },
+    "2023-04-15__call_0007": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 118,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整阅读，连麦双方的直播间职责、自述及问答对得上；不改角色。"
+    },
+    "2023-04-15__call_0008": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 90,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整阅读，连麦双方的直播间职责、自述及问答对得上；不改角色。"
+    },
+    "2023-04-15__call_0009": {
+      "file": "jsonl/live/2023/2023-04-15.jsonl",
+      "messages": 74,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整阅读，连麦双方的直播间职责、自述及问答对得上；不改角色。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-03-13.jsonl",
-    "call": 1
+    "file": "jsonl/live/2023/2023-04-15.jsonl",
+    "call": 10
   },
-  "flags": []
+  "flags": [],
+  "screening": {
+    "method": "local cross-file held-out character n-gram role classifier (3 folds, 100000 training turns per fold) plus explicit role anchors; candidate suggestions only, not counted as reviewed.",
+    "scanned_messages": 454012,
+    "candidate_turns": 9066,
+    "adjacent_pairs": 255,
+    "note": "Manual review includes false positives; do not label based on classifier score alone."
+  }
 }
