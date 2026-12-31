@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 639,
-  "reviewed_messages": 39974,
+  "reviewed_calls": 656,
+  "reviewed_messages": 41414,
   "corrected_messages": 31,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -6708,13 +6708,199 @@
       "changed": [],
       "decision": "retain",
       "note": "主播双方反讽、争论尊重和音效，主持人后段带货，与前文身份一致。"
+    },
+    "2023-06-08__call_0009__part001": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与part002合读，网友调侃PK表情和带货，主持人自述直播间千人。"
+    },
+    "2023-06-08__call_0009__part002": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 42,
+      "reviewed_range": [
+        1,
+        42
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友围绕虚拟丈夫及身高开玩笑，双方问答明确，不因荒诞回答翻标。"
+    },
+    "2023-06-08__call_0010": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 118,
+      "reviewed_range": [
+        1,
+        118
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "药房主播就学历、毕业论文故意作弄，主持人自述高中毕业并识破，标签稳定。"
+    },
+    "2023-06-08__call_0011": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 86,
+      "reviewed_range": [
+        1,
+        86
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "腿播主播与主持人讨论露脸、直播分类、就业和舰长，双方经历及指代连续。"
+    },
+    "2023-06-08__call_0012": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 106,
+      "reviewed_range": [
+        1,
+        106
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "成都唱歌主播谈中专、家庭和收入，主持人KPI及引流明确。"
+    },
+    "2023-06-08__call_0013": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 152,
+      "reviewed_range": [
+        1,
+        152
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "泉州主播与主持人学历、居住地、美颜等问答，末尾主持人教读本人姓名。"
+    },
+    "2023-06-08__call_0014__part001": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 102,
+      "reviewed_range": [
+        1,
+        102
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分合读，舞蹈老师展示论文题目，主持人自述高中毕业及身高。"
+    },
+    "2023-06-08__call_0014__part002": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "互谈择偶标准，主持人带货结束，身份明确。"
+    },
+    "2023-06-08__call_0015__part001": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 110,
+      "reviewed_range": [
+        1,
+        110
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "自称户晨风粉丝的衢州主播主动邀约，谈主播经历和身高，反讽不改标；源文件仅此part。"
+    },
+    "2023-06-08__call_0016": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 98,
+      "reviewed_range": [
+        1,
+        98
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "美术老师主播谈美颜及学历，主持人出数学化学题，双方各自回应。"
+    },
+    "2023-06-08__call_0017": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 82,
+      "reviewed_range": [
+        1,
+        82
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "林业硕士反问专业题并英语互问姓名，主持人明确拼写Hu，反转攻守不等于反标。"
+    },
+    "2023-06-08__call_0018": {
+      "file": "jsonl/live/2023/2023-06-08.jsonl",
+      "messages": 86,
+      "reviewed_range": [
+        1,
+        86
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "杭州主播谈专业、收入和恋爱，主持人表明直播三月并辩论行业正当性，角色稳定。"
+    },
+    "2023-06-09__call_0001": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短片段缺少充分身份线索，保持原标。"
+    },
+    "2023-06-09__call_0002": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 78,
+      "reviewed_range": [
+        1,
+        78
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "湖州艺术生先称高中后改本科，主持人反复询问，矛盾自述不足以改标。"
+    },
+    "2023-06-09__call_0003": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 120,
+      "reviewed_range": [
+        1,
+        120
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友拒答个人问题、读弹幕及互问年龄，主持人明确过往基金修车工作并带货。"
+    },
+    "2023-06-09__call_0004": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 86,
+      "reviewed_range": [
+        1,
+        86
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与前日虚拟丈夫连麦对应，网友持续整活，主持人追问真实信息；反讽不改标。"
+    },
+    "2023-06-09__call_0005": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 128,
+      "reviewed_range": [
+        1,
+        128
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与前日硕士挑战数学题的连麦互证，双方模拟带货、互相军训，攻守转换不等于标签错误。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-06-08.jsonl",
-    "call": 9,
-    "message": 1,
-    "id": "2023-06-08__call_0009__part001"
+    "file": "jsonl/live/2023/2023-06-09.jsonl",
+    "call": 6,
+    "message": 1
   },
   "flags": [
     {
