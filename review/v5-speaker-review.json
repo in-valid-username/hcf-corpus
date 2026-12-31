@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 656,
-  "reviewed_messages": 41414,
-  "corrected_messages": 31,
+  "reviewed_calls": 667,
+  "reviewed_messages": 42654,
+  "corrected_messages": 32,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -6895,11 +6895,138 @@
       "changed": [],
       "decision": "retain",
       "note": "与前日硕士挑战数学题的连麦互证，双方模拟带货、互相军训，攻守转换不等于标签错误。"
+    },
+    "2023-06-09__call_0006": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 120,
+      "reviewed_range": [
+        1,
+        120
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "电子商务主播讲代码、学历，主持人明确高中毕业与修车经历；后半互相提技术问题仍角色稳定。"
+    },
+    "2023-06-09__call_0007": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 70,
+      "reviewed_range": [
+        1,
+        70
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "舞蹈主播以牙还牙及嘲讽，主持人反复强调千人直播间并带货，标签稳定。"
+    },
+    "2023-06-09__call_0008": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 80,
+      "reviewed_range": [
+        1,
+        80
+      ],
+      "changed": [
+        {
+          "message": 33,
+          "from": "user",
+          "to": "assistant"
+        }
+      ],
+      "decision": "correct",
+      "note": "第32条含互相提问，33条是主持人回答自己失业及修车经历，与当日其他连麦本人自述完全吻合；35条网友回答舞蹈老师，后续主持人继续追问。32可能混句，34短应答归属不充分，均保留。"
+    },
+    "2023-06-09__call_0009": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 88,
+      "reviewed_range": [
+        1,
+        88
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "设计从业者拒答年龄，谈PK规则和带货，身份连续。"
+    },
+    "2023-06-09__call_0010": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 116,
+      "reviewed_range": [
+        1,
+        116
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "新主播谈美颜及四级、家乡，主持人询问并谈连麦经验，双方弹幕提醒不改标。"
+    },
+    "2023-06-09__call_0011": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 116,
+      "reviewed_range": [
+        1,
+        116
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "护理主播互问工作，主持人自述修车基金并明确招聘直播助理，身份稳定。"
+    },
+    "2023-06-09__call_0012": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 196,
+      "reviewed_range": [
+        1,
+        196
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与下一份同一伯克利毕业摄影棚主播完整对谈互证，互问身高及学历、反击主持人，33条体重短句归属不足以改标；主持人末尾明确实名。"
+    },
+    "2023-06-09__call_0013": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 156,
+      "reviewed_range": [
+        1,
+        156
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承前紫毛连麦，讨论留学、摄影棚、择偶、直播风格，主持人称修车并推荐车型，双方观点认同与反讽不改标。"
+    },
+    "2023-06-09__call_0014": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 120,
+      "reviewed_range": [
+        1,
+        120
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "工程管理主播明确直播天数，主持人自述三月半、直播间1300人并谈购买力。"
+    },
+    "2023-06-09__call_0015": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 76,
+      "reviewed_range": [
+        1,
+        76
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "熟悉舞蹈主播称户哥，互谈礼物及跳舞，末尾发带问答一致。"
+    },
+    "2023-06-09__call_0016": {
+      "file": "jsonl/live/2023/2023-06-09.jsonl",
+      "messages": 102,
+      "reviewed_range": [
+        1,
+        102
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "工厂转主播的网友谈首播及跳舞，主持人询问并教直播，身份稳定。"
     }
   },
   "cursor": {
     "file": "jsonl/live/2023/2023-06-09.jsonl",
-    "call": 6,
+    "call": 17,
     "message": 1
   },
   "flags": [
