@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 352,
-  "reviewed_messages": 20864,
+  "reviewed_calls": 373,
+  "reviewed_messages": 21956,
   "corrected_messages": 31,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -3551,11 +3551,242 @@
       "changed": [],
       "decision": "retain",
       "note": "续聊对面主播带孩子、学历和唱歌；虽有疑似玩梗及双方均开播，仍根据完整问答保留标签。"
+    },
+    "2023-05-14__call_0005": {
+      "file": "jsonl/live/2023/2023-05-14.jsonl",
+      "messages": 66,
+      "reviewed_range": [
+        1,
+        66
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "跨房主播自述原文员、第三天开播及年龄，户晨风自述住宾馆并质问，角色一致。"
+    },
+    "2023-05-14__call_0006": {
+      "file": "jsonl/live/2023/2023-05-14.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短场跨房互动；无充分反标依据。"
+    },
+    "2023-05-14__call_0007": {
+      "file": "jsonl/live/2023/2023-05-14.jsonl",
+      "messages": 120,
+      "reviewed_range": [
+        1,
+        120
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "重庆新人主播自述职业发型和MCN，户晨风说明身体不适及直播风格，并提醒弹幕；一致。"
+    },
+    "2023-05-14__call_0008": {
+      "file": "jsonl/live/2023/2023-05-14.jsonl",
+      "messages": 42,
+      "reviewed_range": [
+        1,
+        42
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "另一主播因美颜话题与户晨风争论，互相评价外貌，结合下一场回顾不反标。"
+    },
+    "2023-05-14__call_0009": {
+      "file": "jsonl/live/2023/2023-05-14.jsonl",
+      "messages": 100,
+      "reviewed_range": [
+        1,
+        100
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "小助理初次直播与户晨风PK，互相调侃并读弹幕；助理自称、户晨风感冒及晚餐信息明确。"
+    },
+    "2023-05-15__call_0001": {
+      "file": "jsonl/live/2023/2023-05-15.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "男生宿舍对面主播声称小学生，户晨风追问；玩笑不能据此反标。"
+    },
+    "2023-05-15__call_0002": {
+      "file": "jsonl/live/2023/2023-05-15.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短场跨房问候及关音乐，未见反标依据。"
+    },
+    "2023-05-15__call_0003": {
+      "file": "jsonl/live/2023/2023-05-15.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "对面直播者不知分区，户晨风提出要求并自述大直播间，双方下播话语不误换。"
+    },
+    "2023-05-15__call_0004": {
+      "file": "jsonl/live/2023/2023-05-15.jsonl",
+      "messages": 78,
+      "reviewed_range": [
+        1,
+        78
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "对面92年新主播与户晨风因妆容争吵，主播提及录屏，网友描述接PK；身份明确。"
+    },
+    "2023-05-15__call_0005": {
+      "file": "jsonl/live/2023/2023-05-15.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "刚辞职考研的对面主播被询问学历，后反讽高中毕业；不能凭矛盾自述改标。"
+    },
+    "2023-05-15__call_0006": {
+      "file": "jsonl/live/2023/2023-05-15.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "电台主播与户晨风讨论情感分区及网络延迟，直播间身份一致。"
+    },
+    "2023-05-16__call_0001": {
+      "file": "jsonl/live/2023/2023-05-16.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称呼户哥且听不到音频，主播建议重新申请；一致。"
+    },
+    "2023-05-16__call_0002": {
+      "file": "jsonl/live/2023/2023-05-16.jsonl",
+      "messages": 94,
+      "reviewed_range": [
+        1,
+        94
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "苏州软件从业者与主播约拍、谈零社交；主播自述状态不佳与控制挂麦，网友亦说状态差，不凭孤句改动。"
+    },
+    "2023-05-16__call_0003": {
+      "file": "jsonl/live/2023/2023-05-16.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友询问直播打算并祝早日休息；主播详述PK及户外成本，身份一致。"
+    },
+    "2023-05-17__call_0002": {
+      "file": "jsonl/live/2023/2023-05-17.jsonl",
+      "messages": 118,
+      "reviewed_range": [
+        1,
+        118
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "沈阳网友香港旅游及出国读书自述，主播询问和挂麦；双方明确谈正话反话，保留角色。"
+    },
+    "2023-05-17__call_0003": {
+      "file": "jsonl/live/2023/2023-05-17.jsonl",
+      "messages": 88,
+      "reviewed_range": [
+        1,
+        88
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "常州网友谈五年考公、非全硕士，主播说明本地经历和此前直播观点；双方论辩与读弹幕不构成反标。"
+    },
+    "2023-05-17__call_0004": {
+      "file": "jsonl/live/2023/2023-05-17.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "调麦短场，主播控制挂麦，角色一致。"
+    },
+    "2023-05-17__call_0005": {
+      "file": "jsonl/live/2023/2023-05-17.jsonl",
+      "messages": 120,
+      "reviewed_range": [
+        1,
+        120
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "常州考公网友重新连麦，自述父母及非全研究生，主播持续追问并切换网络；末尾感谢分享疑为复述，不凭套语改标。"
+    },
+    "2023-05-17__call_0006": {
+      "file": "jsonl/live/2023/2023-05-17.jsonl",
+      "messages": 56,
+      "reviewed_range": [
+        1,
+        56
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "山东通信考研网友与上一位比较经历，主播劝兼职及读研，角色一致。"
+    },
+    "2023-05-17__call_0007": {
+      "file": "jsonl/live/2023/2023-05-17.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "金融毕业网友要求拷打，自述留学与家庭，主播问答并换麦；一致。"
+    },
+    "2023-05-17__call_0008": {
+      "file": "jsonl/live/2023/2023-05-17.jsonl",
+      "messages": 74,
+      "reviewed_range": [
+        1,
+        74
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "陕西大专网友在苏州外企自述薪酬，主播询问及建议学英语，并控制挂麦；一致。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-05-14.jsonl",
-    "call": 5,
+    "file": "jsonl/live/2023/2023-05-17.jsonl",
+    "call": 9,
     "message": 1
   },
   "flags": [
