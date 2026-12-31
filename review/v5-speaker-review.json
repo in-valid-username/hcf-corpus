@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 722,
-  "reviewed_messages": 46472,
+  "reviewed_calls": 736,
+  "reviewed_messages": 47710,
   "corrected_messages": 32,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -7627,11 +7627,165 @@
       "changed": [],
       "decision": "retain",
       "note": "在日音乐人自述与主播提问，同龄和收到礼物的归属相互印证，无明确反标。"
+    },
+    "2023-06-12__call_0014": {
+      "file": "jsonl/live/2023/2023-06-12.jsonl",
+      "messages": 56,
+      "reviewed_range": [
+        1,
+        56
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "卡顿PK、主播带货与双方感受争论贯穿完整；开头有互相转述对方问句，保留。"
+    },
+    "2023-06-12__call_0015": {
+      "file": "jsonl/live/2023/2023-06-12.jsonl",
+      "messages": 110,
+      "reviewed_range": [
+        1,
+        110
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "铁路乘务/网管女主播、江苏成都主播履历，是否恋爱及择业争论；73、91–93复述或反问，不能据观点改标。"
+    },
+    "2023-06-12__call_0016": {
+      "file": "jsonl/live/2023/2023-06-12.jsonl",
+      "messages": 110,
+      "reviewed_range": [
+        1,
+        110
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "女主播照明、平台挖人、保底提成及弹幕事件；双方直播间归属和经纪人联系一致。"
+    },
+    "2023-06-12__call_0017": {
+      "file": "jsonl/live/2023/2023-06-12.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自求拷问、主播安排其他人上麦及约改天，角色清楚。"
+    },
+    "2023-06-12__call_0018": {
+      "file": "jsonl/live/2023/2023-06-12.jsonl",
+      "messages": 148,
+      "reviewed_range": [
+        1,
+        148
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "宜宾舞蹈助教、江苏成都主播身份，历史生物问答与千层酥带货均吻合；41–42重复提问不能视作反标。"
+    },
+    "2023-06-25__call_0001__part001": {
+      "file": "jsonl/live/2023/2023-06-25.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分完整核验；女主播解释不与男性聊及回音，主播追问家庭定义。"
+    },
+    "2023-06-25__call_0001__part002": {
+      "file": "jsonl/live/2023/2023-06-25.jsonl",
+      "messages": 60,
+      "reviewed_range": [
+        1,
+        60
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分完整核验；长沙公司女主播、是否继续直播、朋友遭网暴的争议角色明确。"
+    },
+    "2023-06-25__call_0002": {
+      "file": "jsonl/live/2023/2023-06-25.jsonl",
+      "messages": 146,
+      "reviewed_range": [
+        1,
+        146
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "重庆籍在河南的男舞蹈主播，离婚带娃反串明确被拆穿；主播成都经历与回家后妹妹信息相符。"
+    },
+    "2023-06-25__call_0003__part001": {
+      "file": "jsonl/live/2023/2023-06-25.jsonl",
+      "messages": 116,
+      "reviewed_range": [
+        1,
+        116
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分完整审读；西安甘肃美术教育主播贴饰、工作收入问答清楚。"
+    },
+    "2023-06-25__call_0003__part002": {
+      "file": "jsonl/live/2023/2023-06-25.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分完整审读；网友谈自己受到恶意与主播告别，角色明确。"
+    },
+    "2023-06-25__call_0004": {
+      "file": "jsonl/live/2023/2023-06-25.jsonl",
+      "messages": 150,
+      "reviewed_range": [
+        1,
+        150
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "贵阳广告专业小学教师主播，前后公司/租屋争执；开头确实说在公司，主播误记不等于身份反标。142–143复述，保留。"
+    },
+    "2023-06-25__call_0005": {
+      "file": "jsonl/live/2023/2023-06-25.jsonl",
+      "messages": 146,
+      "reviewed_range": [
+        1,
+        146
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "沈阳音乐主播与返乡镇江主播，身高、生活地点及舞蹈区大摆锤玩笑互相印证；无确认反标。"
+    },
+    "2023-06-25__call_0006__part001": {
+      "file": "jsonl/live/2023/2023-06-25.jsonl",
+      "messages": 118,
+      "reviewed_range": [
+        1,
+        118
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分完整审读；蚌埠厂妹自述、替其他主播质问、拜师及展才艺，双方角色一致。"
+    },
+    "2023-06-25__call_0006__part002": {
+      "file": "jsonl/live/2023/2023-06-25.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分完整审读；网友拒绝摘假发和主播催促至结束，角色明确。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-06-12.jsonl",
-    "call": 14,
+    "file": "jsonl/live/2023/2023-06-25.jsonl",
+    "call": 7,
     "message": 1
   },
   "flags": [
