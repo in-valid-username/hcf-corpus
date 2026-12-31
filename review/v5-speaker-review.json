@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 122,
-  "reviewed_messages": 7886,
-  "corrected_messages": 11,
+  "reviewed_calls": 134,
+  "reviewed_messages": 9108,
+  "corrected_messages": 17,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -916,11 +916,176 @@
       "changed": [],
       "decision": "retain",
       "note": "完整复核；连麦对象自述与主持人提问、再次连麦内容、视频制作经历和观点一致。"
+    },
+    "2023-04-17-INC__call_0016": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 90,
+      "reviewed_range": [
+        1,
+        90
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持提问、拉黑记录、付费才艺与对方经历及回应对应。"
+    },
+    "2023-04-17-INC__call_0017": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 106,
+      "reviewed_range": [
+        1,
+        106
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持提问、拉黑记录、付费才艺与对方经历及回应对应。"
+    },
+    "2023-04-17-INC__call_0018": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持提问、拉黑记录、付费才艺与对方经历及回应对应。"
+    },
+    "2023-04-17-INC__call_0019": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持问题与受访者职业家庭回答、直播间互动对应。"
+    },
+    "2023-04-17-INC__call_0020": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 42,
+      "reviewed_range": [
+        1,
+        42
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持问题与受访者职业家庭回答、直播间互动对应。"
+    },
+    "2023-04-17-INC__call_0021": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 38,
+      "reviewed_range": [
+        1,
+        38
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持问题与受访者职业家庭回答、直播间互动对应。"
+    },
+    "2023-04-17-INC__call_0022": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 40,
+      "reviewed_range": [
+        1,
+        40
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持问题与受访者职业家庭回答、直播间互动对应。"
+    },
+    "2023-04-17-INC__call_0023": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 130,
+      "reviewed_range": [
+        1,
+        130
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核，音乐主播与主持问答一致，第78条主持玩笑式自述非反标。"
+    },
+    "2023-04-17-INC__call_0024": {
+      "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
+      "messages": 70,
+      "reviewed_range": [
+        1,
+        70
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持问答和网友自述（才艺、职业、数学题）对应。"
+    },
+    "2023-04-18__call_0001": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 174,
+      "reviewed_range": [
+        1,
+        174
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持问答和网友自述（才艺、职业、数学题）对应。"
+    },
+    "2023-04-18__call_0002": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 94,
+      "reviewed_range": [
+        1,
+        94
+      ],
+      "changed": [
+        {
+          "message": 65,
+          "from": "user",
+          "to": "assistant"
+        }
+      ],
+      "decision": "correct",
+      "note": "完整复核；与前一天第8段美术老师的感冒、药物和热相互印证，第65条问感冒属于主持。第66条疑把网友答复和主持后续提问拼合，保留原标记并记待核。"
+    },
+    "2023-04-18__call_0003": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 310,
+      "reviewed_range": [
+        1,
+        310
+      ],
+      "changed": [
+        {
+          "message": 248,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 249,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 250,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 251,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 252,
+          "from": "assistant",
+          "to": "user"
+        }
+      ],
+      "decision": "correct",
+      "note": "完整复核；第248–252条问户晨风直播间人数，主持回答600多观众，对方表示没见过、紧张。前后身份明确，连续五条反标。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-04-17-INC.jsonl",
-    "call": 16
+    "file": "jsonl/live/2023/2023-04-18.jsonl",
+    "call": 4,
+    "message": 1
   },
   "flags": [],
   "screening": {
