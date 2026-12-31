@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 1495,
-  "reviewed_messages": 80878,
+  "reviewed_calls": 1505,
+  "reviewed_messages": 81832,
   "corrected_messages": 67,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -16310,12 +16310,123 @@
       "changed": [],
       "decision": "retain",
       "note": "同一复旦网友再次上麦（周末公交、定量论及此前连续辩论），第49轮明确自述模仿主持人停停停；第145轮引用此前观点并讨论变化，主持人回应兜底与营收、收礼等，身份一致。"
+    },
+    "2023-11-18__call_0007": {
+      "file": "jsonl/live/2023/2023-11-18.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "金融或管理背景网友支持私立医疗并区分社会保障，主持人肯定并结束，立场一致不构成反标。"
+    },
+    "2023-11-18__call_0008": {
+      "file": "jsonl/live/2023/2023-11-18.jsonl",
+      "messages": 128,
+      "reviewed_range": [
+        1,
+        128
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友有车且多年上班，主张乡村医院社会保障；主持人讨论成本、地铁和教育，网友称户哥并主动下麦，身份一致。"
+    },
+    "2023-11-19__call_0001": {
+      "file": "jsonl/live/2023/2023-11-19.jsonl",
+      "messages": 352,
+      "reviewed_range": [
+        1,
+        352
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "352轮整场完整阅读，网友反复追问反垄断法、Windows及平台选择，主持人自述MacBook、拒绝强制交易，分别扮演平台与商家假设。第70轮疑为插话，第244至246轮哥斯拉、奥特曼为明确玩笑，不改标；同场后段再次确认双方定义差异。"
+    },
+    "2023-11-19__call_0002": {
+      "file": "jsonl/live/2023/2023-11-19.jsonl",
+      "messages": 50,
+      "reviewed_range": [
+        1,
+        50
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自述每月房贷四五千，称户子并讨论铁路城市化与消费，主持人追问维持成本并对观众说明。"
+    },
+    "2023-11-19__call_0003": {
+      "file": "jsonl/live/2023/2023-11-19.jsonl",
+      "messages": 132,
+      "reviewed_range": [
+        1,
+        132
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "呼和浩特网友从三星历史、东德讨论私有化和劳工权利；主持人自述南宁经历并回应，结尾双方明确不同观点。"
+    },
+    "2023-11-19__call_0004": {
+      "file": "jsonl/live/2023/2023-11-19.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友主张公有医疗外部性及补贴，主持人反问资金、赤字，最终结束话题。"
+    },
+    "2023-11-19__call_0005": {
+      "file": "jsonl/live/2023/2023-11-19.jsonl",
+      "messages": 40,
+      "reviewed_range": [
+        1,
+        40
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友质疑文言文无用，主持人主张理科英语并反讽数学没用，最后去PK，原标正确。"
+    },
+    "2023-11-20__call_0001__part001": {
+      "file": "jsonl/live/2023/2023-11-20.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与后一部分合读，网友称户哥，主持人请表达观点。"
+    },
+    "2023-11-20__call_0001__part002": {
+      "file": "jsonl/live/2023/2023-11-20.jsonl",
+      "messages": 174,
+      "reviewed_range": [
+        1,
+        174
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "连续多日复旦网友再谈航空碳排、文言文与舶来词，提出舰长提督约定；主持人查资料并与其开玩笑扣工资冻结七天。第167轮网友明确称流量说法半开玩笑，不据此改标。"
+    },
+    "2023-11-20__call_0002__part001": {
+      "file": "jsonl/live/2023/2023-11-20.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短暂上麦网友表示紧张，主持人请表达观点，无错标。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-11-18.jsonl",
-    "call": 7,
-    "message": 1
+    "file": "jsonl/live/2023/2023-11-20.jsonl",
+    "call": 3,
+    "message": 1,
+    "id": "2023-11-20__call_0003__part001"
   },
   "flags": [
     {
