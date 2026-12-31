@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 94,
-  "reviewed_messages": 5314,
+  "reviewed_calls": 107,
+  "reviewed_messages": 6634,
   "corrected_messages": 1,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -667,11 +667,102 @@
       "changed": [],
       "decision": "retain",
       "note": "完整逐句复核连麦身份；双方职业和自述、主持人对话与现场结构一致，保留。"
+    },
+    "2023-04-16-INC__call_0006": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 68,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人职业自述、访谈问答与对面主播连续自述一致。"
+    },
+    "2023-04-16-INC__call_0007": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 90,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人职业自述、访谈问答与对面主播连续自述一致。"
+    },
+    "2023-04-16-INC__call_0008": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 32,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人职业自述、访谈问答与对面主播连续自述一致。"
+    },
+    "2023-04-16-INC__call_0009": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 76,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人职业自述、访谈问答与对面主播连续自述一致。"
+    },
+    "2023-04-16-INC__call_0010": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 100,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主播自述、受访者工作经历、问答及数学提问关系明确。"
+    },
+    "2023-04-16-INC__call_0011": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 98,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主播自述、受访者工作经历、问答及数学提问关系明确。"
+    },
+    "2023-04-16-INC__call_0012": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 98,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主播自述、受访者工作经历、问答及数学提问关系明确。"
+    },
+    "2023-04-16-INC__call_0013": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 44,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人的自述、带货收入及访谈问题和对方回答一致，反串内容未误换身份。"
+    },
+    "2023-04-16-INC__call_0014": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 90,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人的自述、带货收入及访谈问题和对方回答一致，反串内容未误换身份。"
+    },
+    "2023-04-16-INC__call_0015": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 102,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人的自述、带货收入及访谈问题和对方回答一致，反串内容未误换身份。"
+    },
+    "2023-04-16-INC__call_0016": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 200,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人的自述、带货收入及访谈问题和对方回答一致，反串内容未误换身份。"
+    },
+    "2023-04-16-INC__call_0017": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 200,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；访谈者和受访者自述、职业经历、数学题问答对应。"
+    },
+    "2023-04-16-INC__call_0018": {
+      "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
+      "messages": 122,
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；整体角色对应。第110条疑含双方发言的转录合并，不能整句翻转，保留原文角色。"
     }
   },
   "cursor": {
     "file": "jsonl/live/2023/2023-04-16-INC.jsonl",
-    "call": 6
+    "call": 19
   },
   "flags": [],
   "screening": {
