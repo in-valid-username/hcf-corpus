@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 143,
-  "reviewed_messages": 10150,
+  "reviewed_calls": 162,
+  "reviewed_messages": 11344,
   "corrected_messages": 30,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -1246,11 +1246,220 @@
       ],
       "decision": "correct",
       "note": "完整复核；50–53条学历问题及高中毕业、粉丝较多的自述属于相反说话人，54条主持继续解释粉丝，修正。"
+    },
+    "2023-04-18__call_0013": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 106,
+      "reviewed_range": [
+        1,
+        106
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主播采访、黑名单管理及对方工作、住处、才艺问答身份对应。"
+    },
+    "2023-04-18__call_0014": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 118,
+      "reviewed_range": [
+        1,
+        118
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主播采访、黑名单管理及对方工作、住处、才艺问答身份对应。"
+    },
+    "2023-04-18__call_0015": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 80,
+      "reviewed_range": [
+        1,
+        80
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主播采访、黑名单管理及对方工作、住处、才艺问答身份对应。"
+    },
+    "2023-04-18__call_0016": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 94,
+      "reviewed_range": [
+        1,
+        94
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；连麦主持提问与职业、亲属、直播账号信息对应。"
+    },
+    "2023-04-18__call_0017": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 84,
+      "reviewed_range": [
+        1,
+        84
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；连麦主持提问与职业、亲属、直播账号信息对应。"
+    },
+    "2023-04-18__call_0018": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；连麦主持提问与职业、亲属、直播账号信息对应。"
+    },
+    "2023-04-18__call_0019": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；连麦主持提问与职业、亲属、直播账号信息对应。"
+    },
+    "2023-04-18__call_0020": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；连麦主持提问与职业、亲属、直播账号信息对应。"
+    },
+    "2023-04-18__call_0021": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "仅短问候卡顿，无独立身份反标证据，保留。"
+    },
+    "2023-04-18__call_0022": {
+      "file": "jsonl/live/2023/2023-04-18.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；连麦主持提问与职业、亲属、直播账号信息对应。"
+    },
+    "2023-04-19__call_0001": {
+      "file": "jsonl/live/2023/2023-04-19.jsonl",
+      "messages": 40,
+      "reviewed_range": [
+        1,
+        40
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；粉丝数量、做主播时间、职业经历和访谈问答身份一致。"
+    },
+    "2023-04-19__call_0002": {
+      "file": "jsonl/live/2023/2023-04-19.jsonl",
+      "messages": 98,
+      "reviewed_range": [
+        1,
+        98
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；粉丝数量、做主播时间、职业经历和访谈问答身份一致。"
+    },
+    "2023-04-19__call_0003": {
+      "file": "jsonl/live/2023/2023-04-19.jsonl",
+      "messages": 98,
+      "reviewed_range": [
+        1,
+        98
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；粉丝数量、做主播时间、职业经历和访谈问答身份一致。"
+    },
+    "2023-04-19__call_0004": {
+      "file": "jsonl/live/2023/2023-04-19.jsonl",
+      "messages": 66,
+      "reviewed_range": [
+        1,
+        66
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；粉丝数量、做主播时间、职业经历和访谈问答身份一致。"
+    },
+    "2023-04-19__call_0005": {
+      "file": "jsonl/live/2023/2023-04-19.jsonl",
+      "messages": 90,
+      "reviewed_range": [
+        1,
+        90
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人教育、主播职业及访谈问答与对方自述一致，未见明确反标。"
+    },
+    "2023-04-19__call_0006": {
+      "file": "jsonl/live/2023/2023-04-19.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人教育、主播职业及访谈问答与对方自述一致，未见明确反标。"
+    },
+    "2023-04-19__call_0007": {
+      "file": "jsonl/live/2023/2023-04-19.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人教育、主播职业及访谈问答与对方自述一致，未见明确反标。"
+    },
+    "2023-04-19__call_0008": {
+      "file": "jsonl/live/2023/2023-04-19.jsonl",
+      "messages": 86,
+      "reviewed_range": [
+        1,
+        86
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人教育、主播职业及访谈问答与对方自述一致，未见明确反标。"
+    },
+    "2023-04-19__call_0009": {
+      "file": "jsonl/live/2023/2023-04-19.jsonl",
+      "messages": 104,
+      "reviewed_range": [
+        1,
+        104
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整复核；主持人教育、主播职业及访谈问答与对方自述一致，未见明确反标。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2023/2023-04-18.jsonl",
-    "call": 13,
+    "file": "jsonl/live/2023/2023-04-19.jsonl",
+    "call": 10,
     "message": 1
   },
   "flags": [],
