@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 3775,
-  "reviewed_messages": 192628,
+  "reviewed_calls": 3798,
+  "reviewed_messages": 193920,
   "corrected_messages": 89,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -41506,13 +41506,265 @@
       "changed": [],
       "decision": "retain",
       "note": "完整656轮、近百分钟多主题辩论逐段复核。网友9–19自述研发、75手机、266–383工作、499–604家庭，主持46/56/62/166自述电脑经历、256/490闭麦、404称直播间衣食父母、570明确无孩子、656收尾读舰长。双方互引观点与反讽，164–172主持承认此前错误并非反标；398–408主持举例模拟社会情境，606–620反讽共同体，保留。未发现可确认身份互换。"
+    },
+    "2024-06-30__call_0013__part001": {
+      "file": "jsonl/live/2024/2024-06-30.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分合读，来宾自述电脑电流问题与文言文教育立场，主持人排查声音、回应并称呼来宾。"
+    },
+    "2024-06-30__call_0013__part002": {
+      "file": "jsonl/live/2024/2024-06-30.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续接前一部分，主持人结束连麦。"
+    },
+    "2024-06-30__call_0014": {
+      "file": "jsonl/live/2024/2024-06-30.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "学历问答及主持人结束连麦。"
+    },
+    "2024-07-02__call_0001": {
+      "file": "jsonl/live/2024/2024-07-02.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾求建议并自述个人情况，主持人以反讽买房回应，角色一致。"
+    },
+    "2024-07-02__call_0002": {
+      "file": "jsonl/live/2024/2024-07-02.jsonl",
+      "messages": 658,
+      "reviewed_range": [
+        1,
+        658
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全658轮合读，来宾开场质疑主播直播收入，主持人回应并读SC；后半来宾转谈外卖、炒股及网络行为，明确自述故意整活，反讽及立场变化不是反标。双方身份锚点贯穿全场。"
+    },
+    "2024-07-02__call_0003": {
+      "file": "jsonl/live/2024/2024-07-02.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾介绍同行与学历，主持人结束。"
+    },
+    "2024-07-02__call_0004": {
+      "file": "jsonl/live/2024/2024-07-02.jsonl",
+      "messages": 144,
+      "reviewed_range": [
+        1,
+        144
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全场合读，来宾自述工作及家庭，主持人自称曾修车并以直播公司为例，读弹幕并回应公有制论证，角色稳定。125为疑似弹幕/简短提问，保留。"
+    },
+    "2024-07-02__call_0005": {
+      "file": "jsonl/live/2024/2024-07-02.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与后两场重连合读，来宾声音卡顿，主持人处理。"
+    },
+    "2024-07-02__call_0006": {
+      "file": "jsonl/live/2024/2024-07-02.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与前后重连合读，来宾回答所在省份，主持人指出回音并挂断。"
+    },
+    "2024-07-02__call_0007": {
+      "file": "jsonl/live/2024/2024-07-02.jsonl",
+      "messages": 78,
+      "reviewed_range": [
+        1,
+        78
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续前两场，来宾计算机学生与主持人讨论手机和药物；37似插话或复述，38主持人承接，不足以翻转37。"
+    },
+    "2024-07-02__call_0008": {
+      "file": "jsonl/live/2024/2024-07-02.jsonl",
+      "messages": 40,
+      "reviewed_range": [
+        1,
+        40
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾自述工作及伴侣异地，主持人自述外地见闻并答建议，角色一致。"
+    },
+    "2024-07-03__call_0001": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 56,
+      "reviewed_range": [
+        1,
+        56
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾代打游戏、学历问题，主持人自述学历并追问职业，角色一致。"
+    },
+    "2024-07-03__call_0002": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾明确认同主持人的观点，主持人致谢，不反标。"
+    },
+    "2024-07-03__call_0003": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与4、5合读，来宾请主持人联系母亲，主持人安排重连。"
+    },
+    "2024-07-03__call_0004": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续3，母亲接麦，来宾侧换人但角色不变。"
+    },
+    "2024-07-03__call_0005": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续4，儿子重新接麦，主持人续述就医建议。"
+    },
+    "2024-07-03__call_0006": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾咨询升学，主持人推荐并致谢。"
+    },
+    "2024-07-03__call_0007": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与10合读，来宾质疑升学数据，主持人正面回应并结束。"
+    },
+    "2024-07-03__call_0008": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾学生咨询，主持人自述早年到成都并给建议。"
+    },
+    "2024-07-03__call_0009": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾提问，主持人结束。"
+    },
+    "2024-07-03__call_0010": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续7同一来宾，追问升学数据，主持人追问观点。"
+    },
+    "2024-07-03__call_0011": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾赞同部分观点，主持人结束，立场不构成反标。"
+    },
+    "2024-07-03__call_0012": {
+      "file": "jsonl/live/2024/2024-07-03.jsonl",
+      "messages": 94,
+      "reviewed_range": [
+        1,
+        94
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾自述学历前后矛盾，主持人追问背景，身份连贯，疑似整活不改标。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-06-30.jsonl",
+    "file": "jsonl/live/2024/2024-07-03.jsonl",
     "call": 13,
-    "message": 1,
-    "id": "2024-06-30__call_0013__part001"
+    "message": 1
   },
   "flags": [
     {
