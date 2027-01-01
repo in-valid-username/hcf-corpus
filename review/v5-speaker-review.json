@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 4173,
-  "reviewed_messages": 212496,
+  "reviewed_calls": 4182,
+  "reviewed_messages": 213776,
   "corrected_messages": 89,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -45884,11 +45884,110 @@
       "changed": [],
       "decision": "retain",
       "note": "完整30轮，回指前场手机散热，主持看网友展示排行及结束，未反标。"
+    },
+    "2024-07-27__call_0014": {
+      "file": "jsonl/live/2024/2024-07-27.jsonl",
+      "messages": 112,
+      "reviewed_range": [
+        1,
+        112
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整112轮，回访教培网友，40主播自称并报直播收入，45网友确认职业，43及47网友看弹幕、109回应弹幕；51可能接续50主播措辞，但网友37、47同样强调岗位被替代，无法确认整轮错误，保留待核。108主播读SC，112主播强调直播间规则。"
+    },
+    "2024-07-29__call_0001": {
+      "file": "jsonl/live/2024/2024-07-29.jsonl",
+      "messages": 148,
+      "reviewed_range": [
+        1,
+        148
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整148轮，网友谈宿命、花店与考公，117网友自述尝试直播与主播身份并不冲突，118主播报连麦时长并结束。"
+    },
+    "2024-07-29__call_0002": {
+      "file": "jsonl/live/2024/2024-07-29.jsonl",
+      "messages": 216,
+      "reviewed_range": [
+        1,
+        216
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整216轮，网友自述机关与年龄矛盾，201确认主播质疑，68及102为主播举假设非自述，182主持禁敏感词，202主播要求结束。204语气可能混合，但206主持承接了解对方，保留。"
+    },
+    "2024-07-29__call_0003": {
+      "file": "jsonl/live/2024/2024-07-29.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整短医疗经历，网友认同部分私有化，主持闭麦说明直播规则。"
+    },
+    "2024-07-29__call_0004": {
+      "file": "jsonl/live/2024/2024-07-29.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整24轮教育私有化，网友师范背景，主持提问及挂麦。"
+    },
+    "2024-07-29__call_0005": {
+      "file": "jsonl/live/2024/2024-07-29.jsonl",
+      "messages": 138,
+      "reviewed_range": [
+        1,
+        138
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整138轮，72–76主播先反讽AI无人用，76明确停止阴阳；124再次反讽，132及136主播自述直播、切片事务，不能按立场反标。"
+    },
+    "2024-07-29__call_0006": {
+      "file": "jsonl/live/2024/2024-07-29.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整短职业采访，主持者连续询问。"
+    },
+    "2024-07-29__call_0007": {
+      "file": "jsonl/live/2024/2024-07-29.jsonl",
+      "messages": 80,
+      "reviewed_range": [
+        1,
+        80
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整80轮，网友明确认可主播部分品牌观点，51网友回应评论，74主播自述视频与购买经历，80结束，未反标。"
+    },
+    "2024-07-29__call_0008": {
+      "file": "jsonl/live/2024/2024-07-29.jsonl",
+      "messages": 526,
+      "reviewed_range": [
+        1,
+        526
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整526轮，双方从狮虎辩论转医疗，网友反复改变立场并自述多个专利与学历，292–297主播追问矛盾，260主播以未来孩子作假设，449起网友讲父亲经历，520主播读观众问题。191及305网友短暂认同不等于反标，471–473重复问答不构成确证。保留原标。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-07-27.jsonl",
-    "call": 14,
+    "file": "jsonl/live/2024/2024-07-30.jsonl",
+    "call": 1,
     "message": 1
   },
   "flags": [
