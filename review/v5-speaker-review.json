@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 4315,
-  "reviewed_messages": 219110,
+  "reviewed_calls": 4340,
+  "reviewed_messages": 220728,
   "corrected_messages": 89,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -47446,11 +47446,286 @@
       "changed": [],
       "decision": "retain",
       "note": "112轮，来宾测试职业和考试成绩，主播读SC并考词汇，反复问答未见反标。"
+    },
+    "2024-08-04__call_0001": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 256,
+      "reviewed_range": [
+        1,
+        256
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全256轮；来宾上海住房及土木背景，主播反复回应语言教育。127复述、203至207反向举例和讽刺由后续211及215恢复原议题证实，非反标。"
+    },
+    "2024-08-04__call_0002": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 76,
+      "reviewed_range": [
+        1,
+        76
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "76轮，来宾以文化无实用性论证文言文，73模仿主播措辞，前后身份稳定。"
+    },
+    "2024-08-04__call_0003": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短问候和催促，3复述不足判错。"
+    },
+    "2024-08-04__call_0004": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 102,
+      "reviewed_range": [
+        1,
+        102
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "102轮，来宾软件开发背景，主动支持苹果并科普，主播读弹幕及反问。101至102续接新话题并告别，未见明确反标。"
+    },
+    "2024-08-04__call_0005": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 36,
+      "reviewed_range": [
+        1,
+        36
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "36轮网证讨论，主播明确闭麦和阐述自身观点，来宾继续提问；29至32短句混杂不改。"
+    },
+    "2024-08-04__call_0006": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾回应5场私有制，赞同主播仍为网友。"
+    },
+    "2024-08-04__call_0007": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "主播以爱装自嘲回答来宾，高中自述与前场一致。"
+    },
+    "2024-08-04__call_0008": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 114,
+      "reviewed_range": [
+        1,
+        114
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "114轮，来宾芯片行业经历并同时赞同和质疑，主播以外行身份反复提问；79至80为断句续接而非明确反标。"
+    },
+    "2024-08-04__call_0009": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 76,
+      "reviewed_range": [
+        1,
+        76
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "76轮，来宾职业咨询，主播提出工作与直播建议并读SC，感谢与告别明确。"
+    },
+    "2024-08-04__call_0010": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 68,
+      "reviewed_range": [
+        1,
+        68
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "68轮，来宾展示海外住处、自述硕士，主播追问及末尾反讽挂麦。"
+    },
+    "2024-08-04__call_0011": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾咨询租房，主播要求讨论本人，复述清晰。"
+    },
+    "2024-08-04__call_0012": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 66,
+      "reviewed_range": [
+        1,
+        66
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "66轮留学来宾咨询就业，主播反讽自谦收入，53复述问句，角色无误。"
+    },
+    "2024-08-04__call_0013": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 222,
+      "reviewed_range": [
+        1,
+        222
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全222轮，与8月3日12至16丈夫同一来宾，妻子此前吹头发和拒绝聊天的回顾明确吻合。181以对方论据推进反问、182至188区分机构和需求，不因立场暂时一致改标；皆保留。"
+    },
+    "2024-08-04__call_0014": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "接续13流浪动物争论，来宾自述养宠，主播答复。"
+    },
+    "2024-08-04__call_0015": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "回访者提出另类方案，主播结束。"
+    },
+    "2024-08-04__call_0016": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾以观赏鱼类比，主播回应并告别。"
+    },
+    "2024-08-04__call_0017": {
+      "file": "jsonl/live/2024/2024-08-04.jsonl",
+      "messages": 168,
+      "reviewed_range": [
+        1,
+        168
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全168轮，海外开店来宾自述工作及家庭，主播查地点与读SC，自述过去体验；问答一致。"
+    },
+    "2024-08-07__call_0001": {
+      "file": "jsonl/live/2024/2024-08-07.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "DIY电脑来宾与品牌机主播，35附和复述，42主播自述设备经历，未见反标。"
+    },
+    "2024-08-07__call_0002": {
+      "file": "jsonl/live/2024/2024-08-07.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾明确说仅此次认同主播，长论述与主播简短回应身份一致。"
+    },
+    "2024-08-07__call_0003": {
+      "file": "jsonl/live/2024/2024-08-07.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "京都旅游来宾展示电脑，主播问答。"
+    },
+    "2024-08-07__call_0004": {
+      "file": "jsonl/live/2024/2024-08-07.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "英国留学生来宾谈国际话题，主播拒绝。"
+    },
+    "2024-08-07__call_0005": {
+      "file": "jsonl/live/2024/2024-08-07.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾评价购买力视频，主播声明拍摄原则并控麦。"
+    },
+    "2024-08-07__call_0006": {
+      "file": "jsonl/live/2024/2024-08-07.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两方均直播，来宾批评主播弹幕管理，10主播自述观众量。"
+    },
+    "2024-08-07__call_0007": {
+      "file": "jsonl/live/2024/2024-08-07.jsonl",
+      "messages": 102,
+      "reviewed_range": [
+        1,
+        102
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "102轮救生员来宾自述学业和双胞胎兄长，主播问答及建议，未反标。"
+    },
+    "2024-08-07__call_0008": {
+      "file": "jsonl/live/2024/2024-08-07.jsonl",
+      "messages": 100,
+      "reviewed_range": [
+        1,
+        100
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "100轮就业咨询，来宾赴海外签证延迟，主播以面试官设例，69复述带讽刺，94建议属表演语气但身份明确。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-08-04.jsonl",
-    "call": 1,
+    "file": "jsonl/live/2024/2024-08-07.jsonl",
+    "call": 9,
     "message": 1
   },
   "flags": [
