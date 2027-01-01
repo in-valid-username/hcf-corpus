@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 3474,
-  "reviewed_messages": 175362,
+  "reviewed_calls": 3505,
+  "reviewed_messages": 176950,
   "corrected_messages": 79,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -38141,11 +38141,352 @@
       ],
       "decision": "correct",
       "note": "全506轮，与前日第10、12场回访对应，来宾自称保安并质疑主播履历，主播130自报户晨风，116/484控制麦和SC。447–454连续八轮倒置：447/449/451/453要求对方查同一会计公式，主张与主播316/328/334及456/458连续，448/450/452/454回应查证并指责对方无赖，与来宾185/191/319/459/461一致；455恢复来宾针对主播此前自称诱敌深入的反问，456恢复主播。441–446双方重复公式且互相问答，语义有歧义保留；195、208–210可能夹杂双方话语不改。"
+    },
+    "2024-05-28__call_0001": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾1/3/29问及主播韩国之行，主播2/4/18/26分享体验，身份稳定。"
+    },
+    "2024-05-28__call_0002": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 112,
+      "reviewed_range": [
+        1,
+        112
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "112轮来宾自述学业及发图片，主播8读SC、34–44收私信并展示；98末段似提前混入来宾下句，其他内容主导明确，保留。"
+    },
+    "2024-05-28__call_0003": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾以昨日市盈率争议为由查证，21自述从事审计；主播18/20承接前日自身公式及疑问，进一步支持前日第3场447–454纠正。"
+    },
+    "2024-05-28__call_0004": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 44,
+      "reviewed_range": [
+        1,
+        44
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾1/41明确为观众，主播访谈及结束，不改标。"
+    },
+    "2024-05-28__call_0005": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "双方在韩国，来宾7–17介绍自身留学，主播提问结束。"
+    },
+    "2024-05-28__call_0006": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾5称户哥，询主播经验，主播14–26采访。"
+    },
+    "2024-05-28__call_0007": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "延续第6场日本来宾家庭问题，问答承接。"
+    },
+    "2024-05-28__call_0008": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "同一来宾继续谈虚拟主播，9/11明确要学习主播，12主播总结自身内容风格。"
+    },
+    "2024-05-28__call_0009": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 60,
+      "reviewed_range": [
+        1,
+        60
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接第8场日本生活问答，26主播重连，来宾叙述自身经历。"
+    },
+    "2024-05-28__call_0010": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接来宾家庭问答。"
+    },
+    "2024-05-28__call_0011": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接第10场姐姐及东京生活，来宾询主播经验，主播回应。"
+    },
+    "2024-05-28__call_0012": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "延续日本来宾，7/9称户哥，主播14关注来宾并结束，18进入下一次连接。"
+    },
+    "2024-05-28__call_0013": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾3自认粉丝，主播回答并排查网络。"
+    },
+    "2024-05-28__call_0014": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾拟做账号，主播12/16/26明确对方付费舰长，反讽夸张不调标。"
+    },
+    "2024-05-28__call_0015": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾询麦，主播答并结束。"
+    },
+    "2024-05-28__call_0016": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾测试麦，主播指出回音。"
+    },
+    "2024-05-28__call_0017": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 36,
+      "reviewed_range": [
+        1,
+        36
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾23自述在校，主播8提多人连麦、26限制并结束，观点不等于身份。"
+    },
+    "2024-05-28__call_0018": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 124,
+      "reviewed_range": [
+        1,
+        124
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整124轮，来宾自述工作家庭及向主播提出观点，43/45/119明确代际差异；主播114/116读麦下评论，101来宾认同补助观点不是角色改变。"
+    },
+    "2024-05-28__call_0019": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 66,
+      "reviewed_range": [
+        1,
+        66
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾1/7提主播微博，主播26/44自述拍摄及旅行，来宾37/61谈自身情况，争论后同意部分观点。"
+    },
+    "2024-05-28__call_0020": {
+      "file": "jsonl/live/2024/2024-05-28.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾1称户哥并介绍韩国高中，主播12/16提拍摄计划及结束。"
+    },
+    "2024-05-29__call_0001": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾称户子，主播请讲。"
+    },
+    "2024-05-29__call_0002": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 80,
+      "reviewed_range": [
+        1,
+        80
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "80轮，来宾35/37/51/63自述在校经验、73问主播饮料，主播68/72面向直播间，80回应饮料，双方主张相近不翻标。"
+    },
+    "2024-05-29__call_0003": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾批评宿舍取消，主播6/8自证未上大学，双方学历相同并不等同角色。"
+    },
+    "2024-05-29__call_0004": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 122,
+      "reviewed_range": [
+        1,
+        122
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "122轮宿舍辩论，主播6未上大学、52读弹幕、98谈酒店观察；来宾17/27/119自述工程行业，104主播反讽，问答连贯。"
+    },
+    "2024-05-29__call_0005": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 118,
+      "reviewed_range": [
+        1,
+        118
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全118轮校园开放与韩国话题，来宾43/45/73自述长期在韩，主播2/4读SC控麦、28读弹幕、98当天首尔经历。63来宾反击、64主播回应，身份稳定。"
+    },
+    "2024-05-29__call_0006": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 88,
+      "reviewed_range": [
+        1,
+        88
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾1/27/57称户哥，49/75承接5月23日第17场礼物及祝福，主播10谈拍摄、74/80回应周边。"
+    },
+    "2024-05-29__call_0007": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "回访来宾提上一场内容，主播请直接表达并结束。"
+    },
+    "2024-05-29__call_0008": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾9谈主播高中经历，自述15海外教育，主播回应，假设不混淆。"
+    },
+    "2024-05-29__call_0009": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾5点名户晨风并述在日经历，主播8控制麦及结束。"
+    },
+    "2024-05-29__call_0010": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 154,
+      "reviewed_range": [
+        1,
+        154
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全154轮文言文及电影辩论，来宾5称户老师、15–23自述职业及生活，125/151明确认同部分立场，主播122/132/138反讽，147来宾读弹幕并149澄清，保留。"
+    },
+    "2024-05-29__call_0011": {
+      "file": "jsonl/live/2024/2024-05-29.jsonl",
+      "messages": 262,
+      "reviewed_range": [
+        1,
+        262
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全262轮文理科辩论，来宾27/29/127/187–195以主播工作提问，主播62/76/112/128/194/252–258谈录屏、自身工作或读SC。43/153/155/184双方部分认同或反问，194与话题无关疑读弹幕，未改身份。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-05-28.jsonl",
-    "call": 1,
+    "file": "jsonl/live/2024/2024-05-29.jsonl",
+    "call": 12,
     "message": 1
   },
   "flags": [
