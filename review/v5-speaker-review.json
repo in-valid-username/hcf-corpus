@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 2268,
-  "reviewed_messages": 119082,
+  "reviewed_calls": 2280,
+  "reviewed_messages": 120202,
   "corrected_messages": 67,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -24813,13 +24813,144 @@
       "changed": [],
       "decision": "retain",
       "note": "与part001连续；主播#2/4读SC、自己外卖对比和收入，网友27岁无业并想继续体育公共支出，#39称户哥。#22主播误听回应不改变身份。"
+    },
+    "2024-02-18__call_0015__part001": {
+      "file": "jsonl/live/2024/2024-02-18.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "算法工程师来电质疑视频模型震撼程度，主播解释主观感受并追问学历工作与具体视频，身份一致。"
+    },
+    "2024-02-18__call_0016": {
+      "file": "jsonl/live/2024/2024-02-18.jsonl",
+      "messages": 248,
+      "reviewed_range": [
+        1,
+        248
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "医生来电先问逻辑训练和投资，随后讨论诊疗及医院运营；主播第8轮自述私募研究、16轮直播礼物、72轮读弹幕、216轮明确直播身份，整场问答一致。"
+    },
+    "2024-02-18__call_0017": {
+      "file": "jsonl/live/2024/2024-02-18.jsonl",
+      "messages": 36,
+      "reviewed_range": [
+        1,
+        36
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "延续医院讨论，来电者质疑成本和公私混合方案，主播最后因身体不适安排SC下播，身份稳定。"
+    },
+    "2024-02-18__call_0018": {
+      "file": "jsonl/live/2024/2024-02-18.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来电者论证烟花管理，主播因前场已说明急着离开而催促，前后衔接确认。"
+    },
+    "2024-02-20__call_0001": {
+      "file": "jsonl/live/2024/2024-02-20.jsonl",
+      "messages": 134,
+      "reviewed_range": [
+        1,
+        134
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来电者问铁路私有化和留学，主播前段自述直播切片及后段追问学业和出国安排；故意反问不同国家选择属论辩，没有反标。"
+    },
+    "2024-02-20__call_0002": {
+      "file": "jsonl/live/2024/2024-02-20.jsonl",
+      "messages": 144,
+      "reviewed_range": [
+        1,
+        144
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来电者讲家庭住房贷款难题，主播持续询问并分析房贷，68、84轮成都租房自述与142轮直播切片均确认身份。"
+    },
+    "2024-02-20__call_0003": {
+      "file": "jsonl/live/2024/2024-02-20.jsonl",
+      "messages": 178,
+      "reviewed_range": [
+        1,
+        178
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来电者先争论汽车后争论保险期望值，主播32轮成都生活、64轮家人理赔例子、146/148/160/162轮读SC，来电者153轮要求主播继续念SC，身份明确；假设家庭出行不是自述。"
+    },
+    "2024-02-20__call_0004": {
+      "file": "jsonl/live/2024/2024-02-20.jsonl",
+      "messages": 84,
+      "reviewed_range": [
+        1,
+        84
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来电者讲房贷与就业，主播40轮自述直播，52轮解释来电者家庭情况给观众，70轮明确直播间，身份稳定。"
+    },
+    "2024-02-20__call_0005": {
+      "file": "jsonl/live/2024/2024-02-20.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短连麦，来电称户哥，主播要求关闭游戏音效。"
+    },
+    "2024-02-20__call_0006": {
+      "file": "jsonl/live/2024/2024-02-20.jsonl",
+      "messages": 52,
+      "reviewed_range": [
+        1,
+        52
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "软件从业者争论保险，主播追问并36/40轮自述家庭投保，来电者与前场观点相似但身份清楚。"
+    },
+    "2024-02-20__call_0007": {
+      "file": "jsonl/live/2024/2024-02-20.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来电者咨询父亲关系，主播提问建议，29轮来电者读麦下评论并称户哥，非主播。"
+    },
+    "2024-02-20__call_0008": {
+      "file": "jsonl/live/2024/2024-02-20.jsonl",
+      "messages": 156,
+      "reviewed_range": [
+        1,
+        156
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "上海规培医生讨论公私医院、保险和医学，主播16轮说明非医学生、108轮要求分享直播间、150轮解释争论娱乐性质，155轮来电祝直播顺利。立场局部认同未影响身份。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-02-18.jsonl",
-    "call": 15,
-    "message": 1,
-    "id": "2024-02-18__call_0015__part001"
+    "file": "jsonl/live/2024/2024-02-22.jsonl",
+    "call": 1,
+    "message": 1
   },
   "flags": [
     {
