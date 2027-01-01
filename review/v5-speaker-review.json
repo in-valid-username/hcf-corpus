@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 3383,
-  "reviewed_messages": 168696,
-  "corrected_messages": 67,
+  "reviewed_calls": 3396,
+  "reviewed_messages": 169828,
+  "corrected_messages": 71,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -36921,9 +36921,30 @@
         1,
         118
       ],
-      "changed": [],
-      "decision": "retain",
-      "note": "续接5及6，完整118轮；网友11直呼户子、51及115宿舍情况，主播34闭麦、92直播间、118结束。74至78短段出现互相模仿或混合转写，双方反复复述对方论点，无独立身份锚点确认翻转，因此暂保留并记为疑似复述段。"
+      "changed": [
+        {
+          "message": 74,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 75,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 76,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 77,
+          "from": "user",
+          "to": "assistant"
+        }
+      ],
+      "decision": "correct",
+      "note": "2027-01-01 23:15复读5、6、7三场全段。第5场33至37及第7场7至12、19至27、99至101为同一反复问答：网友以无力支付最差学校作为自身假设，主播回答父母及收入责任。第7场73至74为网友连续论证，75回应与主播8、24相同，76与网友9、25近乎同句，77与主播第5场36相同，形成四轮连续局部反标；不同于立场反讽或孤立复述。78开头承接网友19的怪圈质疑，后半确为主播提问，疑有两人转写合并，保留78原标，不改文字。其余不动。"
     },
     "2024-05-19__call_0008": {
       "file": "jsonl/live/2024/2024-05-19.jsonl",
@@ -37078,11 +37099,154 @@
       "changed": [],
       "decision": "retain",
       "note": "回连，主播4、6辨认身份，网友3、9复述先前讨论。"
+    },
+    "2024-05-20__call_0010": {
+      "file": "jsonl/live/2024/2024-05-20.jsonl",
+      "messages": 290,
+      "reviewed_range": [
+        1,
+        290
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整290轮；网友3、7、75、145及277自述药学、职业并向主播展示证书，97、109、237、263称户哥户子；主播26引弹幕、60回顾前日直播、202财务经历、252及256直播间、286预告切片。244、245明确谈反串，仍未见身份交换；不要将双方论证或反讽单独视为反标。"
+    },
+    "2024-05-20__call_0011": {
+      "file": "jsonl/live/2024/2024-05-20.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友7与主播观点相近，9称户老师；主播4读SC、12结束。"
+    },
+    "2024-05-20__call_0012": {
+      "file": "jsonl/live/2024/2024-05-20.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友主动认同，主播结束，非误标。"
+    },
+    "2024-05-20__call_0013": {
+      "file": "jsonl/live/2024/2024-05-20.jsonl",
+      "messages": 170,
+      "reviewed_range": [
+        1,
+        170
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整170轮，续接先前健脑丸网友；网友23、85、87、107询问主播视频，主播70控制麦、128至154本人视频经历、160限制后续话题。129短促重复语句证据不足改标。"
+    },
+    "2024-05-20__call_0014": {
+      "file": "jsonl/live/2024/2024-05-20.jsonl",
+      "messages": 38,
+      "reviewed_range": [
+        1,
+        38
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友应对上一场新设学历规则，主播4、18、24考问；网友学历夸饰不据此互换，主播38挂断。"
+    },
+    "2024-05-20__call_0015": {
+      "file": "jsonl/live/2024/2024-05-20.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整64轮；网友29、33、35自述备考及高中学历，主播56劝少看自己直播、62结束。"
+    },
+    "2024-05-20__call_0016": {
+      "file": "jsonl/live/2024/2024-05-20.jsonl",
+      "messages": 110,
+      "reviewed_range": [
+        1,
+        110
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整110轮；网友13自述学历、65观看直播、97有稿，主播6、86、88读SC、92称对面网友，110结束。89可能是读SC或网友局部纠正观点，90至92接续，不据此翻转。"
+    },
+    "2024-05-21-INC__call_0001": {
+      "file": "jsonl/live/2024/2024-05-21-INC.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友1开头转述主播前次学历限制后明确建议，主播感谢结束；混合口语保留。"
+    },
+    "2024-05-21-INC__call_0002": {
+      "file": "jsonl/live/2024/2024-05-21-INC.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "主播拒绝偏题，网友3重复回应，保留。"
+    },
+    "2024-05-21-INC__call_0003": {
+      "file": "jsonl/live/2024/2024-05-21-INC.jsonl",
+      "messages": 82,
+      "reviewed_range": [
+        1,
+        82
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整82轮；网友1、25、53首次观看直播及切片，55、69、71职业自述，主播24询问上麦动机、78至82结束。"
+    },
+    "2024-05-21-INC__call_0004": {
+      "file": "jsonl/live/2024/2024-05-21-INC.jsonl",
+      "messages": 72,
+      "reviewed_range": [
+        1,
+        72
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整72轮；网友1、9明确看切片，13至21读博背景，主播64回应自身行程、72结束，与前一场身份分明。"
+    },
+    "2024-05-21-INC__call_0005": {
+      "file": "jsonl/live/2024/2024-05-21-INC.jsonl",
+      "messages": 66,
+      "reviewed_range": [
+        1,
+        66
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整66轮；网友13称主持人、29至59自述家庭与职业，主播18自述高中和直播、60及64指本人切片；夸饰反讽不据此换标。"
+    },
+    "2024-05-21-INC__call_0006": {
+      "file": "jsonl/live/2024/2024-05-21-INC.jsonl",
+      "messages": 218,
+      "reviewed_range": [
+        1,
+        218
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整218轮；网友13、75、77、173、175、201称户晨风及观看直播，主播86、88展示视频、170直播、178自称直播间、194至208展示检索、218结束。81至85重复与可能双方PK收礼，83归属暂不确定不凭单句换标；149至155网友极端反串及216主播反讽均不反标。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-05-20.jsonl",
-    "call": 10,
+    "file": "jsonl/live/2024/2024-05-21-INC.jsonl",
+    "call": 7,
     "message": 1
   },
   "flags": [
