@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 3353,
-  "reviewed_messages": 166450,
+  "reviewed_calls": 3363,
+  "reviewed_messages": 167480,
   "corrected_messages": 67,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -36748,11 +36748,121 @@
       "changed": [],
       "decision": "retain",
       "note": "完整42轮；网友1、3给主播上舰并咨询自身问题，主播28至36建议带有节目效果，40面向直播间与对面网友，身份明确。"
+    },
+    "2024-05-16-INC__call_0009": {
+      "file": "jsonl/live/2024/2024-05-16-INC.jsonl",
+      "messages": 264,
+      "reviewed_range": [
+        1,
+        264
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整264轮，补读110至140；网友9、13自述职业，169称对方老板，主播122明确夜间直播，136展示票价，240、242引麦下评论；236承认短程价格与246认可机场不便不构成反标。"
+    },
+    "2024-05-16-INC__call_0010": {
+      "file": "jsonl/live/2024/2024-05-16-INC.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友使用主播头像整活，主播2、6明确主持并挂断。"
+    },
+    "2024-05-16-INC__call_0011": {
+      "file": "jsonl/live/2024/2024-05-16-INC.jsonl",
+      "messages": 54,
+      "reviewed_range": [
+        1,
+        54
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整54轮；网友1曾上舰、19至25留学生自述，主播16至26采访和主持，未据政治观点改标。"
+    },
+    "2024-05-17__call_0001": {
+      "file": "jsonl/live/2024/2024-05-17.jsonl",
+      "messages": 300,
+      "reviewed_range": [
+        1,
+        300
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整300轮；网友1、139称户先生，263、277至281承认以辩论及整活为目的并称前日网友是徒弟；主播118上麦、266、282、284、292读SC，152及248假设举例不可误作自述。无明确反标。"
+    },
+    "2024-05-17__call_0002": {
+      "file": "jsonl/live/2024/2024-05-17.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友询问此前私有制观点，主播6处理收音、8结束。"
+    },
+    "2024-05-17__call_0003": {
+      "file": "jsonl/live/2024/2024-05-17.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "回连留学生，网友5、9、23回顾前次；主播8静音、16、22直播间自述、28挂断。"
+    },
+    "2024-05-17__call_0004": {
+      "file": "jsonl/live/2024/2024-05-17.jsonl",
+      "messages": 62,
+      "reviewed_range": [
+        1,
+        62
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整62轮；网友5、7、31、45、55、57直呼户子，主播30向麦下解释。43复述对方说法且44接续，证据不足改标，保留。"
+    },
+    "2024-05-17__call_0005": {
+      "file": "jsonl/live/2024/2024-05-17.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友1问主播视频，后续围绕其观点争论，身份一致。"
+    },
+    "2024-05-17__call_0006": {
+      "file": "jsonl/live/2024/2024-05-17.jsonl",
+      "messages": 142,
+      "reviewed_range": [
+        1,
+        142
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整142轮；网友77、81、125自述行业，135说明为何开播，主播22、106、116闭麦读资料，128、136指导挂断；67网友模仿常用话语非反标。"
+    },
+    "2024-05-19__call_0001": {
+      "file": "jsonl/live/2024/2024-05-19.jsonl",
+      "messages": 142,
+      "reviewed_range": [
+        1,
+        142
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整142轮；网友3直呼户晨风、5及21以观看视频为引入，主播18询问关注途径、140至142结束。双方持续问答，保留原标签。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-05-16-INC.jsonl",
-    "call": 9,
+    "file": "jsonl/live/2024/2024-05-19.jsonl",
+    "call": 2,
     "message": 1
   },
   "flags": [
