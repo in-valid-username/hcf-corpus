@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 3649,
-  "reviewed_messages": 186236,
-  "corrected_messages": 83,
+  "reviewed_calls": 3667,
+  "reviewed_messages": 187420,
+  "corrected_messages": 84,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -40088,11 +40088,215 @@
       "changed": [],
       "decision": "retain",
       "note": "112轮，与15日第5场欧洲史网友高度相符，网友第27、33轮明确模仿反讽主持话术，第55轮自述，主持第38、44、70、106轮控制麦和直播。第39、45、49、74、98、101轮复述或插话混合，原标。"
+    },
+    "2024-06-22__call_0006": {
+      "file": "jsonl/live/2024/2024-06-22.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "悉尼网友自述，主持问答及结束，原标。"
+    },
+    "2024-06-22__call_0007": {
+      "file": "jsonl/live/2024/2024-06-22.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "持续回连的武术网友，第5轮反问主持学历，主持第6轮自述及第10轮闭麦，原标。"
+    },
+    "2024-06-22__call_0008": {
+      "file": "jsonl/live/2024/2024-06-22.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "上海程序员自述，主持结束，原标。"
+    },
+    "2024-06-22__call_0009": {
+      "file": "jsonl/live/2024/2024-06-22.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "武术网友再次回连，与第7场一致，主持明确拒绝，原标。"
+    },
+    "2024-06-22__call_0010": {
+      "file": "jsonl/live/2024/2024-06-22.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网络故障及主持调麦，第9轮复述问句，原标。"
+    },
+    "2024-06-22__call_0011": {
+      "file": "jsonl/live/2024/2024-06-22.jsonl",
+      "messages": 394,
+      "reviewed_range": [
+        1,
+        394
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整394轮及补读中段，主持第34、212、222轮回弹幕、读SC及直播说明，网友第19–21、271、359、385轮自述并明确逗主持；后半态度变化非身份反转，第118、335轮复述保留。"
+    },
+    "2024-06-22__call_0012": {
+      "file": "jsonl/live/2024/2024-06-22.jsonl",
+      "messages": 258,
+      "reviewed_range": [
+        1,
+        258
+      ],
+      "changed": [
+        {
+          "message": 245,
+          "from": "user",
+          "to": "assistant"
+        }
+      ],
+      "decision": "correct",
+      "note": "完整258轮，日本居住网友自述贯穿，第1、79、225、253轮确认主持身份。第245轮以向对方以及观众介绍自己将前往东南亚的交通成本为例，承接第244轮主持论证，并由同一主持第246轮总结和第248轮回答麦下关于该例的提问，确认反标。第174、250轮有混合接话，第127–129、178–181轮玩笑保留。"
+    },
+    "2024-06-23__call_0001": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 36,
+      "reviewed_range": [
+        1,
+        36
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "武术网友连续回连，第25轮明确称呼主持，第36轮主持处理麦，原标。"
+    },
+    "2024-06-23__call_0002": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友白开水玩笑与主持观点一致，第8、10轮主持说明刚开播，原标。"
+    },
+    "2024-06-23__call_0003": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "延续第1场，网友展示影片，主持回应，原标。"
+    },
+    "2024-06-23__call_0004": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "回应前日大学辩论，网友引用主持前话并反讽，原标。"
+    },
+    "2024-06-23__call_0005": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "文言文观点与网络问题，主持第8、12轮自述直播，原标。"
+    },
+    "2024-06-23__call_0006": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "悉尼网友自述与主持问答，原标。"
+    },
+    "2024-06-23__call_0007": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友陈述观点后主持结束，原标。"
+    },
+    "2024-06-23__call_0008": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 220,
+      "reviewed_range": [
+        1,
+        220
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全220轮，网友银行工作和家庭自述贯穿，第215、217轮讲误认直播间，主持第102、216轮明确身份，原标。"
+    },
+    "2024-06-23__call_0009": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友看视频，主持致歉不能连，原标。"
+    },
+    "2024-06-23__call_0010": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友部分赞同主持并质疑主流观点，主持回应，原标。"
+    },
+    "2024-06-23__call_0011": {
+      "file": "jsonl/live/2024/2024-06-23.jsonl",
+      "messages": 112,
+      "reviewed_range": [
+        1,
+        112
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "上一场议题续连，网友第49轮明确称呼主持，主持第64、66轮重新连线，第104、108轮读留言和观众。第55、69轮复述问答保留。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-06-22.jsonl",
-    "call": 6,
+    "file": "jsonl/live/2024/2024-06-23.jsonl",
+    "call": 12,
     "message": 1
   },
   "flags": [
