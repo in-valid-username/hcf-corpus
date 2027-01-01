@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 3464,
-  "reviewed_messages": 174082,
-  "corrected_messages": 71,
+  "reviewed_calls": 3474,
+  "reviewed_messages": 175362,
+  "corrected_messages": 79,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -37990,11 +37990,162 @@
       "changed": [],
       "decision": "retain",
       "note": "续第5场，来宾自述另一直播间、17/19重复此前论证，35称户晨风、53/57/67双方学历确认，主播4/14/74明确自身直播和高中经历；双方复述、反讽保留。"
+    },
+    "2024-05-26__call_0008": {
+      "file": "jsonl/live/2024/2024-05-26.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾31明确坦承观点一致，前段扮演对立；主播18谈当天抵达韩国及开播，26谈自媒体，保持原标。"
+    },
+    "2024-05-26__call_0009": {
+      "file": "jsonl/live/2024/2024-05-26.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾称户哥、提问，主播切换。"
+    },
+    "2024-05-26__call_0010": {
+      "file": "jsonl/live/2024/2024-05-26.jsonl",
+      "messages": 256,
+      "reviewed_range": [
+        1,
+        256
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整256轮，来宾1称户哥、37自述教师，主播30/32韩国电脑及40现场承认对方信息，127来宾再次称户哥，192–200主播自述家庭保险，252解释自身车辆情况。多处反讽、同意、角色对立观点均结合语境保留。"
+    },
+    "2024-05-26__call_0011": {
+      "file": "jsonl/live/2024/2024-05-26.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾3称户哥、13应聘摄影及25专业，主播6/10读SC、20谈拍摄计划。"
+    },
+    "2024-05-26__call_0012": {
+      "file": "jsonl/live/2024/2024-05-26.jsonl",
+      "messages": 114,
+      "reviewed_range": [
+        1,
+        114
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全114轮回访第10场教师来宾，11/89称户哥，29–40主播回应自己私募经历，58/60/64呼应前场无车，75来宾明确此前年龄车辆说法为玩笑，106主播模拟来宾说法，107来宾道歉，不因矛盾反标。"
+    },
+    "2024-05-26__call_0013": {
+      "file": "jsonl/live/2024/2024-05-26.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾回访并自述手机，主播测试麦。"
+    },
+    "2024-05-26__call_0014": {
+      "file": "jsonl/live/2024/2024-05-26.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾自述留学中断，主播询问并结束。"
+    },
+    "2024-05-27__call_0001": {
+      "file": "jsonl/live/2024/2024-05-27.jsonl",
+      "messages": 306,
+      "reviewed_range": [
+        1,
+        306
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全306轮回访辩论，3来宾称节目效果，6/8/18主播明确韩国拍摄，19/147/199来宾称户哥，151/303来宾也开播但观众规模及称呼可区分，156主播控制重连，204现场更正。297来宾反串个人身份，116/120/208等反讽不据孤立立场调整。"
+    },
+    "2024-05-27__call_0002": {
+      "file": "jsonl/live/2024/2024-05-27.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾5提刷SC，主播6解释上一场断开，17来宾读自身相关弹幕，主播结束。"
+    },
+    "2024-05-27__call_0003": {
+      "file": "jsonl/live/2024/2024-05-27.jsonl",
+      "messages": 506,
+      "reviewed_range": [
+        1,
+        506
+      ],
+      "changed": [
+        {
+          "message": 447,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 448,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 449,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 450,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 451,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 452,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 453,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 454,
+          "from": "assistant",
+          "to": "user"
+        }
+      ],
+      "decision": "correct",
+      "note": "全506轮，与前日第10、12场回访对应，来宾自称保安并质疑主播履历，主播130自报户晨风，116/484控制麦和SC。447–454连续八轮倒置：447/449/451/453要求对方查同一会计公式，主张与主播316/328/334及456/458连续，448/450/452/454回应查证并指责对方无赖，与来宾185/191/319/459/461一致；455恢复来宾针对主播此前自称诱敌深入的反问，456恢复主播。441–446双方重复公式且互相问答，语义有歧义保留；195、208–210可能夹杂双方话语不改。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-05-26.jsonl",
-    "call": 8,
+    "file": "jsonl/live/2024/2024-05-28.jsonl",
+    "call": 1,
     "message": 1
   },
   "flags": [
