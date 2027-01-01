@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 3828,
-  "reviewed_messages": 195952,
+  "reviewed_calls": 3873,
+  "reviewed_messages": 197230,
   "corrected_messages": 89,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -42089,11 +42089,506 @@
       "changed": [],
       "decision": "retain",
       "note": "来宾以博士称呼反讽主持人，主持人确认舰长身份并暂挂；原标正确。"
+    },
+    "2024-07-04__call_0015": {
+      "file": "jsonl/live/2024/2024-07-04.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾部分认同私有化观点，主持人处理多人误连并回应，角色一致。"
+    },
+    "2024-07-04__call_0016": {
+      "file": "jsonl/live/2024/2024-07-04.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "声音测试，主持人问设备并结束。"
+    },
+    "2024-07-04__call_0017": {
+      "file": "jsonl/live/2024/2024-07-04.jsonl",
+      "messages": 110,
+      "reviewed_range": [
+        1,
+        110
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全110轮，来宾自述职业与家庭，主持人自述年龄、提问并结束，观点差异不用于单独改标。"
+    },
+    "2024-07-04__call_0018": {
+      "file": "jsonl/live/2024/2024-07-04.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续14场日本学生，主持人称呼舰长并读回应，来宾提出中医观点，角色一致。"
+    },
+    "2024-07-05__call_0001": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 44,
+      "reviewed_range": [
+        1,
+        44
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾与主持人辩论并尝试视频重连，双方均能直播，角色由开场及后续问答确定。"
+    },
+    "2024-07-05__call_0002": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾明确请求反方角色扮演，主持人不接受，来宾承认观点一致，保留。"
+    },
+    "2024-07-05__call_0003": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 260,
+      "reviewed_range": [
+        1,
+        260
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续1场完整260轮，来宾毕业专业及电商经营自述，主持人自述未上大学并读SC；135附和前一轮，160示例为主持人假设，不反标。"
+    },
+    "2024-07-05__call_0004": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 76,
+      "reviewed_range": [
+        1,
+        76
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾自述年龄及地理背景前后变动，主持人主导追问，不能据来宾自述矛盾改标。"
+    },
+    "2024-07-05__call_0005": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾明确支持主持人观点，主持人致谢。"
+    },
+    "2024-07-05__call_0006": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "声音确认及主持人结束。"
+    },
+    "2024-07-05__call_0007": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 250,
+      "reviewed_range": [
+        1,
+        250
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全250轮，来宾引用前日天文讨论并展示书籍，主持人读SC、承认肉眼观测纠正并邀请场外嘉宾。125、165、193复述对方，不据此翻转；完整上下文角色一致。"
+    },
+    "2024-07-05__call_0008": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "场外物理本科来宾回应7场，主持人发问并结束。"
+    },
+    "2024-07-05__call_0009": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾不同意主持人观点，主持人读答并结束。"
+    },
+    "2024-07-05__call_0010": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾自述地质背景，主持人明确承认此前以退为进做节目效果，立场变化不能当反标。"
+    },
+    "2024-07-05__call_0011": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾地质学生，主持人邀请专业听众继续连麦。"
+    },
+    "2024-07-05__call_0012": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "物理来宾在火车上，主持人安排找安静处并回应。"
+    },
+    "2024-07-05__call_0013": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与7月4日17场呼应，石油勘探来宾明确自述并回应，主持人读弹幕。"
+    },
+    "2024-07-05__call_0014": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾自述非专业，主持人复述并结束。"
+    },
+    "2024-07-05__call_0015": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "本科来宾解释观点，主持人赞许称呼并结束。"
+    },
+    "2024-07-05__call_0016": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "极短开场，无反标证据。"
+    },
+    "2024-07-05__call_0017": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "博士来宾自述专业和导师，主持人明确赞许并结束。"
+    },
+    "2024-07-05__call_0018": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "另一博士来宾自述科普工作，主持人回应并致谢。"
+    },
+    "2024-07-05__call_0019": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "教师来宾长述，主持人致谢挂断。"
+    },
+    "2024-07-05__call_0020": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾区别历史和物理观点，主持人限定议题。"
+    },
+    "2024-07-05__call_0021": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "硕士来宾回顾博物馆工作，主持人确认责任和结束。"
+    },
+    "2024-07-05__call_0022": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾读研究材料，主持人召集直播间硕博核验，反讽及引用不改标。"
+    },
+    "2024-07-05__call_0023": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾提醒继续先前辩论，主持人承诺，7复述前问，保留。"
+    },
+    "2024-07-05__call_0024": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾区别概念并引用论文，主持人要求自然科学证据。"
+    },
+    "2024-07-05__call_0025": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "历史来宾长述，主持人连续追问。"
+    },
+    "2024-07-05__call_0026": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "专业来宾陈述，主持人询问证据，不因附和或打断改标。"
+    },
+    "2024-07-05__call_0027": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "博士来宾回应22场论文，主持人确认学校并结束。"
+    },
+    "2024-07-05__call_0028": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾说明专业与观点，主持人问其把握。"
+    },
+    "2024-07-05__call_0029": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "计算机硕士来宾反驳先前观点，主持人结束。"
+    },
+    "2024-07-05__call_0030": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "数学硕士来宾自述儿时实验，主持人总结此前连麦并追问。"
+    },
+    "2024-07-05__call_0031": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾补充前场观点，主持人结束。"
+    },
+    "2024-07-05__call_0032": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾引用长辈经历并回应弹幕，主持人结束。"
+    },
+    "2024-07-05__call_0033": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾建议实验，主持人要求专业论据。"
+    },
+    "2024-07-05__call_0034": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾认可主持人观点并自述专业，主持人确认，不因立场一致翻标。"
+    },
+    "2024-07-05__call_0035": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾自述专业、长辈及检索文献，主持人回应，角色一致。"
+    },
+    "2024-07-05__call_0036": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾物理教师长述，主持人提问并结束。"
+    },
+    "2024-07-05__call_0037": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 54,
+      "reviewed_range": [
+        1,
+        54
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与7场呼应，原来宾返回，主持人邀请其他嘉宾反驳，开头互问服不服及回声均不足以改标。"
+    },
+    "2024-07-05__call_0038": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续35同一来宾查文献，主持人建议发SC。"
+    },
+    "2024-07-05__call_0039": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾解释22场论文，主持人结束。"
+    },
+    "2024-07-05__call_0040": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾回连补充，主持人回应。"
+    },
+    "2024-07-05__call_0041": {
+      "file": "jsonl/live/2024/2024-07-05.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾自报专业希望换话题，主持人婉拒。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-07-04.jsonl",
-    "call": 15,
+    "file": "jsonl/live/2024/2024-07-05.jsonl",
+    "call": 42,
     "message": 1
   },
   "flags": [
