@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 2362,
-  "reviewed_messages": 124536,
+  "reviewed_calls": 2402,
+  "reviewed_messages": 126100,
   "corrected_messages": 67,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -25847,11 +25847,451 @@
       "changed": [],
       "decision": "retain",
       "note": "网友起始称户晨风并质疑背景商品；主播持续回应、144明确自己直播间，网友改变说法及阴阳怪气均不是身份反转。"
+    },
+    "2024-03-07__call_0017": {
+      "file": "jsonl/live/2024/2024-03-07.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友发问，主播把控话题，标签一致。"
+    },
+    "2024-03-07__call_0018": {
+      "file": "jsonl/live/2024/2024-03-07.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "连麦测试声音，角色无异常。"
+    },
+    "2024-03-07__call_0019": {
+      "file": "jsonl/live/2024/2024-03-07.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友询问主播当前展示商品及投资观点，主播16明确此前直播讨论、24致谢，身份稳定。"
+    },
+    "2024-03-07__call_0020": {
+      "file": "jsonl/live/2024/2024-03-07.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友尝试话题，主播结束，标签一致。"
+    },
+    "2024-03-07__call_0021": {
+      "file": "jsonl/live/2024/2024-03-07.jsonl",
+      "messages": 130,
+      "reviewed_range": [
+        1,
+        130
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友讲家庭纠纷、31读自己所见评论，主播32让其专注连麦并128回应麦下网友，身份明确。"
+    },
+    "2024-03-07__call_0022": {
+      "file": "jsonl/live/2024/2024-03-07.jsonl",
+      "messages": 72,
+      "reviewed_range": [
+        1,
+        72
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自述保险工作与个人问题，主播追问、26解释自己观点及末尾结束，双方共识不构成反标。"
+    },
+    "2024-03-12-INC__call_0001": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友陈述观点，主播转换话题并收尾。"
+    },
+    "2024-03-12-INC__call_0002__part001": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与第2部分合读，网友为高三学生，主播询问并解释医疗观点。"
+    },
+    "2024-03-12-INC__call_0002__part002": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 38,
+      "reviewed_range": [
+        1,
+        38
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接第1部分生日及学生身份；28主播回应评论，保留。"
+    },
+    "2024-03-12-INC__call_0003": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友学中医但认同主播，主播确认并结束，不依据立场翻转。"
+    },
+    "2024-03-12-INC__call_0004": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 50,
+      "reviewed_range": [
+        1,
+        50
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友提出核事故对比，后续讽刺回应；主播14/16反驳被归因的说法并追问学业，标签稳定。"
+    },
+    "2024-03-12-INC__call_0005": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友用反讽提出话题，主播回应，不构成反标。"
+    },
+    "2024-03-12-INC__call_0006": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友承接上一场话题，主播问设备及结束。"
+    },
+    "2024-03-12-INC__call_0007": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友反馈此前维权结果，主播8自称小户；9网友回应评论区，身份明确。"
+    },
+    "2024-03-12-INC__call_0008": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称户哥，主播回应。"
+    },
+    "2024-03-12-INC__call_0009": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称户哥并提议话题，主播结束。"
+    },
+    "2024-03-12-INC__call_0010": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短连麦，主播结束。"
+    },
+    "2024-03-12-INC__call_0011": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "双方观点一致仍保留，网友提问、主播回应。"
+    },
+    "2024-03-12-INC__call_0012": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称呼户子并询问主播旧照片，主播12回应自己照片，身份明确。"
+    },
+    "2024-03-12-INC__call_0013": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友提问，主播收尾。"
+    },
+    "2024-03-12-INC__call_0014": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友澳洲留学，请主播拍摄视频；主播解释计划及自己直播话题，保留。"
+    },
+    "2024-03-12-INC__call_0015": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短连麦，主播结束。"
+    },
+    "2024-03-12-INC__call_0016__part001": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全7部分共读，网友开场明确称看主播视频，身份清楚。"
+    },
+    "2024-03-12-INC__call_0016__part002": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 156,
+      "reviewed_range": [
+        1,
+        156
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "全7部分共读，双方长篇争论；主播144明确自己有录屏、150向观众求证，网友145称户总，角色持续。"
+    },
+    "2024-03-12-INC__call_0016__part003": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 72,
+      "reviewed_range": [
+        1,
+        72
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接前段对观点归因的争论；两人交替质问，不根据谁提问机械改标。"
+    },
+    "2024-03-12-INC__call_0016__part004": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称屏蔽弹幕及可被踢下麦，11自称80属反讽，主播解释医保。"
+    },
+    "2024-03-12-INC__call_0016__part005": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 62,
+      "reviewed_range": [
+        1,
+        62
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "主播26至30讽刺性自认捏造，网友37至43反讽改述私有制，前后及直播角色明确，无反标。"
+    },
+    "2024-03-12-INC__call_0016__part006": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接英国就医争论，角色一致。"
+    },
+    "2024-03-12-INC__call_0016__part007": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 140,
+      "reviewed_range": [
+        1,
+        140
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "主播42读SC、16自述新加坡旅行、62自述家人住院，网友表示下麦，136文字略含混但不改；全7部分一致。"
+    },
+    "2024-03-12-INC__call_0017": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接上一场，网友明确称赞户哥，主播拒绝单纯站队并18回应打赏；同意或反讽均不触发改标。"
+    },
+    "2024-03-12-INC__call_0018": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称户子并咨询专升本，主播回应收尾。"
+    },
+    "2024-03-12-INC__call_0019": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友报告设备，主播催观点。"
+    },
+    "2024-03-12-INC__call_0020": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称户哥，主播拒绝继续该话题。"
+    },
+    "2024-03-12-INC__call_0021": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 170,
+      "reviewed_range": [
+        1,
+        170
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友承认以女粉身份申请但实际连麦声音不同，主播反用对方孝道观点辩论，131至149主播自述近期旅行，165至169回扣女粉玩笑，不是反标。"
+    },
+    "2024-03-12-INC__call_0022": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 88,
+      "reviewed_range": [
+        1,
+        88
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称户老师、读自己的稿并询问立场，主播28自称直播间、30自述高中毕业；49网友也说高中毕业不构成反标。"
+    },
+    "2024-03-12-INC__call_0023__part001": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 40,
+      "reviewed_range": [
+        1,
+        40
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与第2部分合读，网友称户哥并咨询留学；36后37网友自然接话或混合语句，未有足够证据改变角色。"
+    },
+    "2024-03-12-INC__call_0023__part002": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "延续前段留学问题，主播正话反说与网友关切形成连续问答，不因观点改标。"
+    },
+    "2024-03-12-INC__call_0024": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友开头称户哥并补充自己看法，23自述认同主播部分观点，主播24致谢，26开始下一位，保留。"
+    },
+    "2024-03-12-INC__call_0025": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 52,
+      "reviewed_range": [
+        1,
+        52
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友咨询留学，主播40明确以自己的直播工作举例，角色稳定。"
+    },
+    "2024-03-12-INC__call_0026": {
+      "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+      "messages": 172,
+      "reviewed_range": [
+        1,
+        172
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接第16场住院争论；网友为规培学生，主播138自述出国经历，103至112回应自身经历，网友155之后仍以医学生身份表达，观点重合或讽刺不改标。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-03-07.jsonl",
-    "call": 17,
+    "file": "jsonl/live/2024/2024-03-12-INC.jsonl",
+    "call": 27,
     "message": 1
   },
   "flags": [
