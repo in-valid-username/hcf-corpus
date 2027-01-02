@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 5208,
-  "reviewed_messages": 262084,
+  "reviewed_calls": 5261,
+  "reviewed_messages": 264638,
   "corrected_messages": 115,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -57404,11 +57404,594 @@
       ],
       "decision": "correct",
       "note": "完整626轮及中段262–380复读。网友107、213、383、393自述年龄及职业，主播390自述27岁、532成都、598读SC。120–145网友解释自变量因变量，主播追问控制变量；146、148、150持续网友独有的X/Y相关性论述（165明确称自己刚才讲过，295–297、591–595重复同一逻辑），147、149、151为主播简短追问及结束回应，152主播接着提出自愈和对照反例，与156、162持续一致。确认146–151连续反标；145可能混合，保留。40主播承认诈手机型号，592主播承认体检项目，均非反标。"
+    },
+    "2024-10-05__call_0010": {
+      "file": "jsonl/live/2024/2024-10-05.jsonl",
+      "messages": 98,
+      "reviewed_range": [
+        1,
+        98
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整98轮，来访者自述中药大学四年制，主持人以过往医药研究工作举例并管理麦下，双方连续论证清晰。"
+    },
+    "2024-10-05__call_0011": {
+      "file": "jsonl/live/2024/2024-10-05.jsonl",
+      "messages": 238,
+      "reviewed_range": [
+        1,
+        238
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整238轮，来访者持续叙述家庭和职业经历，主持人询问并回应直播弹幕；120为复述，未见确定反标。"
+    },
+    "2024-10-05__call_0012": {
+      "file": "jsonl/live/2024/2024-10-05.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "音频故障，主持人控制挂麦。"
+    },
+    "2024-10-05__call_0013": {
+      "file": "jsonl/live/2024/2024-10-05.jsonl",
+      "messages": 296,
+      "reviewed_range": [
+        1,
+        296
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整296轮，双方均承认对方品牌部分优点，主持人96自述汽修经历和成都租车，后段讨论试驾和路费，294明确玩笑，身份连续。"
+    },
+    "2024-10-05__call_0014": {
+      "file": "jsonl/live/2024/2024-10-05.jsonl",
+      "messages": 110,
+      "reviewed_range": [
+        1,
+        110
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整110轮，海外来访者承接先前药品讨论，主持人要求证据并管理弹幕，101为拟问内容。"
+    },
+    "2024-10-06__call_0001": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 42,
+      "reviewed_range": [
+        1,
+        42
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "高中生求学习建议，主持人回述英语培训经历并控麦。"
+    },
+    "2024-10-06__call_0002": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者开题，主持人挂麦。"
+    },
+    "2024-10-06__call_0003": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 78,
+      "reviewed_range": [
+        1,
+        78
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整78轮，来访者多次直呼主持人并批评养狗，主持人回应自身情况，53是明显反讽。"
+    },
+    "2024-10-06__call_0004": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "简短进麦。"
+    },
+    "2024-10-06__call_0005": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "主持人处理麦克风噪音。"
+    },
+    "2024-10-06__call_0006": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "主持人催促。"
+    },
+    "2024-10-06__call_0007": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者问，主持人拒绝话题。"
+    },
+    "2024-10-06__call_0008": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整48轮，来访者讨论屏幕并承认部分优点，主持人回应弹幕，观点交集不构成反标。"
+    },
+    "2024-10-06__call_0009": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者质问购买力视频，主持人回应具体经历。"
+    },
+    "2024-10-06__call_0010": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者提出问题，主持人终止话题。"
+    },
+    "2024-10-06__call_0011": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者开场，主持人挂麦。"
+    },
+    "2024-10-06__call_0012": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 92,
+      "reviewed_range": [
+        1,
+        92
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整92轮，回访者质疑主持人早年微博，主持人承认自身经历52并邀请专业人士；后续接续。"
+    },
+    "2024-10-06__call_0013": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接12，主持人考核来访者。"
+    },
+    "2024-10-06__call_0014": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接12，专业问答。"
+    },
+    "2024-10-06__call_0015": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接12，来访者自述助理，主持人考核。"
+    },
+    "2024-10-06__call_0016": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者挂麦，主持人挽留。"
+    },
+    "2024-10-06__call_0017": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接12，主持人夸张鼓励来访者讲解，来访者同意部分观点。"
+    },
+    "2024-10-06__call_0018": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者自述学业，主持人考核。"
+    },
+    "2024-10-06__call_0019": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接12，博士来访者用高中例子解说，主持人明确管理直播观众并称自己外行。"
+    },
+    "2024-10-06__call_0020": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 556,
+      "reviewed_range": [
+        1,
+        556
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整556轮，12号来访者回访并延续原论证；来访者233–265自述工作，主持人持续读SC、询问个人情况。150疑似复述或混录，374及476明确反讽，548明确结束玩笑，未发现确定反标。"
+    },
+    "2024-10-06__call_0021": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "音频问题，主持人反复要求调整。"
+    },
+    "2024-10-06__call_0022": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "简短进麦。"
+    },
+    "2024-10-06__call_0023": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者回忆上次被挂，主持人催促。"
+    },
+    "2024-10-06__call_0024": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者引用主持人看法，主持人控制话题。"
+    },
+    "2024-10-06__call_0025": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 60,
+      "reviewed_range": [
+        1,
+        60
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整60轮，回应20号来访者的研究生来访者，主持人询问学业，16–19有误答与自我修正但角色未反。"
+    },
+    "2024-10-06__call_0026": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者攻击，主持人反问。"
+    },
+    "2024-10-06__call_0027": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 92,
+      "reviewed_range": [
+        1,
+        92
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整92轮，音乐制作人来访者明显模仿主持人感谢礼物，51、57、75、89多次说明礼物实际送给主持人，非反标。"
+    },
+    "2024-10-06__call_0028": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者提出三选项，主持人挂麦。"
+    },
+    "2024-10-06__call_0029": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "双方同意观点，7可能是主持人自问自答也可能来访者接话，证据不足保留。"
+    },
+    "2024-10-06__call_0030": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "海外留学生来访者自述家庭，主持人给建议及谢礼。"
+    },
+    "2024-10-06__call_0031": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 118,
+      "reviewed_range": [
+        1,
+        118
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整118轮，典当从业者来访者持续讲行业和个人经历，主持人提问并复述，身份稳定。"
+    },
+    "2024-10-06__call_0032": {
+      "file": "jsonl/live/2024/2024-10-06.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "送礼来访者，主持人感谢。"
+    },
+    "2025-01-09__call_0001": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 72,
+      "reviewed_range": [
+        1,
+        72
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整72轮，长期回访药学学生，主持人回忆上次问英文并询问论文，来访者自述有反复但非身份错。"
+    },
+    "2025-01-09__call_0002": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "应届研究生来访者求职咨询，主持人建议。"
+    },
+    "2025-01-09__call_0003": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者表达喜欢，主持人感谢。"
+    },
+    "2025-01-09__call_0004__part001": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 42,
+      "reviewed_range": [
+        1,
+        42
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "四部分连读，大学排名争论，来访者混淆年份及榜单，主持人查榜。"
+    },
+    "2025-01-09__call_0004__part002": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接第一部分，来访者说明非香港户籍，主持人提出申请路径。"
+    },
+    "2025-01-09__call_0004__part003": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接上段机构争议，双方复述。"
+    },
+    "2025-01-09__call_0004__part004": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 52,
+      "reviewed_range": [
+        1,
+        52
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续前，来访者11明确承认年份错，43–51自述在日留学申请，主持人追问。"
+    },
+    "2025-01-09__call_0005": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "回访夫妇争议，来访者23明确指出主持人没有孩子，主持人玩笑建议。"
+    },
+    "2025-01-09__call_0006": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者引用此前连麦，主持人控制话题。"
+    },
+    "2025-01-09__call_0007": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 34,
+      "reviewed_range": [
+        1,
+        34
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者自述家庭就医经历且认同主持人，主持人询问本人学业。"
+    },
+    "2025-01-09__call_0008": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 74,
+      "reviewed_range": [
+        1,
+        74
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整74轮，来访者围绕文化遗产问答，主持人多次复述对方话并区分文化和医学；后段拒绝个人信息，原标合理。"
+    },
+    "2025-01-09__call_0009": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "设备问答。"
+    },
+    "2025-01-09__call_0010": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来访者自述就医与职业，主持人提问。"
+    },
+    "2025-01-09__call_0011": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "9号来访者换设备回访，主持人8明确品牌话题玩笑。"
+    },
+    "2025-01-09__call_0012": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "简短问题，主持人表示不懂。"
+    },
+    "2025-01-09__call_0013": {
+      "file": "jsonl/live/2025/2025-01-09.jsonl",
+      "messages": 114,
+      "reviewed_range": [
+        1,
+        114
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整114轮，来访者自述年龄、驾校、家庭等并明确以节目效果为目的，41及81解释玩笑，主持人管理礼物与挂麦。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-10-05.jsonl",
-    "call": 10,
+    "file": "jsonl/live/2025/2025-01-09.jsonl",
+    "call": 14,
     "message": 1
   },
   "flags": [
