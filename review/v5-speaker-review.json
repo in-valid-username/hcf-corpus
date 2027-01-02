@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 7648,
-  "reviewed_messages": 365120,
-  "corrected_messages": 122,
+  "reviewed_calls": 7666,
+  "reviewed_messages": 365914,
+  "corrected_messages": 143,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -84283,11 +84283,315 @@
       "changed": [],
       "decision": "retain",
       "note": "完整150轮，来电者131明确中医专业、145自述准备稿件，主播52/54查询案例、100让来电者读、120/128说明责任，144/146/148反讽认输，保留。"
+    },
+    "2025-05-07__call_0011": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来电者自述学生，主播处理信号。"
+    },
+    "2025-05-07__call_0012": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整48轮就医问答，来电者描述家属病情，主播6/12/28/36反复声明非医生、30自身家庭保险经历。"
+    },
+    "2025-05-07__call_0013": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 54,
+      "reviewed_range": [
+        1,
+        54
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整54轮接续12，来电者自称康复博士、11明确认同部分观点；主播4/38声明、34/36自身汽修职业及思维，16–18短语交叠不改。"
+    },
+    "2025-05-07__call_0014": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 114,
+      "reviewed_range": [
+        1,
+        114
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整114轮职业咨询，来电者留学摄影经历及主播66/92/96本人拍摄工作与收入，90假设身份；15开头接续。"
+    },
+    "2025-05-07__call_0015": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "开头延续14结束后新来电者质疑查户口，3新来电者，7引用上一场，主播回应。"
+    },
+    "2025-05-07__call_0016": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 92,
+      "reviewed_range": [
+        1,
+        92
+      ],
+      "changed": [
+        {
+          "message": 13,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 15,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 16,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 17,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 18,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 19,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 20,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 21,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 22,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 23,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 24,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 25,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 27,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 28,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 29,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 30,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 31,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 32,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 33,
+          "from": "user",
+          "to": "assistant"
+        },
+        {
+          "message": 34,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 35,
+          "from": "user",
+          "to": "assistant"
+        }
+      ],
+      "decision": "correct",
+      "note": "完整92轮；11来电者询问主播如何与对象分配收入，12混录后进入局部错位。13/15/17/19/21/23/25/27/29/31/33/35均为主人公回答自己的收入、房租、账户和双方支出；16/18/20/22/24/28/30/32/34为网友追问，39网友明确月入一两千，41/43/51/75/77/89明确称对方主播及户嫂，主播46/50/54/68/72/76/78/84/88延续同一财务独立及本人关系经历。12/14/26/36存在话语重叠或转接歧义，保留。仅修改可明确归属的21轮。"
+    },
+    "2025-05-07__call_0017": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 78,
+      "reviewed_range": [
+        1,
+        78
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整78轮，来电者美国留学和商务舱经历，英语立场与实际使用自相反，不据此调换；主播56/58/74明确本人不乘跨洋商务舱及78控麦。"
+    },
+    "2025-05-07__call_0018": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来电者车辆及设备经历与主播视频观察、纠正误判一致。"
+    },
+    "2025-05-07__call_0019": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 50,
+      "reviewed_range": [
+        1,
+        50
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整50轮职业留学咨询，来电者兽医及对象经历，主播20自身狗，角色一致。"
+    },
+    "2025-05-07__call_0020": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 38,
+      "reviewed_range": [
+        1,
+        38
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整38轮病历咨询，来电者自述情况与主播追问一致。"
+    },
+    "2025-05-07__call_0021": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 34,
+      "reviewed_range": [
+        1,
+        34
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整34轮旅游争论，与五月8日5同来电者复连，主播反讽索赔及来电者旅行经历区分。"
+    },
+    "2025-05-07__call_0022": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来电者自述就业及婚恋，主播准备集中回应。"
+    },
+    "2025-05-07__call_0023": {
+      "file": "jsonl/live/2025/2025-05-07.jsonl",
+      "messages": 118,
+      "reviewed_range": [
+        1,
+        118
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整118轮，来电者3/7引用此前吸烟争议，主播4/14承认记忆不清、90要求掐烟，来电者职业住房自述一致。"
+    },
+    "2025-05-08__call_0001": {
+      "file": "jsonl/live/2025/2025-05-08.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来电者提出雅思质疑，主播追问。"
+    },
+    "2025-05-08__call_0002": {
+      "file": "jsonl/live/2025/2025-05-08.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "电影评论问答，主播认可个人判断。"
+    },
+    "2025-05-08__call_0003": {
+      "file": "jsonl/live/2025/2025-05-08.jsonl",
+      "messages": 42,
+      "reviewed_range": [
+        1,
+        42
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整42轮，来电者工地经历、主播34/38承认不了解，角色明确。"
+    },
+    "2025-05-08__call_0004": {
+      "file": "jsonl/live/2025/2025-05-08.jsonl",
+      "messages": 34,
+      "reviewed_range": [
+        1,
+        34
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整34轮外卖店争议，来电者13/23/27/31自述经营，主播4/14/34引用视频并反驳。"
+    },
+    "2025-05-08__call_0005": {
+      "file": "jsonl/live/2025/2025-05-08.jsonl",
+      "messages": 56,
+      "reviewed_range": [
+        1,
+        56
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整56轮，五月7日21同一来电者复连，主播4明确、24/54回顾内容，来电者旅游账单和学生自述一致。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2025/2025-05-07.jsonl",
-    "call": 11,
+    "file": "jsonl/live/2025/2025-05-08.jsonl",
+    "call": 6,
     "message": 1
   },
   "flags": [
