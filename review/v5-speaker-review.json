@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 4691,
-  "reviewed_messages": 239538,
-  "corrected_messages": 104,
+  "reviewed_calls": 4736,
+  "reviewed_messages": 242552,
+  "corrected_messages": 105,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -51658,11 +51658,512 @@
       ],
       "decision": "correct",
       "note": "全64轮反复复核。4–11网友提问主播是否阻止父母吃中药，9主播自述强势劝阻；12–18主播转而问网友父母与保健品，19混合网友回答与主播/网友插话保留。20网友解释只建议父亲不买保健品，21主播以自己劝阻父母类比，22网友回指最开始强制吃药的争论，23主播澄清原话，24网友继续家庭自主论，25主播反问网友父亲买保健品权利，26网友解释只建议，27前半主播继续类比与后半网友问女友疑似混合，整轮保留。28–64主播女友与来电者无伴侣的事实和40/42/46家人就医自述进一步锁定双方，确认4–11及20–26两段反标。"
+    },
+    "2024-09-16__call_0019": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "选题被拒后换话题，主播控制结束，身份稳定。"
+    },
+    "2024-09-16__call_0020": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整32轮文学类比，网友评价主播视频，主播自述江苏初中阅读经历，双方有共识但角色明确。"
+    },
+    "2024-09-16__call_0021": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 44,
+      "reviewed_range": [
+        1,
+        44
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整44轮手机访谈，设备及信号归属一致。"
+    },
+    "2024-09-16__call_0022": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "话题切换至网友恋爱及职业，问答连贯。"
+    },
+    "2024-09-16__call_0023": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友讨论手机生态，主播回应，无反标。"
+    },
+    "2024-09-16__call_0024": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 134,
+      "reviewed_range": [
+        1,
+        134
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整134轮投资访谈，网友保安收入及损失自述贯穿全场；116至123双方互问卡顿，非身份交换。"
+    },
+    "2024-09-16__call_0025": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短接通，角色无反转。"
+    },
+    "2024-09-16__call_0026": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 202,
+      "reviewed_range": [
+        1,
+        202
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整202轮，接续24号投资保安访谈，自述财务和主播劝告前后稳定，个别重复及卡顿不是反标。"
+    },
+    "2024-09-16__call_0027": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 36,
+      "reviewed_range": [
+        1,
+        36
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "美国网友医疗经历及保险访谈，主播比较观点。"
+    },
+    "2024-09-16__call_0028": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "接续27号美国网友来电中断，主播控制连麦并说明再采访。"
+    },
+    "2024-09-16__call_0029": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 146,
+      "reviewed_range": [
+        1,
+        146
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整146轮澳洲护士访谈，112至120主播以假设第一人称讨论排班，119网友提醒学英语及120主播自述明确，非反标。"
+    },
+    "2024-09-16__call_0030": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "国内护士回访，双方回应此前澳洲护士，明确主播控制话题。"
+    },
+    "2024-09-16__call_0031": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 68,
+      "reviewed_range": [
+        1,
+        68
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整68轮，老五重复来访，主播讨论购买力视频及约定下次直播间辩论，身份稳定。"
+    },
+    "2024-09-16__call_0032": {
+      "file": "jsonl/live/2024/2024-09-16.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "韩国网友引用24号及29号观点并分享医疗经历，主播回忆本人韩国拍摄，19至24澄清比较并非反标。"
+    },
+    "2024-09-17__call_0001__part001": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 216,
+      "reviewed_range": [
+        1,
+        216
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整216轮，接续前日31号老五约定辩论，主播通过10自述留学计划及26、98控制直播，双方持续同一论点，23、99等音量及复述不构成反标。"
+    },
+    "2024-09-17__call_0002": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 252,
+      "reviewed_range": [
+        1,
+        252
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整252轮学生访谈，前半网友明确提及主播及前一场老五，后半持续宿舍、教育经历；148至150顺承对方说法，164主播明显反讽，角色保持。"
+    },
+    "2024-09-17__call_0003": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续2号宿舍访谈，手机转交多名室友，均属网友侧。"
+    },
+    "2024-09-17__call_0004": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续宿舍访谈，网友回答不考英语。"
+    },
+    "2024-09-17__call_0005": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "另一个室友回应，主播向观众解释怀疑反串，角色稳定。"
+    },
+    "2024-09-17__call_0006": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "原网友接回手机，主播继续访谈并请换寝室，未反标。"
+    },
+    "2024-09-17__call_0007": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "另一宿舍室友采访，主播请归还手机。"
+    },
+    "2024-09-17__call_0008": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "主播总结宿舍访谈，18明说反串可能性及多位室友，前后身份一致。"
+    },
+    "2024-09-17__call_0009": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整64轮，曾与主播线下见面的新西兰网友，21明言玩笑、35至46回忆相遇及拍摄、52至54主播自述直播收入，身份稳定。"
+    },
+    "2024-09-17__call_0010": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "另一大学生回应前面宿舍访谈，支持主播不构成反标。"
+    },
+    "2024-09-17__call_0011": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 198,
+      "reviewed_range": [
+        1,
+        198
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整198轮教育私有化争论，网友自述湖北农村升学及材料研究，主播回忆自身初中；97、147网友模仿主播提问语式，151、154各自回应弹幕，整体身份清晰。"
+    },
+    "2024-09-17__call_0012": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 748,
+      "reviewed_range": [
+        1,
+        748
+      ],
+      "changed": [
+        {
+          "message": 700,
+          "from": "assistant",
+          "to": "user"
+        }
+      ],
+      "decision": "correct",
+      "note": "完整748轮及前一场教育辩论。网友在85至109、253至259、299至301亲自做普通家庭税费估算，699继续谈该估算，709明确回指自己带主播计算，700应为网友；340混合双方话语，691及703互相模仿指责、704至705也有混乱，证据不足保留。242、251、361至368、412至414、577至582、658至660及710明确主播身份。"
+    },
+    "2024-09-17__call_0013": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "购买力多人讨论开场，主播明确视频归属。"
+    },
+    "2024-09-17__call_0014": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "多人主播讨论购买力，户晨风自述旅行拍摄经历。"
+    },
+    "2024-09-17__call_0015": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "接续14号讨论，其他主播转述户晨风语句，户晨风回应视频客观性。"
+    },
+    "2024-09-17__call_0016": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "多人讨论，网友从同意转为质疑视频选择，主播说明拍摄地点，身份清楚。"
+    },
+    "2024-09-17__call_0017": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整20轮多人讨论，自媒体经历双方都有，8、10、18明确户晨风简介、女友及视频成本，网友也做自媒体非反标。"
+    },
+    "2024-09-17__call_0018": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "其他博主讲赴美经历及观点变化，双方同为博主，户晨风10、18明示本人直播及经历。"
+    },
+    "2024-09-17__call_0019": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "多人讨论延续18号，网友发言后户晨风回应。"
+    },
+    "2024-09-17__call_0020": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "多个网友侧发言，麦克风调整及回应19号类比，标签保留。"
+    },
+    "2024-09-17__call_0021": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "其他博主继续讨论网络观点，户晨风回应。"
+    },
+    "2024-09-17__call_0022": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "主播逐条读自己视频评论，评论的第一人称属于引用而非角色倒置。"
+    },
+    "2024-09-17__call_0023": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "持续读评论并处理其他博主麦克风。"
+    },
+    "2024-09-17__call_0024": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "继续前两场，网友要求停止念评论，主播同意。"
+    },
+    "2024-09-17__call_0025": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续多人讨论评论区，网友延续18、19号认知观点，主持连麦与户晨风视频归属明确。"
+    },
+    "2024-09-17__call_0026": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "另一位律师博主回应，户晨风明确回指自己读的14条视频评论，双方角色稳定。"
+    },
+    "2024-09-17__call_0027": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "其他博主继续媒体引用争论，户晨风请第三位发言。"
+    },
+    "2024-09-17__call_0028": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整10轮，其他博主引用户晨风简介，户晨风重复17号自述爱虚荣，非反标。"
+    },
+    "2024-09-17__call_0029": {
+      "file": "jsonl/live/2024/2024-09-17.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整24轮，多位主播讨论影响力，11网友转述对方自称，12和18主播解释自己视频创作，角色无误。"
+    },
+    "2024-09-19__call_0001": {
+      "file": "jsonl/live/2024/2024-09-19.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短连麦，主播要求换安静地点并结束。"
+    },
+    "2024-09-19__call_0002": {
+      "file": "jsonl/live/2024/2024-09-19.jsonl",
+      "messages": 524,
+      "reviewed_range": [
+        1,
+        524
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整524轮，网友自述计算机学生并反复检索资料，主播控制连麦和弹幕、2自述收入、187被质疑职业经历；240、305、334至352等反讽及暂时认同不代表角色反转。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2024/2024-09-16.jsonl",
-    "call": 19,
+    "file": "jsonl/live/2024/2024-09-19.jsonl",
+    "call": 3,
     "message": 1
   },
   "flags": [
