@@ -4,9 +4,9 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 5994,
-  "reviewed_messages": 296516,
-  "corrected_messages": 117,
+  "reviewed_calls": 6050,
+  "reviewed_messages": 298766,
+  "corrected_messages": 119,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
       "file": "jsonl/live/2023/2023-03-10-INC.jsonl",
@@ -66062,11 +66062,638 @@
       "changed": [],
       "decision": "retain",
       "note": "完整152轮，网友展示原文并承认只看少量节选，主播自述只读摘要、打开屏幕和约定复连；118–119夹杂双方话语，保留。"
+    },
+    "2025-02-18__call_0005__part001": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 218,
+      "reviewed_range": [
+        1,
+        218
+      ],
+      "changed": [
+        {
+          "message": 200,
+          "from": "assistant",
+          "to": "user"
+        },
+        {
+          "message": 201,
+          "from": "user",
+          "to": "assistant"
+        }
+      ],
+      "decision": "correct",
+      "note": "整场两部分286轮；网友荣耀用户，主播自述充电线及豆包体验，网友151–169多次质问为何豆包未接入运营商而DeepSeek已接入，200完整重复其原问题，201为主播一贯答复与我个人体验无关并让其询问豆包；202重复回应且混合接话，203网友要求继续，续段31网友要求道歉、48主播谈切片。只翻200/201，199和202混杂不拆。"
+    },
+    "2025-02-18__call_0005__part002": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 68,
+      "reviewed_range": [
+        1,
+        68
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整68轮，与part001连续核验，网友质疑蒸馏依据并要求道歉，主播承认讲话有漏洞且提出读SC，39/43可能混合但不翻标。"
+    },
+    "2025-02-18__call_0006": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友回应上一场，主播提示发言。"
+    },
+    "2025-02-18__call_0007": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 38,
+      "reviewed_range": [
+        1,
+        38
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "软件开发者讨论蒸馏，主播核对基础知识。"
+    },
+    "2025-02-18__call_0008": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自称研究AI安全，主播考察C语言后让其解释。"
+    },
+    "2025-02-18__call_0009": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 40,
+      "reviewed_range": [
+        1,
+        40
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友以老师写答案比喻蒸馏，主播核验身份并总结；续13号回访。"
+    },
+    "2025-02-18__call_0010": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "研究生解释多模态和蒸馏，主播催促。"
+    },
+    "2025-02-18__call_0011": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友引用9号硕士观点，主播核验学历。"
+    },
+    "2025-02-18__call_0012": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 54,
+      "reviewed_range": [
+        1,
+        54
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整54轮，网友讲蒸馏原理并自述背景，主播问答明确，不据观点一致翻标。"
+    },
+    "2025-02-18__call_0013": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "回访补充知识产权，末尾明确对应9号食堂讨论，主播赞同。"
+    },
+    "2025-02-18__call_0014": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友研究生求职背景及AI体验，主播问答。"
+    },
+    "2025-02-18__call_0015": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自称博士，主播核查学校。"
+    },
+    "2025-02-18__call_0016": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自称硕士，主播验证校园信息，最后拒绝无话题连麦。"
+    },
+    "2025-02-18__call_0017": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "自称物理博士的来客与主播验证基础知识，角色明确。"
+    },
+    "2025-02-18__call_0018": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友附和原创观点，主播评价发言，与前面研究生场一致。"
+    },
+    "2025-02-18__call_0019": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自称化学硕士，主播核对专业并结束。"
+    },
+    "2025-02-18__call_0020": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 34,
+      "reviewed_range": [
+        1,
+        34
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友上舰长并接受题目验证，主播将符号说错；23号明确承认，不能误标。"
+    },
+    "2025-02-18__call_0021": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友介绍自己的比喻，主播追问学校。"
+    },
+    "2025-02-18__call_0022": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友称不懂AI且忘撤申请，主播回应。"
+    },
+    "2025-02-18__call_0023": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "回访20号，网友指出斜杠与竖杠，主播承认错，角色清楚。"
+    },
+    "2025-02-18__call_0024": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友博士自述职业、收入，主播问答。"
+    },
+    "2025-02-18__call_0025": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友自报本科，主播误以为在读，26号澄清。"
+    },
+    "2025-02-18__call_0026": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续25号，网友专业和从业经历明确，主播道歉并夸奖。"
+    },
+    "2025-02-18__call_0027": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 38,
+      "reviewed_range": [
+        1,
+        38
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "同一连麦27–29，丈夫自述产品经理与妻子，主播邀请妻子接麦。"
+    },
+    "2025-02-18__call_0028": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "接27号妻子回答并移交手机，主播30确认更换说话者，仍属于网友。"
+    },
+    "2025-02-18__call_0029": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "续27/28丈夫回复就业经历，主播控制连麦。"
+    },
+    "2025-02-18__call_0030": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友以画图比喻知识蒸馏，主播让其复述。"
+    },
+    "2025-02-18__call_0031": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "从业者说明蒸馏与行业，主播问毕业与薪资，角色连续。"
+    },
+    "2025-02-18__call_0032": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "连麦者与朋友交谈并转交手机，19包含网友侧多人，20主播提问。"
+    },
+    "2025-02-18__call_0033": {
+      "file": "jsonl/live/2025/2025-02-18.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "接32号，女方回答双方关系，主播提问，网友侧多人不视为反标。"
+    },
+    "2025-02-19__call_0001": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友质疑购买力视频，主播说明拍摄目标。"
+    },
+    "2025-02-19__call_0002": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 50,
+      "reviewed_range": [
+        1,
+        50
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整50轮，续前日华佗原文争议，30主播明确承认说错，48面向直播间，不改。"
+    },
+    "2025-02-19__call_0003": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "接上一话题，网友承认可能记错，主播回应手机价值争论。"
+    },
+    "2025-02-19__call_0004": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "开场问候，主播催促。"
+    },
+    "2025-02-19__call_0005": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 106,
+      "reviewed_range": [
+        1,
+        106
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整106轮法律咨询，网友自述纠纷，主播给建议，71问句可能属混合片段，证据不足保留。"
+    },
+    "2025-02-19__call_0006": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友挑战手机停售表述，主播让其检索并结束连麦。"
+    },
+    "2025-02-19__call_0007": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友询问青年工作发展，主播回答。"
+    },
+    "2025-02-19__call_0008": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 224,
+      "reviewed_range": [
+        1,
+        224
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整224轮，网友自述特斯拉车主及出游经历、以家庭儿子作比并多次讽刺，主播引用自己拍摄/家庭用车及称呼，角色锚点一致。"
+    },
+    "2025-02-19__call_0009": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友讨论传统医学，主播追问学历并设定门槛。"
+    },
+    "2025-02-19__call_0010": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "主播认出多次上麦网友并拒绝重复连麦。"
+    },
+    "2025-02-19__call_0011": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友表达观点，主播同意并问生活城市。"
+    },
+    "2025-02-19__call_0012": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 382,
+      "reviewed_range": [
+        1,
+        382
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整382轮，女网友自述家庭经营与健康经历，主播反复表明非医生及提出换丈夫接麦；291与299等自述矛盾、343/357明确谈节目表演，不能据之翻标。无确证反标。"
+    },
+    "2025-02-19__call_0013": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "紧接12号夫妇共同连麦，网友侧有丈夫与妻子，主播反复确认是否表演及结束。"
+    },
+    "2025-02-19__call_0014": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友询问药物损伤，主播回答。"
+    },
+    "2025-02-19__call_0015": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友提上一场女来客，主播因速度结束。"
+    },
+    "2025-02-19__call_0016": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友认同双盲实验，主播感谢。"
+    },
+    "2025-02-19__call_0017": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友列举其他手机功能，主播追问。"
+    },
+    "2025-02-19__call_0018": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 34,
+      "reviewed_range": [
+        1,
+        34
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友支持前面女士部分说法，后面区分当地习惯和自己选择，33–34转接片段保留。"
+    },
+    "2025-02-19__call_0019": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友评前面女士及临床实验，主播明确称呼来客并拒绝后续话题。"
+    },
+    "2025-02-19__call_0020": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友批评鞋子评价，主播询问鞋价和经历。"
+    },
+    "2025-02-19__call_0021": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 52,
+      "reviewed_range": [
+        1,
+        52
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友质疑青蒿素观点并自述机械研究，主播询问学历；身份锚点一致。"
+    },
+    "2025-02-19__call_0022": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 82,
+      "reviewed_range": [
+        1,
+        82
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整82轮，网友学生身份自认，主播自述直播并承诺复访，双方部分立场一致不翻标。"
+    },
+    "2025-02-19__call_0023": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "网友挑战前场手机观点并自述营养师，主播澄清自身饮食表述，未见反标。"
+    },
+    "2025-02-19__call_0024": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 82,
+      "reviewed_range": [
+        1,
+        82
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整82轮，网友自述生活背景，主播指出男友与丈夫称谓矛盾，可能表演，不因陈述矛盾翻标。"
+    },
+    "2025-02-19__call_0025__part001": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 34,
+      "reviewed_range": [
+        1,
+        34
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分完整138轮，网友播放旧视频质疑，7/21/23属播放引述，主播要求控制时长及解释假设语境，保留。"
+    },
+    "2025-02-19__call_0025__part002": {
+      "file": "jsonl/live/2025/2025-02-19.jsonl",
+      "messages": 104,
+      "reviewed_range": [
+        1,
+        104
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "接part001完整104轮，双方围绕旧切片是否断章取义；主播找原片并自述直播、读SC，63/77网友播放旧话非现场主播，结尾主播反讽认怂，保留。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2025/2025-02-18.jsonl",
-    "call": 5,
+    "file": "jsonl/live/2025/2025-02-23-INC.jsonl",
+    "call": 1,
     "message": 1
   },
   "flags": [
