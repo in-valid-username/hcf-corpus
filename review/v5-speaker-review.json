@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 5391,
-  "reviewed_messages": 271656,
+  "reviewed_calls": 5439,
+  "reviewed_messages": 273730,
   "corrected_messages": 115,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -59417,11 +59417,539 @@
       "changed": [],
       "decision": "retain",
       "note": "完整6轮，来电者以破壁人身份反串开场，主持人回应。"
+    },
+    "2025-01-15__call_0005": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 70,
+      "reviewed_range": [
+        1,
+        70
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整70轮，主持人明确列举品牌缺点并解释立场，来电者始终以第三方问题追问，双方有反讽但无反标证据。"
+    },
+    "2025-01-15__call_0006": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整28轮，来电者自称此前上麦，延续当日航天争论；主持人明确复述前场称呼，身份一致。"
+    },
+    "2025-01-15__call_0007": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 360,
+      "reviewed_range": [
+        1,
+        360
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整360轮，中医与校园开放辩论，来电者明确自述研究生经历及生活改变，主持人110自述主播职业、212/214自述身高及报告、300/312租房；243重复问句、318/348换位假设、337–342反复争论逻辑归属，357–360明确讨论节目表演，无确证反标。"
+    },
+    "2025-01-15__call_0008": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整14轮，来电者问北欧私有化，主持人自述查阅数据。"
+    },
+    "2025-01-15__call_0009": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整22轮，来电者叙述其父诊所故事，主持人追问并结束。"
+    },
+    "2025-01-15__call_0010": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整2轮，延续先前被挂断话题。"
+    },
+    "2025-01-15__call_0011": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整2轮，音频问题。"
+    },
+    "2025-01-15__call_0012": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整8轮，来电者问视频发布日期。"
+    },
+    "2025-01-15__call_0013": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整4轮，主持人回应不了解。"
+    },
+    "2025-01-15__call_0014": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 318,
+      "reviewed_range": [
+        1,
+        318
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整318轮，来电者模拟主持人谐音称呼，后转论文辩论；178–192主持人的认同属于反讽和暂时让步，199–270进一步追问具体证据，279–315来电者自述学历并承认记错，316–318主持人安排后续连麦，保留原标。"
+    },
+    "2025-01-15__call_0015": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整短连麦。"
+    },
+    "2025-01-15__call_0016": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 40,
+      "reviewed_range": [
+        1,
+        40
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整40轮，作为前场论文争议的专家回应，化学博士为来电者，主持人26/28限定议题。"
+    },
+    "2025-01-15__call_0017": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整8轮，微电子硕士回应前场征询。"
+    },
+    "2025-01-15__call_0018": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整20轮，生物统计来电者说明期刊差异，主持人评价。"
+    },
+    "2025-01-15__call_0019": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整24轮，医学硕士回应论文权威问题，主持人18自述外行。"
+    },
+    "2025-01-15__call_0020": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整18轮，与前场同一议题的另一来电者，主持人给予关注。"
+    },
+    "2025-01-15__call_0021": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整6轮，车辆博士来电，主持人要求稍后再聊。"
+    },
+    "2025-01-15__call_0022": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整18轮，统计硕士认同主持人观点，不是反标。"
+    },
+    "2025-01-15__call_0023": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整14轮，人工智能学生发表观点，主持人夸张称赞直博。"
+    },
+    "2025-01-15__call_0024": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 52,
+      "reviewed_range": [
+        1,
+        52
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整52轮，药学博士后来电者与主持人问答，39明确表达个人保留。"
+    },
+    "2025-01-15__call_0025": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整18轮，物理相关博士来电者以主持人作为类比。"
+    },
+    "2025-01-15__call_0027": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整8轮，国际关系来电者回应论文话题。"
+    },
+    "2025-01-15__call_0028": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整10轮，数学来电者与主持人认同。"
+    },
+    "2025-01-15__call_0029": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整18轮，来电者一侧多人讲话，13存在交叠，双方身份框架不变。"
+    },
+    "2025-01-15__call_0030": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整64轮，回访第14场来电者，双方均总结先前专家连麦，43/49/59–63来电者明确自述有意攻击以作实验，非角色倒置。14有交叠保留。"
+    },
+    "2025-01-15__call_0031": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 56,
+      "reviewed_range": [
+        1,
+        56
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整56轮，车辆博士延续第21场话题，25–28双方明确讨论措辞及道歉，45来电者自述研究方向。"
+    },
+    "2025-01-15__call_0032": {
+      "file": "jsonl/live/2025/2025-01-15.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整24轮，来电者分享采访，主持人自述直播工作，双方共同使用反讽措辞。"
+    },
+    "2025-01-16__call_0001__part001": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整三段88轮，讨论高铁座椅，来电者质疑，主持人询问固定方式。"
+    },
+    "2025-01-16__call_0001__part002": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与前后两段合读，1/3/5来电者明确承认前段措辞错误，主持人连续提出方案。"
+    },
+    "2025-01-16__call_0001__part003": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 62,
+      "reviewed_range": [
+        1,
+        62
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与前两段合读，来电者自述年龄和职业，主持人38自述高中学历，结尾来电者承认本次辩论结果。"
+    },
+    "2025-01-16__call_0002__part001": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 74,
+      "reviewed_range": [
+        1,
+        74
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整三段180轮，来电者质疑拆车座，51/55明确模仿主持人逻辑，64–69主持人明确否认被归引的话，不能按表面立场翻转。"
+    },
+    "2025-01-16__call_0002__part002": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 38,
+      "reviewed_range": [
+        1,
+        38
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与前后段合读，来电者7/9明确换位假设，34主持人回顾乘车经历。"
+    },
+    "2025-01-16__call_0002__part003": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 68,
+      "reviewed_range": [
+        1,
+        68
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与前两段合读，来电者连续反串和复读，34疑为转录交叠而非可确认错标，40主持人发起直播间投票，49来电者明确自述乘车经历。"
+    },
+    "2025-01-16__call_0003": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整24轮，来电者提出另一方案并引用上一场，主持人回应。"
+    },
+    "2025-01-16__call_0004": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整14轮，来电者质疑主持人观点，双方互相反问。"
+    },
+    "2025-01-16__call_0005": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整18轮，铁路爱好者支持主持人并举例，主持人问职业。"
+    },
+    "2025-01-16__call_0006": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 224,
+      "reviewed_range": [
+        1,
+        224
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整224轮，延续第2场争论，来电者67/165明确模仿主持人、79–81承认极端假设出自自己，主持人170–184补充实际乘车经历，前后角色未颠倒。"
+    },
+    "2025-01-16__call_0007": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 40,
+      "reviewed_range": [
+        1,
+        40
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整40轮，另一来电者讨论座椅重量与安全，主持人继续先前论点。"
+    },
+    "2025-01-16__call_0008": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整8轮，日本居民来电者支持前述方案，主持人称曾乘坐新干线。"
+    },
+    "2025-01-16__call_0009": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整8轮，来电者提出不同观点，主持人多次追问后结束。"
+    },
+    "2025-01-16__call_0010": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整2轮，主持人延续上一场结束语。"
+    },
+    "2025-01-16__call_0011": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 126,
+      "reviewed_range": [
+        1,
+        126
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整126轮，疑为前场第4场来电者回访，争论私有化并明确使用极端假设，81–96主持人制止骂战并自述籍贯，后续来电者查资料，原标签连贯。"
+    },
+    "2025-01-16__call_0012": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整22轮，来电者自述婚姻和打赏计划，主持人自述直播并回应。"
+    },
+    "2025-01-16__call_0013": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整14轮，航空公司从业来电者支持主持人观点，主持人6/8自述乘机经历。"
+    },
+    "2025-01-16__call_0014": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 36,
+      "reviewed_range": [
+        1,
+        36
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整36轮，来电者引用主持人旧观点，主持人10请求保留完整语境，28自述带货经历。"
+    },
+    "2025-01-16__call_0015": {
+      "file": "jsonl/live/2025/2025-01-16.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整10轮，来电者回应前面私有化争议，双方部分认同。"
+    },
+    "2025-01-17__call_0001": {
+      "file": "jsonl/live/2025/2025-01-17.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整12轮，4主持人明确指出来电者反串，8又认可其第二个建议，无需反标。"
+    },
+    "2025-01-17__call_0002": {
+      "file": "jsonl/live/2025/2025-01-17.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整20轮，来电者自称无学历并质询，主持人回应。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2025/2025-01-15.jsonl",
-    "call": 5,
+    "file": "jsonl/live/2025/2025-01-17.jsonl",
+    "call": 3,
     "message": 1
   },
   "flags": [
