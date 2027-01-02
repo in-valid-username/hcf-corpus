@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 7469,
-  "reviewed_messages": 357602,
+  "reviewed_calls": 7513,
+  "reviewed_messages": 359474,
   "corrected_messages": 122,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -82314,11 +82314,495 @@
       "changed": [],
       "decision": "retain",
       "note": "完整242轮，与23保险讨论连续；访客自述经济条件，主播详细说明自身保单及家庭经历，142/144控制视频连麦、152–240持续询问展示；122/171/228断句但身份证据不足以反标。"
+    },
+    "2025-04-29__call_0025": {
+      "file": "jsonl/live/2025/2025-04-29.jsonl",
+      "messages": 352,
+      "reviewed_range": [
+        1,
+        352
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整352轮，与23/24连贯，访客展示资产争论保险，主播2/14/222夸张反讽，76/82/144/192/234操作连麦，206承诺、306/308/310正式认错，318认可访客意见；217–227转带货话题，可能多人但不足以认定反标。"
+    },
+    "2025-04-30__call_0001": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客朋友冲突，主播回应并挂麦。"
+    },
+    "2025-04-30__call_0002": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 66,
+      "reviewed_range": [
+        1,
+        66
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客大专开发者谈朋友与排麦，主播48致歉、52/62认可收入技能，不按观点反标。"
+    },
+    "2025-04-30__call_0003": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 42,
+      "reviewed_range": [
+        1,
+        42
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客批评直播延误及应聘，主播16承认问题、18/20/22调侃，身份明确。"
+    },
+    "2025-04-30__call_0004": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 82,
+      "reviewed_range": [
+        1,
+        82
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整82轮，访客先采访助理，4/6/8为主播端助理回答，10/14/16明显主播，后访客自述量化工作，主播要求视频与控制挂麦。"
+    },
+    "2025-04-30__call_0005": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客工科硕士问雅思，主播提示重连。"
+    },
+    "2025-04-30__call_0006": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客再次接通。"
+    },
+    "2025-04-30__call_0007": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客询问中医院等级，主播承认不知。"
+    },
+    "2025-04-30__call_0008": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客批评直播，主播4自谦。"
+    },
+    "2025-04-30__call_0009": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 54,
+      "reviewed_range": [
+        1,
+        54
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客25承认故意找话题，主播30区分学历与知识，后询问职业，身份明确。"
+    },
+    "2025-04-30__call_0010": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 62,
+      "reviewed_range": [
+        1,
+        62
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整62轮，访客称昨天连过并批评影片与旅行观点；主播30承认未到美国、44不喜欢拉面，访客47/49/51认同部分，55再表达异议；开头1/2可能反问或模仿，无足够反标证据。"
+    },
+    "2025-04-30__call_0011": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客问购车预算，主播4调整建议并区分个人标准。"
+    },
+    "2025-04-30__call_0012": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客重连，主播4复述疑问，控制麦序。"
+    },
+    "2025-04-30__call_0013": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 20,
+      "reviewed_range": [
+        1,
+        20
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客问遗产税医疗教育，主播回答。"
+    },
+    "2025-04-30__call_0014": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 34,
+      "reviewed_range": [
+        1,
+        34
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客质疑带货，主播18/20强调完整上下文，后讨论第三方直播。"
+    },
+    "2025-04-30__call_0015__part001": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与14关联、两部分合读，访客找切片播放，主播控制速度。"
+    },
+    "2025-04-30__call_0015__part002": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客结束，主播告别。"
+    },
+    "2025-04-30__call_0016": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 64,
+      "reviewed_range": [
+        1,
+        64
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客留学生保险话题，主播查学历/生活成本，57–64费用纠正不反标。"
+    },
+    "2025-04-30__call_0017": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客自述流浪五分钟明显节目话语，主播控制挂麦。"
+    },
+    "2025-04-30__call_0018": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 62,
+      "reviewed_range": [
+        1,
+        62
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客中医硕士，主播28/30明确自己非医生、56/62回顾直播间来访者，身份稳定。"
+    },
+    "2025-04-30__call_0019": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短接通，主播询问才艺。"
+    },
+    "2025-04-30__call_0020": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 30,
+      "reviewed_range": [
+        1,
+        30
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客以私有化助理开玩笑，23明确玩笑，主播述薪资与工作时长。"
+    },
+    "2025-04-30__call_0021": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 36,
+      "reviewed_range": [
+        1,
+        36
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客问房价而自述卖房，主播个人租买观点，7/9纠正误解。"
+    },
+    "2025-04-30__call_0022": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 68,
+      "reviewed_range": [
+        1,
+        68
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客谈宜家和苹果，主播8/10/20/30/32/38/50/54/56/62承认不足或不熟悉，非身份调换。"
+    },
+    "2025-04-30__call_0023": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客留学，主播核实是否成年并挂麦。"
+    },
+    "2025-04-30__call_0024": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客相机需求，主播6–12调侃建议，14/16自述签证计划。"
+    },
+    "2025-04-30__call_0025": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客问医学事件，主播声明尚不了解。"
+    },
+    "2025-04-30__call_0026": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 142,
+      "reviewed_range": [
+        1,
+        142
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整142轮，访客颈部就医争论，主播42/58/62举例、116再次总结人往高处走、134/138个人经历和澄清，访客63/83/117/141仍追问；69–79多处打断或复述、92–96断句，不能据此全轮反标。"
+    },
+    "2025-04-30__call_0027": {
+      "file": "jsonl/live/2025/2025-04-30.jsonl",
+      "messages": 28,
+      "reviewed_range": [
+        1,
+        28
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客问改变命运，主播16/18/20/22自述投资与直播；后段多人/断句，保留。"
+    },
+    "2025-05-02__call_0001": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 92,
+      "reviewed_range": [
+        1,
+        92
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整92轮，男女访客或助理同场讨论建议，主播20/70/72自述、78认可运气、82–92叙述创作收入；45/46/47及18中多人插话，不能按价值观机械改变。"
+    },
+    "2025-05-02__call_0002": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 52,
+      "reviewed_range": [
+        1,
+        52
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客计算机求职；主播36/38/40自述考证、私募、汽修经历，访客41复述建议与43转话题，身份明确。"
+    },
+    "2025-05-02__call_0003": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 124,
+      "reviewed_range": [
+        1,
+        124
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整124轮，回应上场求职，硕士访客质疑学历及招聘，主播10/66/68/90/92自述私募、招聘与网课，58反问、76认可运气、84承认课程脱节；113–116可能读SC或多人插话，保留。"
+    },
+    "2025-05-02__call_0004": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客开场，主播切麦。"
+    },
+    "2025-05-02__call_0005": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 74,
+      "reviewed_range": [
+        1,
+        74
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客咨询关系问题，主播20自述学历，40模拟访客视角，73明确两人对一人，主持端多人但标签不反转。"
+    },
+    "2025-05-02__call_0006": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客德国留学生，主播评价学校并催主题。"
+    },
+    "2025-05-02__call_0007": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "卡顿，主播挂麦。"
+    },
+    "2025-05-02__call_0008": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 112,
+      "reviewed_range": [
+        1,
+        112
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整112轮，访客回应前场求职话题，主播12/14自述随行送餐、58/60/64/66自述学徒经历；访客55承认不知薪资、107说明非老板，角色清楚。"
+    },
+    "2025-05-02__call_0009": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 68,
+      "reviewed_range": [
+        1,
+        68
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客购车与伴侣咨询，主播42–48确认仅私发和同意、66/68评价，稳定。"
+    },
+    "2025-05-02__call_0010": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 34,
+      "reviewed_range": [
+        1,
+        34
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客前任旅行咨询，主播提问与假设建议。"
+    },
+    "2025-05-02__call_0011": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客批评着装并问医学新闻，主播10感谢、14声明未仔细看。"
+    },
+    "2025-05-02__call_0012": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "接通与网络问题，主播继续催。"
+    },
+    "2025-05-02__call_0013": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客提问，主播挂麦。"
+    },
+    "2025-05-02__call_0014": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客代亲属问职业，主播要求本人。"
+    },
+    "2025-05-02__call_0015": {
+      "file": "jsonl/live/2025/2025-05-02.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "访客无话题，主播结束。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2025/2025-04-29.jsonl",
-    "call": 25,
+    "file": "jsonl/live/2025/2025-05-02.jsonl",
+    "call": 16,
     "message": 1
   },
   "flags": [
