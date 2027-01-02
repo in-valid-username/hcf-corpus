@@ -4,8 +4,8 @@
   "scope": "live/chat speaker labels only",
   "total_calls": 9650,
   "total_messages": 454012,
-  "reviewed_calls": 6078,
-  "reviewed_messages": 300182,
+  "reviewed_calls": 6128,
+  "reviewed_messages": 302328,
   "corrected_messages": 119,
   "reviewed": {
     "2023-03-10-INC__call_0001": {
@@ -66997,11 +66997,561 @@
       "changed": [],
       "decision": "retain",
       "note": "完整392轮，补读150–286确保无截断；网友自述研究生、家庭、旅游与消费，主播自述高中、自媒体、读SC并控制连麦。双方持续模拟、讽刺和互相指责，87与293含混合/争抢话轮，340主播明确节目效果，不据此翻标。"
+    },
+    "2025-02-23-INC__call_0029": {
+      "file": "jsonl/live/2025/2025-02-23-INC.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "海外医疗体验与主持人保底观点，身份清楚。"
+    },
+    "2025-02-24__call_0001": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "开麦音质。"
+    },
+    "2025-02-24__call_0002": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 14,
+      "reviewed_range": [
+        1,
+        14
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "汽车质量争论，主持人询问车主收入。"
+    },
+    "2025-02-24__call_0003": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 10,
+      "reviewed_range": [
+        1,
+        10
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾提议话题，主持人终止。"
+    },
+    "2025-02-24__call_0004": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 132,
+      "reviewed_range": [
+        1,
+        132
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整132轮大专就业日语辩论，主持人124至126自述学习经历，来宾始终描述自身学历工作，保留。"
+    },
+    "2025-02-24__call_0005": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "考研调剂咨询，主持人与考生身份清楚。"
+    },
+    "2025-02-24__call_0006": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾承认发SC求连麦。"
+    },
+    "2025-02-24__call_0007": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 50,
+      "reviewed_range": [
+        1,
+        50
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾投诉切片评论并转入地平观点，主持人维护观众，未见反标。"
+    },
+    "2025-02-24__call_0008": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 94,
+      "reviewed_range": [
+        1,
+        94
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整94轮就业家庭咨询，视频指令与来宾答复对应。"
+    },
+    "2025-02-24__call_0009": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 168,
+      "reviewed_range": [
+        1,
+        168
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整168轮家庭教育与海外经历讨论，来宾149至157解释儿子此前连麦，主持人76自述直播收入方式，个别重复或插话保留。"
+    },
+    "2025-02-24__call_0010": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "文言文表演与考公建议，主持人自述学历并结束连麦。"
+    },
+    "2025-02-24__call_0011": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "回顾同日第四场奶茶咨询，主持人解释直播风格。"
+    },
+    "2025-02-24__call_0012": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 32,
+      "reviewed_range": [
+        1,
+        32
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾介绍学历与收入，开场碎片未见独立反标。"
+    },
+    "2025-02-24__call_0013": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接中医讨论，主持人引用以前连麦与自己的切片。"
+    },
+    "2025-02-24__call_0014": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "SC阅读方式争论，双方论据对应。"
+    },
+    "2025-02-24__call_0015": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "误触连麦。"
+    },
+    "2025-02-24__call_0016": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 130,
+      "reviewed_range": [
+        1,
+        130
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整130轮两名医生来宾与主持人医疗模式辩论，124主持人认同部分观点，不依据单独立场改标。"
+    },
+    "2025-02-24__call_0017": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾请女友上麦，主持人确认情况。"
+    },
+    "2025-02-24__call_0018": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 58,
+      "reviewed_range": [
+        1,
+        58
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接17，女友与男友轮流讲话，均属来宾侧。"
+    },
+    "2025-02-24__call_0019": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "同一情侣结束连麦。"
+    },
+    "2025-02-24__call_0020": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "短片段认同好莱坞。"
+    },
+    "2025-02-24__call_0021": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 118,
+      "reviewed_range": [
+        1,
+        118
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整118轮电子信息硕士就业咨询，来宾考研、求职信息和主持人追问连续。"
+    },
+    "2025-02-24__call_0022": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 56,
+      "reviewed_range": [
+        1,
+        56
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整56轮电影评价，主持人承认记忆有限且批评部分好莱坞电影，并非反标。"
+    },
+    "2025-02-24__call_0023": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "年龄确认。"
+    },
+    "2025-02-24__call_0024": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "私有化简短反驳，访客与主持人问答。"
+    },
+    "2025-02-24__call_0025": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 88,
+      "reviewed_range": [
+        1,
+        88
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整88轮国产品牌与收入质疑，76主持人记错39而非角色问题，85至87切分碎片保留。"
+    },
+    "2025-02-24__call_0026": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 126,
+      "reviewed_range": [
+        1,
+        126
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整126轮智驾现场演示，主持人与驾驶来宾角色明确，63含插话及续句而不独立翻转。"
+    },
+    "2025-02-24__call_0027": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾质疑连麦等待及私信，主持人说明直播安排，双方观点相近不反标。"
+    },
+    "2025-02-24__call_0028": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接27，来宾与主持人观点高度一致但私信与视频自述区分身份。"
+    },
+    "2025-02-24__call_0029": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 74,
+      "reviewed_range": [
+        1,
+        74
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接26智驾演示，完整74轮主持人与实际驾驶者分明。"
+    },
+    "2025-02-24__call_0030": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "音质中止。"
+    },
+    "2025-02-24__call_0031": {
+      "file": "jsonl/live/2025/2025-02-24.jsonl",
+      "messages": 208,
+      "reviewed_range": [
+        1,
+        208
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "与26、29同一驾驶来宾续谈，完整208轮，主持人50读SC并52、58承认未知版本，149为抢话重复，164承认某功能差，保留身份。"
+    },
+    "2025-02-25__call_0001": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 2,
+      "reviewed_range": [
+        1,
+        2
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾未准备话题。"
+    },
+    "2025-02-25__call_0002": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "留学生住宿讨论，问答清晰。"
+    },
+    "2025-02-25__call_0003__part001": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "两部分合读，来宾批评，主持人戏谑回应。"
+    },
+    "2025-02-25__call_0003__part002": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 16,
+      "reviewed_range": [
+        1,
+        16
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "承接前部，5模拟主持人向观众喊话，非反标。"
+    },
+    "2025-02-25__call_0003__part003": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 44,
+      "reviewed_range": [
+        1,
+        44
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "第三部分继续同一来宾，主持人展示大疆使用、新西兰旅行与拍片经历，全部三部分合读无反标。"
+    },
+    "2025-02-25__call_0004": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 24,
+      "reviewed_range": [
+        1,
+        24
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "回顾旧视频翻译，主持人承认记忆不清，来宾自述拍摄工作。"
+    },
+    "2025-02-25__call_0005": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 8,
+      "reviewed_range": [
+        1,
+        8
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "散户投资咨询。"
+    },
+    "2025-02-25__call_0006": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "公立医院反问，来宾主动挂断。"
+    },
+    "2025-02-25__call_0007": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 18,
+      "reviewed_range": [
+        1,
+        18
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾询问剪切片，主持人描述自己的视频。"
+    },
+    "2025-02-25__call_0008": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 4,
+      "reviewed_range": [
+        1,
+        4
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾提出车圈话题。"
+    },
+    "2025-02-25__call_0009": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 6,
+      "reviewed_range": [
+        1,
+        6
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "未成年来宾，主持人结束。"
+    },
+    "2025-02-25__call_0010__part001": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "该编号仅此一部分，来宾追问国际问题，主持人区分具体立场并询问网络状况。"
+    },
+    "2025-02-25__call_0011": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 26,
+      "reviewed_range": [
+        1,
+        26
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "社保投资咨询，主持人表示不懂社保。"
+    },
+    "2025-02-25__call_0012": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 48,
+      "reviewed_range": [
+        1,
+        48
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "来宾质疑直播打赏与手机，主持人46承认题库重复，身份清楚。"
+    },
+    "2025-02-25__call_0013": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 200,
+      "reviewed_range": [
+        1,
+        200
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "完整200轮视频与弹幕争论，主持人实际展示自己的视频并询问学历，来宾自述职业，反讽及正负能量互指不改标。"
+    },
+    "2025-02-25__call_0014": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 12,
+      "reviewed_range": [
+        1,
+        12
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "伦敦工资单位误解，角色清楚。"
+    },
+    "2025-02-25__call_0015": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "外卖就业建议，主持人20自述生活与工作。"
+    },
+    "2025-02-25__call_0016": {
+      "file": "jsonl/live/2025/2025-02-25.jsonl",
+      "messages": 22,
+      "reviewed_range": [
+        1,
+        22
+      ],
+      "changed": [],
+      "decision": "retain",
+      "note": "饮食争论，主持人承认偶尔食用炸鸡薯条，保留。"
     }
   },
   "cursor": {
-    "file": "jsonl/live/2025/2025-02-23-INC.jsonl",
-    "call": 29,
+    "file": "jsonl/live/2025/2025-02-25.jsonl",
+    "call": 17,
     "message": 1
   },
   "flags": [
